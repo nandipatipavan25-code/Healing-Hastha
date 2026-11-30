@@ -416,20 +416,14 @@
       color: #ffffff;
     }
 
-    /* Product Grid Layout */
+    /* Product Grid Layout (3 Products per row) */
     .products-grid-catalog {
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 24px;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
       margin-bottom: 60px;
     }
-    @media (max-width: 1200px) {
-      .products-grid-catalog {
-        grid-template-columns: repeat(3, 1fr);
-        gap: 20px;
-      }
-    }
-    @media (max-width: 860px) {
+    @media (max-width: 992px) {
       .products-grid-catalog {
         grid-template-columns: repeat(2, 1fr);
         gap: 16px;
@@ -438,7 +432,7 @@
     @media (max-width: 580px) {
       .products-grid-catalog {
         grid-template-columns: 1fr;
-        gap: 20px;
+        gap: 16px;
       }
     }
 

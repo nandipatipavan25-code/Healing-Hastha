@@ -358,19 +358,13 @@
     }
     .products-grid {
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 14px;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
     }
-    @media (max-width: 1200px) {
-      .products-grid {
-        grid-template-columns: repeat(3, 1fr);
-        gap: 14px;
-      }
-    }
-    @media (max-width: 900px) {
+    @media (max-width: 992px) {
       .products-grid {
         grid-template-columns: repeat(2, 1fr);
-        gap: 12px;
+        gap: 14px;
       }
     }
     @media (max-width: 580px) {
@@ -1103,26 +1097,20 @@
       }
     }
 
-    /* Products Grid: 4 Equal Columns on Desktop (4 + 4 Symmetry) */
+    /* Products Grid: 3 Equal Columns on Desktop */
     .products-grid {
       display: grid !important;
-      grid-template-columns: repeat(4, 1fr) !important;
-      gap: 14px !important;
+      grid-template-columns: repeat(3, 1fr) !important;
+      gap: 16px !important;
       width: 100% !important;
     }
-    @media (max-width: 1200px) {
+    @media (max-width: 992px) {
       .products-grid {
-        grid-template-columns: repeat(3, 1fr) !important;
+        grid-template-columns: repeat(2, 1fr) !important;
         gap: 14px !important;
       }
     }
-    @media (max-width: 860px) {
-      .products-grid {
-        grid-template-columns: repeat(2, 1fr) !important;
-        gap: 12px !important;
-      }
-    }
-    @media (max-width: 520px) {
+    @media (max-width: 580px) {
       .products-grid {
         grid-template-columns: 1fr !important;
         gap: 12px !important;
