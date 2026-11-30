@@ -239,10 +239,19 @@
       align-items: start;
     }
 
+    @media (max-width: 860px) {
+      .header__nav-desktop {
+        display: none !important;
+      }
+    }
+
     @media (max-width: 992px) {
       .checkout-container {
         grid-template-columns: 1fr;
         margin-top: 20px;
+      }
+      .order-summary-column {
+        position: static;
       }
     }
 
@@ -497,6 +506,12 @@
       color: var(--text-muted);
     }
 
+    .order-summary-column {
+      position: sticky;
+      top: 96px;
+      align-self: start;
+    }
+
     /* Right Column: Order Summary (Sticky) */
     .order-summary-card {
       background: #ffffff;
@@ -504,8 +519,6 @@
       border-radius: 20px;
       padding: 28px;
       box-shadow: 0 6px 20px rgba(0, 0, 0, 0.03);
-      position: sticky;
-      top: 96px;
     }
     .summary-title {
       font-family: var(--font-heading);
@@ -1165,7 +1178,7 @@
 
         <!-- Promo Code Input -->
         <div class="promo-box">
-          <input type="text" id="promoInput" class="promo-input" placeholder="Promo code (e.g. AYUR10)">
+          <input type="text" id="promoInput" class="promo-input" placeholder="Coupon (e.g. AYUR10)">
           <button type="button" class="promo-btn" onclick="applyPromo()">Apply</button>
         </div>
         <div id="promoMsg" class="promo-msg"></div>

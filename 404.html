@@ -115,6 +115,12 @@
       background: rgba(27, 77, 62, 0.08) !important;
     }
 
+    @media (max-width: 860px) {
+      .header__nav-desktop {
+        display: none !important;
+      }
+    }
+
     /* 404 Hero Section */
     .not-found-hero {
       max-width: 960px;
@@ -211,6 +217,19 @@
     }
     .search-remedy-btn:hover {
       background: var(--brand-forest-dark);
+    }
+
+    @media (max-width: 500px) {
+      .search-remedy-bar {
+        flex-direction: column;
+        border-radius: 16px;
+        padding: 8px;
+      }
+      .search-remedy-btn {
+        width: 100%;
+        border-radius: 10px;
+        padding: 12px;
+      }
     }
 
     .hero-action-buttons {
@@ -524,7 +543,7 @@
 
     <!-- Interactive Remedy Search Bar -->
     <form class="search-remedy-bar" action="our-products.html" method="get">
-      <input type="text" name="q" class="search-remedy-input" placeholder="Search remedies (e.g., pain oil, sleep balm, hair oil)...">
+      <input type="text" name="q" class="search-remedy-input" placeholder="Search remedies (e.g. pain oil, balm, hair care)...">
       <button type="submit" class="search-remedy-btn">Search Remedies</button>
     </form>
 
@@ -594,7 +613,7 @@
       <!-- Product 4: Kaidarya Hair Oil -->
       <div class="product-remedy-card">
         <div class="card-img-wrap">
-          <img src="https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Kaidarya-Oil-1-3.webp" alt="Kaidarya Herbal Hair Oil">
+          <img src="https://healinghastha.com/wp-content/uploads/2021/03/Kaidarya-Hair-Oil-Cover-image-1024x1024.webp" alt="Kaidarya Herbal Hair Oil">
         </div>
         <div class="card-content">
           <div class="card-cat-badge">Hair & Scalp Vitality</div>

@@ -113,6 +113,12 @@
       background: rgba(27, 77, 62, 0.08) !important;
     }
 
+    @media (max-width: 860px) {
+      .header__nav-desktop {
+        display: none !important;
+      }
+    }
+
     /* Thank You Page Container */
     .thank-you-wrapper {
       max-width: 1100px;
@@ -817,8 +823,9 @@
 
       // Populate Doctor Consultation
       if (order.doctorConsult && order.doctorConsult.requested) {
+        const slotText = order.doctorConsult.slot || 'Morning (10 AM - 1 PM)';
         document.getElementById('consultDetails').innerHTML = `
-          Our certified B.A.M.S physician from Dr. B. Masthan Yadav's clinic will call you during your requested window <strong>(${order.doctorConsult.slot || 'Morning'})</strong> prior to courier dispatch to provide personalized application guidance.
+          Our certified B.A.M.S physician from Dr. B. Masthan Yadav's clinic will call you during your requested window — <strong>${slotText}</strong> — prior to courier dispatch to provide personalized application guidance.
         `;
       } else {
         document.getElementById('doctorCard').style.display = 'none';
