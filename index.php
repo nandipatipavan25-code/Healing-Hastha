@@ -29,117 +29,27 @@
   <script src="https://unpkg.com/lucide@latest"></script>
 
   <style>
-    /* Hero Section Height Reduction */
-    .hero {
-      min-height: auto !important;
-      height: auto !important;
-      padding: 2.75rem 0 3rem 0 !important;
-    }
-    @media (min-width: 992px) {
-      .hero {
-        padding: 3rem 0 3rem 0 !important;
-      }
-    }
-    .hero__left-content {
-      padding-right: 2.5rem !important;
-      margin-bottom: 0 !important;
-    }
-    h1.hero__title {
-      font-size: clamp(28px, 3.8vw, 42px) !important;
-      line-height: 1.15 !important;
-      font-family: var(--font-display, 'Playfair Display', serif) !important;
-      font-weight: 700 !important;
-      margin-bottom: 0.85rem !important;
-    }
-    .hero__description {
-      font-size: 14.5px !important;
-      line-height: 1.55 !important;
-      max-width: 500px;
-      color: #334155;
-      margin-bottom: 1.25rem !important;
-    }
-    .hero__actions {
-      display: flex;
-      gap: 0.75rem !important;
-      margin-bottom: 1.25rem !important;
-      justify-content: flex-start !important;
-    }
-    .hero__btn-primary,
-    .hero__btn-secondary {
-      padding: 9px 22px !important;
-      font-size: 13.5px !important;
-      font-weight: 700 !important;
-    }
-    .hero__badges-grid {
-      display: flex;
-      gap: 0.75rem !important;
-      margin-bottom: 1rem !important;
-    }
-    .hero__badge-card {
-      background: #ffffff !important;
-      border-radius: 12px !important;
-      padding: 0.65rem 0.4rem !important;
-      text-align: center;
-      width: 100%;
-      border: 1px solid rgba(27, 77, 62, 0.08);
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
-    }
-    .hero__badge-icon-wrapper {
-      width: 36px !important;
-      height: 36px !important;
-      border-radius: 50%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin: 0 auto 0.35rem auto !important;
-    }
-    .hero__badge-icon {
-      width: 17px !important;
-      height: 17px !important;
-    }
-    .hero__badge-text {
-      font-size: 10.5px !important;
-      font-weight: 700;
-      color: var(--brand-forest);
-      line-height: 1.2 !important;
-    }
-    .hero__inline-badges {
-      display: flex;
-      gap: 0.75rem !important;
-      flex-wrap: wrap;
-    }
-    .hero__inline-badge {
-      font-size: 11.5px !important;
-      gap: 5px !important;
-    }
-    .hero__inline-badge-icon {
-      width: 13px !important;
-      height: 13px !important;
-    }
+    /* Restore Authentic Live Website Hero Styling */
     .hero__carousel-indicators-top {
-      margin-bottom: 1rem !important;
+      display: none !important;
     }
     .hero__carousel-stage {
-      height: 340px !important;
-      min-height: 340px !important;
-      margin-bottom: 0.75rem !important;
+      height: 440px !important;
+      min-height: 440px !important;
+      margin-bottom: 1.5rem !important;
     }
     .carousel-3d-card {
-      width: 260px !important;
-      height: 340px !important;
-      margin-left: -130px !important;
-      border-radius: 16px !important;
-    }
-    .hero__carousel-info-container {
-      min-height: 95px !important;
-      gap: 0.65rem !important;
+      width: 320px !important;
+      height: 440px !important;
+      margin-left: -160px !important;
+      border-radius: 20px !important;
     }
     .hero-product-slider .info-pane h3,
     .hero-product-slider h3.h1,
     .hero-product-slider h3.h2 {
-      font-size: 1.75rem !important;
-      line-height: 1.15 !important;
-      margin-bottom: 0.2rem !important;
+      font-size: 2.4rem !important;
+      line-height: 1.2 !important;
+      margin-bottom: 0.4rem !important;
     }
     .founder__title, .home-knowledge__title, .home-testimonials__title {
       font-size: clamp(24px, 3.2vw, 34px) !important;
@@ -3985,10 +3895,10 @@
             infoContainer.style.transform = 'translateY(10px)';
             setTimeout(function () {
               infoContainer.innerHTML =
-                '<span class="d-inline-block px-3 py-1 text-uppercase text-white rounded-pill mb-2 font-semibold" style="background: rgba(226,125,96,0.85); font-size: 10px; letter-spacing: 1px;">' + (activeProd.category || 'Herbal') + '</span>' +
-                '<h3 class="h1 text-white mb-2 font-display" style="font-family: var(--font-display, serif); font-size: 2rem; font-weight: 600; letter-spacing: -0.5px;">' + (activeProd.name || '') + '</h3>' +
-                '<p class="text-white-50 text-sm mb-4 max-w-250 mx-auto" style="min-height: 20px; font-weight: 300; max-width: 280px; font-size: 13.5px; line-height: 1.5;">' + (activeProd.shortDescription || '') + '</p>' +
-                '<a href="' + (activeProd.permalink || '#') + '" class="d-inline-flex align-items-center gap-2 px-4 py-2 border border-white-20 rounded-pill text-white text-decoration-none text-sm font-semibold hover-bg-white-text-forest" style="transition: var(--transition-smooth, all 0.3s ease); background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.25);">' +
+                '<span class="d-inline-block px-3 py-1 text-uppercase text-white rounded-pill mb-2 font-semibold" style="background: rgba(226,125,96,0.9); font-size: 11px; letter-spacing: 1px;">' + (activeProd.category || 'Herbal Products').toUpperCase() + '</span>' +
+                '<h3 class="h1 text-white mb-2 font-display" style="font-family: var(--font-display, serif); font-size: 2.3rem; font-weight: 600; letter-spacing: -0.5px;">' + (activeProd.name || '') + '</h3>' +
+                '<p class="text-white-50 text-sm mb-4 mx-auto" style="min-height: 20px; font-weight: 300; max-width: 380px; font-size: 14px; line-height: 1.55;">' + (activeProd.shortDescription || '') + '</p>' +
+                '<a href="' + (activeProd.permalink || 'our-products.php') + '" class="d-inline-flex align-items-center gap-2 px-4 py-2 border border-white-20 rounded-pill text-white text-decoration-none text-sm font-semibold hover-bg-white-text-forest" style="transition: var(--transition-smooth, all 0.3s ease); background: rgba(255,255,255,0.08); border: 1.5px solid rgba(255,255,255,0.35); font-size: 14px;">' +
                 'View Product →' +
                 '</a>';
               infoContainer.style.transition = 'opacity 0.3s ease, transform 0.3s ease';
