@@ -29,28 +29,124 @@
   <script src="https://unpkg.com/lucide@latest"></script>
 
   <style>
-    /* Restore Authentic Live Website Hero Styling */
+    /* Restore Authentic Live Website Hero Styling & Perfect Viewport Scaling */
+    .hero {
+      position: relative !important;
+      min-height: calc(100vh - 78px) !important;
+      height: auto !important;
+      padding: clamp(16px, 2.5vh, 36px) 0 !important;
+      display: flex !important;
+      align-items: center !important;
+      overflow: hidden !important;
+      box-sizing: border-box !important;
+    }
     .hero__carousel-indicators-top {
       display: none !important;
     }
     .hero__carousel-stage {
-      height: 440px !important;
-      min-height: 440px !important;
-      margin-bottom: 1.5rem !important;
+      height: clamp(290px, 36vh, 370px) !important;
+      min-height: clamp(290px, 36vh, 370px) !important;
+      margin-bottom: 0.75rem !important;
+      position: relative !important;
+      width: 100% !important;
+      perspective: 1000px !important;
+      display: flex !important;
+      align-items: center !important;
+      justify-content: center !important;
     }
     .carousel-3d-card {
-      width: 320px !important;
-      height: 440px !important;
-      margin-left: -160px !important;
+      width: clamp(230px, 28vh, 285px) !important;
+      height: clamp(290px, 36vh, 370px) !important;
+      margin-left: calc(-1 * clamp(230px, 28vh, 285px) / 2) !important;
       border-radius: 20px !important;
+      position: absolute !important;
+      left: 50% !important;
+      bottom: 0 !important;
     }
 
     .hero-product-slider .info-pane h3,
     .hero-product-slider h3.h1,
-    .hero-product-slider h3.h2 {
-      font-size: 2.4rem !important;
+    .hero-product-slider h3.h2,
+    .hero__carousel-info-container h3,
+    .hero__product-title {
+      font-size: clamp(20px, 2.4vw, 30px) !important;
       line-height: 1.2 !important;
-      margin-bottom: 0.4rem !important;
+      margin-bottom: 0.35rem !important;
+    }
+    .hero__carousel-info-container {
+      min-height: auto !important;
+      display: flex !important;
+      flex-direction: column !important;
+      align-items: center !important;
+      gap: 0.6rem !important;
+      width: 100% !important;
+    }
+    .hero__carousel-info-container p,
+    .hero__product-desc {
+      font-size: 13px !important;
+      line-height: 1.45 !important;
+      max-width: 360px !important;
+      margin: 0 auto 0.6rem auto !important;
+      opacity: 0.85 !important;
+    }
+    .hero__carousel-info-container a {
+      padding: 7px 22px !important;
+      font-size: 13px !important;
+      border-radius: 9999px !important;
+    }
+    .hero__carousel-controls {
+      display: flex !important;
+      gap: 0.75rem !important;
+      justify-content: center !important;
+      margin-top: 0.35rem !important;
+    }
+    .hero__carousel-btn {
+      width: 36px !important;
+      height: 36px !important;
+    }
+
+    /* Left Content Responsiveness */
+    .hero__title {
+      font-size: clamp(34px, 3.8vw, 56px) !important;
+      line-height: 1.15 !important;
+      margin-bottom: 1rem !important;
+    }
+    .hero__description {
+      font-size: clamp(14px, 1.25vw, 16.5px) !important;
+      line-height: 1.55 !important;
+      margin-bottom: 1.25rem !important;
+    }
+    .hero__actions {
+      margin-bottom: 1.5rem !important;
+      gap: 0.85rem !important;
+    }
+    .hero__btn-primary, .hero__btn-secondary {
+      padding: 0.65rem 1.6rem !important;
+      font-size: 14px !important;
+    }
+    .hero__badges-grid {
+      gap: 0.75rem !important;
+      margin-bottom: 1rem !important;
+    }
+    .hero__badge-card {
+      width: clamp(72px, 7vw, 92px) !important;
+      padding: 0.65rem 0.35rem !important;
+    }
+    .hero__badge-icon-wrapper {
+      width: 38px !important;
+      height: 38px !important;
+      margin-bottom: 0.35rem !important;
+    }
+    .hero__badge-icon {
+      width: 17px !important;
+      height: 17px !important;
+    }
+    .hero__badge-text {
+      font-size: 10px !important;
+    }
+    .hero__inline-badges {
+      gap: 1rem !important;
+      font-size: 11.5px !important;
     }
     .founder__title, .home-knowledge__title, .home-testimonials__title {
       font-size: clamp(24px, 3.2vw, 34px) !important;
@@ -1265,7 +1361,15 @@
 
       <!-- Cart Action Button -->
       <div class="header__actions">
-        <button type="button" class="header__cart-btn" onclick="openCart()" aria-label="Shopping cart">
+                <!-- Account / Sign In Action -->
+        <a href="login.php" class="header__account-btn" id="headerUserBtn" title="Account / Sign In">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+            <circle cx="12" cy="7" r="4"></circle>
+          </svg>
+          <span class="header__account-text" id="headerUserName">Sign In</span>
+        </a>
+<button type="button" class="header__cart-btn" onclick="openCart()" aria-label="Shopping cart">
           <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <circle cx="9" cy="21" r="1"></circle>
             <circle cx="20" cy="21" r="1"></circle>
@@ -1291,7 +1395,8 @@
       <a href="knowledge-hub.php" class="mobile-nav-item">📖 Knowledge Hub</a>
       <a href="orders.php" class="mobile-nav-item">📦 My Orders</a>
       <a href="contact-us.php" class="mobile-nav-item">📞 Contact Us</a>
-    </nav>
+          <a href="login.php" class="mobile-nav-item" id="mobileAccountLink">👤 Sign In / Register</a>
+</nav>
   </aside>
 
   <!-- Live 3D Hero Section -->
@@ -4492,6 +4597,33 @@
       }
       updateCartUI();
     }
+  </script>
+
+  <script>
+    // Sync User Account state in Header and Mobile Navigation
+    (function() {
+      try {
+        const rawUser = localStorage.getItem('hh_user');
+        if (rawUser) {
+          const user = JSON.parse(rawUser);
+          if (user && user.loggedIn) {
+            const headerName = document.getElementById('headerUserName');
+            const headerBtn = document.getElementById('headerUserBtn');
+            const mobLink = document.getElementById('mobileAccountLink');
+            const shortName = user.name ? user.name.split(' ')[0] : 'Account';
+            if (headerName) headerName.textContent = shortName;
+            if (headerBtn) {
+              headerBtn.title = `Signed in as ${user.name} (View Orders / Account)`;
+              headerBtn.href = 'orders.php';
+            }
+            if (mobLink) {
+              mobLink.textContent = `👤 ${shortName} (Account)`;
+              mobLink.href = 'orders.php';
+            }
+          }
+        }
+      } catch(e) {}
+    })();
   </script>
 </body>
 </html>

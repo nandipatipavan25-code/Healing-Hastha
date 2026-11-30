@@ -902,7 +902,15 @@
 
       <!-- Cart Action & Mobile Toggle -->
       <div class="header__actions">
-        <a href="checkout.php" class="header__cart-btn" aria-label="Shopping cart">
+                <!-- Account / Sign In Action -->
+        <a href="login.php" class="header__account-btn" id="headerUserBtn" title="Account / Sign In">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+            <circle cx="12" cy="7" r="4"></circle>
+          </svg>
+          <span class="header__account-text" id="headerUserName">Sign In</span>
+        </a>
+<a href="checkout.php" class="header__cart-btn" aria-label="Shopping cart">
           <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <circle cx="9" cy="21" r="1"></circle>
             <circle cx="20" cy="21" r="1"></circle>
@@ -932,7 +940,8 @@
       <a href="knowledge-hub.php" class="mobile-nav-item">📖 Knowledge Hub</a>
       <a href="orders.php" class="mobile-nav-item active">📦 My Orders</a>
       <a href="contact-us.php" class="mobile-nav-item">📞 Contact Us</a>
-    </nav>
+          <a href="login.php" class="mobile-nav-item" id="mobileAccountLink">👤 Sign In / Register</a>
+</nav>
   </aside>
 
   <!-- Main Orders Page Content -->
@@ -966,6 +975,20 @@
         <div class="stat-pill">
           <div class="stat-pill-num" id="deliveredCount" style="color: #15803d;">0</div>
           <div class="stat-pill-label">Delivered</div>
+        </div>
+      </div>
+
+      <!-- User Signed In Greeting / Account Card -->
+      <div id="userGreetingCard" style="display:none; width: 100%; margin-top: 16px; padding: 14px 20px; background: #ffffff; border: 1px solid var(--border-color); border-radius: 14px; box-shadow: 0 2px 8px rgba(0,0,0,0.02); display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px;">
+        <div style="display: flex; align-items: center; gap: 12px;">
+          <div style="width: 38px; height: 38px; border-radius: 50%; background: var(--brand-forest); color: #ffffff; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 15px;" id="userAvatarInitial">S</div>
+          <div>
+            <div style="font-size: 15px; font-weight: 700; color: var(--brand-forest);" id="userGreetingName">Namaste, Suresh Kumar</div>
+            <div style="font-size: 12.5px; color: var(--text-muted);" id="userGreetingEmail">suresh.kumar@example.com • AYUSH Member</div>
+          </div>
+        </div>
+        <div style="display: flex; gap: 8px;">
+          <button type="button" onclick="handleLogout()" style="padding: 7px 14px; border: 1px solid #cbd5e1; background: #ffffff; color: #64748b; font-size: 13px; font-weight: 600; border-radius: 8px; cursor: pointer;" onmouseover="this.style.background='#f8fafc'" onmouseout="this.style.background='#ffffff'">Sign Out</button>
         </div>
       </div>
     </section>
@@ -1136,10 +1159,40 @@
       }
     }
 
+    // Check user session
+    function checkUserSession() {
+      try {
+        const rawUser = localStorage.getItem('hh_user');
+        const greetingCard = document.getElementById('userGreetingCard');
+        if (rawUser) {
+          const user = JSON.parse(rawUser);
+          if (user && user.loggedIn && greetingCard) {
+            greetingCard.style.display = 'flex';
+            const nameEl = document.getElementById('userGreetingName');
+            const emailEl = document.getElementById('userGreetingEmail');
+            const initialEl = document.getElementById('userAvatarInitial');
+            if (nameEl) nameEl.textContent = 'Namaste, ' + (user.name || 'Valued Patron');
+            if (emailEl) emailEl.textContent = (user.email || user.phone || '') + ' • AYUSH Member';
+            if (initialEl && user.name) initialEl.textContent = user.name.charAt(0).toUpperCase();
+          }
+        } else if (greetingCard) {
+          greetingCard.style.display = 'none';
+        }
+      } catch(e) {}
+    }
+
+    function handleLogout() {
+      if (confirm('Are you sure you want to sign out of your Healing Hastha account?')) {
+        localStorage.removeItem('hh_user');
+        window.location.reload();
+      }
+    }
+
     // Initialize Orders Page
     function initOrdersPage() {
-      // 1. Update cart badge
+      // 1. Update cart badge & user session
       updateHeaderCartBadge();
+      checkUserSession();
 
       // 2. Load orders from localStorage
       let storedOrders = [];
@@ -1565,5 +1618,32 @@
     document.addEventListener('DOMContentLoaded', initOrdersPage);
   </script>
 
+
+  <script>
+    // Sync User Account state in Header and Mobile Navigation
+    (function() {
+      try {
+        const rawUser = localStorage.getItem('hh_user');
+        if (rawUser) {
+          const user = JSON.parse(rawUser);
+          if (user && user.loggedIn) {
+            const headerName = document.getElementById('headerUserName');
+            const headerBtn = document.getElementById('headerUserBtn');
+            const mobLink = document.getElementById('mobileAccountLink');
+            const shortName = user.name ? user.name.split(' ')[0] : 'Account';
+            if (headerName) headerName.textContent = shortName;
+            if (headerBtn) {
+              headerBtn.title = `Signed in as ${user.name} (View Orders / Account)`;
+              headerBtn.href = 'orders.php';
+            }
+            if (mobLink) {
+              mobLink.textContent = `👤 ${shortName} (Account)`;
+              mobLink.href = 'orders.php';
+            }
+          }
+        }
+      } catch(e) {}
+    })();
+  </script>
 </body>
 </html>

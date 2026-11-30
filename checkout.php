@@ -926,7 +926,15 @@
 
       <!-- Cart Action Button -->
       <div class="header__actions">
-        <button type="button" class="header__cart-btn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" aria-label="Shopping cart">
+                <!-- Account / Sign In Action -->
+        <a href="login.php" class="header__account-btn" id="headerUserBtn" title="Account / Sign In">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+            <circle cx="12" cy="7" r="4"></circle>
+          </svg>
+          <span class="header__account-text" id="headerUserName">Sign In</span>
+        </a>
+<button type="button" class="header__cart-btn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" aria-label="Shopping cart">
           <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <circle cx="9" cy="21" r="1"></circle>
             <circle cx="20" cy="21" r="1"></circle>
@@ -1283,6 +1291,36 @@
         saveCart();
       }
 
+      // Auto-prefill customer details if logged in
+      try {
+        const rawUser = localStorage.getItem('hh_user');
+        if (rawUser) {
+          const user = JSON.parse(rawUser);
+          if (user) {
+            const firstNameInput = document.getElementById('firstName');
+            const emailInput = document.getElementById('customerEmail');
+            const phoneInput = document.getElementById('customerPhone');
+            if (firstNameInput && !firstNameInput.value && user.name) {
+              const names = user.name.split(' ');
+              firstNameInput.value = names[0];
+              const lastNameInput = document.getElementById('lastName');
+              if (lastNameInput && names.length > 1 && !lastNameInput.value) {
+                lastNameInput.value = names.slice(1).join(' ');
+              }
+            }
+            if (emailInput && !emailInput.value && user.email) emailInput.value = user.email;
+            if (phoneInput && !phoneInput.value && user.phone) phoneInput.value = user.phone.replace(/[^0-9]/g, '').slice(-10);
+          }
+        }
+        // Auto-apply welcome coupon if active
+        const activeCoupon = localStorage.getItem('hh_active_coupon');
+        const promoInput = document.getElementById('promoInput');
+        if (activeCoupon && promoInput && !appliedPromo) {
+          promoInput.value = activeCoupon;
+          applyPromo();
+        }
+      } catch(e) {}
+
       renderCheckout();
     }
 
@@ -1536,5 +1574,32 @@
     document.addEventListener('DOMContentLoaded', initCheckout);
   </script>
 
+
+  <script>
+    // Sync User Account state in Header and Mobile Navigation
+    (function() {
+      try {
+        const rawUser = localStorage.getItem('hh_user');
+        if (rawUser) {
+          const user = JSON.parse(rawUser);
+          if (user && user.loggedIn) {
+            const headerName = document.getElementById('headerUserName');
+            const headerBtn = document.getElementById('headerUserBtn');
+            const mobLink = document.getElementById('mobileAccountLink');
+            const shortName = user.name ? user.name.split(' ')[0] : 'Account';
+            if (headerName) headerName.textContent = shortName;
+            if (headerBtn) {
+              headerBtn.title = `Signed in as ${user.name} (View Orders / Account)`;
+              headerBtn.href = 'orders.php';
+            }
+            if (mobLink) {
+              mobLink.textContent = `👤 ${shortName} (Account)`;
+              mobLink.href = 'orders.php';
+            }
+          }
+        }
+      } catch(e) {}
+    })();
+  </script>
 </body>
 </html>

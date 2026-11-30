@@ -791,5 +791,32 @@
     });
   </script>
 
+
+  <script>
+    // Sync User Account state in Header and Mobile Navigation
+    (function() {
+      try {
+        const rawUser = localStorage.getItem('hh_user');
+        if (rawUser) {
+          const user = JSON.parse(rawUser);
+          if (user && user.loggedIn) {
+            const headerName = document.getElementById('headerUserName');
+            const headerBtn = document.getElementById('headerUserBtn');
+            const mobLink = document.getElementById('mobileAccountLink');
+            const shortName = user.name ? user.name.split(' ')[0] : 'Account';
+            if (headerName) headerName.textContent = shortName;
+            if (headerBtn) {
+              headerBtn.title = `Signed in as ${user.name} (View Orders / Account)`;
+              headerBtn.href = 'orders.php';
+            }
+            if (mobLink) {
+              mobLink.textContent = `👤 ${shortName} (Account)`;
+              mobLink.href = 'orders.php';
+            }
+          }
+        }
+      } catch(e) {}
+    })();
+  </script>
 </body>
 </html>

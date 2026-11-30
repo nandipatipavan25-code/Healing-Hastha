@@ -3230,7 +3230,15 @@
 
       <!-- Cart Action Button -->
       <div class="header__actions">
-        <button type="button" class="header__cart-btn" onclick="openCart()" aria-label="Shopping cart">
+                <!-- Account / Sign In Action -->
+        <a href="login.php" class="header__account-btn" id="headerUserBtn" title="Account / Sign In">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+            <circle cx="12" cy="7" r="4"></circle>
+          </svg>
+          <span class="header__account-text" id="headerUserName">Sign In</span>
+        </a>
+<button type="button" class="header__cart-btn" onclick="openCart()" aria-label="Shopping cart">
           <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <circle cx="9" cy="21" r="1"></circle>
             <circle cx="20" cy="21" r="1"></circle>
@@ -3256,7 +3264,8 @@
       <a href="knowledge-hub.php" class="mobile-nav-item">📖 Knowledge Hub</a>
       <a href="orders.php" class="mobile-nav-item">📦 My Orders</a>
       <a href="contact-us.php" class="mobile-nav-item">📞 Contact Us</a>
-    </nav>
+          <a href="login.php" class="mobile-nav-item" id="mobileAccountLink">👤 Sign In / Register</a>
+</nav>
   </aside>
 
 
@@ -4408,5 +4417,32 @@
     </div>
   </div>
 
+
+  <script>
+    // Sync User Account state in Header and Mobile Navigation
+    (function() {
+      try {
+        const rawUser = localStorage.getItem('hh_user');
+        if (rawUser) {
+          const user = JSON.parse(rawUser);
+          if (user && user.loggedIn) {
+            const headerName = document.getElementById('headerUserName');
+            const headerBtn = document.getElementById('headerUserBtn');
+            const mobLink = document.getElementById('mobileAccountLink');
+            const shortName = user.name ? user.name.split(' ')[0] : 'Account';
+            if (headerName) headerName.textContent = shortName;
+            if (headerBtn) {
+              headerBtn.title = `Signed in as ${user.name} (View Orders / Account)`;
+              headerBtn.href = 'orders.php';
+            }
+            if (mobLink) {
+              mobLink.textContent = `👤 ${shortName} (Account)`;
+              mobLink.href = 'orders.php';
+            }
+          }
+        }
+      } catch(e) {}
+    })();
+  </script>
 </body>
 </html>
