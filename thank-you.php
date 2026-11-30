@@ -648,6 +648,7 @@
 
     <!-- Action Buttons -->
     <div class="thank-you-actions">
+      <a href="orders.php" class="btn-action-primary" style="background:var(--brand-terracotta);">📦 View Order History</a>
       <a href="our-products.php" class="btn-action-primary">← Explore More Remedies</a>
       <button type="button" class="btn-action-secondary" onclick="window.print()">🖨️ Print Receipt</button>
       <a href="https://wa.me/919000990005?text=Hello%20Healing%20Hastha%20Team%2C%20I%20just%20placed%20order%20and%20would%20like%20to%20confirm%20delivery" target="_blank" class="btn-action-whatsapp">💬 Support on WhatsApp</a>
@@ -674,6 +675,7 @@
             <li><a href="index.php">Home</a></li>
             <li><a href="our-products.php">All Remedies</a></li>
             <li><a href="our-story.php">Our Story</a></li>
+            <li><a href="orders.php">Order History</a></li>
             <li><a href="contact-us.php">Contact Us</a></li>
           </ul>
         </div>

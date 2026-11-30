@@ -1200,6 +1200,7 @@
         <a href="our-products.php" class="nav-link-custom active">Products</a>
         <a href="our-story.php" class="nav-link-custom">Our Story</a>
         <a href="index.php#knowledge-hub" class="nav-link-custom">Knowledge Hub</a>
+        <a href="orders.php" class="nav-link-custom">Orders</a>
         <a href="contact-us.php" class="nav-link-custom">Contact</a>
       </nav>
 
@@ -1229,6 +1230,7 @@
       <a href="our-products.php" class="mobile-nav-item active">🌿 Our Herbal Products</a>
       <a href="our-story.php" class="mobile-nav-item">🩺 Our Story (Dr. Masthan)</a>
       <a href="index.php#knowledge-hub" class="mobile-nav-item">📖 Knowledge Hub</a>
+      <a href="orders.php" class="mobile-nav-item">📦 My Orders</a>
       <a href="contact-us.php" class="mobile-nav-item">📞 Contact Us</a>
     </nav>
   </aside>
@@ -1763,6 +1765,7 @@
             <li><a href="our-products.php">Our Products</a></li>
             <li><a href="our-story.php">Our Story</a></li>
             <li><a href="index.php#knowledge-hub">Knowledge Hub</a></li>
+            <li><a href="orders.php">Order History</a></li>
             <li><a href="contact-us.php">Contact Us</a></li>
           </ul>
         </div>
@@ -1819,7 +1822,7 @@
     }
 
     function updateCartUI() {
-      const totalCount = cart.reduce((sum, item) => sum + item.qty, 0);
+      const totalCount = cart.reduce((sum, item) => sum + (item.qty || item.quantity || 1), 0);
       const countBadges = document.querySelectorAll('[data-cart-badge]');
       countBadges.forEach(b => { b.textContent = totalCount; });
 
@@ -1870,14 +1873,14 @@
       let subtotal = 0;
       let html = '';
       cart.forEach(item => {
-        const itemTotal = item.price * item.qty;
+        const itemTotal = item.price * (item.qty || item.quantity || 1);
         subtotal += itemTotal;
         html += `
           <div class="cart-item-row">
             <img src="${item.img}" alt="${item.name}" class="cart-item-img">
             <div class="cart-item-info">
               <div class="cart-item-title">${item.name}</div>
-              <div class="cart-item-price">₹${item.price} × ${item.qty}</div>
+              <div class="cart-item-price">₹${item.price} × ${item.qty || item.quantity || 1}</div>
             </div>
             <button type="button" class="cart-item-remove" onclick="removeFromCart(${item.id})" aria-label="Remove item">&times;</button>
           </div>

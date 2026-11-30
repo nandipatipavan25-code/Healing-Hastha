@@ -3375,6 +3375,7 @@
         <a href="our-products.php" class="nav-link-custom active">Products</a>
         <a href="our-story.php" class="nav-link-custom">Our Story</a>
         <a href="index.php#knowledge-hub" class="nav-link-custom">Knowledge Hub</a>
+        <a href="orders.php" class="nav-link-custom">Orders</a>
         <a href="contact-us.php" class="nav-link-custom">Contact</a>
       </nav>
 
@@ -3404,6 +3405,7 @@
       <a href="our-products.php" class="mobile-nav-item active">🌿 Our Herbal Products</a>
       <a href="our-story.php" class="mobile-nav-item">🩺 Our Story (Dr. Masthan)</a>
       <a href="index.php#knowledge-hub" class="mobile-nav-item">📖 Knowledge Hub</a>
+      <a href="orders.php" class="mobile-nav-item">📦 My Orders</a>
       <a href="contact-us.php" class="mobile-nav-item">📞 Contact Us</a>
     </nav>
   </aside>
@@ -4527,7 +4529,7 @@
     function updatePdpBadge() {
       try {
         const cart = JSON.parse(localStorage.getItem('hh_cart')) || [];
-        const count = cart.reduce((sum, item) => sum + item.qty, 0);
+        const count = cart.reduce((sum, item) => sum + (item.qty || item.quantity || 1), 0);
         document.querySelectorAll('[data-cart-badge]').forEach(badge => {
           badge.textContent = count;
           badge.style.display = count > 0 ? 'inline-block' : 'none';

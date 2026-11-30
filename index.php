@@ -1213,6 +1213,7 @@
         <a href="our-products.php" class="nav-link-custom">Products</a>
         <a href="our-story.php" class="nav-link-custom">Our Story</a>
         <a href="index.php#knowledge-hub" class="nav-link-custom">Knowledge Hub</a>
+        <a href="orders.php" class="nav-link-custom">Orders</a>
         <a href="contact-us.php" class="nav-link-custom">Contact</a>
       </nav>
 
@@ -1242,6 +1243,7 @@
       <a href="our-products.php" class="mobile-nav-item">🌿 Our Herbal Products</a>
       <a href="our-story.php" class="mobile-nav-item">🩺 Our Story (Dr. Masthan)</a>
       <a href="index.php#knowledge-hub" class="mobile-nav-item">📖 Knowledge Hub</a>
+      <a href="orders.php" class="mobile-nav-item">📦 My Orders</a>
       <a href="contact-us.php" class="mobile-nav-item">📞 Contact Us</a>
     </nav>
   </aside>
@@ -4113,7 +4115,7 @@
     }
 
         function updateCartUI() {
-      const totalCount = cart.reduce((sum, item) => sum + item.qty, 0);
+      const totalCount = cart.reduce((sum, item) => sum + (item.qty || item.quantity || 1), 0);
       const countBadges = document.querySelectorAll('#cartCountBadge, #cartBadge, [data-cart-badge]');
       countBadges.forEach(b => { b.textContent = totalCount; });
 
@@ -4136,14 +4138,14 @@
       let subtotal = 0;
       let html = '<div style="display:flex; flex-direction:column; gap:16px;">';
       cart.forEach(item => {
-        const itemTotal = item.price * item.qty;
+        const itemTotal = item.price * (item.qty || item.quantity || 1);
         subtotal += itemTotal;
         html += `
           <div style="display:flex; align-items:center; gap:12px; padding-bottom:14px; border-bottom:1px solid #e2e8f0;">
             <img src="${item.img}" style="width:52px; height:52px; object-fit:contain; background:#ffffff; border:1px solid #e2e8f0; border-radius:8px; padding:4px;">
             <div style="flex-grow:1;">
               <h5 style="font-size:14px; font-weight:700; color:var(--text-main); line-height:1.2;">${item.name}</h5>
-              <div style="font-size:13px; color:var(--brand-forest); font-weight:800; margin-top:2px;">₹${item.price} &times; ${item.qty} = ₹${itemTotal}</div>
+              <div style="font-size:13px; color:var(--brand-forest); font-weight:800; margin-top:2px;">₹${item.price} &times; ${item.qty || item.quantity || 1} = ₹${itemTotal}</div>
             </div>
             <button onclick="removeFromCart(${item.id})" style="background:none; border:none; color:#ef4444; font-size:18px; cursor:pointer; padding:4px;">&times;</button>
           </div>

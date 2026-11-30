@@ -525,6 +525,7 @@
         <a href="our-products.php" class="nav-link-custom">Products</a>
         <a href="our-story.php" class="nav-link-custom">Our Story</a>
         <a href="index.php#knowledge-hub" class="nav-link-custom">Knowledge Hub</a>
+        <a href="orders.php" class="nav-link-custom">Orders</a>
         <a href="contact-us.php" class="nav-link-custom">Contact</a>
       </nav>
 
@@ -670,6 +671,7 @@
             <li><a href="index.php">Home</a></li>
             <li><a href="our-products.php">All Remedies</a></li>
             <li><a href="our-story.php">Our Story</a></li>
+            <li><a href="orders.php">Order History</a></li>
             <li><a href="contact-us.php">Contact Us</a></li>
           </ul>
         </div>
