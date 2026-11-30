@@ -205,9 +205,30 @@
 
     .pdp-hero-grid {
       display: grid;
-      grid-template-columns: 1fr 1.15fr;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
       gap: 48px;
       align-items: start;
+      margin-bottom: 50px;
+    }
+
+    .pdp-gallery-col {
+      min-width: 0;
+      max-width: 100%;
+    }
+
+    .pdp-details-col {
+      min-width: 0;
+      max-width: 100%;
+    }
+
+    .pdp-gallery-col {
+      min-width: 0;
+      max-width: 100%;
+    }
+
+    .pdp-details-col {
+      min-width: 0;
+      max-width: 100%;
     }
 
     /* Gallery */
@@ -221,17 +242,17 @@
     }
 
     .main-stage-img-wrap {
-      background: transparent;
-      border-radius: var(--radius-lg, 14px);
-      border: none;
-      padding: 0;
+      width: 100%;
+      height: 480px;
+      border-radius: 16px;
+      overflow: hidden;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.04);
       display: flex;
       align-items: center;
       justify-content: center;
       position: relative;
-      overflow: hidden;
-      box-shadow: none;
-      width: 100%;
     }
 
     .main-stage-img-wrap img {
@@ -248,10 +269,51 @@
 
     .thumbs-row {
       display: flex;
-      gap: 12px;
-      margin-top: 16px;
+      gap: 10px;
       overflow-x: auto;
-      padding-bottom: 6px;
+      scroll-behavior: smooth;
+      padding: 6px 4px 10px 4px;
+      margin: 0 -4px;
+      max-width: 100%;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: thin;
+      scrollbar-color: #cbd5e1 #f8fafc;
+    }
+
+    .thumbs-row::-webkit-scrollbar {
+      height: 6px;
+    }
+
+    .thumbs-row::-webkit-scrollbar-track {
+      background: #f8fafc;
+      border-radius: 4px;
+    }
+
+    .thumbs-row::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 4px;
+    }
+
+    .thumbs-row::-webkit-scrollbar-thumb:hover {
+      background: #94a3b8;
+    }
+
+    .thumbs-row::-webkit-scrollbar {
+      height: 6px;
+    }
+
+    .thumbs-row::-webkit-scrollbar-track {
+      background: #f8fafc;
+      border-radius: 4px;
+    }
+
+    .thumbs-row::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 4px;
+    }
+
+    .thumbs-row::-webkit-scrollbar-thumb:hover {
+      background: #94a3b8;
     }
 
     .thumb-btn {
@@ -1426,16 +1488,29 @@
     .related-card-media {
       background: #ffffff;
       padding: 16px;
+      height: 190px;
       display: flex;
       align-items: center;
       justify-content: center;
-      height: 180px;
+      position: relative;
+      border-bottom: 1px solid #f1f5f9;
     }
+
+    .related-card-media a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      height: 100%;
+    }
+
     .related-card-media img {
-      max-height: 100%;
       max-width: 100%;
+      max-height: 160px;
+      width: auto;
+      height: auto;
       object-fit: contain;
-      transition: transform 0.3s;
+      transition: transform 0.3s ease;
     }
     .related-card:hover .related-card-media img {
       transform: scale(1.05);
@@ -4064,7 +4139,7 @@
         <div class="related-product-card">
           <div class="related-card-media">
             <a href="product-six-e.php">
-              <img src="https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Six-E-1-1024x1024.webp" alt="Six-E Vitality Capsules" loading="lazy">
+              <img src="https://healinghastha.com/wp-content/uploads/2021/03/Six_E_Img-1.jpg" alt="Six-E Vitality Capsules" loading="lazy">
             </a>
           </div>
           <div class="related-card-body">
