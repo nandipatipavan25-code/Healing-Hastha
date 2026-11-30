@@ -1754,19 +1754,11 @@
       <div class="products-page__header">
         <span class="products-page__eyebrow">🌿 Authentic Ayurvedic Wisdom</span>
         <h1 class="products-page__title">Our Herbal Products</h1>
-        <p class="products-page__description">
-          Discover our range of 100% natural Ayurvedic products, formulated by Dr. Masthan Yadav with 30+ years of clinical experience.
-        </p>
       </div>
 
       <!-- Category Filter Pills Bar -->
       <section class="catalog-controls-section" id="products">
     <div class="hh-container">
-      <div class="products-page__header" style="text-align: center; margin: 0 auto 20px auto; max-width: 1200px; width: 100%;">
-        <p class="catalog-masthan-subtitle" style="font-size: 15.5px; color: var(--text-muted, #64748b); line-height: 1.6; margin: 0 auto; max-width: 100%;">
-          Discover our range of 100% natural Ayurvedic products, formulated by Dr. Masthan Yadav with 30+ years of clinical experience.
-        </p>
-      </div>
 
       <!-- Omnichannel Pharmacy & Online Platforms Ribbon -->
       <div class="omnichannel-trust-ribbon">

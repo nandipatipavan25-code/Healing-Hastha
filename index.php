@@ -2039,11 +2039,6 @@
   <!-- Catalog Controls: Filter & Search -->
   <section class="catalog-controls-section" id="products">
     <div class="hh-container">
-      <div class="products-page__header" style="text-align: center; margin: 0 auto 20px auto; max-width: 1200px; width: 100%;">
-        <p class="catalog-masthan-subtitle" style="font-size: 15.5px; color: var(--text-muted, #64748b); line-height: 1.6; margin: 0 auto; max-width: 100%;">
-          Discover our range of 100% natural Ayurvedic products, formulated by Dr. Masthan Yadav with 30+ years of clinical experience.
-        </p>
-      </div>
 
       <!-- Omnichannel Pharmacy & Online Platforms Ribbon -->
       <div class="omnichannel-trust-ribbon">
