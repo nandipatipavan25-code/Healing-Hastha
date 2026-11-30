@@ -362,29 +362,6 @@
       border-top: 1.5px solid #ede8e1;
     }
 
-    /* Right Card: Doctor Consultation & Delivery */
-    .consult-confirmed-card {
-      background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%);
-      border: 1.5px solid #86efac;
-      border-radius: 16px;
-      padding: 22px;
-      margin-bottom: 24px;
-    }
-    .consult-confirmed-card h4 {
-      font-family: var(--font-heading);
-      color: #14532d;
-      font-size: 16.5px;
-      margin-bottom: 6px;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-    .consult-confirmed-card p {
-      font-size: 13.5px;
-      color: #166534;
-      line-height: 1.5;
-    }
-
     .shipping-summary-card {
       background: #faf8f5;
       border: 1px solid #ede8e1;
@@ -759,10 +736,6 @@
             city: "Hyderabad",
             state: "Telangana",
             pinCode: "500084"
-          },
-          doctorConsult: {
-            requested: true,
-            slot: "Morning (10 AM - 1 PM)"
           }
         };
       }
