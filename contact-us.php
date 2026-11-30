@@ -1234,7 +1234,7 @@
         <a href="index.php" class="nav-link-custom">Home</a>
         <a href="our-products.php" class="nav-link-custom">Products</a>
         <a href="our-story.php" class="nav-link-custom">Our Story</a>
-        <a href="index.php#knowledge-hub" class="nav-link-custom">Knowledge Hub</a>
+        <a href="knowledge-hub.php" class="nav-link-custom">Knowledge Hub</a>
         <a href="orders.php" class="nav-link-custom">Orders</a>
         <a href="contact-us.php" class="nav-link-custom active">Contact</a>
       </nav>
@@ -1264,7 +1264,7 @@
       <a href="index.php" class="mobile-nav-item">🏠 Home</a>
       <a href="our-products.php" class="mobile-nav-item">🌿 Our Herbal Products</a>
       <a href="our-story.php" class="mobile-nav-item">🩺 Our Story (Dr. Masthan)</a>
-      <a href="index.php#knowledge-hub" class="mobile-nav-item">📖 Knowledge Hub</a>
+      <a href="knowledge-hub.php" class="mobile-nav-item">📖 Knowledge Hub</a>
       <a href="orders.php" class="mobile-nav-item">📦 My Orders</a>
       <a href="contact-us.php" class="mobile-nav-item active">📞 Contact Us</a>
     </nav>

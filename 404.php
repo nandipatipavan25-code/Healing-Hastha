@@ -524,7 +524,7 @@
         <a href="index.php" class="nav-link-custom">Home</a>
         <a href="our-products.php" class="nav-link-custom">Products</a>
         <a href="our-story.php" class="nav-link-custom">Our Story</a>
-        <a href="index.php#knowledge-hub" class="nav-link-custom">Knowledge Hub</a>
+        <a href="knowledge-hub.php" class="nav-link-custom">Knowledge Hub</a>
         <a href="orders.php" class="nav-link-custom">Orders</a>
         <a href="contact-us.php" class="nav-link-custom">Contact</a>
       </nav>
