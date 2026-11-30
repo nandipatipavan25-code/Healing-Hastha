@@ -3899,7 +3899,7 @@
                 '<h3 class="h1 text-white mb-2 font-display" style="font-family: var(--font-display, serif); font-size: 2.3rem; font-weight: 600; letter-spacing: -0.5px;">' + (activeProd.name || '') + '</h3>' +
                 '<p class="text-white-50 text-sm mb-4 mx-auto" style="min-height: 20px; font-weight: 300; max-width: 380px; font-size: 14px; line-height: 1.55;">' + (activeProd.shortDescription || '') + '</p>' +
                 '<a href="' + (activeProd.permalink || 'our-products.php') + '" class="d-inline-flex align-items-center gap-2 px-4 py-2 border border-white-20 rounded-pill text-white text-decoration-none text-sm font-semibold hover-bg-white-text-forest" style="transition: var(--transition-smooth, all 0.3s ease); background: rgba(255,255,255,0.08); border: 1.5px solid rgba(255,255,255,0.35); font-size: 14px;">' +
-                'View Product →' +
+                'View Product &rarr;' +
                 '</a>';
               infoContainer.style.transition = 'opacity 0.3s ease, transform 0.3s ease';
               infoContainer.style.opacity = '1';
