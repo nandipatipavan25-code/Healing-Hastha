@@ -134,15 +134,10 @@
       color: var(--brand-forest);
     }
 
+    .nav-links a::after,
     .nav-links a.active::after {
-      content: '';
-      position: absolute;
-      bottom: 0;
-      left: 0;
-      width: 100%;
-      height: 2.5px;
-      background: var(--brand-terracotta);
-      border-radius: 2px;
+      display: none !important;
+      content: none !important;
     }
 
     .header-cta-group {

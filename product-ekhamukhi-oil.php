@@ -1194,15 +1194,10 @@
       color: #e27d60 !important;
       font-weight: 700;
     }
+    .nav-link-custom::after,
     .nav-link-custom.active::after {
-      content: '';
-      position: absolute;
-      bottom: -2px;
-      left: 0;
-      width: 100%;
-      height: 2px;
-      background: #e27d60;
-      border-radius: 2px;
+      display: none !important;
+      content: none !important;
     }
     .header__actions {
       display: flex;
