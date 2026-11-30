@@ -971,203 +971,6 @@
         display: block;
       }
     }
-  
-    /* Unified Capsule Pill Navigation Bar (Identical Across Entire Site) */
-    .header {
-      background: rgba(255, 255, 255, 0.98) !important;
-      backdrop-filter: blur(12px) !important;
-      position: sticky !important;
-      top: 0 !important;
-      z-index: 1000 !important;
-      border-bottom: 1px solid #e8e3dc !important;
-      padding: 0 24px !important;
-      transition: all 0.3s ease !important;
-    }
-    .header__container {
-      max-width: 1300px !important;
-      margin: 0 auto !important;
-      height: 76px !important;
-      display: flex !important;
-      align-items: center !important;
-      justify-content: space-between !important;
-      gap: 20px !important;
-      padding: 0 !important;
-    }
-    .header__logo-link {
-      display: flex !important;
-      align-items: center !important;
-      text-decoration: none !important;
-    }
-    .header__logo-img {
-      height: 48px !important;
-      width: auto !important;
-      object-fit: contain !important;
-    }
-    .header__nav-desktop {
-      display: flex !important;
-      align-items: center !important;
-      gap: 6px !important;
-      background: #f1ede7 !important;
-      padding: 5px 8px !important;
-      border-radius: 9999px !important;
-      border: 1px solid rgba(27, 77, 62, 0.1) !important;
-      box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.03) !important;
-    }
-    .header__nav-desktop .nav-link-custom {
-      display: inline-flex !important;
-      align-items: center !important;
-      justify-content: center !important;
-      padding: 7px 18px !important;
-      border-radius: 9999px !important;
-      font-size: 13.5px !important;
-      font-weight: 600 !important;
-      color: #4b5563 !important;
-      text-decoration: none !important;
-      transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1) !important;
-      position: relative !important;
-      line-height: 1.2 !important;
-    }
-    .header__nav-desktop .nav-link-custom::after {
-      display: none !important;
-    }
-    .header__nav-desktop .nav-link-custom:hover:not(.active) {
-      color: var(--brand-forest, #1B4D3E) !important;
-      background: rgba(27, 77, 62, 0.08) !important;
-    }
-    .header__nav-desktop .nav-link-custom.active {
-      background: var(--brand-forest, #1B4D3E) !important;
-      color: #ffffff !important;
-      font-weight: 700 !important;
-      box-shadow: 0 2px 10px rgba(27, 77, 62, 0.28) !important;
-    }
-    .header__actions {
-      display: flex !important;
-      align-items: center !important;
-      gap: 16px !important;
-    }
-    .header__cart-btn {
-      position: relative !important;
-      display: flex !important;
-      align-items: center !important;
-      justify-content: center !important;
-      width: 44px !important;
-      height: 44px !important;
-      border-radius: 50% !important;
-      background: #f4efe9 !important;
-      color: var(--brand-forest, #1B4D3E) !important;
-      text-decoration: none !important;
-      border: none !important;
-      cursor: pointer !important;
-      transition: all 0.2s ease !important;
-    }
-    .header__cart-btn:hover {
-      background: var(--brand-forest, #1B4D3E) !important;
-      color: #ffffff !important;
-      transform: translateY(-1px) !important;
-    }
-    .header__cart-badge {
-      position: absolute !important;
-      top: -2px !important;
-      right: -2px !important;
-      background: var(--brand-terracotta, #e27d60) !important;
-      color: #ffffff !important;
-      font-size: 11px !important;
-      font-weight: 800 !important;
-      height: 20px !important;
-      min-width: 20px !important;
-      border-radius: 10px !important;
-      display: flex !important;
-      align-items: center !important;
-      justify-content: center !important;
-      padding: 0 5px !important;
-      border: 2px solid #ffffff !important;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.15) !important;
-    }
-    .header__mobile-toggle {
-      display: none !important;
-      background: none !important;
-      border: none !important;
-      color: var(--brand-forest, #1b4d3e) !important;
-      cursor: pointer !important;
-      padding: 8px !important;
-    }
-    @media (max-width: 768px) {
-      .header__nav-desktop {
-        display: none !important;
-      }
-      .header__mobile-toggle {
-        display: flex !important;
-        align-items: center !important;
-        justify-content: center !important;
-      }
-    }
-    .mobile-nav-overlay {
-      position: fixed;
-      top: 0;
-      left: 0;
-      right: 0;
-      bottom: 0;
-      background: rgba(0,0,0,0.5);
-      z-index: 10000;
-      opacity: 0;
-      visibility: hidden;
-      transition: all 0.3s ease;
-    }
-    .mobile-nav-overlay.active {
-      opacity: 1;
-      visibility: visible;
-    }
-    .mobile-nav-drawer {
-      position: fixed;
-      top: 0;
-      left: 0;
-      width: 300px;
-      max-width: 85vw;
-      height: 100%;
-      background: #ffffff;
-      z-index: 10001;
-      transform: translateX(-100%);
-      transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
-      display: flex;
-      flex-direction: column;
-      box-shadow: 5px 0 25px rgba(0,0,0,0.15);
-    }
-    .mobile-nav-drawer.active {
-      transform: translateX(0);
-    }
-    .mobile-nav-header {
-      padding: 20px 24px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      border-bottom: 1px solid #f0ede8;
-    }
-    .mobile-nav-links {
-      padding: 24px 16px;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-    .mobile-nav-item {
-      display: block;
-      padding: 12px 18px;
-      font-size: 15px;
-      font-weight: 600;
-      color: #334155;
-      text-decoration: none;
-      border-radius: 10px;
-      transition: all 0.2s ease;
-    }
-    .mobile-nav-item:hover {
-      background: #f8faf8;
-      color: var(--brand-forest, #1b4d3e);
-    }
-    .mobile-nav-item.active {
-      background: var(--brand-forest, #1b4d3e) !important;
-      color: #ffffff !important;
-      font-weight: 700;
-    }
-
   </style>
 </head>
 <body>
@@ -1178,7 +981,7 @@
   </div>
 
   <!-- Main Site Header -->
-    <header class="header">
+  <header class="header">
     <div class="header__container">
       <!-- Mobile Menu Toggle Button -->
       <button class="header__mobile-toggle" id="mobile-menu-open-btn" onclick="openMobileNav()" aria-label="Toggle Navigation Menu">
@@ -1194,27 +997,19 @@
         <img src="https://healinghastha.com/wp-content/uploads/2025/06/Healing-Hastha-logo.png" alt="Healing Hastha" class="header__logo-img" width="180" height="50" fetchpriority="high" decoding="async">
       </a>
 
-      <!-- Desktop Navigation Links (Capsule Pill Style) -->
+      <!-- Desktop Navigation links -->
       <nav class="header__nav-desktop">
         <a href="index.php" class="nav-link-custom">Home</a>
         <a href="our-products.php" class="nav-link-custom active">Products</a>
+        <a href="orders.php" class="nav-link-custom">Orders</a>
         <a href="our-story.php" class="nav-link-custom">Our Story</a>
         <a href="knowledge-hub.php" class="nav-link-custom">Knowledge Hub</a>
-        <a href="orders.php" class="nav-link-custom">Orders</a>
         <a href="contact-us.php" class="nav-link-custom">Contact</a>
       </nav>
 
-      <!-- Cart Action Button -->
+      <!-- Cart Button -->
       <div class="header__actions">
-                <!-- Account / Sign In Action -->
-        <a href="login.php" class="header__account-btn" id="headerUserBtn" title="Account / Sign In">
-          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
-            <circle cx="12" cy="7" r="4"></circle>
-          </svg>
-          <span class="header__account-text" id="headerUserName">Sign In</span>
-        </a>
-<button type="button" class="header__cart-btn" onclick="openCart()" aria-label="Shopping cart">
+        <button type="button" class="header__cart-btn" onclick="openCart()" aria-label="Shopping cart">
           <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <circle cx="9" cy="21" r="1"></circle>
             <circle cx="20" cy="21" r="1"></circle>
@@ -1226,7 +1021,7 @@
     </div>
   </header>
 
-    <!-- Mobile Nav Drawer -->
+  <!-- Mobile Nav Drawer -->
   <div class="mobile-nav-overlay" id="mobileNavOverlay" onclick="closeMobileNav()"></div>
   <aside class="mobile-nav-drawer" id="mobileNavDrawer" aria-label="Mobile Navigation Drawer">
     <div class="mobile-nav-header">
@@ -1236,12 +1031,11 @@
     <nav class="mobile-nav-links">
       <a href="index.php" class="mobile-nav-item">🏠 Home</a>
       <a href="our-products.php" class="mobile-nav-item active">🌿 Our Herbal Products</a>
+      <a href="orders.php" class="mobile-nav-item">📦 My Orders</a>
       <a href="our-story.php" class="mobile-nav-item">🩺 Our Story (Dr. Masthan)</a>
       <a href="knowledge-hub.php" class="mobile-nav-item">📖 Knowledge Hub</a>
-      <a href="orders.php" class="mobile-nav-item">📦 My Orders</a>
       <a href="contact-us.php" class="mobile-nav-item">📞 Contact Us</a>
-          <a href="login.php" class="mobile-nav-item" id="mobileAccountLink">👤 Sign In / Register</a>
-</nav>
+    </nav>
   </aside>
 
   <!-- Main Products Page Container -->
@@ -1654,47 +1448,6 @@
         </a>
       </section>
 
-            <!-- FAQs Section -->
-      <section class="products-faq-section" id="faqs" style="margin-top: 60px;">
-        <div style="text-align: center; max-width: 760px; margin: 0 auto 36px auto;">
-          <span style="font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: 1px; color: var(--brand-terracotta, #c06c52); background: #fdf2ee; padding: 4px 12px; border-radius: 20px; display: inline-block; margin-bottom: 10px;">Got Questions?</span>
-          <h2 style="font-family: var(--font-heading); font-size: 32px; color: var(--brand-forest); margin-bottom: 8px;">Frequently Asked Questions</h2>
-          <p style="font-size: 15px; color: #64748b; line-height: 1.6; margin: 0;">Everything you need to know about Healing Hastha products, authenticity, authorized pharmacies, and Ayurvedic consultations.</p>
-        </div>
-
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px;">
-          <div style="background: #ffffff; border: 1px solid #ede8e1; border-radius: 16px; padding: 24px; box-shadow: 0 4px 14px rgba(0,0,0,0.02);">
-            <h4 style="font-family: var(--font-heading); font-size: 16.5px; font-weight: 700; color: var(--brand-forest); margin-bottom: 10px; line-height: 1.4;">Q1. Are Healing Hastha products available on Amazon, Apollo Pharmacy and MedPlus?</h4>
-            <p style="font-size: 14px; color: #475569; line-height: 1.6; margin: 0;">Yes. Healing Hastha products are available through our official Amazon Brand Store and authorised pharmacy partners, including Apollo Pharmacy and MedPlus. Our pharmacy availability currently covers Hyderabad, while Amazon provides nationwide access.</p>
-          </div>
-
-          <div style="background: #ffffff; border: 1px solid #ede8e1; border-radius: 16px; padding: 24px; box-shadow: 0 4px 14px rgba(0,0,0,0.02);">
-            <h4 style="font-family: var(--font-heading); font-size: 16.5px; font-weight: 700; color: var(--brand-forest); margin-bottom: 10px; line-height: 1.4;">Q2. Are Healing Hastha products authentic when purchased online?</h4>
-            <p style="font-size: 14px; color: #475569; line-height: 1.6; margin: 0;">Absolutely. We supply products through authorised sales channels. Each product unit is tamper-evident sealed and carries the official Healing Hastha batch authentication hologram to help customers identify genuine products.</p>
-          </div>
-
-          <div style="background: #ffffff; border: 1px solid #ede8e1; border-radius: 16px; padding: 24px; box-shadow: 0 4px 14px rgba(0,0,0,0.02);">
-            <h4 style="font-family: var(--font-heading); font-size: 16.5px; font-weight: 700; color: var(--brand-forest); margin-bottom: 10px; line-height: 1.4;">Q3. What are the benefits of ordering directly from Healing Hastha?</h4>
-            <p style="font-size: 14px; color: #475569; line-height: 1.6; margin: 0;">Ordering directly from Healing Hastha gives you access to fresh manufacturing batches straight from our AYUSH facility, complimentary telephonic consultation with our in-house Ayurvedic physicians and free delivery on eligible orders above ₹500.</p>
-          </div>
-
-          <div style="background: #ffffff; border: 1px solid #ede8e1; border-radius: 16px; padding: 24px; box-shadow: 0 4px 14px rgba(0,0,0,0.02);">
-            <h4 style="font-family: var(--font-heading); font-size: 16.5px; font-weight: 700; color: var(--brand-forest); margin-bottom: 10px; line-height: 1.4;">Q4. How long does delivery take?</h4>
-            <p style="font-size: 14px; color: #475569; line-height: 1.6; margin: 0;">Delivery timelines depend on your location and chosen ordering platform. Customers in Hyderabad and supported metro locations can check Apollo 24/7 and MedPlus Mart for faster local delivery options. Nationwide delivery is available through Amazon.</p>
-          </div>
-
-          <div style="background: #ffffff; border: 1px solid #ede8e1; border-radius: 16px; padding: 24px; box-shadow: 0 4px 14px rgba(0,0,0,0.02);">
-            <h4 style="font-family: var(--font-heading); font-size: 16.5px; font-weight: 700; color: var(--brand-forest); margin-bottom: 10px; line-height: 1.4;">Q5. Can I get medical guidance before purchasing a product?</h4>
-            <p style="font-size: 14px; color: #475569; line-height: 1.6; margin: 0;">Yes. You can use the 'Consult Ayurvedic Doctor' option on our website to connect with our certified Ayurvedic physicians. They can help you understand product suitability and provide guidance on the recommended application or usage routine.</p>
-          </div>
-
-          <div style="background: #ffffff; border: 1px solid #ede8e1; border-radius: 16px; padding: 24px; box-shadow: 0 4px 14px rgba(0,0,0,0.02);">
-            <h4 style="font-family: var(--font-heading); font-size: 16.5px; font-weight: 700; color: var(--brand-forest); margin-bottom: 10px; line-height: 1.4;">Q6. Can I purchase Healing Hastha products in bulk?</h4>
-            <p style="font-size: 14px; color: #475569; line-height: 1.6; margin: 0;">For bulk orders, product availability and commercial enquiries, please contact our customer support team through the website's contact section.</p>
-          </div>
-        </div>
-      </section>
-
       <!-- Omnichannel Trust Ribbon -->
       <div class="omnichannel-trust-ribbon">
         <div class="trust-ribbon-text">
@@ -1749,7 +1502,7 @@
         <span id="cartSubtotal" style="font-weight: 800; color: var(--brand-forest); font-size: 20px;">₹0</span>
       </div>
       <p style="font-size: 11.5px; color: #64748b; margin: 0;">Taxes and shipping calculated at checkout. Free shipping on orders ₹500+.</p>
-      <a href="checkout.php" class="btn-checkout-direct">Proceed to Secure Checkout →</a>
+      <a href="javascript:void(0)" onclick="alert('Proceeding to secure checkout...');" class="btn-checkout-direct">Proceed to Secure Checkout →</a>
     </div>
   </aside>
 
@@ -1774,7 +1527,6 @@
             <li><a href="our-products.php">Our Products</a></li>
             <li><a href="our-story.php">Our Story</a></li>
             <li><a href="knowledge-hub.php">Knowledge Hub</a></li>
-            <li><a href="orders.php">Order History</a></li>
             <li><a href="contact-us.php">Contact Us</a></li>
           </ul>
         </div>
@@ -1831,7 +1583,7 @@
     }
 
     function updateCartUI() {
-      const totalCount = cart.reduce((sum, item) => sum + (item.qty || item.quantity || 1), 0);
+      const totalCount = cart.reduce((sum, item) => sum + item.qty, 0);
       const countBadges = document.querySelectorAll('[data-cart-badge]');
       countBadges.forEach(b => { b.textContent = totalCount; });
 
@@ -1882,14 +1634,14 @@
       let subtotal = 0;
       let html = '';
       cart.forEach(item => {
-        const itemTotal = item.price * (item.qty || item.quantity || 1);
+        const itemTotal = item.price * item.qty;
         subtotal += itemTotal;
         html += `
           <div class="cart-item-row">
             <img src="${item.img}" alt="${item.name}" class="cart-item-img">
             <div class="cart-item-info">
               <div class="cart-item-title">${item.name}</div>
-              <div class="cart-item-price">₹${item.price} × ${item.qty || item.quantity || 1}</div>
+              <div class="cart-item-price">₹${item.price} × ${item.qty}</div>
             </div>
             <button type="button" class="cart-item-remove" onclick="removeFromCart(${item.id})" aria-label="Remove item">&times;</button>
           </div>
@@ -2005,33 +1757,6 @@
     window.removeFromCart = removeFromCart;
     window.openMobileNav = openMobileNav;
     window.closeMobileNav = closeMobileNav;
-  </script>
-
-  <script>
-    // Sync User Account state in Header and Mobile Navigation
-    (function() {
-      try {
-        const rawUser = localStorage.getItem('hh_user');
-        if (rawUser) {
-          const user = JSON.parse(rawUser);
-          if (user && user.loggedIn) {
-            const headerName = document.getElementById('headerUserName');
-            const headerBtn = document.getElementById('headerUserBtn');
-            const mobLink = document.getElementById('mobileAccountLink');
-            const shortName = user.name ? user.name.split(' ')[0] : 'Account';
-            if (headerName) headerName.textContent = shortName;
-            if (headerBtn) {
-              headerBtn.title = `Signed in as ${user.name} (View Orders / Account)`;
-              headerBtn.href = 'orders.php';
-            }
-            if (mobLink) {
-              mobLink.textContent = `👤 ${shortName} (Account)`;
-              mobLink.href = 'orders.php';
-            }
-          }
-        }
-      } catch(e) {}
-    })();
   </script>
 </body>
 </html>

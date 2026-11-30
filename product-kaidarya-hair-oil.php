@@ -12,7 +12,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Kaidarya Herbal Hair Oil (Curry Leaf & Bhringraj) | Healing Hastha Herbals</title>
   <meta name="description" content="Authentic Kshirapaka Ayurvedic preparation enriched with Kaidarya (Curry Leaves), Bhringraj, and Amla. Deeply nourishes hair roots, controls dandruff, and prevents premature greying.">
-  <link rel="canonical" href="product-kaidarya-hair-oil.php">
+  <link rel="canonical" href="https://healinghastha.com/product/kaidarya-herbal-hair-oil/">
 
   <!-- Fonts: Manrope (modern UI) & Playfair Display (classical Ayurvedic heritage) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -3141,203 +3141,6 @@
       font-weight: 700;
     }
 
-  
-    /* Unified Capsule Pill Navigation Bar (Identical Across Entire Site) */
-    .header {
-      background: rgba(255, 255, 255, 0.98) !important;
-      backdrop-filter: blur(12px) !important;
-      position: sticky !important;
-      top: 0 !important;
-      z-index: 1000 !important;
-      border-bottom: 1px solid #e8e3dc !important;
-      padding: 0 24px !important;
-      transition: all 0.3s ease !important;
-    }
-    .header__container {
-      max-width: 1300px !important;
-      margin: 0 auto !important;
-      height: 76px !important;
-      display: flex !important;
-      align-items: center !important;
-      justify-content: space-between !important;
-      gap: 20px !important;
-      padding: 0 !important;
-    }
-    .header__logo-link {
-      display: flex !important;
-      align-items: center !important;
-      text-decoration: none !important;
-    }
-    .header__logo-img {
-      height: 48px !important;
-      width: auto !important;
-      object-fit: contain !important;
-    }
-    .header__nav-desktop {
-      display: flex !important;
-      align-items: center !important;
-      gap: 6px !important;
-      background: #f1ede7 !important;
-      padding: 5px 8px !important;
-      border-radius: 9999px !important;
-      border: 1px solid rgba(27, 77, 62, 0.1) !important;
-      box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.03) !important;
-    }
-    .header__nav-desktop .nav-link-custom {
-      display: inline-flex !important;
-      align-items: center !important;
-      justify-content: center !important;
-      padding: 7px 18px !important;
-      border-radius: 9999px !important;
-      font-size: 13.5px !important;
-      font-weight: 600 !important;
-      color: #4b5563 !important;
-      text-decoration: none !important;
-      transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1) !important;
-      position: relative !important;
-      line-height: 1.2 !important;
-    }
-    .header__nav-desktop .nav-link-custom::after {
-      display: none !important;
-    }
-    .header__nav-desktop .nav-link-custom:hover:not(.active) {
-      color: var(--brand-forest, #1B4D3E) !important;
-      background: rgba(27, 77, 62, 0.08) !important;
-    }
-    .header__nav-desktop .nav-link-custom.active {
-      background: var(--brand-forest, #1B4D3E) !important;
-      color: #ffffff !important;
-      font-weight: 700 !important;
-      box-shadow: 0 2px 10px rgba(27, 77, 62, 0.28) !important;
-    }
-    .header__actions {
-      display: flex !important;
-      align-items: center !important;
-      gap: 16px !important;
-    }
-    .header__cart-btn {
-      position: relative !important;
-      display: flex !important;
-      align-items: center !important;
-      justify-content: center !important;
-      width: 44px !important;
-      height: 44px !important;
-      border-radius: 50% !important;
-      background: #f4efe9 !important;
-      color: var(--brand-forest, #1B4D3E) !important;
-      text-decoration: none !important;
-      border: none !important;
-      cursor: pointer !important;
-      transition: all 0.2s ease !important;
-    }
-    .header__cart-btn:hover {
-      background: var(--brand-forest, #1B4D3E) !important;
-      color: #ffffff !important;
-      transform: translateY(-1px) !important;
-    }
-    .header__cart-badge {
-      position: absolute !important;
-      top: -2px !important;
-      right: -2px !important;
-      background: var(--brand-terracotta, #e27d60) !important;
-      color: #ffffff !important;
-      font-size: 11px !important;
-      font-weight: 800 !important;
-      height: 20px !important;
-      min-width: 20px !important;
-      border-radius: 10px !important;
-      display: flex !important;
-      align-items: center !important;
-      justify-content: center !important;
-      padding: 0 5px !important;
-      border: 2px solid #ffffff !important;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.15) !important;
-    }
-    .header__mobile-toggle {
-      display: none !important;
-      background: none !important;
-      border: none !important;
-      color: var(--brand-forest, #1b4d3e) !important;
-      cursor: pointer !important;
-      padding: 8px !important;
-    }
-    @media (max-width: 768px) {
-      .header__nav-desktop {
-        display: none !important;
-      }
-      .header__mobile-toggle {
-        display: flex !important;
-        align-items: center !important;
-        justify-content: center !important;
-      }
-    }
-    .mobile-nav-overlay {
-      position: fixed;
-      top: 0;
-      left: 0;
-      right: 0;
-      bottom: 0;
-      background: rgba(0,0,0,0.5);
-      z-index: 10000;
-      opacity: 0;
-      visibility: hidden;
-      transition: all 0.3s ease;
-    }
-    .mobile-nav-overlay.active {
-      opacity: 1;
-      visibility: visible;
-    }
-    .mobile-nav-drawer {
-      position: fixed;
-      top: 0;
-      left: 0;
-      width: 300px;
-      max-width: 85vw;
-      height: 100%;
-      background: #ffffff;
-      z-index: 10001;
-      transform: translateX(-100%);
-      transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
-      display: flex;
-      flex-direction: column;
-      box-shadow: 5px 0 25px rgba(0,0,0,0.15);
-    }
-    .mobile-nav-drawer.active {
-      transform: translateX(0);
-    }
-    .mobile-nav-header {
-      padding: 20px 24px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      border-bottom: 1px solid #f0ede8;
-    }
-    .mobile-nav-links {
-      padding: 24px 16px;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-    .mobile-nav-item {
-      display: block;
-      padding: 12px 18px;
-      font-size: 15px;
-      font-weight: 600;
-      color: #334155;
-      text-decoration: none;
-      border-radius: 10px;
-      transition: all 0.2s ease;
-    }
-    .mobile-nav-item:hover {
-      background: #f8faf8;
-      color: var(--brand-forest, #1b4d3e);
-    }
-    .mobile-nav-item.active {
-      background: var(--brand-forest, #1b4d3e) !important;
-      color: #ffffff !important;
-      font-weight: 700;
-    }
-
   </style>
 </head>
 <body>
@@ -3353,10 +3156,10 @@
   </div>
 
   <!-- Navigation Header (Matches Original Website) -->
-    <header class="header">
+  <header class="header">
     <div class="header__container">
-      <!-- Mobile Menu Toggle Button -->
-      <button class="header__mobile-toggle" id="mobile-menu-open-btn" onclick="openMobileNav()" aria-label="Toggle Navigation Menu">
+      <!-- Left: Mobile Menu Toggle Button (Visible only on mobile) -->
+      <button class="header__mobile-toggle" id="mobile-menu-open-btn" aria-label="Toggle Navigation Menu">
         <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
           <line x1="3" y1="12" x2="21" y2="12"></line>
           <line x1="3" y1="6" x2="21" y2="6"></line>
@@ -3364,44 +3167,36 @@
         </svg>
       </button>
 
-      <!-- Brand Logo -->
+      <!-- Center on Mobile / Left on Desktop: Brand Logo -->
       <a href="index.php" class="header__logo-link">
         <img src="https://healinghastha.com/wp-content/uploads/2025/06/Healing-Hastha-logo.png" alt="Healing Hastha" class="header__logo-img" width="180" height="50" fetchpriority="high" decoding="async">
       </a>
 
-      <!-- Desktop Navigation Links (Capsule Pill Style) -->
+      <!-- Desktop Navigation links -->
       <nav class="header__nav-desktop">
         <a href="index.php" class="nav-link-custom">Home</a>
         <a href="our-products.php" class="nav-link-custom active">Products</a>
+        <a href="orders.php" class="nav-link-custom">Orders</a>
         <a href="our-story.php" class="nav-link-custom">Our Story</a>
         <a href="knowledge-hub.php" class="nav-link-custom">Knowledge Hub</a>
-        <a href="orders.php" class="nav-link-custom">Orders</a>
         <a href="contact-us.php" class="nav-link-custom">Contact</a>
       </nav>
 
-      <!-- Cart Action Button -->
+      <!-- Right: Shopping Cart Icon Button -->
       <div class="header__actions">
-                <!-- Account / Sign In Action -->
-        <a href="login.php" class="header__account-btn" id="headerUserBtn" title="Account / Sign In">
-          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
-            <circle cx="12" cy="7" r="4"></circle>
-          </svg>
-          <span class="header__account-text" id="headerUserName">Sign In</span>
-        </a>
-<button type="button" class="header__cart-btn" onclick="openCart()" aria-label="Shopping cart">
+        <button type="button" class="header__cart-btn" id="openCartBtn" onclick="window.location.href='index.html#cart'" aria-label="Shopping cart">
           <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <circle cx="9" cy="21" r="1"></circle>
             <circle cx="20" cy="21" r="1"></circle>
             <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
           </svg>
-          <span data-cart-badge class="header__cart-badge">0</span>
+          <span data-cart-badge class="header__cart-badge" id="pdpCartCount">0</span>
         </button>
       </div>
     </div>
   </header>
 
-    <!-- Mobile Nav Drawer -->
+  <!-- Mobile Nav Drawer -->
   <div class="mobile-nav-overlay" id="mobileNavOverlay" onclick="closeMobileNav()"></div>
   <aside class="mobile-nav-drawer" id="mobileNavDrawer" aria-label="Mobile Navigation Drawer">
     <div class="mobile-nav-header">
@@ -3411,12 +3206,11 @@
     <nav class="mobile-nav-links">
       <a href="index.php" class="mobile-nav-item">🏠 Home</a>
       <a href="our-products.php" class="mobile-nav-item active">🌿 Our Herbal Products</a>
+      <a href="orders.php" class="mobile-nav-item">📦 My Orders</a>
       <a href="our-story.php" class="mobile-nav-item">🩺 Our Story (Dr. Masthan)</a>
       <a href="knowledge-hub.php" class="mobile-nav-item">📖 Knowledge Hub</a>
-      <a href="orders.php" class="mobile-nav-item">📦 My Orders</a>
       <a href="contact-us.php" class="mobile-nav-item">📞 Contact Us</a>
-          <a href="login.php" class="mobile-nav-item" id="mobileAccountLink">👤 Sign In / Register</a>
-</nav>
+    </nav>
   </aside>
 
 
@@ -4336,8 +4130,8 @@
             <li><a href="our-story.php">Our Story</a></li>
             <li><a href="knowledge-hub.php">Blog</a></li>
             <li><a href="contact-us.php">Contact</a></li>
-            <li><a href="index.php#faqs">FAQs</a></li>
-            <li><a href="#shipping-policy">Shipping Policy</a></li>
+            <li><a href="https://healinghastha.com/faqs">FAQs</a></li>
+            <li><a href="https://healinghastha.com/shipping-policy">Shipping Policy</a></li>
           </ul>
         </div>
 
@@ -4396,10 +4190,10 @@
           Designed &amp; developed by <a href="https://gadigitalsolutions.com" target="_blank" rel="noopener" class="dev-link">GA Digital Solutions</a>
         </div>
         <div class="footer-legal-links">
-          <a href="#privacy-policy">Privacy Policy</a>
-          <a href="#terms-and-conditions">Terms &amp; Conditions</a>
-          <a href="#refund-returns">Refund Policy</a>
-          <a href="#shipping-policy">Shipping Policy</a>
+          <a href="https://healinghastha.com/privacy-policy/">Privacy Policy</a>
+          <a href="https://healinghastha.com/terms-and-conditions/">Terms &amp; Conditions</a>
+          <a href="https://healinghastha.com/refund-returns/">Refund Policy</a>
+          <a href="https://healinghastha.com/shipping-policy/">Shipping Policy</a>
         </div>
       </div>
     </div>
@@ -4506,7 +4300,7 @@
 
       const existingItem = cart.find(item => item.id === productId);
       if (existingItem) {
-        window.location.href = 'index.php#cart';
+        window.location.href = 'index.html#cart';
         return;
       }
       
@@ -4532,13 +4326,13 @@
       }
       localStorage.setItem(cartKey, JSON.stringify(cart));
       updatePdpBadge();
-      window.location.href = 'index.php#cart';
+      window.location.href = 'index.html#cart';
     }
 
     function updatePdpBadge() {
       try {
         const cart = JSON.parse(localStorage.getItem('hh_cart')) || [];
-        const count = cart.reduce((sum, item) => sum + (item.qty || item.quantity || 1), 0);
+        const count = cart.reduce((sum, item) => sum + item.qty, 0);
         document.querySelectorAll('[data-cart-badge]').forEach(badge => {
           badge.textContent = count;
           badge.style.display = count > 0 ? 'inline-block' : 'none';
@@ -4744,37 +4538,10 @@
         <span>Subtotal:</span>
         <span id="cartSubtotal">₹0</span>
       </div>
-      <a href="checkout.php" class="btn-checkout-direct">Proceed to Secure Checkout →</a>
+      <a href="checkout.php" class="btn-checkout-direct">Proceed to Direct Checkout →</a>
       <a href="our-products.php" class="btn-continue-shopping">← Browse All Products</a>
     </div>
   </div>
 
-
-  <script>
-    // Sync User Account state in Header and Mobile Navigation
-    (function() {
-      try {
-        const rawUser = localStorage.getItem('hh_user');
-        if (rawUser) {
-          const user = JSON.parse(rawUser);
-          if (user && user.loggedIn) {
-            const headerName = document.getElementById('headerUserName');
-            const headerBtn = document.getElementById('headerUserBtn');
-            const mobLink = document.getElementById('mobileAccountLink');
-            const shortName = user.name ? user.name.split(' ')[0] : 'Account';
-            if (headerName) headerName.textContent = shortName;
-            if (headerBtn) {
-              headerBtn.title = `Signed in as ${user.name} (View Orders / Account)`;
-              headerBtn.href = 'orders.php';
-            }
-            if (mobLink) {
-              mobLink.textContent = `👤 ${shortName} (Account)`;
-              mobLink.href = 'orders.php';
-            }
-          }
-        }
-      } catch(e) {}
-    })();
-  </script>
 </body>
 </html>
