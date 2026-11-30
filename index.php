@@ -1212,7 +1212,7 @@
         <a href="index.php" class="nav-link-custom active">Home</a>
         <a href="our-products.php" class="nav-link-custom">Products</a>
         <a href="our-story.php" class="nav-link-custom">Our Story</a>
-        <a href="https://healinghastha.com/knowledge-hub" class="nav-link-custom">Knowledge Hub</a>
+        <a href="index.php#knowledge-hub" class="nav-link-custom">Knowledge Hub</a>
         <a href="contact-us.php" class="nav-link-custom">Contact</a>
       </nav>
 
@@ -1241,7 +1241,7 @@
       <a href="index.php" class="mobile-nav-item active">🏠 Home</a>
       <a href="our-products.php" class="mobile-nav-item">🌿 Our Herbal Products</a>
       <a href="our-story.php" class="mobile-nav-item">🩺 Our Story (Dr. Masthan)</a>
-      <a href="https://healinghastha.com/knowledge-hub" class="mobile-nav-item">📖 Knowledge Hub</a>
+      <a href="index.php#knowledge-hub" class="mobile-nav-item">📖 Knowledge Hub</a>
       <a href="contact-us.php" class="mobile-nav-item">📞 Contact Us</a>
     </nav>
   </aside>
@@ -2414,7 +2414,7 @@
 
       <a
 
-        href="https://healinghastha.com/knowledge-hub"
+        href="index.php#knowledge-hub"
 
         class="nav-link-custom home-knowledge__view-all"
 
@@ -2500,7 +2500,7 @@
 
             <a
 
-              href="https://healinghastha.com/sleep-8-pain-relief-balm-muscle-care/"
+              href="product-sleep-8.php"
 
               class="home-knowledge__card-link"
 
@@ -2724,7 +2724,7 @@
 
             <a
 
-              href="https://healinghastha.com/blocked-nose-at-night-causes-natural-relief-tips-for-better-sleep/"
+              href="product-relx-oil.php"
 
               class="home-knowledge__card-link"
 
@@ -2948,7 +2948,7 @@
 
             <a
 
-              href="https://healinghastha.com/benefits-of-aloe-vera-for-hair/"
+              href="product-kaidarya-hair-oil.php"
 
               class="home-knowledge__card-link"
 
@@ -3477,7 +3477,7 @@
             <ul class="site-footer__list">
               <li><a href="our-products.php" class="site-footer__link">Products</a></li>
               <li><a href="our-story.php" class="site-footer__link">Our Story</a></li>
-              <li><a href="https://healinghastha.com/knowledge-hub" class="site-footer__link">Knowledge Hub</a></li>
+              <li><a href="index.php#knowledge-hub" class="site-footer__link">Knowledge Hub</a></li>
               <li><a href="contact-us.php" class="site-footer__link">Contact</a></li>
               <li><a href="#" class="site-footer__link">FAQs</a></li>
             </ul>
@@ -3575,10 +3575,10 @@
             Designed & developed by <a href="https://gadigitalsolutions.com" style="color: #e27d60;">GA Digital Solutions</a>
           </p>
           <div class="site-footer__bottom-links">
-            <a href="https://healinghastha.com/privacy-policy" class="site-footer__bottom-link">Privacy Policy</a>
-            <a href="https://healinghastha.com/terms-and-conditions" class="site-footer__bottom-link">Terms & Conditions</a>
-            <a href="https://healinghastha.com/refund-policy" class="site-footer__bottom-link">Refund Policy</a>
-            <a href="https://healinghastha.com/shipping-policy" class="site-footer__bottom-link">Shipping Policy</a>
+            <a href="#privacy-policy" class="site-footer__bottom-link">Privacy Policy</a>
+            <a href="#terms-and-conditions" class="site-footer__bottom-link">Terms & Conditions</a>
+            <a href="#refund-returns" class="site-footer__bottom-link">Refund Policy</a>
+            <a href="#shipping-policy" class="site-footer__bottom-link">Shipping Policy</a>
           </div>
         </div>
 

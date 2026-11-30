@@ -12,7 +12,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Relx Oil (Headache, Nose Stiffness &amp; Snoring Relief Roll-On) | Healing Hastha Authentic Ayurveda</title>
   <meta name="description" content="Fast-acting Ayurvedic therapeutic roll-on for instant relief from throbbing headaches, blocked nose stiffness, sinus congestion &amp; snoring problems. Order direct or buy on Amazon, MedPlus, and Apollo.">
-  <link rel="canonical" href="https://healinghastha.com/product/relx-oil/">
+  <link rel="canonical" href="product-relx-oil.php">
 
   <!-- Fonts: Manrope (modern UI) & Playfair Display (classical Ayurvedic heritage) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -3302,7 +3302,7 @@
         <a href="index.php" class="nav-link-custom">Home</a>
         <a href="our-products.php" class="nav-link-custom active">Products</a>
         <a href="our-story.php" class="nav-link-custom">Our Story</a>
-        <a href="https://healinghastha.com/knowledge-hub" class="nav-link-custom">Knowledge Hub</a>
+        <a href="index.php#knowledge-hub" class="nav-link-custom">Knowledge Hub</a>
         <a href="contact-us.php" class="nav-link-custom">Contact</a>
       </nav>
 
@@ -3331,7 +3331,7 @@
       <a href="index.php" class="mobile-nav-item">🏠 Home</a>
       <a href="our-products.php" class="mobile-nav-item active">🌿 Our Herbal Products</a>
       <a href="our-story.php" class="mobile-nav-item">🩺 Our Story (Dr. Masthan)</a>
-      <a href="https://healinghastha.com/knowledge-hub" class="mobile-nav-item">📖 Knowledge Hub</a>
+      <a href="index.php#knowledge-hub" class="mobile-nav-item">📖 Knowledge Hub</a>
       <a href="contact-us.php" class="mobile-nav-item">📞 Contact Us</a>
     </nav>
   </aside>
@@ -4206,10 +4206,10 @@
           <ul class="footer-links-list">
             <li><a href="index.php">Products</a></li>
             <li><a href="our-story.php">Our Story</a></li>
-            <li><a href="https://healinghastha.com/knowledge-hub">Blog</a></li>
+            <li><a href="index.php#knowledge-hub">Blog</a></li>
             <li><a href="contact-us.php">Contact</a></li>
-            <li><a href="https://healinghastha.com/faqs">FAQs</a></li>
-            <li><a href="https://healinghastha.com/shipping-policy">Shipping Policy</a></li>
+            <li><a href="index.php#faqs">FAQs</a></li>
+            <li><a href="#shipping-policy">Shipping Policy</a></li>
           </ul>
         </div>
 
@@ -4268,10 +4268,10 @@
           Designed &amp; developed by <a href="https://gadigitalsolutions.com" target="_blank" rel="noopener" class="dev-link">GA Digital Solutions</a>
         </div>
         <div class="footer-legal-links">
-          <a href="https://healinghastha.com/privacy-policy/">Privacy Policy</a>
-          <a href="https://healinghastha.com/terms-and-conditions/">Terms &amp; Conditions</a>
-          <a href="https://healinghastha.com/refund-returns/">Refund Policy</a>
-          <a href="https://healinghastha.com/shipping-policy/">Shipping Policy</a>
+          <a href="#privacy-policy">Privacy Policy</a>
+          <a href="#terms-and-conditions">Terms &amp; Conditions</a>
+          <a href="#refund-returns">Refund Policy</a>
+          <a href="#shipping-policy">Shipping Policy</a>
         </div>
       </div>
     </div>
