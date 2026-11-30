@@ -1415,12 +1415,12 @@
 </head>
 <body>
 
-  <!-- Top Announcement Bar -->
+    <!-- Top Announcement Bar -->
   <div class="announcement-bar">
     🌿 Free Delivery on all prepaid orders above ₹500 • <span>Authentic Classical Ayurveda direct from Valaja</span> • Certified AYUSH Facility
   </div>
 
-  <!-- Main Navigation Header -->
+<!-- Main Navigation Header -->
     <header class="header">
     <div class="header__container">
       <!-- Mobile Menu Toggle Button -->

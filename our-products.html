@@ -1669,12 +1669,12 @@
 </head>
 <body>
 
-  <!-- Announcement Bar -->
+    <!-- Top Announcement Bar -->
   <div class="announcement-bar">
-    🌿 100% Pure Ayurvedic Medicine • Backed by <strong>30+ Years</strong> of Clinical Healing • <span>FREE Delivery above ₹500</span>
+    🌿 Free Delivery on all prepaid orders above ₹500 • <span>Authentic Classical Ayurveda direct from Valaja</span> • Certified AYUSH Facility
   </div>
 
-  <!-- Main Site Header -->
+<!-- Main Site Header -->
   <header class="header">
     <div class="header__container">
       <!-- Mobile Menu Toggle Button -->

@@ -407,12 +407,38 @@
         display: none;
       }
     }
-  </style>
+  
+/* Universal Top Announcement Bar */
+.announcement-bar {
+  background: #0d2820 !important;
+  color: #e2e8f0 !important;
+  font-size: 12px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.02em !important;
+  padding: 8px 16px !important;
+  text-align: center !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+  position: relative !important;
+  z-index: 1001 !important;
+  line-height: 1.4 !important;
+}
+
+.announcement-bar span {
+  color: #fed7aa !important;
+}
+
+</style>
 </head>
 <body>
 
   <!-- Top Brand Bar -->
-  <header class="auth-topbar">
+
+  <!-- Top Announcement Bar -->
+  <div class="announcement-bar">
+    🌿 Free Delivery on all prepaid orders above ₹500 • <span>Authentic Classical Ayurveda direct from Valaja</span> • Certified AYUSH Facility
+  </div>
+
+<header class="auth-topbar">
     <a href="index.php">
       <img src="https://healinghastha.com/wp-content/uploads/2025/06/Healing-Hastha-logo.png" alt="Healing Hastha" class="auth-logo">
     </a>

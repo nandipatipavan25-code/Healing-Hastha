@@ -895,18 +895,36 @@
       font-weight: 700;
       cursor: pointer;
     }
-  </style>
+  
+/* Universal Top Announcement Bar */
+.announcement-bar {
+  background: #0d2820 !important;
+  color: #e2e8f0 !important;
+  font-size: 12px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.02em !important;
+  padding: 8px 16px !important;
+  text-align: center !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+  position: relative !important;
+  z-index: 1001 !important;
+  line-height: 1.4 !important;
+}
+
+.announcement-bar span {
+  color: #fed7aa !important;
+}
+
+</style>
 </head>
 <body>
 
-  <!-- Top Announcement Bar -->
-  <div class="top-announcement">
-    <span>🌿 <strong>100% Authentic AYUSH Facility Direct</strong> • Fresh Batches Dispatched from Hyderabad</span>
-    <span>•</span>
-    <span>📞 Free Doctor Consultation on WhatsApp: <strong>+91 9000990005</strong></span>
+    <!-- Top Announcement Bar -->
+  <div class="announcement-bar">
+    🌿 Free Delivery on all prepaid orders above ₹500 • <span>Authentic Classical Ayurveda direct from Valaja</span> • Certified AYUSH Facility
   </div>
 
-  <!-- Unified Capsule Pill Navigation Bar -->
+<!-- Unified Capsule Pill Navigation Bar -->
   <header class="header">
     <div class="header__container">
       <!-- Brand Logo -->

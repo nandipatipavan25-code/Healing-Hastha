@@ -1198,19 +1198,36 @@
     }
 
     
-  </style>
+  
+/* Universal Top Announcement Bar */
+.announcement-bar {
+  background: #0d2820 !important;
+  color: #e2e8f0 !important;
+  font-size: 12px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.02em !important;
+  padding: 8px 16px !important;
+  text-align: center !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+  position: relative !important;
+  z-index: 1001 !important;
+  line-height: 1.4 !important;
+}
+
+.announcement-bar span {
+  color: #fed7aa !important;
+}
+
+</style>
 </head>
 <body>
 
-  <!-- Top Announcement Bar -->
-  <div class="top-announcement-bar">
-    <div class="bar-inner">
-      <span class="bar-badge">Offer</span>
-      <span>🚚 <strong>FREE Delivery</strong> on orders above <strong>₹500</strong></span>
-      <span style="opacity:0.6;">•</span>
-      <span>Authentic Classical Ayurveda Direct From Vaidya</span>
-    </div>
+    <!-- Top Announcement Bar -->
+  <div class="announcement-bar">
+    🌿 Free Delivery on all prepaid orders above ₹500 • <span>Authentic Classical Ayurveda direct from Valaja</span> • Certified AYUSH Facility
   </div>
+
+</div>
 
   <!-- Main Navigation Header -->
     <header class="header">
