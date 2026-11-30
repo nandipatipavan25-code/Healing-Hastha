@@ -917,21 +917,23 @@
     <!-- Featured Lead Editorial Article -->
     <section class="kh-featured" id="featuredArticleSection">
       <div class="kh-featured-img-wrap">
-        <img src="https://healinghastha.com/wp-content/uploads/2026/09/Sleep-8.webp" alt="Sleep 8 Pain Relief Balm" class="kh-featured-img">
+        <img src="https://healinghastha.com/wp-content/uploads/2026/11/Muscle_Stiffness_and_Everyday_Aches_Sleep_8_Pain_Relief_Balm-1024x470.webp" alt="Sleep 8 Pain Relief Balm: Everyday Muscle Care and Comfort" class="kh-featured-img">
       </div>
       <div class="kh-featured-content">
-        <span class="kh-category-tag">Featured Clinical Insight</span>
-        <h2 class="kh-featured-title">Sleep 8 Pain Relief Balm: Everyday Muscle Care and Nighttime Rest</h2>
+        <span class="kh-category-tag">Herbal Products</span>
+        <h2 class="kh-featured-title">Sleep 8 Pain Relief Balm: Everyday Muscle Care and Comfort</h2>
         <p class="kh-featured-desc">
-          A stiff neck after long screen hours, sore shoulders, or lower back stiffness can disrupt your circadian rhythm. Discover how camphor, wintergreen, and eucalyptus synergize in an Ayurvedic balm base to soothe inflammation without burning the skin.
+          A stiff neck after a long day at your desk, sore shoulders after a busy week, or tight legs after standing for hours can make everyday life feel heavier. Discover how targeted Ayurvedic botanicals release deep muscular tension to promote restful restorative sleep.
         </p>
         <div class="kh-article-meta">
           <div class="kh-author">
             <img src="https://healinghastha.com/wp-content/themes/flash-child/assets/doctor-sitting.png" alt="Dr. B. Masthan Yadav" class="kh-author-img">
-            <span>Dr. B. Masthan Yadav</span>
+            <span>By Dr. B. Masthan Yadav</span>
           </div>
           <span>•</span>
-          <span>8 min read</span>
+          <span>November 13, 2026</span>
+          <span>•</span>
+          <span>10 min read</span>
         </div>
         <button type="button" class="btn-read-article" onclick="openArticleModal(1)">
           Read Full Article <span>→</span>
@@ -942,6 +944,71 @@
     <!-- Articles Grid Section -->
     <section class="kh-grid" id="articlesGrid">
       <!-- Populated via JavaScript -->
+    </section>
+
+    
+    <!-- =========================================
+         WATCH & LEARN - YOUTUBE VIDEO SECTION (FROM ORIGINAL WEBSITE)
+    ========================================== -->
+    <section class="kh-youtube-section" style="margin-top: 4rem; margin-bottom: 3.5rem; background: #ffffff; border-radius: 24px; border: 1px solid rgba(27,77,62,0.1); padding: 2.5rem 2rem; box-shadow: 0 10px 30px rgba(0,0,0,0.03);">
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; margin-bottom: 2rem; gap: 1rem;">
+        <div>
+          <span style="text-transform: uppercase; color: var(--brand-terracotta); font-weight: 700; letter-spacing: 1.5px; font-size: 12px; display: block; margin-bottom: 4px;">Expert Clinical Video Guidance</span>
+          <h2 style="font-family: var(--font-heading); color: var(--brand-forest); font-size: clamp(24px, 2.5vw, 32px); margin: 0; font-weight: 700;">Watch &amp; Learn with Dr. Masthan Yadav</h2>
+          <p style="color: var(--text-muted); font-size: 14.5px; margin: 6px 0 0 0;">Authentic Ayurvedic formulations, self-care routines, and herb science videos</p>
+        </div>
+        <a href="https://www.youtube.com/@DrMastanYadav/videos" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; gap: 8px; background: #ff0000; color: #ffffff; padding: 10px 22px; border-radius: 50px; font-weight: 600; font-size: 13.5px; text-decoration: none; box-shadow: 0 4px 15px rgba(255,0,0,0.25); transition: all 0.2s ease;">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          Visit Official YouTube Channel →
+        </a>
+      </div>
+
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem;">
+        <!-- Video Card 1 -->
+        <a href="https://www.youtube.com/@DrMastanYadav/videos" target="_blank" rel="noopener noreferrer" style="background: var(--brand-cream-card); border-radius: 16px; overflow: hidden; border: 1px solid rgba(27,77,62,0.08); text-decoration: none; color: inherit; transition: transform 0.2s, box-shadow 0.2s; display: flex; flex-direction: column;">
+          <div style="position: relative; height: 160px; background: #000; overflow: hidden; display: flex; align-items: center; justify-content: center;">
+            <img src="https://healinghastha.com/wp-content/uploads/2026/11/Muscle_Stiffness_and_Everyday_Aches_Sleep_8_Pain_Relief_Balm-1024x470.webp" alt="Neck & Shoulder Pain Relief Video" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.85;">
+            <div style="position: absolute; width: 44px; height: 44px; border-radius: 50%; background: rgba(226,125,96,0.95); display: flex; align-items: center; justify-content: center; color: white; box-shadow: 0 4px 15px rgba(0,0,0,0.3);">
+              ▶
+            </div>
+          </div>
+          <div style="padding: 1.25rem;">
+            <span style="font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--brand-terracotta);">Clinical Routine</span>
+            <h4 style="font-size: 15px; font-weight: 700; color: var(--brand-forest); margin: 6px 0 8px 0; line-height: 1.35;">Managing Severe Neck &amp; Lower Back Spasms at Home</h4>
+            <span style="font-size: 12.5px; color: var(--text-muted);">Watch with Dr. Masthan Yadav • YouTube</span>
+          </div>
+        </a>
+
+        <!-- Video Card 2 -->
+        <a href="https://www.youtube.com/@DrMastanYadav/videos" target="_blank" rel="noopener noreferrer" style="background: var(--brand-cream-card); border-radius: 16px; overflow: hidden; border: 1px solid rgba(27,77,62,0.08); text-decoration: none; color: inherit; transition: transform 0.2s, box-shadow 0.2s; display: flex; flex-direction: column;">
+          <div style="position: relative; height: 160px; background: #000; overflow: hidden; display: flex; align-items: center; justify-content: center;">
+            <img src="https://healinghastha.com/wp-content/uploads/2026/10/Healing-Hastha-RELX-Oil-Nightstand-Scene-1024x469.png" alt="Nocturnal Breathing & Congestion Video" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.85;">
+            <div style="position: absolute; width: 44px; height: 44px; border-radius: 50%; background: rgba(226,125,96,0.95); display: flex; align-items: center; justify-content: center; color: white; box-shadow: 0 4px 15px rgba(0,0,0,0.3);">
+              ▶
+            </div>
+          </div>
+          <div style="padding: 1.25rem;">
+            <span style="font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--brand-terracotta);">Sleep Wellness</span>
+            <h4 style="font-size: 15px; font-weight: 700; color: var(--brand-forest); margin: 6px 0 8px 0; line-height: 1.35;">Nighttime Congestion &amp; Snoring: Natural Ayurvedic Solutions</h4>
+            <span style="font-size: 12.5px; color: var(--text-muted);">Watch with Dr. Masthan Yadav • YouTube</span>
+          </div>
+        </a>
+
+        <!-- Video Card 3 -->
+        <a href="https://www.youtube.com/@DrMastanYadav/videos" target="_blank" rel="noopener noreferrer" style="background: var(--brand-cream-card); border-radius: 16px; overflow: hidden; border: 1px solid rgba(27,77,62,0.08); text-decoration: none; color: inherit; transition: transform 0.2s, box-shadow 0.2s; display: flex; flex-direction: column;">
+          <div style="position: relative; height: 160px; background: #000; overflow: hidden; display: flex; align-items: center; justify-content: center;">
+            <img src="https://healinghastha.com/wp-content/uploads/2022/04/Bhringraj-Blog-4.jpg" alt="Bhringraj & Hair Care Video" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.85;">
+            <div style="position: absolute; width: 44px; height: 44px; border-radius: 50%; background: rgba(226,125,96,0.95); display: flex; align-items: center; justify-content: center; color: white; box-shadow: 0 4px 15px rgba(0,0,0,0.3);">
+              ▶
+            </div>
+          </div>
+          <div style="padding: 1.25rem;">
+            <span style="font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--brand-terracotta);">Herb Science</span>
+            <h4 style="font-size: 15px; font-weight: 700; color: var(--brand-forest); margin: 6px 0 8px 0; line-height: 1.35;">Bhringraj &amp; Kaidarya: How Traditional Herbal Oils Reverse Hair Fall</h4>
+            <span style="font-size: 12.5px; color: var(--text-muted);">Watch with Dr. Masthan Yadav • YouTube</span>
+          </div>
+        </a>
+      </div>
     </section>
 
     <!-- Doctor Consultation Callout -->
@@ -1048,149 +1115,118 @@
   <script>
     const articlesData = [
       {
-        id: 1,
-        title: "Sleep 8 Pain Relief Balm: Everyday Muscle Care and Nighttime Rest",
-        category: "sleep",
-        categoryLabel: "Sleep & Stress Relief",
-        readTime: "8 min read",
-        img: "https://healinghastha.com/wp-content/uploads/2026/09/Sleep-8.webp",
-        excerpt: "Learn how targeted Ayurvedic botanicals release trapped muscle tension in the cervical spine and shoulders to promote deeper, restorative sleep cycles.",
-        remedyName: "Sleep 8 Pain Relief Balm (50g)",
-        remedyDesc: "Instant cooling and deep herbal penetration for desk-neck and back tension.",
-        remedyLink: "product-sleep-8.php",
-        bodyHtml: `
-          <h4>Understanding Desk-Worker Neck & Shoulder Stiffness</h4>
-          <p>Modern desk work forces our cervical vertebrae into unnatural forward head posture for 8 to 10 hours daily. In Ayurvedic pathology, localized stiffness and chronic muscle spasms are manifestations of aggravated <strong>Vata dosha</strong> combined with <em>Ama</em> (metabolic toxins) accumulating in the micro-capillaries of muscle fascia.</p>
-          
-          <h4>The Triple Botanical Action</h4>
-          <p>Unlike synthetic chemical gels that merely burn the top epidermis with capsaicin, Sleep 8 utilizes an authentic AYUSH herbal formulation:</p>
-          <ul>
-            <li><strong>Gandhapura Taila (Wintergreen Oil):</strong> Natural methyl salicylate that inhibits local inflammatory prostaglandin synthesis.</li>
-            <li><strong>Karpura (Camphor):</strong> Deep-penetrating vasodilator that drives active botanicals down to the muscle tendons.</li>
-            <li><strong>Nilgiri Taila (Eucalyptus Oil):</strong> Opens micro-channels (Srotas), relieving neuro-muscular contraction.</li>
-          </ul>
-
-          <h4>How to Apply for Maximum Sleep Quality</h4>
-          <p>Warm a nickel-sized amount of Sleep 8 Balm between your palms. Gently massage from the base of the skull downward toward the shoulder blades for 2 minutes before bedtime. Avoid direct cold air conditioning on the treated area for 20 minutes.</p>
-        `
+            "id": 1,
+            "title": "Sleep 8 Pain Relief Balm: Everyday Muscle Care and Comfort",
+            "category": "pain",
+            "categoryLabel": "Pain Relief & Muscle Care",
+            "readTime": "10 min read",
+            "date": "November 13, 2026",
+            "img": "https://healinghastha.com/wp-content/uploads/2026/11/Muscle_Stiffness_and_Everyday_Aches_Sleep_8_Pain_Relief_Balm-1024x470.webp",
+            "excerpt": "A stiff neck after a long day at your desk, sore shoulders after a busy week, or tight legs after standing can disrupt your night. Discover how targeted Ayurvedic botanicals release deep muscular tension to promote restful sleep.",
+            "remedyName": "Sleep 8 Pain Relief Balm (50g)",
+            "remedyDesc": "Soothing camphor, wintergreen and menthol balm for desk-neck, back tension, and stiffness.",
+            "remedyLink": "product-sleep-8.php",
+            "bodyHtml": "\n          <h4>Everyday Muscle Care and Restorative Comfort</h4>\n          <p>A stiff neck after a long day at your desk, sore shoulders after a busy week, or tight legs after standing for hours can make everyday life feel heavier than it needs to be. For many people, this daily discomfort is simply accepted as part of modern living.</p>\n          <h4>Why Muscle Discomfort Strikes After Work</h4>\n          <p>Prolonged sitting at screens and repetitive strain place continuous stress on muscle fibers in the neck, upper back, and shoulders. In Ayurvedic physiology, this is governed by aggravated Vata dosha creating stiffness (stambha) and localized circulatory sluggishness.</p>\n          <h4>The Power of Camphor, Menthol & Wintergreen</h4>\n          <p>Ayurvedic herbs provide deep penetrative warmth followed by a long-lasting cooling relief. Camphor (Karpoora) stimulates peripheral blood vessels to flush metabolic waste, while Wintergreen oil (Gandhapura Taila) delivers natural methyl salicylate to relax tight connective tissues.</p>\n          <h4>Clinical Application Ritual</h4>\n          <p>Gently massage a pea-sized amount onto the neck, trapezoids, or lower back 15\u201320 minutes before bedtime. Inhale the soothing aromatic vapors to calm the nervous system and transition into deep sleep.</p>\n        "
       },
       {
-        id: 2,
-        title: "Blocked Nose at Night? Causes, Natural Relief & Tips for Restful Breathing",
-        category: "sleep",
-        categoryLabel: "Respiratory & Sleep",
-        readTime: "7 min read",
-        img: "https://healinghastha.com/wp-content/uploads/2026/10/Healing-Hastha-RELX-Oil-Nightstand-Scene-1024x469.png",
-        excerpt: "Why nasal congestion worsens as soon as you lie flat, and how essential herbal vapors clear airways without synthetic rebound effects.",
-        remedyName: "Relx Oil Roll-On & Sleep 8 Balm",
-        remedyDesc: "Rapid nasal airway decongestion and sinus pressure release.",
-        remedyLink: "product-relx-oil.php",
-        bodyHtml: `
-          <h4>Why Congestion Spikes When You Lie Down</h4>
-          <p>When you transition from upright posture to lying flat, blood flow redistribution causes slight venous engorgement in the nasal turbinates. In individuals with <strong>Kapha-Pitta vitiation</strong>, this results in immediate mucosal swelling, mouth breathing, dry throat, and frequent midnight awakenings.</p>
-
-          <h4>The Rebound Trap of Synthetic Nasal Sprays</h4>
-          <p>Over-the-counter vasoconstrictor sprays often cause <em>rhinitis medicamentosa</em>—where the nasal passages swell even worse once the drug wears off within 3–5 days. Ayurveda takes a non-addictive aromatic approach.</p>
-
-          <h4>Ayurvedic Steam & Inhalation Protocol</h4>
-          <ul>
-            <li>Apply a drop of Relx Oil Roll-On to your collarbone or handkerchief.</li>
-            <li>Add a pea-sized dab of herbal balm to warm water for steam inhalation before sleep.</li>
-            <li>Elevate your head 15 to 20 degrees with a supportive pillow to prevent gravity-induced turbinate pooling.</li>
-          </ul>
-        `
+            "id": 2,
+            "title": "Blocked Nose at Night? Causes, Natural Relief & Tips for Better Sleep",
+            "category": "sleep",
+            "categoryLabel": "Sleep & Breathing",
+            "readTime": "6 min read",
+            "date": "October 16, 2026",
+            "img": "https://healinghastha.com/wp-content/uploads/2026/10/Healing-Hastha-RELX-Oil-Nightstand-Scene-1024x469.png",
+            "excerpt": "A blocked or stuffy nose can make even a normal night feel uncomfortable. When breathing through the nose becomes difficult, falling asleep takes longer and morning dryness sets in. Learn natural ways to clear nocturnal congestion.",
+            "remedyName": "Relx Roll-On Inhalant Oil",
+            "remedyDesc": "Fast-acting Eucalyptus and Nilgiri herbal roll-on for clear nighttime nasal passages.",
+            "remedyLink": "product-relx-oil.php",
+            "bodyHtml": "\n          <h4>Nocturnal Nasal Congestion & Sleep Architecture</h4>\n          <p>A blocked or stuffy nose can make even a normal night feel uncomfortable. When breathing through the nose becomes difficult, falling asleep takes longer, and frequent awakenings leave you groggy and fatigued by sunrise.</p>\n          <h4>Why Congestion Worsens When Lying Flat</h4>\n          <p>When you transition from upright posture to lying down, blood flow redistribution naturally increases mucosal swelling in nasal turbinates. In Ayurveda, the nocturnal hours from 6 PM to 10 PM are dominated by Kapha dosha, which naturally accumulates heaviness, mucous, and fluid retention.</p>\n          <h4>Herbal Inhalants vs Chemical Decongestants</h4>\n          <p>Over-the-counter chemical nasal sprays frequently cause rebound congestion (rhinitis medicamentosa) within 3 to 5 days. Plant aromatics such as Eucalyptus (Nilgiri), Pudina Satva (Menthol), and Karpoora provide gentle mucosal opening without damaging delicate ciliated respiratory epithelium.</p>\n          <h4>Nightstand Routine</h4>\n          <p>Apply 2 to 3 glides of Relx Roll-On onto your temples, chest, or pillow sham before resting your head. The micro-vapors gently open airways and encourage effortless diaphragmatic breathing.</p>\n        "
       },
       {
-        id: 3,
-        title: "Benefits of Aloe Vera & Bhringraj for Hair Fall and Scalp Rejuvenation",
-        category: "hair",
-        categoryLabel: "Hair & Scalp Wellness",
-        readTime: "9 min read",
-        img: "https://healinghastha.com/wp-content/uploads/2022/05/Benefits-of-Aloe-Vera-for-Hair.jpg",
-        excerpt: "Scientific and Ayurvedic insights into follicle nourishment, anti-dandruff enzymes, and Pitta-cooling herbal oils for resilient hair growth.",
-        remedyName: "Kaidarya Ayurvedic Herbal Hair Oil (200ml)",
-        remedyDesc: "Slow-cooked in virgin coconut oil with fresh aloe vera, bhringraj, and amla.",
-        remedyLink: "product-kaidarya-hair-oil.php",
-        bodyHtml: `
-          <h4>Pitta Dosha & Follicle Miniaturization</h4>
-          <p>Ayurvedic classical texts classify premature greying (<em>Palitya</em>) and hair thinning (<em>Khalitya</em>) as disorders of excess heat (Pitta) in the scalp. When internal heat scorches the root bulb, hair strands enter the premature telogen (shedding) phase.</p>
-
-          <h4>The Power of Aloe Vera (Ghritakumari)</h4>
-          <p>Pure Aloe Vera contains proteolytic enzymes that gently exfoliate dead cellular debris clogging the follicular pores. It balances the scalp pH at 5.5 and delivers bio-active polysaccharides that deeply condition hair cuticles.</p>
-
-          <h4>The Classical Kshirapak Method</h4>
-          <p>Kaidarya Hair Oil is prepared according to the centuries-old Kshirapak method: herbs are infused slowly at controlled temperatures in pure cold-pressed coconut oil for over 48 hours, ensuring no delicate phytocompounds are damaged by heat.</p>
-        `
+            "id": 3,
+            "title": "Benefits of Aloe Vera for Hair",
+            "category": "hair",
+            "categoryLabel": "Hair Care & Scalp Health",
+            "readTime": "4 min read",
+            "date": "May 5, 2022",
+            "img": "https://healinghastha.com/wp-content/uploads/2022/05/Benefits-of-Aloe-Vera-for-Hair.jpg",
+            "excerpt": "Aloe vera is a well-known super-hydrator that you've probably smeared on your body and face\u2014but it also works wonders on your scalp. Discover how Kumari strengthens roots, removes dandruff, and locks in moisture.",
+            "remedyName": "Kaidarya Herbal Hair Oil",
+            "remedyDesc": "Pure Ayurvedic hair revitalizer infused with Kumari (Aloe Vera), Curry Leaves, and Bhringraj.",
+            "remedyLink": "product-kaidarya-hair-oil.php",
+            "bodyHtml": "\n          <h4>The Ancient 'Kumari' Plant for Follicular Vitality</h4>\n          <p>Aloe vera, known classically in Sanskrit as <em>Kumari</em> (the youthful maiden), is celebrated in the Charaka Samhita as a cooling rejuvenator (Sheeta virya rasayana). While renowned for sun-parched skin, its botanical gel holds unmatched benefits for scalp ecology.</p>\n          <h4>Enzymatic Cleansing & Dandruff Elimination</h4>\n          <p>Aloe vera contains proteolytic enzymes which safely break down dead skin cells and sebum plugs clogging the hair follicles. By unclogging the follicular ostia, hair strands emerge thicker and free from flaking or scalp pruritus.</p>\n          <h4>Moisture Lock & Natural Conditioning</h4>\n          <p>Rich in polysaccharides and essential amino acids, Aloe mimics keratin structure. It binds deep moisture into the hair cortex, reducing breakage, frizz, and heat damage without leaving artificial silicone residue.</p>\n          <h4>How to Combine with Ayurvedic Oils</h4>\n          <p>When infused into cold-pressed coconut or sesame oil with Bhringraj, Aloe acts as a carrier vehicle that drives cooling therapeutic alkaloids directly into deep dermal papillae.</p>\n        "
       },
       {
-        id: 4,
-        title: "Ancient Wisdom for Modern Joints: The Science Behind 24-Herb Medicated Oils",
-        category: "pain",
-        categoryLabel: "Pain & Joint Health",
-        readTime: "10 min read",
-        img: "https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-1.webp",
-        excerpt: "How traditional Ayurvedic joint formulations penetrate through seven tissue layers (Dhatus) to relieve knee stiffness and sciatica.",
-        remedyName: "Dr. MAYA Pain Relief Oil (100ml)",
-        remedyDesc: "Formulated with 24 potent Ayurvedic herbs by Dr. Masthan Yadav.",
-        remedyLink: "product-dr-maya-pain-relief-oil.php",
-        bodyHtml: `
-          <h4>Why Joint Pains Resist Surface Gels</h4>
-          <p>Cartilage in knees, shoulders, and lower lumbar joints does not have direct vascular supply; it receives nourishment via synovial fluid osmosis. Water-based chemical gels cannot penetrate the dense lipid barrier of human skin.</p>
-
-          <h4>Sesame Oil as the Master Carrier (Taila Shreshta)</h4>
-          <p>In the Charaka Samhita, cold-pressed sesame oil is crowned the supreme carrier. Its unique linoleic acid structure carries lipophilic medicinal herb molecules directly through the stratum corneum to nourish the joint capsule.</p>
-
-          <h4>Dr. MAYA's Proprietary Formulation</h4>
-          <p>Developed through 30+ years of clinical outpatient trials by Dr. B. Masthan Yadav, Dr. MAYA combines Maha Narayana Taila, Shallaki (Boswellia), Nirgundi, and Ashwagandha to improve joint flexibility and curb inflammatory stiffness.</p>
-        `
+            "id": 4,
+            "title": "Curry Leaves For Hair Growth: 6 Surprising Benefits You Must Know",
+            "category": "hair",
+            "categoryLabel": "Hair Care & Scalp Health",
+            "readTime": "3 min read",
+            "date": "April 5, 2022",
+            "img": "https://healinghastha.com/wp-content/uploads/2022/04/Curry-leaves.jpg",
+            "excerpt": "Healthy and voluminous hair is a dream come true for everyone. Curry leaves (Kaidarya) are packed with beta-carotene, amino acids, and essential minerals that stop shedding and reverse premature greying at the roots.",
+            "remedyName": "Kaidarya Herbal Hair Oil",
+            "remedyDesc": "Rich in antioxidants and beta-carotene from fresh curry leaves to arrest premature greying.",
+            "remedyLink": "product-kaidarya-hair-oil.php",
+            "bodyHtml": "\n          <h4>Kaidarya: The Secret Gem of Traditional Kitchens</h4>\n          <p>While curry leaves are an essential tempering agent across South Indian culinary heritage, their therapeutic application in Ayurvedic hair oils (Keshya thailams) has been preserved for over two millennia under the Sanskrit title <em>Kaidarya</em>.</p>\n          <h4>Rich in Beta-Carotene & Plant Proteins</h4>\n          <p>Hair is predominantly keratin protein. Curry leaves are exceptionally high in amino acids, antioxidants, and beta-carotene, which strengthen the hair shaft and actively inhibit follicular miniaturization.</p>\n          <h4>Arresting Premature Greying (Akalapalitya)</h4>\n          <p>Premature greying is attributed to aggravated Pitta burning away natural melanin pigment. Curry leaves contain rich trace minerals\u2014including copper, iron, and flavonoids\u2014that protect melanocyte cellular integrity.</p>\n          <h4>Clinical Oil Preparation</h4>\n          <p>Traditional preparation involves slow-simmering fresh leaves in cold-pressed sesame oil until the moisture completely evaporates, leaving behind a deep emerald oil rich in fat-soluble botanical compounds.</p>\n        "
       },
       {
-        id: 5,
-        title: "Stress, Tension Headaches & The Vata-Pitta Balance",
-        category: "sleep",
-        categoryLabel: "Sleep & Stress Relief",
-        readTime: "6 min read",
-        img: "https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-12.webp",
-        excerpt: "Instant natural acupressure and aromatherapy techniques for temples, neck, and forehead when screen fatigue strikes.",
-        remedyName: "Relx Oil Roll-On (10ml)",
-        remedyDesc: "Compact pocket roller for instant headache and mental stress relief.",
-        remedyLink: "product-relx-oil.php",
-        bodyHtml: `
-          <h4>Tension Headaches from Continuous Screen Gazing</h4>
-          <p>Continuous focal concentration overstimulates the optic nerve and contracts the sub-occipital muscles. In Ayurveda, this constricts the flow of <em>Prana Vayu</em> in the Shiro-marma (head acupressure centers).</p>
-
-          <h4>Marma Point Stimulation with Relx Oil</h4>
-          <ul>
-            <li><strong>Shankha Marma:</strong> Roll gently over the temples in slow clockwise circular strokes.</li>
-            <li><strong>Sthapani Marma:</strong> Dab between the eyebrows (third eye center) to dissolve mental overwhelm.</li>
-            <li><strong>Krikatika:</strong> Roll along the base of the skull where the neck muscles anchor to the head.</li>
-          </ul>
-        `
+            "id": 5,
+            "title": "Bhringraj \u2013 The Ayurvedic Wonder Herb for Hair",
+            "category": "hair",
+            "categoryLabel": "Classical Herbs",
+            "readTime": "3 min read",
+            "date": "April 5, 2022",
+            "img": "https://healinghastha.com/wp-content/uploads/2022/04/Bhringraj-Blog-4.jpg",
+            "excerpt": "Hair has always been the crowning glory of human beauty. Known as 'Keshraj' (King of Hair), Bhringraj stimulates anagen hair growth cycles, improves blood flow to the scalp, and calms an overactive nervous system.",
+            "remedyName": "Kaidarya Herbal Hair Oil",
+            "remedyDesc": "Keshya rasayana formulation with certified wild-crafted Bhringraj extract for follicular strength.",
+            "remedyLink": "product-kaidarya-hair-oil.php",
+            "bodyHtml": "\n          <h4>The Botanical King of Hair: Eclipta Alba</h4>\n          <p>In the Bhavaprakasha Nighantu, Bhringraj (Eclipta prostrata) is titled <em>Keshraja</em>. Renowned for its distinctive small white flowers, this marsh herb has been scientifically documented to transition resting telogen follicles back into active anagen growth.</p>\n          <h4>Micro-Circulation Enhancement</h4>\n          <p>Massaging scalp tissues with warm Bhringraj thailam promotes local vasodilation. Nutrient-dense blood flows directly to the root bulb, reinforcing thin, brittle strands against mechanical traction and styling stress.</p>\n          <h4>Calming Stress-Induced Hair Fall</h4>\n          <p>Telogen effluvium (sudden hair shedding) is frequently triggered by mental overload, cortisol spikes, and poor sleep. Bhringraj is a recognized neuro-tonic (Medhya rasayana) that cools the head and lowers central nervous tension.</p>\n          <h4>Application Technique</h4>\n          <p>Apply 10\u201315 drops directly to scalp sections, gently massaging with fingertip circular motions for 5 minutes before leaving overnight or washing with an herbal cleanser.</p>\n        "
       },
       {
-        id: 6,
-        title: "Ayurvedic Dinacharya: Morning Rituals for Lifelong Vitality & Immunity",
-        category: "lifestyle",
-        categoryLabel: "Daily Ayurveda",
-        readTime: "8 min read",
-        img: "https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Tytus-Slim-Powder.webp",
-        excerpt: "How aligning your daily biological clock with the natural doshic cycles optimizes digestion, metabolism, and immune strength.",
-        remedyName: "Tytus Slim & Ekhamukhi Herbal Care",
-        remedyDesc: "Metabolic and cellular balancing herbal formulations.",
-        remedyLink: "product-tytus-slim-powder.php",
-        bodyHtml: `
-          <h4>The Tri-Doshic Clock</h4>
-          <p>Ayurveda reveals that our physiology operates in four-hour cycles dominated by Vata, Pitta, and Kapha. Waking up during the <em>Brahma Muhurta</em> (4:30 AM – 6:00 AM) imbues the body with Vata’s lightness, agility, and mental clarity.</p>
-
-          <h4>Essential Morning Pillars</h4>
-          <ul>
-            <li><strong>Ushapan:</strong> Drinking 1–2 glasses of warm copper-infused water to stimulate the gastrocolic peristalsis reflex.</li>
-            <li><strong>Jivha Nirlekhana:</strong> Tongue scraping with copper or stainless steel to remove toxic microbial residue (Ama).</li>
-            <li><strong>Abhyanga:</strong> Warm self-oil massage to fortify skin immunity, lubricate joints, and soothe the autonomic nervous system.</li>
-          </ul>
-        `
+            "id": 6,
+            "title": "Choose the Best Ayurvedic Herbs",
+            "category": "lifestyle",
+            "categoryLabel": "Ayurvedic Wisdom",
+            "readTime": "2 min read",
+            "date": "March 18, 2021",
+            "img": "https://healinghastha.com/wp-content/uploads/2021/03/blog-image-1-1024x294.jpg",
+            "excerpt": "Ayurveda is an ancient medicinal body of knowledge that dates back over 10,000 years. Discover the critical criteria Dr. Masthan Yadav uses to source, harvest, and extract authentic medicinal botanicals with zero adulteration.",
+            "remedyName": "Ekha Mukhi Face Oil",
+            "remedyDesc": "Handcrafted single-source Ayurvedic face nectar for balanced Tridosha equilibrium.",
+            "remedyLink": "product-ekhamukhi-oil.php",
+            "bodyHtml": "\n          <h4>The Siddha & Vedic Lineage of Botanical Harvesting</h4>\n          <p>Ayurveda is an ancient medicinal body of knowledge that dates back to the Tamil Siddhas in the South over 10,000 years ago. Siddhas discovered the natural secrets of longevity and the profound healing signatures hidden in regional plants.</p>\n          <h4>The 4 Pillars of Authentic Herb Selection</h4>\n          <ul>\n            <li><strong>Desha (Native Habitat):</strong> Herbs harvested from their native wild soil possess vastly higher active phytonutrients than greenhouse monocultures.</li>\n            <li><strong>Kala (Seasonal Timing):</strong> Roots are gathered in autumn, leaves in monsoon, and bark in spring when sap concentration is at its peak.</li>\n            <li><strong>Shuddhi (Purification):</strong> Rigorous classical shodhana protocols remove heavy metals, dust, and microbial contaminants.</li>\n            <li><strong>Paka (Traditional Slow Cooking):</strong> Authentic Taila Paka Vidhi requires 72 to 96 hours of controlled temperature simmering.</li>\n          </ul>\n        "
+      },
+      {
+            "id": 7,
+            "title": "Why is Ayurveda Relevant Even Today?",
+            "category": "lifestyle",
+            "categoryLabel": "Holistic Healing",
+            "readTime": "2 min read",
+            "date": "March 18, 2021",
+            "img": "https://healinghastha.com/wp-content/uploads/2021/03/blog-image1-1024x294.jpg",
+            "excerpt": "Ayurveda is a simple yet effective body of medicine stemming from the ancient Vedas. In a world of chronic lifestyle ailments, synthetic pills, and stress, discover why root-cause natural medicine is more essential than ever.",
+            "remedyName": "Dr. MAYA Pain Relief Oil",
+            "remedyDesc": "30+ years of clinical formulations bridging classical Vedic texts with modern lifestyle aches.",
+            "remedyLink": "product-dr-maya.php",
+            "bodyHtml": "\n          <h4>Timeless Medicine for the Modern Lifestyle Epidemic</h4>\n          <p>Ayurveda is a simple yet effective body of medicine that stems from the ancient Vedas and has been an intrinsic part of Indian civilization for millenia. While modern pharmacology excels in acute trauma, chronic diseases require lifestyle harmony.</p>\n          <h4>Treating the Root Cause (Hetu Viparita)</h4>\n          <p>Conventional medicine frequently manages symptoms by suppressing chemical cascades\u2014often shifting toxicity deeper into secondary tissues. Ayurveda identifies the root imbalance (Dosha Vaishamya) and purges systemic Ama (undigested metabolic waste).</p>\n          <h4>Personalized Bio-Individuality</h4>\n          <p>No two people have the exact same constitution (Prakriti). What nourishes a dry, cold Vata type can aggravate an inflammatory Pitta type. Ayurvedic medicine tailors therapies to your exact physiological balance.</p>\n        "
+      },
+      {
+            "id": 8,
+            "title": "Is Ayurveda Better Than Allopathy & Homeopathy?",
+            "category": "lifestyle",
+            "categoryLabel": "Integrative Health",
+            "readTime": "2 min read",
+            "date": "March 18, 2021",
+            "img": "https://healinghastha.com/wp-content/uploads/2021/03/blog-image2-1-1024x294.jpg",
+            "excerpt": "Ayurveda believes that every plant has medicinal value and can cure a plethora of diseases. Compare how Ayurveda works alongside allopathy and homeopathy to restore complete vitality without toxic dependency.",
+            "remedyName": "Tytus Slim Herbal Powder",
+            "remedyDesc": "Natural metabolic catalyst that detoxifies gut ama without chemical stimulants or harsh rebound.",
+            "remedyLink": "product-tytus-slim-powder.php",
+            "bodyHtml": "\n          <h4>A Comparative Perspective on Healing Philosophies</h4>\n          <p>Ayurveda believes that nature provides an antidote for every human ailment. When comparing medical systems, it is essential to understand their distinct objectives and strengths.</p>\n          <h4>Allopathy, Homeopathy & Ayurveda Compared</h4>\n          <ul>\n            <li><strong>Allopathy (Emergency & Acute Care):</strong> Invaluable for acute trauma, surgical intervention, and emergency stabilization, but carries risk of side-effects in long-term chronic care.</li>\n            <li><strong>Homeopathy (Energetic Micro-Dosing):</strong> Utilizes potentized natural substances based on the principle of 'like cures like'.</li>\n            <li><strong>Ayurveda (Comprehensive Biotherapy):</strong> A complete holistic lifestyle science combining medicinal botanical extracts, dietary regimens (Pathya), detoxification (Panchakarma), and psychological wellness (Sattvavajaya).</li>\n          </ul>\n          <h4>Conclusion: Root Cause Restoration</h4>\n          <p>Ayurveda does not merely mask the fire alarm\u2014it extinguishes the underlying metabolic fire and rebuilds cellular resilience from within.</p>\n        "
       }
-    ];
+];
 
     let activeFilter = 'all';
     let searchQuery = '';
