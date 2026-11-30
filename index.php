@@ -54,6 +54,20 @@
       align-items: center !important;
       justify-content: center !important;
     }
+    
+    /* Lock hero product card scale, proportions, and clarity */
+    .carousel-3d-card {
+      width: clamp(230px, 28vh, 285px) !important;
+      height: clamp(290px, 36vh, 370px) !important;
+      aspect-ratio: 285 / 370 !important;
+    }
+    .carousel-3d-card img {
+      width: 100% !important;
+      height: 100% !important;
+      object-fit: cover !important;
+      image-rendering: -webkit-optimize-contrast !important;
+    }
+
     .carousel-3d-card {
       width: clamp(230px, 28vh, 285px) !important;
       height: clamp(290px, 36vh, 370px) !important;
@@ -2326,7 +2340,7 @@
             </a>
             <div class="card-mini-gallery-strip" style="display:flex; align-items:center; justify-content:space-between; padding:6px 10px 0 10px; margin-top:4px;">
               <div style="display:flex; gap:6px;">
-                <button type="button" class="card-mini-thumb" onclick="switchCardImage(738, 'https://healinghastha.com/wp-content/uploads/2021/03/Slim_Powder_Img.jpg', this)" onmouseenter="switchCardImage(738, 'https://healinghastha.com/wp-content/uploads/2021/03/Slim_Powder_Img.jpg', this)" title="Jar Pack" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid var(--brand-terracotta, #c86d51); background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/Slim_Powder_Img.jpg" alt="Jar Pack" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
+                <button type="button" class="card-mini-thumb" onclick="switchCardImage(738, 'https://healinghastha.com/wp-content/uploads/2021/03/Slim_Powder_Img-1024x1024.jpg', this)" onmouseenter="switchCardImage(738, 'https://healinghastha.com/wp-content/uploads/2021/03/Slim_Powder_Img-1024x1024.jpg', this)" title="Jar Pack" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid var(--brand-terracotta, #c86d51); background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/Slim_Powder_Img-1024x1024.jpg" alt="Jar Pack" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
                 <button type="button" class="card-mini-thumb" onclick="switchCardImage(738, 'https://healinghastha.com/wp-content/uploads/2021/03/Slim_Powder_Front_Img.jpg', this)" onmouseenter="switchCardImage(738, 'https://healinghastha.com/wp-content/uploads/2021/03/Slim_Powder_Front_Img.jpg', this)" title="Front View" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/Slim_Powder_Front_Img.jpg" alt="Front View" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
                 <button type="button" class="card-mini-thumb" onclick="switchCardImage(738, 'https://healinghastha.com/wp-content/uploads/2021/03/Slim_Powder_Back_Img.jpg', this)" onmouseenter="switchCardImage(738, 'https://healinghastha.com/wp-content/uploads/2021/03/Slim_Powder_Back_Img.jpg', this)" title="Back Facts" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/Slim_Powder_Back_Img.jpg" alt="Back Facts" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
               </div>
@@ -2374,7 +2388,7 @@
             </a>
             <div class="card-mini-gallery-strip" style="display:flex; align-items:center; justify-content:space-between; padding:6px 10px 0 10px; margin-top:4px;">
               <div style="display:flex; gap:6px;">
-                <button type="button" class="card-mini-thumb" onclick="switchCardImage(1144, 'https://healinghastha.com/wp-content/uploads/2021/03/Kaidarya-Hair-Oil-Cover-image.webp', this)" onmouseenter="switchCardImage(1144, 'https://healinghastha.com/wp-content/uploads/2021/03/Kaidarya-Hair-Oil-Cover-image.webp', this)" title="Cover Pack" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid var(--brand-terracotta, #c86d51); background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/Kaidarya-Hair-Oil-Cover-image.webp" alt="Cover Pack" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
+                <button type="button" class="card-mini-thumb" onclick="switchCardImage(1144, 'https://healinghastha.com/wp-content/uploads/2021/03/Kaidarya-Hair-Oil-Cover-image-1024x1024.webp', this)" onmouseenter="switchCardImage(1144, 'https://healinghastha.com/wp-content/uploads/2021/03/Kaidarya-Hair-Oil-Cover-image-1024x1024.webp', this)" title="Cover Pack" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid var(--brand-terracotta, #c86d51); background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/Kaidarya-Hair-Oil-Cover-image-1024x1024.webp" alt="Cover Pack" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
                 <button type="button" class="card-mini-thumb" onclick="switchCardImage(1144, 'https://healinghastha.com/wp-content/uploads/2021/03/Kaidarya-Hair-Oil-1.webp', this)" onmouseenter="switchCardImage(1144, 'https://healinghastha.com/wp-content/uploads/2021/03/Kaidarya-Hair-Oil-1.webp', this)" title="Curry Leaf Actives" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/Kaidarya-Hair-Oil-1.webp" alt="Curry Leaf Actives" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
                 <button type="button" class="card-mini-thumb" onclick="switchCardImage(1144, 'https://healinghastha.com/wp-content/uploads/2021/03/Kaidarya-Hair-Oil-2.webp', this)" onmouseenter="switchCardImage(1144, 'https://healinghastha.com/wp-content/uploads/2021/03/Kaidarya-Hair-Oil-2.webp', this)" title="Hair Root Nourish" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/Kaidarya-Hair-Oil-2.webp" alt="Hair Root Nourish" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
                 <button type="button" class="card-mini-thumb" onclick="switchCardImage(1144, 'https://healinghastha.com/wp-content/uploads/2021/03/Kaidarya-Hair-Oil-3.webp', this)" onmouseenter="switchCardImage(1144, 'https://healinghastha.com/wp-content/uploads/2021/03/Kaidarya-Hair-Oil-3.webp', this)" title="Dandruff Defense" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/Kaidarya-Hair-Oil-3.webp" alt="Dandruff Defense" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
@@ -2423,7 +2437,7 @@
             </a>
             <div class="card-mini-gallery-strip" style="display:flex; align-items:center; justify-content:space-between; padding:6px 10px 0 10px; margin-top:4px;">
               <div style="display:flex; gap:6px;">
-                <button type="button" class="card-mini-thumb" onclick="switchCardImage(1009, 'https://healinghastha.com/wp-content/uploads/2021/03/Six_E_Img-2.jpg', this)" onmouseenter="switchCardImage(1009, 'https://healinghastha.com/wp-content/uploads/2021/03/Six_E_Img-2.jpg', this)" title="Bottle & Box" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid var(--brand-terracotta, #c86d51); background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/Six_E_Img-2.jpg" alt="Bottle & Box" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
+                <button type="button" class="card-mini-thumb" onclick="switchCardImage(1009, 'https://healinghastha.com/wp-content/uploads/2021/03/Six_E_Img-2-1024x1024.jpg', this)" onmouseenter="switchCardImage(1009, 'https://healinghastha.com/wp-content/uploads/2021/03/Six_E_Img-2-1024x1024.jpg', this)" title="Bottle & Box" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid var(--brand-terracotta, #c86d51); background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/Six_E_Img-2-1024x1024.jpg" alt="Bottle & Box" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
                 <button type="button" class="card-mini-thumb" onclick="switchCardImage(1009, 'https://healinghastha.com/wp-content/uploads/2021/03/Six_E_Img-1.jpg', this)" onmouseenter="switchCardImage(1009, 'https://healinghastha.com/wp-content/uploads/2021/03/Six_E_Img-1.jpg', this)" title="Energy & Stamina" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/Six_E_Img-1.jpg" alt="Energy & Stamina" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
                 <button type="button" class="card-mini-thumb" onclick="switchCardImage(1009, 'https://healinghastha.com/wp-content/uploads/2021/03/Six_E_Img-3.jpg', this)" onmouseenter="switchCardImage(1009, 'https://healinghastha.com/wp-content/uploads/2021/03/Six_E_Img-3.jpg', this)" title="Herbal Facts" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/Six_E_Img-3.jpg" alt="Herbal Facts" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
               </div>
@@ -2471,7 +2485,7 @@
             </a>
             <div class="card-mini-gallery-strip" style="display:flex; align-items:center; justify-content:space-between; padding:6px 10px 0 10px; margin-top:4px;">
               <div style="display:flex; gap:6px;">
-                <button type="button" class="card-mini-thumb" onclick="switchCardImage(737, 'https://healinghastha.com/wp-content/uploads/2021/03/WhatsApp-Image-2025-06-06-at-17.06.56_4d0cbf66.jpg', this)" onmouseenter="switchCardImage(737, 'https://healinghastha.com/wp-content/uploads/2021/03/WhatsApp-Image-2025-06-06-at-17.06.56_4d0cbf66.jpg', this)" title="Gold Dropper" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid var(--brand-terracotta, #c86d51); background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/WhatsApp-Image-2025-06-06-at-17.06.56_4d0cbf66.jpg" alt="Gold Dropper" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
+                <button type="button" class="card-mini-thumb" onclick="switchCardImage(737, 'https://healinghastha.com/wp-content/uploads/2021/03/WhatsApp-Image-2025-06-06-at-17.06.56_4d0cbf66-1024x1024.jpg', this)" onmouseenter="switchCardImage(737, 'https://healinghastha.com/wp-content/uploads/2021/03/WhatsApp-Image-2025-06-06-at-17.06.56_4d0cbf66-1024x1024.jpg', this)" title="Gold Dropper" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid var(--brand-terracotta, #c86d51); background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/WhatsApp-Image-2025-06-06-at-17.06.56_4d0cbf66-1024x1024.jpg" alt="Gold Dropper" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
                 <button type="button" class="card-mini-thumb" onclick="switchCardImage(737, 'https://healinghastha.com/wp-content/uploads/2021/03/WhatsApp-Image-2025-06-06-at-17.06.56_2b195840.jpg', this)" onmouseenter="switchCardImage(737, 'https://healinghastha.com/wp-content/uploads/2021/03/WhatsApp-Image-2025-06-06-at-17.06.56_2b195840.jpg', this)" title="Packaging Box" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/WhatsApp-Image-2025-06-06-at-17.06.56_2b195840.jpg" alt="Packaging Box" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
               </div>
               <a href="product-ekhamukhi-oil.php#tab-gallery" style="font-size:11px; font-weight:800; color:var(--brand-forest); text-decoration:none; background:#f1f5f9; padding:2px 8px; border-radius:12px; white-space:nowrap;" title="View all 2 authentic photos">📷 2 Photos</a>
@@ -2518,7 +2532,7 @@
             </a>
             <div class="card-mini-gallery-strip" style="display:flex; align-items:center; justify-content:space-between; padding:6px 10px 0 10px; margin-top:4px;">
               <div style="display:flex; gap:6px;">
-                <button type="button" class="card-mini-thumb" onclick="switchCardImage(1107, 'https://healinghastha.com/wp-content/uploads/2021/04/WhatsApp-Image-2025-06-06-at-17.17.23_171c8683.jpg', this)" onmouseenter="switchCardImage(1107, 'https://healinghastha.com/wp-content/uploads/2021/04/WhatsApp-Image-2025-06-06-at-17.17.23_171c8683.jpg', this)" title="Neem & Tulsi" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid var(--brand-terracotta, #c86d51); background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2021/04/WhatsApp-Image-2025-06-06-at-17.17.23_171c8683.jpg" alt="Neem & Tulsi" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
+                <button type="button" class="card-mini-thumb" onclick="switchCardImage(1107, 'https://healinghastha.com/wp-content/uploads/2021/04/WhatsApp-Image-2025-06-06-at-17.17.23_171c8683-1024x1024.jpg', this)" onmouseenter="switchCardImage(1107, 'https://healinghastha.com/wp-content/uploads/2021/04/WhatsApp-Image-2025-06-06-at-17.17.23_171c8683-1024x1024.jpg', this)" title="Neem & Tulsi" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid var(--brand-terracotta, #c86d51); background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2021/04/WhatsApp-Image-2025-06-06-at-17.17.23_171c8683-1024x1024.jpg" alt="Neem & Tulsi" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
               </div>
               <a href="product-u-clean.php#tab-gallery" style="font-size:11px; font-weight:800; color:var(--brand-forest); text-decoration:none; background:#f1f5f9; padding:2px 8px; border-radius:12px; white-space:nowrap;" title="View authentic photo">📷 1 Photo</a>
             </div>
@@ -3911,7 +3925,7 @@
       regularPrice: 1179,
       salePrice: 750,
       onSale: true,
-      image: "https://healinghastha.com/wp-content/uploads/2021/03/Slim_Powder_Img.jpg",
+      image: "https://healinghastha.com/wp-content/uploads/2021/03/Slim_Powder_Img-1024x1024.jpg",
       permalink: "product-tytus-slim-powder.php",
       shortDescription: "An herbal green tea blend featuring Yashthimadhu, Shunthi, Dalchini, Vrukshamla, Amlaki and Haridra. A refreshing beverage to complement your weight management and wellness routine.",
       rating: 5,
@@ -3926,7 +3940,7 @@
       regularPrice: 80,
       salePrice: 50,
       onSale: true,
-      image: "https://healinghastha.com/wp-content/uploads/2021/04/WhatsApp-Image-2025-06-06-at-17.17.23_171c8683.jpg",
+      image: "https://healinghastha.com/wp-content/uploads/2021/04/WhatsApp-Image-2025-06-06-at-17.17.23_171c8683-1024x1024.jpg",
       permalink: "product-u-clean.php",
       shortDescription: "A 70% isopropyl alcohol-based hand sanitizer enriched with Aloe Vera, Tulasi, Neem and Turmeric extracts, along with Glycerine and Vitamin E for everyday hand hygiene.",
       rating: 5,
@@ -3941,7 +3955,7 @@
       regularPrice: 499,
       salePrice: 0,
       onSale: false,
-      image: "https://healinghastha.com/wp-content/uploads/2021/03/Six_E_Img-2.jpg",
+      image: "https://healinghastha.com/wp-content/uploads/2021/03/Six_E_Img-2-1024x1024.jpg",
       permalink: "product-six-e.php",
       shortDescription: "An Ayurvedic men's vitality formulation featuring Ashwagandha, Gokhru, Safed Musli, Vidarikhand, Shatavari, Kapikachhu, Shilajit and Akkarkarabha. Designed to complement men's wellness routines.",
       rating: 5,
@@ -3956,7 +3970,7 @@
       regularPrice: 199,
       salePrice: 0,
       onSale: false,
-      image: "https://healinghastha.com/wp-content/uploads/2021/03/Kaidarya-Hair-Oil-Cover-image.webp",
+      image: "https://healinghastha.com/wp-content/uploads/2021/03/Kaidarya-Hair-Oil-Cover-image-1024x1024.webp",
       permalink: "product-kaidarya-hair-oil.php",
       shortDescription: "A traditional Ayurvedic herbal hair oil formulated to nourish the scalp and hair, support hair care and maintain healthy-looking, naturally shiny hair.",
       rating: 5,
@@ -3971,7 +3985,7 @@
       regularPrice: 8000,
       salePrice: 4999,
       onSale: true,
-      image: "https://healinghastha.com/wp-content/uploads/2021/03/WhatsApp-Image-2025-06-06-at-17.06.56_4d0cbf66.jpg",
+      image: "https://healinghastha.com/wp-content/uploads/2021/03/WhatsApp-Image-2025-06-06-at-17.06.56_4d0cbf66-1024x1024.jpg",
       permalink: "product-ekhamukhi-oil.php",
       shortDescription: "Experience luxurious skincare with 24K gold flakes, almond milk, coconut milk and germ seed oil. This premium serum oil helps nourish the skin and enhance its natural-looking radiance and glow.",
       rating: 5,
