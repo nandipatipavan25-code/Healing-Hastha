@@ -364,27 +364,73 @@
     }
     .product-card {
       background: #ffffff;
-      border-radius: 16px;
+      border-radius: 18px;
       border: 1px solid #ede8e1;
-      padding: 22px 20px 20px 20px;
+      padding: 18px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
       box-shadow: 0 4px 16px rgba(0, 0, 0, 0.03);
       transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
-      min-height: 250px;
       box-sizing: border-box;
+      height: 100%;
     }
     .product-card:hover {
       transform: translateY(-4px);
-      box-shadow: 0 12px 28px rgba(27, 77, 62, 0.08);
+      box-shadow: 0 14px 30px rgba(27, 77, 62, 0.1);
       border-color: var(--brand-forest, #1b4d3e);
     }
     .card-media-box {
-      display: none !important;
+      display: block !important;
+      margin-bottom: 12px;
+    }
+    .card-media-link {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #fbf9f6;
+      border-radius: 14px;
+      overflow: hidden;
+      aspect-ratio: 1 / 1;
+      padding: 14px;
+      text-decoration: none;
+      border: 1px solid #f1ede7;
+      transition: all 0.28s ease;
+      position: relative;
+    }
+    .card-media-link img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .product-card:hover .card-media-link img {
+      transform: scale(1.06);
+    }
+    .card-mini-gallery-strip {
+      display: flex !important;
+      align-items: center;
+      justify-content: space-between;
+      padding: 8px 2px 0 2px;
+    }
+    .card-mini-thumb {
+      cursor: pointer;
+      border-radius: 6px;
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+    .card-mini-thumb:hover {
+      transform: scale(1.1);
     }
     .product-tagline {
-      display: none !important;
+      display: -webkit-box !important;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      font-size: 12.5px;
+      color: #64748b;
+      line-height: 1.5;
+      margin-bottom: 10px;
+      min-height: 38px;
     }
     .card-body {
       padding: 0 !important;
