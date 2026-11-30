@@ -44,6 +44,7 @@
       margin-left: -160px !important;
       border-radius: 20px !important;
     }
+
     .hero-product-slider .info-pane h3,
     .hero-product-slider h3.h1,
     .hero-product-slider h3.h2 {
@@ -882,19 +883,64 @@
     }
 
 
-    .hero__container-main {
-      max-width: 1300px !important;
-      margin-left: auto !important;
-      margin-right: auto !important;
-      padding-left: 1.5rem !important;
-      padding-right: 1.5rem !important;
-      width: 100% !important;
-      box-sizing: border-box !important;
-    }
+    /* Perfect Horizontal Centering of Hero Split & Products in Green Background */
     @media (min-width: 992px) {
       .hero__container-main {
-        padding-left: 5vw !important;
-        padding-right: 5vw !important;
+        max-width: 100% !important;
+        width: 100% !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        display: flex !important;
+        align-items: center !important;
+      }
+      .hero__left-content {
+        width: 50% !important;
+        padding-left: max(5vw, calc((100vw - 1280px) / 2 + 24px)) !important;
+        padding-right: 3rem !important;
+        margin-bottom: 0 !important;
+        box-sizing: border-box !important;
+      }
+      .hero__right-carousel {
+        width: 50% !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        box-sizing: border-box !important;
+        display: flex !important;
+        justify-content: center !important;
+        align-items: center !important;
+      }
+      .hero-carousel-wrapper {
+        width: 100% !important;
+        max-width: 580px !important;
+        margin: 0 auto !important;
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        justify-content: center !important;
+      }
+      .hero__carousel-stage {
+        width: 100% !important;
+        display: flex !important;
+        justify-content: center !important;
+        align-items: center !important;
+      }
+    }
+    @media (max-width: 991px) {
+      .hero__container-main {
+        max-width: 100% !important;
+        padding-left: 1.5rem !important;
+        padding-right: 1.5rem !important;
+        width: 100% !important;
+        box-sizing: border-box !important;
+      }
+      .hero__left-content {
+        width: 100% !important;
+        padding: 0 !important;
+        margin-bottom: 2.5rem !important;
+      }
+      .hero__right-carousel {
+        width: 100% !important;
+        padding: 0 !important;
       }
     }
 
