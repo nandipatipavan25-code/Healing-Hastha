@@ -1,3 +1,10 @@
+<?php
+/**
+ * Healing Hastha - Authentic Ayurvedic Formulations
+ * Page: 404
+ * AYUSH Licensed Facility - Hyderabad
+ */
+?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -509,20 +516,20 @@
   <!-- Unified Capsule Pill Navigation Bar -->
   <header class="header">
     <div class="header__container">
-      <a href="index.html" class="header__logo-link">
+      <a href="index.php" class="header__logo-link">
         <img src="https://healinghastha.com/wp-content/uploads/2025/06/Healing-Hastha-logo.png" alt="Healing Hastha" class="header__logo-img" width="180" height="50">
       </a>
 
       <nav class="header__nav-desktop">
-        <a href="index.html" class="nav-link-custom">Home</a>
-        <a href="our-products.html" class="nav-link-custom">Products</a>
-        <a href="our-story.html" class="nav-link-custom">Our Story</a>
+        <a href="index.php" class="nav-link-custom">Home</a>
+        <a href="our-products.php" class="nav-link-custom">Products</a>
+        <a href="our-story.php" class="nav-link-custom">Our Story</a>
         <a href="https://healinghastha.com/knowledge-hub" class="nav-link-custom">Knowledge Hub</a>
-        <a href="contact-us.html" class="nav-link-custom">Contact</a>
+        <a href="contact-us.php" class="nav-link-custom">Contact</a>
       </nav>
 
       <div>
-        <a href="checkout.html" style="font-size: 13px; font-weight: 700; color: var(--brand-forest); background: #f1ede7; padding: 7px 16px; border-radius: 20px;">Checkout →</a>
+        <a href="checkout.php" style="font-size: 13px; font-weight: 700; color: var(--brand-forest); background: #f1ede7; padding: 7px 16px; border-radius: 20px;">Checkout →</a>
       </div>
     </div>
   </header>
@@ -542,14 +549,14 @@
     </p>
 
     <!-- Interactive Remedy Search Bar -->
-    <form class="search-remedy-bar" action="our-products.html" method="get">
+    <form class="search-remedy-bar" action="our-products.php" method="get">
       <input type="text" name="q" class="search-remedy-input" placeholder="Search remedies (e.g. pain oil, balm, hair care)...">
       <button type="submit" class="search-remedy-btn">Search Remedies</button>
     </form>
 
     <div class="hero-action-buttons">
-      <a href="our-products.html" class="btn-hero-primary">Browse All 8 Remedies →</a>
-      <a href="index.html" class="btn-hero-secondary">Return to Homepage</a>
+      <a href="our-products.php" class="btn-hero-primary">Browse All 8 Remedies →</a>
+      <a href="index.php" class="btn-hero-secondary">Return to Homepage</a>
     </div>
   </main>
 
@@ -573,7 +580,7 @@
           <p class="card-desc">Non-sticky Ayurvedic herbal oil for everyday back, neck, shoulder, and knee stiffness.</p>
           <div class="card-footer">
             <div class="card-price">₹599</div>
-            <a href="product-dr-maya.html" class="card-btn">View Product →</a>
+            <a href="product-dr-maya.php" class="card-btn">View Product →</a>
           </div>
         </div>
       </div>
@@ -589,7 +596,7 @@
           <p class="card-desc">Pocket botanical roll-on with Karpooram for soothing headache and stuffy-nose comfort.</p>
           <div class="card-footer">
             <div class="card-price">₹99</div>
-            <a href="product-relx-oil.html" class="card-btn">View Product →</a>
+            <a href="product-relx-oil.php" class="card-btn">View Product →</a>
           </div>
         </div>
       </div>
@@ -605,7 +612,7 @@
           <p class="card-desc">Gentle temple & forehead massage balm for soothing evening personal care routines.</p>
           <div class="card-footer">
             <div class="card-price">₹199</div>
-            <a href="product-sleep-8.html" class="card-btn">View Product →</a>
+            <a href="product-sleep-8.php" class="card-btn">View Product →</a>
           </div>
         </div>
       </div>
@@ -621,7 +628,7 @@
           <p class="card-desc">Traditional herbal blend for deep scalp massage, conditioning, and natural hair lustre.</p>
           <div class="card-footer">
             <div class="card-price">₹399</div>
-            <a href="product-kaidarya-hair-oil.html" class="card-btn">View Product →</a>
+            <a href="product-kaidarya-hair-oil.php" class="card-btn">View Product →</a>
           </div>
         </div>
       </div>
@@ -649,7 +656,7 @@
     <div class="footer-container">
       <div class="footer-grid-exact">
         <div class="footer-col-exact">
-          <a href="index.html">
+          <a href="index.php">
             <img src="https://healinghastha.com/wp-content/themes/flash-child/assets/Healing-Hastha-logo-White.png" alt="Healing Hastha" width="180" height="44">
           </a>
           <p style="margin-top: 14px; font-size: 13.5px; color: #cbd5e1; line-height: 1.6;">
@@ -660,20 +667,20 @@
         <div class="footer-col-exact">
           <h4>Navigation</h4>
           <ul class="footer-links-list">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="our-products.html">All Remedies</a></li>
-            <li><a href="our-story.html">Our Story</a></li>
-            <li><a href="contact-us.html">Contact Us</a></li>
+            <li><a href="index.php">Home</a></li>
+            <li><a href="our-products.php">All Remedies</a></li>
+            <li><a href="our-story.php">Our Story</a></li>
+            <li><a href="contact-us.php">Contact Us</a></li>
           </ul>
         </div>
 
         <div class="footer-col-exact">
           <h4>Authentic Remedies</h4>
           <ul class="footer-links-list">
-            <li><a href="product-dr-maya-pain-relief-oil.html">Dr. MAYA Oil</a></li>
-            <li><a href="product-relx-oil.html">Relx Roll-On</a></li>
-            <li><a href="product-sleep-8.html">Sleep 8 Balm</a></li>
-            <li><a href="product-kaidarya-hair-oil.html">Kaidarya Hair Oil</a></li>
+            <li><a href="product-dr-maya-pain-relief-oil.php">Dr. MAYA Oil</a></li>
+            <li><a href="product-relx-oil.php">Relx Roll-On</a></li>
+            <li><a href="product-sleep-8.php">Sleep 8 Balm</a></li>
+            <li><a href="product-kaidarya-hair-oil.php">Kaidarya Hair Oil</a></li>
           </ul>
         </div>
 
@@ -688,7 +695,7 @@
       </div>
 
       <div class="footer-bottom">
-        <p>© 2026 Healing Hastha Herbals Pvt. Ltd. All rights reserved.</p>
+        <p>© <?php echo date("Y"); ?> Healing Hastha Herbals Pvt. Ltd. All rights reserved.</p>
       </div>
     </div>
   </footer>

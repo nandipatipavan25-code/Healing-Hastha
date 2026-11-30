@@ -1,3 +1,10 @@
+<?php
+/**
+ * Healing Hastha - Authentic Ayurvedic Formulations
+ * Page: our-story
+ * AYUSH Licensed Facility - Hyderabad
+ */
+?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -1431,17 +1438,17 @@
       </button>
 
       <!-- Brand Logo -->
-      <a href="index.html" class="header__logo-link">
+      <a href="index.php" class="header__logo-link">
         <img src="https://healinghastha.com/wp-content/uploads/2025/06/Healing-Hastha-logo.png" alt="Healing Hastha" class="header__logo-img" width="180" height="50" fetchpriority="high" decoding="async">
       </a>
 
       <!-- Desktop Navigation Links (Capsule Pill Style) -->
       <nav class="header__nav-desktop">
-        <a href="index.html" class="nav-link-custom">Home</a>
-        <a href="our-products.html" class="nav-link-custom">Products</a>
-        <a href="our-story.html" class="nav-link-custom active">Our Story</a>
+        <a href="index.php" class="nav-link-custom">Home</a>
+        <a href="our-products.php" class="nav-link-custom">Products</a>
+        <a href="our-story.php" class="nav-link-custom active">Our Story</a>
         <a href="https://healinghastha.com/knowledge-hub" class="nav-link-custom">Knowledge Hub</a>
-        <a href="contact-us.html" class="nav-link-custom">Contact</a>
+        <a href="contact-us.php" class="nav-link-custom">Contact</a>
       </nav>
 
       <!-- Cart Action Button -->
@@ -1466,11 +1473,11 @@
       <button type="button" class="mobile-nav-close" onclick="closeMobileNav()" aria-label="Close Navigation" style="background:none; border:none; font-size:28px; cursor:pointer;">&times;</button>
     </div>
     <nav class="mobile-nav-links">
-      <a href="index.html" class="mobile-nav-item">🏠 Home</a>
-      <a href="our-products.html" class="mobile-nav-item">🌿 Our Herbal Products</a>
-      <a href="our-story.html" class="mobile-nav-item active">🩺 Our Story (Dr. Masthan)</a>
+      <a href="index.php" class="mobile-nav-item">🏠 Home</a>
+      <a href="our-products.php" class="mobile-nav-item">🌿 Our Herbal Products</a>
+      <a href="our-story.php" class="mobile-nav-item active">🩺 Our Story (Dr. Masthan)</a>
       <a href="https://healinghastha.com/knowledge-hub" class="mobile-nav-item">📖 Knowledge Hub</a>
-      <a href="contact-us.html" class="mobile-nav-item">📞 Contact Us</a>
+      <a href="contact-us.php" class="mobile-nav-item">📞 Contact Us</a>
     </nav>
   </aside>
 
@@ -1480,7 +1487,7 @@
 
       <!-- Breadcrumb -->
       <div class="story-breadcrumb">
-        <a href="index.html">Home</a>
+        <a href="index.php">Home</a>
         <span>›</span>
         <span>Our Story</span>
       </div>
@@ -1840,11 +1847,11 @@
             What started as a single clinic in Hyderabad has grown into a GMP-certified, AYUSH-approved manufacturing unit exporting world-class herbal products to multiple countries. But success, for us, is still measured in healing moments—for people of every generation.
           </p>
           <div class="our-story-page__legacy-actions">
-            <a href="our-products.html" class="our-story-page__btn-primary">
+            <a href="our-products.php" class="our-story-page__btn-primary">
               <span>Explore Our Products</span>
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
             </a>
-            <a href="contact-us.html" class="our-story-page__btn-secondary">
+            <a href="contact-us.php" class="our-story-page__btn-secondary">
               <span>Book a Consultation</span>
             </a>
           </div>
@@ -1880,7 +1887,7 @@
         <span id="cartSubtotal" style="font-weight: 800; color: var(--brand-forest); font-size: 20px;">₹0</span>
       </div>
       <p style="font-size: 11.5px; color: #64748b; margin: 0;">Taxes and shipping calculated at checkout. Free shipping on orders ₹500+.</p>
-      <a href="checkout.html" class="btn-checkout-direct">Proceed to Secure Checkout →</a>
+      <a href="checkout.php" class="btn-checkout-direct">Proceed to Secure Checkout →</a>
     </div>
   </aside>
 
@@ -1891,7 +1898,7 @@
         
         <!-- Column 1: Brand Info -->
         <div class="footer-col-exact footer-brand-exact">
-          <a href="index.html">
+          <a href="index.php">
             <img src="https://healinghastha.com/wp-content/themes/flash-child/assets/Healing-Hastha-logo-White.png" alt="Healing Hastha" width="200" height="48">
           </a>
           <p style="margin-top: 14px; font-size: 13.5px; color: #cbd5e1; line-height: 1.6;">
@@ -1917,11 +1924,11 @@
         <div class="footer-col-exact">
           <h4>Quick Links</h4>
           <ul class="footer-links-list">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="our-products.html">Products</a></li>
-            <li><a href="our-story.html">Our Story</a></li>
+            <li><a href="index.php">Home</a></li>
+            <li><a href="our-products.php">Products</a></li>
+            <li><a href="our-story.php">Our Story</a></li>
             <li><a href="https://healinghastha.com/knowledge-hub">Blog & Knowledge Hub</a></li>
-            <li><a href="contact-us.html">Contact Us</a></li>
+            <li><a href="contact-us.php">Contact Us</a></li>
             <li><a href="https://healinghastha.com/faqs">FAQs</a></li>
           </ul>
         </div>
@@ -1930,14 +1937,14 @@
         <div class="footer-col-exact">
           <h4>Our Products</h4>
           <ul class="footer-products-list">
-            <li><a href="product-dr-maya.html">Dr. MAYA Pain Relief Oil</a></li>
-            <li><a href="product-relx-oil.html">Relx Oil (Roll-On)</a></li>
-            <li><a href="product-sleep-8.html">Sleep 8 Pain Relief Balm</a></li>
-            <li><a href="product-tytus-slim-powder.html">Tytus Slim Powder</a></li>
-            <li><a href="product-u-clean.html">U Clean Sanitizer</a></li>
-            <li><a href="product-six-e.html">SIX E Immunity Capsules</a></li>
-            <li><a href="product-kaidarya-hair-oil.html">Kaidarya Hair Oil</a></li>
-            <li><a href="product-ekhamukhi-oil.html">Ekhamukhi Oil</a></li>
+            <li><a href="product-dr-maya.php">Dr. MAYA Pain Relief Oil</a></li>
+            <li><a href="product-relx-oil.php">Relx Oil (Roll-On)</a></li>
+            <li><a href="product-sleep-8.php">Sleep 8 Pain Relief Balm</a></li>
+            <li><a href="product-tytus-slim-powder.php">Tytus Slim Powder</a></li>
+            <li><a href="product-u-clean.php">U Clean Sanitizer</a></li>
+            <li><a href="product-six-e.php">SIX E Immunity Capsules</a></li>
+            <li><a href="product-kaidarya-hair-oil.php">Kaidarya Hair Oil</a></li>
+            <li><a href="product-ekhamukhi-oil.php">Ekhamukhi Oil</a></li>
           </ul>
         </div>
 
@@ -1968,7 +1975,7 @@
       </div>
 
       <div class="footer-bottom-bar">
-        <div>© 2026 Healing Hastha Herbals Pvt Ltd. All Rights Reserved.</div>
+        <div>© <?php echo date("Y"); ?> Healing Hastha Herbals Pvt Ltd. All Rights Reserved.</div>
         <div>AYUSH License No: T-2044/Ayur • GMP Certified Unit</div>
       </div>
     </div>

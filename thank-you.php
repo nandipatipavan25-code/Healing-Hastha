@@ -1,3 +1,10 @@
+<?php
+/**
+ * Healing Hastha - Authentic Ayurvedic Formulations
+ * Page: thank-you
+ * AYUSH Licensed Facility - Hyderabad
+ */
+?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -518,20 +525,20 @@
   <!-- Unified Capsule Pill Navigation Bar -->
   <header class="header">
     <div class="header__container">
-      <a href="index.html" class="header__logo-link">
+      <a href="index.php" class="header__logo-link">
         <img src="https://healinghastha.com/wp-content/uploads/2025/06/Healing-Hastha-logo.png" alt="Healing Hastha" class="header__logo-img" width="180" height="50">
       </a>
 
       <nav class="header__nav-desktop">
-        <a href="index.html" class="nav-link-custom">Home</a>
-        <a href="our-products.html" class="nav-link-custom">Products</a>
-        <a href="our-story.html" class="nav-link-custom">Our Story</a>
+        <a href="index.php" class="nav-link-custom">Home</a>
+        <a href="our-products.php" class="nav-link-custom">Products</a>
+        <a href="our-story.php" class="nav-link-custom">Our Story</a>
         <a href="https://healinghastha.com/knowledge-hub" class="nav-link-custom">Knowledge Hub</a>
-        <a href="contact-us.html" class="nav-link-custom">Contact</a>
+        <a href="contact-us.php" class="nav-link-custom">Contact</a>
       </nav>
 
       <div>
-        <a href="our-products.html" style="font-size: 13px; font-weight: 700; color: var(--brand-forest); background: #f1ede7; padding: 7px 16px; border-radius: 20px;">Browse Catalog →</a>
+        <a href="our-products.php" style="font-size: 13px; font-weight: 700; color: var(--brand-forest); background: #f1ede7; padding: 7px 16px; border-radius: 20px;">Browse Catalog →</a>
       </div>
     </div>
   </header>
@@ -678,7 +685,7 @@
 
     <!-- Action Buttons -->
     <div class="thank-you-actions">
-      <a href="our-products.html" class="btn-action-primary">← Explore More Remedies</a>
+      <a href="our-products.php" class="btn-action-primary">← Explore More Remedies</a>
       <button type="button" class="btn-action-secondary" onclick="window.print()">🖨️ Print Receipt</button>
       <a href="https://wa.me/919000990005?text=Hello%20Healing%20Hastha%20Team%2C%20I%20just%20placed%20order%20and%20would%20like%20to%20confirm%20delivery" target="_blank" class="btn-action-whatsapp">💬 Support on WhatsApp</a>
     </div>
@@ -690,7 +697,7 @@
     <div class="footer-container">
       <div class="footer-grid-exact">
         <div class="footer-col-exact">
-          <a href="index.html">
+          <a href="index.php">
             <img src="https://healinghastha.com/wp-content/themes/flash-child/assets/Healing-Hastha-logo-White.png" alt="Healing Hastha" width="180" height="44">
           </a>
           <p style="margin-top: 14px; font-size: 13.5px; color: #cbd5e1; line-height: 1.6;">
@@ -701,20 +708,20 @@
         <div class="footer-col-exact">
           <h4>Quick Links</h4>
           <ul class="footer-links-list">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="our-products.html">All Remedies</a></li>
-            <li><a href="our-story.html">Our Story</a></li>
-            <li><a href="contact-us.html">Contact Us</a></li>
+            <li><a href="index.php">Home</a></li>
+            <li><a href="our-products.php">All Remedies</a></li>
+            <li><a href="our-story.php">Our Story</a></li>
+            <li><a href="contact-us.php">Contact Us</a></li>
           </ul>
         </div>
 
         <div class="footer-col-exact">
           <h4>Top Formulations</h4>
           <ul class="footer-links-list">
-            <li><a href="product-dr-maya-pain-relief-oil.html">Dr. MAYA Oil</a></li>
-            <li><a href="product-relx-oil.html">Relx Roll-On</a></li>
-            <li><a href="product-sleep-8.html">Sleep 8 Balm</a></li>
-            <li><a href="product-kaidarya-hair-oil.html">Kaidarya Hair Oil</a></li>
+            <li><a href="product-dr-maya-pain-relief-oil.php">Dr. MAYA Oil</a></li>
+            <li><a href="product-relx-oil.php">Relx Roll-On</a></li>
+            <li><a href="product-sleep-8.php">Sleep 8 Balm</a></li>
+            <li><a href="product-kaidarya-hair-oil.php">Kaidarya Hair Oil</a></li>
           </ul>
         </div>
 
@@ -729,7 +736,7 @@
       </div>
 
       <div class="footer-bottom">
-        <p>© 2026 Healing Hastha Herbals Pvt. Ltd. All rights reserved.</p>
+        <p>© <?php echo date("Y"); ?> Healing Hastha Herbals Pvt. Ltd. All rights reserved.</p>
       </div>
     </div>
   </footer>

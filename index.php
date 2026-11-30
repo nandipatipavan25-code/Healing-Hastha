@@ -1,3 +1,10 @@
+<?php
+/**
+ * Healing Hastha - Authentic Ayurvedic Formulations
+ * Page: index
+ * AYUSH Licensed Facility - Hyderabad
+ */
+?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -1286,17 +1293,17 @@
       </button>
 
       <!-- Brand Logo -->
-      <a href="index.html" class="header__logo-link">
+      <a href="index.php" class="header__logo-link">
         <img src="https://healinghastha.com/wp-content/uploads/2025/06/Healing-Hastha-logo.png" alt="Healing Hastha" class="header__logo-img" width="180" height="50" fetchpriority="high" decoding="async">
       </a>
 
       <!-- Desktop Navigation Links (Capsule Pill Style) -->
       <nav class="header__nav-desktop">
-        <a href="index.html" class="nav-link-custom active">Home</a>
-        <a href="our-products.html" class="nav-link-custom">Products</a>
-        <a href="our-story.html" class="nav-link-custom">Our Story</a>
+        <a href="index.php" class="nav-link-custom active">Home</a>
+        <a href="our-products.php" class="nav-link-custom">Products</a>
+        <a href="our-story.php" class="nav-link-custom">Our Story</a>
         <a href="https://healinghastha.com/knowledge-hub" class="nav-link-custom">Knowledge Hub</a>
-        <a href="contact-us.html" class="nav-link-custom">Contact</a>
+        <a href="contact-us.php" class="nav-link-custom">Contact</a>
       </nav>
 
       <!-- Cart Action Button -->
@@ -1321,11 +1328,11 @@
       <button type="button" class="mobile-nav-close" onclick="closeMobileNav()" aria-label="Close Navigation" style="background:none; border:none; font-size:28px; cursor:pointer;">&times;</button>
     </div>
     <nav class="mobile-nav-links">
-      <a href="index.html" class="mobile-nav-item active">🏠 Home</a>
-      <a href="our-products.html" class="mobile-nav-item">🌿 Our Herbal Products</a>
-      <a href="our-story.html" class="mobile-nav-item">🩺 Our Story (Dr. Masthan)</a>
+      <a href="index.php" class="mobile-nav-item active">🏠 Home</a>
+      <a href="our-products.php" class="mobile-nav-item">🌿 Our Herbal Products</a>
+      <a href="our-story.php" class="mobile-nav-item">🩺 Our Story (Dr. Masthan)</a>
       <a href="https://healinghastha.com/knowledge-hub" class="mobile-nav-item">📖 Knowledge Hub</a>
-      <a href="contact-us.html" class="mobile-nav-item">📞 Contact Us</a>
+      <a href="contact-us.php" class="mobile-nav-item">📞 Contact Us</a>
     </nav>
   </aside>
 
@@ -1394,7 +1401,7 @@
 
           <a href="#products" class="btn-brand-terracotta hero__btn-primary">Shop Now</a>
 
-          <a href="our-story.html" class="btn-outline-brand-forest hero__btn-secondary">Learn More</a>
+          <a href="our-story.php" class="btn-outline-brand-forest hero__btn-secondary">Learn More</a>
 
         </div>
 
@@ -1598,7 +1605,7 @@
 
                   <p class="text-white-50 text-sm mb-3 max-w-250 mx-auto" style="font-size: 13px; line-height: 1.45; font-weight: 300; max-width: 320px;">An Ayurvedic herbal massage oil formulated to provide soothing relief from everyday aches.</p>
 
-                  <a href="product-dr-maya.html" class="d-inline-flex align-items-center gap-2 px-4 py-2 border border-white-20 rounded-pill text-white text-decoration-none text-sm font-semibold hover-bg-white-text-forest" style="transition: var(--transition-smooth, all 0.3s ease);">View Product</a>
+                  <a href="product-dr-maya.php" class="d-inline-flex align-items-center gap-2 px-4 py-2 border border-white-20 rounded-pill text-white text-decoration-none text-sm font-semibold hover-bg-white-text-forest" style="transition: var(--transition-smooth, all 0.3s ease);">View Product</a>
 
                               </div>
 
@@ -1763,7 +1770,7 @@
 
       <div class="founder__cta-wrapper reveal active">
 
-        <a href="our-story.html" class="btn-brand-terracotta founder__cta-btn">
+        <a href="our-story.php" class="btn-brand-terracotta founder__cta-btn">
 
           Read His Full Story
 
@@ -1987,7 +1994,7 @@
         <!-- ================= PRODUCT 1: Dr. MAYA Pain Relief Oil ================= -->
         <div class="product-card" data-id="2305" data-category="pain" data-retailers="amazon" data-name="dr maya pain relief oil">
           <div class="card-media-box">
-            <a href="product-dr-maya.html" class="card-media-link" aria-label="View Dr. MAYA Pain Relief Oil">
+            <a href="product-dr-maya.php" class="card-media-link" aria-label="View Dr. MAYA Pain Relief Oil">
               <img id="card-img-2305" src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-1-1024x1024.webp" alt="Dr. MAYA Pain Relief Oil" loading="lazy">
             </a>
             <div class="card-mini-gallery-strip" style="display:flex; align-items:center; justify-content:space-between; padding:6px 10px 0 10px; margin-top:4px;">
@@ -1997,7 +2004,7 @@
                 <button type="button" class="card-mini-thumb" onclick="switchCardImage(2305, 'https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-3.webp', this)" onmouseenter="switchCardImage(2305, 'https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-3.webp', this)" title="Deep Joint Action" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-3.webp" alt="Deep Joint Action" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
                 <button type="button" class="card-mini-thumb" onclick="switchCardImage(2305, 'https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-5.webp', this)" onmouseenter="switchCardImage(2305, 'https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-5.webp', this)" title="Massage Method" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-5.webp" alt="Massage Method" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
               </div>
-              <a href="product-dr-maya.html#tab-gallery" style="font-size:11px; font-weight:800; color:var(--brand-forest); text-decoration:none; background:#f1f5f9; padding:2px 8px; border-radius:12px; white-space:nowrap;" title="View all 14 authentic photos">📷 14 Photos</a>
+              <a href="product-dr-maya.php#tab-gallery" style="font-size:11px; font-weight:800; color:var(--brand-forest); text-decoration:none; background:#f1f5f9; padding:2px 8px; border-radius:12px; white-space:nowrap;" title="View all 14 authentic photos">📷 14 Photos</a>
             </div>
           </div>
           <div class="card-body">
@@ -2008,7 +2015,7 @@
               <span style="font-size:10.5px; font-weight:700; color:#92400e; background:#fef3c7; border:1px solid #fde68a; padding:1px 6px; border-radius:4px;">Backache &amp; Sciatica</span>
             </div>
             <h3 class="product-title">
-              <a href="product-dr-maya.html">Dr. MAYA Pain Relief Oil</a>
+              <a href="product-dr-maya.php">Dr. MAYA Pain Relief Oil</a>
             </h3>
             <p class="product-tagline">
               An Ayurvedic herbal massage oil formulated to provide soothing relief from everyday back, neck, shoulder, knee and muscle aches. Its non-sticky, non-greasy formula makes application easy.
@@ -2019,7 +2026,7 @@
             </div>
             <div class="card-actions-hub">
               <div class="card-action-buttons">
-                <a href="product-dr-maya.html" class="btn-view-product">
+                <a href="product-dr-maya.php" class="btn-view-product">
                   <span>View Product</span>
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
                 </a>
@@ -2047,7 +2054,7 @@
         <!-- ================= PRODUCT 2: Relx Oil ================= -->
         <div class="product-card" data-id="736" data-category="sleep pain" data-retailers="medplus apollo amazon" data-name="relx oil relix oil headache snoring nose stiffness roll on">
           <div class="card-media-box">
-            <a href="product-relx-oil.html" class="card-media-link" aria-label="View Relx Oil">
+            <a href="product-relx-oil.php" class="card-media-link" aria-label="View Relx Oil">
               <img id="card-img-736" src="https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-12-1024x1024.webp" alt="Relx Oil" loading="lazy">
             </a>
             <div class="card-mini-gallery-strip" style="display:flex; align-items:center; justify-content:space-between; padding:6px 10px 0 10px; margin-top:4px;">
@@ -2057,7 +2064,7 @@
                 <button type="button" class="card-mini-thumb" onclick="switchCardImage(736, 'https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-3.webp', this)" onmouseenter="switchCardImage(736, 'https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-3.webp', this)" title="Nose Stiffness" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-3.webp" alt="Nose Stiffness" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
                 <button type="button" class="card-mini-thumb" onclick="switchCardImage(736, 'https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-5.webp', this)" onmouseenter="switchCardImage(736, 'https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-5.webp', this)" title="Snoring Relief" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-5.webp" alt="Snoring Relief" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
               </div>
-              <a href="product-relx-oil.html#tab-gallery" style="font-size:11px; font-weight:800; color:var(--brand-forest); text-decoration:none; background:#f1f5f9; padding:2px 8px; border-radius:12px; white-space:nowrap;" title="View all 10 authentic photos">📷 10 Photos</a>
+              <a href="product-relx-oil.php#tab-gallery" style="font-size:11px; font-weight:800; color:var(--brand-forest); text-decoration:none; background:#f1f5f9; padding:2px 8px; border-radius:12px; white-space:nowrap;" title="View all 10 authentic photos">📷 10 Photos</a>
             </div>
           </div>
           <div class="card-body">
@@ -2068,7 +2075,7 @@
               <span style="font-size:10.5px; font-weight:700; color:#92400e; background:#fef3c7; border:1px solid #fde68a; padding:1px 6px; border-radius:4px;">Snoring</span>
             </div>
             <h3 class="product-title">
-              <a href="product-relx-oil.html">Relx Oil (Headache &amp; Snoring Relief)</a>
+              <a href="product-relx-oil.php">Relx Oil (Headache &amp; Snoring Relief)</a>
             </h3>
             <p class="product-tagline">
               A convenient Ayurvedic roll-on featuring aromatic botanical oils. Designed for easy external application to support comfort during headaches and nasal congestion.
@@ -2079,7 +2086,7 @@
             </div>
             <div class="card-actions-hub">
               <div class="card-action-buttons">
-                <a href="product-relx-oil.html" class="btn-view-product">
+                <a href="product-relx-oil.php" class="btn-view-product">
                   <span>View Product</span>
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
                 </a>
@@ -2115,7 +2122,7 @@
         <!-- ================= PRODUCT 3: Sleep 8 ================= -->
         <div class="product-card" data-id="2267" data-category="sleep" data-retailers="apollo medplus" data-name="sleep 8 insomnia deep sleep drops">
           <div class="card-media-box">
-            <a href="product-sleep-8.html" class="card-media-link" aria-label="View Sleep 8">
+            <a href="product-sleep-8.php" class="card-media-link" aria-label="View Sleep 8">
               <img id="card-img-2267" src="https://healinghastha.com/wp-content/uploads/2026/09/Sleep-8-2-1024x1024.webp" alt="Sleep 8" loading="lazy">
             </a>
             <div class="card-mini-gallery-strip" style="display:flex; align-items:center; justify-content:space-between; padding:6px 10px 0 10px; margin-top:4px;">
@@ -2125,7 +2132,7 @@
                 <button type="button" class="card-mini-thumb" onclick="switchCardImage(2267, 'https://healinghastha.com/wp-content/uploads/2026/09/Sleep-8-3.webp', this)" onmouseenter="switchCardImage(2267, 'https://healinghastha.com/wp-content/uploads/2026/09/Sleep-8-3.webp', this)" title="Neck & Shoulder" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2026/09/Sleep-8-3.webp" alt="Neck & Shoulder" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
                 <button type="button" class="card-mini-thumb" onclick="switchCardImage(2267, 'https://healinghastha.com/wp-content/uploads/2026/09/Sleep-8-4.webp', this)" onmouseenter="switchCardImage(2267, 'https://healinghastha.com/wp-content/uploads/2026/09/Sleep-8-4.webp', this)" title="Muscle Recovery" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2026/09/Sleep-8-4.webp" alt="Muscle Recovery" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
               </div>
-              <a href="product-sleep-8.html#tab-gallery" style="font-size:11px; font-weight:800; color:var(--brand-forest); text-decoration:none; background:#f1f5f9; padding:2px 8px; border-radius:12px; white-space:nowrap;" title="View all 11 authentic photos">📷 11 Photos</a>
+              <a href="product-sleep-8.php#tab-gallery" style="font-size:11px; font-weight:800; color:var(--brand-forest); text-decoration:none; background:#f1f5f9; padding:2px 8px; border-radius:12px; white-space:nowrap;" title="View all 11 authentic photos">📷 11 Photos</a>
             </div>
           </div>
           <div class="card-body">
@@ -2136,7 +2143,7 @@
               <span style="font-size:10.5px; font-weight:700; color:#92400e; background:#fef3c7; border:1px solid #fde68a; padding:1px 6px; border-radius:4px;">Everyday Aches</span>
             </div>
             <h3 class="product-title">
-              <a href="product-sleep-8.html">Sleep 8</a>
+              <a href="product-sleep-8.php">Sleep 8</a>
             </h3>
             <p class="product-tagline">
               A classical Ayurvedic balm formulated with aromatic oils for gentle massage on the temples and forehead. A soothing addition to your relaxation and bedtime routine.
@@ -2147,7 +2154,7 @@
             </div>
             <div class="card-actions-hub">
               <div class="card-action-buttons">
-                <a href="product-sleep-8.html" class="btn-view-product">
+                <a href="product-sleep-8.php" class="btn-view-product">
                   <span>View Product</span>
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
                 </a>
@@ -2179,7 +2186,7 @@
         <!-- ================= PRODUCT 4: Tytus Slim Powder ================= -->
         <div class="product-card" data-id="738" data-category="wellness" data-retailers="" data-name="tytus slim powder metabolism detox">
           <div class="card-media-box">
-            <a href="product-tytus-slim-powder.html" class="card-media-link" aria-label="View Tytus Slim Powder">
+            <a href="product-tytus-slim-powder.php" class="card-media-link" aria-label="View Tytus Slim Powder">
               <img id="card-img-738" src="https://healinghastha.com/wp-content/uploads/2021/03/Slim_Powder_Img-1024x1024.jpg" alt="Tytus Slim Powder" loading="lazy">
             </a>
             <div class="card-mini-gallery-strip" style="display:flex; align-items:center; justify-content:space-between; padding:6px 10px 0 10px; margin-top:4px;">
@@ -2188,7 +2195,7 @@
                 <button type="button" class="card-mini-thumb" onclick="switchCardImage(738, 'https://healinghastha.com/wp-content/uploads/2021/03/Slim_Powder_Front_Img.jpg', this)" onmouseenter="switchCardImage(738, 'https://healinghastha.com/wp-content/uploads/2021/03/Slim_Powder_Front_Img.jpg', this)" title="Front View" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/Slim_Powder_Front_Img.jpg" alt="Front View" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
                 <button type="button" class="card-mini-thumb" onclick="switchCardImage(738, 'https://healinghastha.com/wp-content/uploads/2021/03/Slim_Powder_Back_Img.jpg', this)" onmouseenter="switchCardImage(738, 'https://healinghastha.com/wp-content/uploads/2021/03/Slim_Powder_Back_Img.jpg', this)" title="Back Facts" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/Slim_Powder_Back_Img.jpg" alt="Back Facts" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
               </div>
-              <a href="product-tytus-slim-powder.html#tab-gallery" style="font-size:11px; font-weight:800; color:var(--brand-forest); text-decoration:none; background:#f1f5f9; padding:2px 8px; border-radius:12px; white-space:nowrap;" title="View all 3 authentic photos">📷 3 Photos</a>
+              <a href="product-tytus-slim-powder.php#tab-gallery" style="font-size:11px; font-weight:800; color:var(--brand-forest); text-decoration:none; background:#f1f5f9; padding:2px 8px; border-radius:12px; white-space:nowrap;" title="View all 3 authentic photos">📷 3 Photos</a>
             </div>
           </div>
           <div class="card-body">
@@ -2199,7 +2206,7 @@
               <span style="font-size:10.5px; font-weight:700; color:#92400e; background:#fef3c7; border:1px solid #fde68a; padding:1px 6px; border-radius:4px;">Sugar &amp; Snack Cravings</span>
             </div>
             <h3 class="product-title">
-              <a href="product-tytus-slim-powder.html">Tytus Slim Powder</a>
+              <a href="product-tytus-slim-powder.php">Tytus Slim Powder</a>
             </h3>
             <p class="product-tagline">
               An herbal green tea blend featuring Yashthimadhu, Shunthi, Dalchini, Vrukshamla, Amlaki and Haridra. A refreshing beverage to complement your weight management and wellness routine.
@@ -2210,7 +2217,7 @@
             </div>
             <div class="card-actions-hub">
               <div class="card-action-buttons">
-                <a href="product-tytus-slim-powder.html" class="btn-view-product">
+                <a href="product-tytus-slim-powder.php" class="btn-view-product">
                   <span>View Product</span>
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
                 </a>
@@ -2227,7 +2234,7 @@
         <!-- ================= PRODUCT 5: Kaidarya Herbal Hair Oil ================= -->
         <div class="product-card" data-id="1144" data-category="hair skin" data-retailers="" data-name="kaidarya herbal hair oil hairfall dandruff hair growth">
           <div class="card-media-box">
-            <a href="product-kaidarya-hair-oil.html" class="card-media-link" aria-label="View Kaidarya Herbal Hair Oil">
+            <a href="product-kaidarya-hair-oil.php" class="card-media-link" aria-label="View Kaidarya Herbal Hair Oil">
               <img id="card-img-1144" src="https://healinghastha.com/wp-content/uploads/2021/03/Kaidarya-Hair-Oil-Cover-image-1024x1024.webp" alt="Kaidarya Herbal Hair Oil" loading="lazy">
             </a>
             <div class="card-mini-gallery-strip" style="display:flex; align-items:center; justify-content:space-between; padding:6px 10px 0 10px; margin-top:4px;">
@@ -2237,7 +2244,7 @@
                 <button type="button" class="card-mini-thumb" onclick="switchCardImage(1144, 'https://healinghastha.com/wp-content/uploads/2021/03/Kaidarya-Hair-Oil-2.webp', this)" onmouseenter="switchCardImage(1144, 'https://healinghastha.com/wp-content/uploads/2021/03/Kaidarya-Hair-Oil-2.webp', this)" title="Hair Root Nourish" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/Kaidarya-Hair-Oil-2.webp" alt="Hair Root Nourish" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
                 <button type="button" class="card-mini-thumb" onclick="switchCardImage(1144, 'https://healinghastha.com/wp-content/uploads/2021/03/Kaidarya-Hair-Oil-3.webp', this)" onmouseenter="switchCardImage(1144, 'https://healinghastha.com/wp-content/uploads/2021/03/Kaidarya-Hair-Oil-3.webp', this)" title="Dandruff Defense" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/Kaidarya-Hair-Oil-3.webp" alt="Dandruff Defense" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
               </div>
-              <a href="product-kaidarya-hair-oil.html#tab-gallery" style="font-size:11px; font-weight:800; color:var(--brand-forest); text-decoration:none; background:#f1f5f9; padding:2px 8px; border-radius:12px; white-space:nowrap;" title="View all 13 authentic photos">📷 13 Photos</a>
+              <a href="product-kaidarya-hair-oil.php#tab-gallery" style="font-size:11px; font-weight:800; color:var(--brand-forest); text-decoration:none; background:#f1f5f9; padding:2px 8px; border-radius:12px; white-space:nowrap;" title="View all 13 authentic photos">📷 13 Photos</a>
             </div>
           </div>
           <div class="card-body">
@@ -2248,7 +2255,7 @@
               <span style="font-size:10.5px; font-weight:700; color:#92400e; background:#fef3c7; border:1px solid #fde68a; padding:1px 6px; border-radius:4px;">Premature Greying</span>
             </div>
             <h3 class="product-title">
-              <a href="product-kaidarya-hair-oil.html">Kaidarya Herbal Hair Oil</a>
+              <a href="product-kaidarya-hair-oil.php">Kaidarya Herbal Hair Oil</a>
             </h3>
             <p class="product-tagline">
               A traditional Ayurvedic herbal hair oil formulated to nourish the scalp and hair, support hair care and maintain healthy-looking, naturally shiny hair.
@@ -2259,7 +2266,7 @@
             </div>
             <div class="card-actions-hub">
               <div class="card-action-buttons">
-                <a href="product-kaidarya-hair-oil.html" class="btn-view-product">
+                <a href="product-kaidarya-hair-oil.php" class="btn-view-product">
                   <span>View Product</span>
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
                 </a>
@@ -2276,7 +2283,7 @@
         <!-- ================= PRODUCT 6: SIX E ================= -->
         <div class="product-card" data-id="1009" data-category="wellness" data-retailers="" data-name="six e herbal immunity energy vitality">
           <div class="card-media-box">
-            <a href="product-six-e.html" class="card-media-link" aria-label="View SIX E">
+            <a href="product-six-e.php" class="card-media-link" aria-label="View SIX E">
               <img id="card-img-1009" src="https://healinghastha.com/wp-content/uploads/2021/03/Six_E_Img-2-1024x1024.jpg" alt="SIX E" loading="lazy">
             </a>
             <div class="card-mini-gallery-strip" style="display:flex; align-items:center; justify-content:space-between; padding:6px 10px 0 10px; margin-top:4px;">
@@ -2285,7 +2292,7 @@
                 <button type="button" class="card-mini-thumb" onclick="switchCardImage(1009, 'https://healinghastha.com/wp-content/uploads/2021/03/Six_E_Img-1.jpg', this)" onmouseenter="switchCardImage(1009, 'https://healinghastha.com/wp-content/uploads/2021/03/Six_E_Img-1.jpg', this)" title="Energy & Stamina" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/Six_E_Img-1.jpg" alt="Energy & Stamina" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
                 <button type="button" class="card-mini-thumb" onclick="switchCardImage(1009, 'https://healinghastha.com/wp-content/uploads/2021/03/Six_E_Img-3.jpg', this)" onmouseenter="switchCardImage(1009, 'https://healinghastha.com/wp-content/uploads/2021/03/Six_E_Img-3.jpg', this)" title="Herbal Facts" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/Six_E_Img-3.jpg" alt="Herbal Facts" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
               </div>
-              <a href="product-six-e.html#tab-gallery" style="font-size:11px; font-weight:800; color:var(--brand-forest); text-decoration:none; background:#f1f5f9; padding:2px 8px; border-radius:12px; white-space:nowrap;" title="View all 3 authentic photos">📷 3 Photos</a>
+              <a href="product-six-e.php#tab-gallery" style="font-size:11px; font-weight:800; color:var(--brand-forest); text-decoration:none; background:#f1f5f9; padding:2px 8px; border-radius:12px; white-space:nowrap;" title="View all 3 authentic photos">📷 3 Photos</a>
             </div>
           </div>
           <div class="card-body">
@@ -2296,7 +2303,7 @@
               <span style="font-size:10.5px; font-weight:700; color:#92400e; background:#fef3c7; border:1px solid #fde68a; padding:1px 6px; border-radius:4px;">Stress &amp; Burnout</span>
             </div>
             <h3 class="product-title">
-              <a href="product-six-e.html">SIX E</a>
+              <a href="product-six-e.php">SIX E</a>
             </h3>
             <p class="product-tagline">
               An Ayurvedic men's vitality formulation featuring Ashwagandha, Gokhru, Safed Musli, Vidarikhand, Shatavari, Kapikachhu, Shilajit and Akkarkarabha. Designed to complement men's wellness routines.
@@ -2307,7 +2314,7 @@
             </div>
             <div class="card-actions-hub">
               <div class="card-action-buttons">
-                <a href="product-six-e.html" class="btn-view-product">
+                <a href="product-six-e.php" class="btn-view-product">
                   <span>View Product</span>
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
                 </a>
@@ -2324,7 +2331,7 @@
         <!-- ================= PRODUCT 7: Ekhamukhi Oil ================= -->
         <div class="product-card" data-id="737" data-category="skin" data-retailers="" data-name="ekhamukhi oil facial serum radiant glow skin care 24k gold almond coconut">
           <div class="card-media-box">
-            <a href="product-ekhamukhi-oil.html" class="card-media-link" aria-label="View Ekhamukhi Oil">
+            <a href="product-ekhamukhi-oil.php" class="card-media-link" aria-label="View Ekhamukhi Oil">
               <img id="card-img-737" src="https://healinghastha.com/wp-content/uploads/2021/03/WhatsApp-Image-2025-06-06-at-17.06.56_4d0cbf66-1024x1024.jpg" alt="Ekhamukhi Oil – 24K Gold Radiant Facial Serum" loading="lazy">
             </a>
             <div class="card-mini-gallery-strip" style="display:flex; align-items:center; justify-content:space-between; padding:6px 10px 0 10px; margin-top:4px;">
@@ -2332,7 +2339,7 @@
                 <button type="button" class="card-mini-thumb" onclick="switchCardImage(737, 'https://healinghastha.com/wp-content/uploads/2021/03/WhatsApp-Image-2025-06-06-at-17.06.56_4d0cbf66.jpg', this)" onmouseenter="switchCardImage(737, 'https://healinghastha.com/wp-content/uploads/2021/03/WhatsApp-Image-2025-06-06-at-17.06.56_4d0cbf66.jpg', this)" title="Gold Dropper" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid var(--brand-terracotta, #c86d51); background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/WhatsApp-Image-2025-06-06-at-17.06.56_4d0cbf66.jpg" alt="Gold Dropper" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
                 <button type="button" class="card-mini-thumb" onclick="switchCardImage(737, 'https://healinghastha.com/wp-content/uploads/2021/03/WhatsApp-Image-2025-06-06-at-17.06.56_2b195840.jpg', this)" onmouseenter="switchCardImage(737, 'https://healinghastha.com/wp-content/uploads/2021/03/WhatsApp-Image-2025-06-06-at-17.06.56_2b195840.jpg', this)" title="Packaging Box" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/WhatsApp-Image-2025-06-06-at-17.06.56_2b195840.jpg" alt="Packaging Box" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
               </div>
-              <a href="product-ekhamukhi-oil.html#tab-gallery" style="font-size:11px; font-weight:800; color:var(--brand-forest); text-decoration:none; background:#f1f5f9; padding:2px 8px; border-radius:12px; white-space:nowrap;" title="View all 2 authentic photos">📷 2 Photos</a>
+              <a href="product-ekhamukhi-oil.php#tab-gallery" style="font-size:11px; font-weight:800; color:var(--brand-forest); text-decoration:none; background:#f1f5f9; padding:2px 8px; border-radius:12px; white-space:nowrap;" title="View all 2 authentic photos">📷 2 Photos</a>
             </div>
           </div>
           <div class="card-body">
@@ -2343,7 +2350,7 @@
               <span style="font-size:10.5px; font-weight:700; color:#92400e; background:#fef3c7; border:1px solid #fde68a; padding:1px 6px; border-radius:4px;">Loss of Facial Glow</span>
             </div>
             <h3 class="product-title">
-              <a href="product-ekhamukhi-oil.html">Ekhamukhi Oil</a>
+              <a href="product-ekhamukhi-oil.php">Ekhamukhi Oil</a>
             </h3>
             <p class="product-tagline">
               Experience luxurious skincare with 24K gold flakes, almond milk, coconut milk and germ seed oil. This premium serum oil helps nourish the skin and enhance its natural-looking radiance and glow.
@@ -2354,7 +2361,7 @@
             </div>
             <div class="card-actions-hub">
               <div class="card-action-buttons">
-                <a href="product-ekhamukhi-oil.html" class="btn-view-product">
+                <a href="product-ekhamukhi-oil.php" class="btn-view-product">
                   <span>View Product</span>
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
                 </a>
@@ -2371,14 +2378,14 @@
         <!-- ================= PRODUCT 8: U Clean – Herbal Sanitizer ================= -->
         <div class="product-card" data-id="1107" data-category="wellness" data-retailers="" data-name="u clean herbal hand sanitizer neem tulsi">
           <div class="card-media-box">
-            <a href="product-u-clean.html" class="card-media-link" aria-label="View U Clean – Herbal Sanitizer">
+            <a href="product-u-clean.php" class="card-media-link" aria-label="View U Clean – Herbal Sanitizer">
               <img id="card-img-1107" src="https://healinghastha.com/wp-content/uploads/2021/04/WhatsApp-Image-2025-06-06-at-17.17.23_171c8683-1024x1024.jpg" alt="U Clean – Herbal Sanitizer" loading="lazy">
             </a>
             <div class="card-mini-gallery-strip" style="display:flex; align-items:center; justify-content:space-between; padding:6px 10px 0 10px; margin-top:4px;">
               <div style="display:flex; gap:6px;">
                 <button type="button" class="card-mini-thumb" onclick="switchCardImage(1107, 'https://healinghastha.com/wp-content/uploads/2021/04/WhatsApp-Image-2025-06-06-at-17.17.23_171c8683.jpg', this)" onmouseenter="switchCardImage(1107, 'https://healinghastha.com/wp-content/uploads/2021/04/WhatsApp-Image-2025-06-06-at-17.17.23_171c8683.jpg', this)" title="Neem & Tulsi" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid var(--brand-terracotta, #c86d51); background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2021/04/WhatsApp-Image-2025-06-06-at-17.17.23_171c8683.jpg" alt="Neem & Tulsi" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
               </div>
-              <a href="product-u-clean.html#tab-gallery" style="font-size:11px; font-weight:800; color:var(--brand-forest); text-decoration:none; background:#f1f5f9; padding:2px 8px; border-radius:12px; white-space:nowrap;" title="View authentic photo">📷 1 Photo</a>
+              <a href="product-u-clean.php#tab-gallery" style="font-size:11px; font-weight:800; color:var(--brand-forest); text-decoration:none; background:#f1f5f9; padding:2px 8px; border-radius:12px; white-space:nowrap;" title="View authentic photo">📷 1 Photo</a>
             </div>
           </div>
           <div class="card-body">
@@ -2389,7 +2396,7 @@
               <span style="font-size:10.5px; font-weight:700; color:#92400e; background:#fef3c7; border:1px solid #fde68a; padding:1px 6px; border-radius:4px;">Cracked Skin Barrier</span>
             </div>
             <h3 class="product-title">
-              <a href="product-u-clean.html">U Clean – Herbal Sanitizer</a>
+              <a href="product-u-clean.php">U Clean – Herbal Sanitizer</a>
             </h3>
             <p class="product-tagline">
               A 70% isopropyl alcohol-based hand sanitizer enriched with Aloe Vera, Tulasi, Neem and Turmeric extracts, along with Glycerine and Vitamin E for everyday hand hygiene.
@@ -2400,7 +2407,7 @@
             </div>
             <div class="card-actions-hub">
               <div class="card-action-buttons">
-                <a href="product-u-clean.html" class="btn-view-product">
+                <a href="product-u-clean.php" class="btn-view-product">
                   <span>View Product</span>
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
                 </a>
@@ -2441,7 +2448,7 @@
           <p class="founder-bio-text" style="margin-top: -4px;">
             Drawing on his understanding of traditional Ayurvedic practices, herbal ingredients and classical formulations, he focuses on developing products that bring traditional wellness approaches into convenient everyday routines.
           </p>
-          <a href="our-story.html" class="founder-action-link">
+          <a href="our-story.php" class="founder-action-link">
             <span>Explore the Story Behind Healing Hastha &rarr;</span>
           </a>
         </div>
@@ -3558,10 +3565,10 @@
           <div>
             <h4 class="site-footer__heading">Quick Links</h4>
             <ul class="site-footer__list">
-              <li><a href="our-products.html" class="site-footer__link">Products</a></li>
-              <li><a href="our-story.html" class="site-footer__link">Our Story</a></li>
+              <li><a href="our-products.php" class="site-footer__link">Products</a></li>
+              <li><a href="our-story.php" class="site-footer__link">Our Story</a></li>
               <li><a href="https://healinghastha.com/knowledge-hub" class="site-footer__link">Knowledge Hub</a></li>
-              <li><a href="contact-us.html" class="site-footer__link">Contact</a></li>
+              <li><a href="contact-us.php" class="site-footer__link">Contact</a></li>
               <li><a href="#" class="site-footer__link">FAQs</a></li>
             </ul>
           </div>
@@ -3571,49 +3578,49 @@
             <h4 class="site-footer__heading">Our Products</h4>
             <ul class="footer-product-list">
                                     <li class="footer-product-item">
-                          <a href="product-dr-maya.html" class="footer-product-link" style="color: #fff !important; font-size:14px; text-decoration:none;">
+                          <a href="product-dr-maya.php" class="footer-product-link" style="color: #fff !important; font-size:14px; text-decoration:none;">
                               <span class="footer-product-name">Dr. MAYA Pain Relief Oil</span>
                                                                 <span class="footer-product-category">(Herbal Products)</span>
                                                         </a>
                       </li>
                                             <li class="footer-product-item">
-                          <a href="product-relx-oil.html" class="footer-product-link" style="color: #fff !important; font-size:14px; text-decoration:none;">
+                          <a href="product-relx-oil.php" class="footer-product-link" style="color: #fff !important; font-size:14px; text-decoration:none;">
                               <span class="footer-product-name">Relx Oil</span>
                                                                 <span class="footer-product-category">(Herbal Products)</span>
                                                         </a>
                       </li>
                                             <li class="footer-product-item">
-                          <a href="product-sleep-8.html" class="footer-product-link" style="color: #fff !important; font-size:14px; text-decoration:none;">
+                          <a href="product-sleep-8.php" class="footer-product-link" style="color: #fff !important; font-size:14px; text-decoration:none;">
                               <span class="footer-product-name">Sleep 8</span>
                                                                 <span class="footer-product-category">(Herbal Products)</span>
                                                         </a>
                       </li>
                                             <li class="footer-product-item">
-                          <a href="product-tytus-slim-powder.html" class="footer-product-link" style="color: #fff !important; font-size:14px; text-decoration:none;">
+                          <a href="product-tytus-slim-powder.php" class="footer-product-link" style="color: #fff !important; font-size:14px; text-decoration:none;">
                               <span class="footer-product-name">Tytus Slim Powder</span>
                                                                 <span class="footer-product-category">(Herbal Products)</span>
                                                         </a>
                       </li>
                                             <li class="footer-product-item">
-                          <a href="product-u-clean.html" class="footer-product-link" style="color: #fff !important; font-size:14px; text-decoration:none;">
+                          <a href="product-u-clean.php" class="footer-product-link" style="color: #fff !important; font-size:14px; text-decoration:none;">
                               <span class="footer-product-name">U Clean &#8211; Herbal Hand Sanitizer</span>
                                                                 <span class="footer-product-category">(Herbal Products)</span>
                                                         </a>
                       </li>
                                             <li class="footer-product-item">
-                          <a href="product-six-e.html" class="footer-product-link" style="color: #fff !important; font-size:14px; text-decoration:none;">
+                          <a href="product-six-e.php" class="footer-product-link" style="color: #fff !important; font-size:14px; text-decoration:none;">
                               <span class="footer-product-name">SIX E</span>
                                                                 <span class="footer-product-category">(Herbal Products)</span>
                                                         </a>
                       </li>
                                             <li class="footer-product-item">
-                          <a href="product-kaidarya-hair-oil.html" class="footer-product-link" style="color: #fff !important; font-size:14px; text-decoration:none;">
+                          <a href="product-kaidarya-hair-oil.php" class="footer-product-link" style="color: #fff !important; font-size:14px; text-decoration:none;">
                               <span class="footer-product-name">Kaidarya Herbal Hair Oil</span>
                                                                 <span class="footer-product-category">(Herbal Products)</span>
                                                         </a>
                       </li>
                                             <li class="footer-product-item">
-                          <a href="product-ekhamukhi-oil.html" class="footer-product-link" style="color: #fff !important; font-size:14px; text-decoration:none;">
+                          <a href="product-ekhamukhi-oil.php" class="footer-product-link" style="color: #fff !important; font-size:14px; text-decoration:none;">
                               <span class="footer-product-name">Ekhamukhi Oil</span>
                                                                 <span class="footer-product-category">(Herbal Products)</span>
                                                         </a>
@@ -3654,7 +3661,7 @@
         <!-- Bottom Bar -->
         <div class="site-footer__bottom">
           <p class="mb-0">
-            © 2026 Healing Hastha Health Private Limited. All rights reserved.<br>
+            © <?php echo date("Y"); ?> Healing Hastha Health Private Limited. All rights reserved.<br>
             Designed & developed by <a href="https://gadigitalsolutions.com" style="color: #e27d60;">GA Digital Solutions</a>
           </p>
           <div class="site-footer__bottom-links">
@@ -3705,7 +3712,7 @@
         <span>Subtotal:</span>
         <span id="cartSubtotal" style="font-weight:700; color:var(--brand-forest);">₹0</span>
       </div>
-      <a href="checkout.html" class="btn-checkout-direct">Proceed to Secure Checkout →</a>
+      <a href="checkout.php" class="btn-checkout-direct">Proceed to Secure Checkout →</a>
       <button type="button" class="btn-continue-shopping" onclick="closeCart()" style="background:none; border:none; cursor:pointer; width:100%; text-align:center; padding:8px 0; color:var(--text-muted); font-size:13.5px; font-weight:600;">← Continue Exploring Remedies</button>
     </div>
   </aside>
@@ -3725,7 +3732,7 @@
       salePrice: 0,
       onSale: false,
       image: "https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-1.webp",
-      permalink: "product-dr-maya.html",
+      permalink: "product-dr-maya.php",
       shortDescription: "An Ayurvedic herbal massage oil formulated to provide soothing relief from everyday back, neck, shoulder, knee and muscle aches. Its non-sticky, non-greasy formula makes application easy.",
       rating: 5,
       reviewCount: 5
@@ -3740,7 +3747,7 @@
       salePrice: 0,
       onSale: false,
       image: "https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-12.webp",
-      permalink: "product-relx-oil.html",
+      permalink: "product-relx-oil.php",
       shortDescription: "A convenient Ayurvedic roll-on featuring aromatic botanical oils. Designed for easy external application to support comfort during headaches and nasal congestion.",
       rating: 5,
       reviewCount: 5
@@ -3755,7 +3762,7 @@
       salePrice: 0,
       onSale: false,
       image: "https://healinghastha.com/wp-content/uploads/2026/09/Sleep-8-2.webp",
-      permalink: "product-sleep-8.html",
+      permalink: "product-sleep-8.php",
       shortDescription: "A classical Ayurvedic balm formulated with aromatic oils for gentle massage on the temples and forehead. A soothing addition to your relaxation and bedtime routine.",
       rating: 5,
       reviewCount: 5
@@ -3770,7 +3777,7 @@
       salePrice: 750,
       onSale: true,
       image: "https://healinghastha.com/wp-content/uploads/2021/03/Slim_Powder_Img.jpg",
-      permalink: "product-tytus-slim-powder.html",
+      permalink: "product-tytus-slim-powder.php",
       shortDescription: "An herbal green tea blend featuring Yashthimadhu, Shunthi, Dalchini, Vrukshamla, Amlaki and Haridra. A refreshing beverage to complement your weight management and wellness routine.",
       rating: 5,
       reviewCount: 5
@@ -3785,7 +3792,7 @@
       salePrice: 50,
       onSale: true,
       image: "https://healinghastha.com/wp-content/uploads/2021/04/WhatsApp-Image-2025-06-06-at-17.17.23_171c8683.jpg",
-      permalink: "product-u-clean.html",
+      permalink: "product-u-clean.php",
       shortDescription: "A 70% isopropyl alcohol-based hand sanitizer enriched with Aloe Vera, Tulasi, Neem and Turmeric extracts, along with Glycerine and Vitamin E for everyday hand hygiene.",
       rating: 5,
       reviewCount: 5
@@ -3800,7 +3807,7 @@
       salePrice: 0,
       onSale: false,
       image: "https://healinghastha.com/wp-content/uploads/2021/03/Six_E_Img-2.jpg",
-      permalink: "product-six-e.html",
+      permalink: "product-six-e.php",
       shortDescription: "An Ayurvedic men's vitality formulation featuring Ashwagandha, Gokhru, Safed Musli, Vidarikhand, Shatavari, Kapikachhu, Shilajit and Akkarkarabha. Designed to complement men's wellness routines.",
       rating: 5,
       reviewCount: 5
@@ -3815,7 +3822,7 @@
       salePrice: 0,
       onSale: false,
       image: "https://healinghastha.com/wp-content/uploads/2021/03/Kaidarya-Hair-Oil-Cover-image.webp",
-      permalink: "product-kaidarya-hair-oil.html",
+      permalink: "product-kaidarya-hair-oil.php",
       shortDescription: "A traditional Ayurvedic herbal hair oil formulated to nourish the scalp and hair, support hair care and maintain healthy-looking, naturally shiny hair.",
       rating: 5,
       reviewCount: 5
@@ -3830,7 +3837,7 @@
       salePrice: 4999,
       onSale: true,
       image: "https://healinghastha.com/wp-content/uploads/2021/03/WhatsApp-Image-2025-06-06-at-17.06.56_4d0cbf66.jpg",
-      permalink: "product-ekhamukhi-oil.html",
+      permalink: "product-ekhamukhi-oil.php",
       shortDescription: "Experience luxurious skincare with 24K gold flakes, almond milk, coconut milk and germ seed oil. This premium serum oil helps nourish the skin and enhance its natural-looking radiance and glow.",
       rating: 5,
       reviewCount: 5

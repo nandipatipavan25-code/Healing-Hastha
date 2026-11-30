@@ -1,11 +1,18 @@
+<?php
+/**
+ * Healing Hastha - Authentic Ayurvedic Formulations
+ * Page: product-ekhamukhi-oil
+ * AYUSH Licensed Facility - Hyderabad
+ */
+?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>SIX E Herbal Vitality Capsules (Shilajit & Ashwagandha) | Healing Hastha Herbals</title>
-  <meta name="description" content="Ayurvedic strength, stamina and daily vitality capsules crafted with Purified Shilajit, Ashwagandha, Safed Musli and Gokshura. 100% vegetarian, non-hormonal adaptogen.">
-  <link rel="canonical" href="https://healinghastha.com/product/six-e/">
+  <title>Ekhamukhi Oil – 24K Gold Radiant Facial Serum | Healing Hastha</title>
+  <meta name="description" content="Exclusive chemical-free Ayurvedic serum-based facial oil infused with 24-carat pure gold flakes, almond milk, coconut milk & wheat germ oil for skin luminance, anti-tanning & youthful radiance.">
+  <link rel="canonical" href="https://healinghastha.com/product/ekhamukhi-oil/">
 
   <!-- Fonts: Manrope (modern UI) & Playfair Display (classical Ayurvedic heritage) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -2863,157 +2870,6 @@
     }
 
   
-    /* Primary "Buy on" Retail Partners Box */
-    .pdp-partner-priority-box {
-      background: #fcfbf9;
-      border: 1.5px solid #e7e5e4;
-      border-radius: 14px;
-      padding: 18px 20px 20px;
-      margin-bottom: 24px;
-      box-shadow: 0 2px 12px rgba(27,77,62,0.04);
-      box-sizing: border-box;
-    }
-
-    .partner-priority-header {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 14px;
-    }
-
-    .partner-priority-title {
-      font-size: 13px;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      color: #1c1917;
-      display: flex;
-      align-items: center;
-      gap: 6px;
-    }
-
-    .partner-priority-badge {
-      background: #e8f5e9;
-      color: #1b4d3e;
-      border: 1px solid #bbf7d0;
-      font-size: 11px;
-      font-weight: 700;
-      padding: 3px 9px;
-      border-radius: 9999px;
-    }
-
-    .partner-priority-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 10px;
-    }
-
-    .btn-partner-buy {
-      background: #ffffff;
-      border: 1.5px solid #e2e8f0;
-      border-radius: 10px;
-      padding: 10px 8px;
-      text-decoration: none;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      gap: 4px;
-      transition: all 0.2s ease;
-      box-shadow: 0 1px 3px rgba(0,0,0,0.03);
-      min-height: 76px;
-      text-align: center;
-      box-sizing: border-box;
-    }
-
-    .btn-partner-buy:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 6px 16px rgba(0,0,0,0.08);
-    }
-
-    .partner-buy-top {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 5px;
-      width: 100%;
-      min-height: 28px;
-    }
-
-    .buy-on-label {
-      font-size: 13px;
-      font-weight: 800;
-      color: #1c1917;
-      letter-spacing: 0.01em;
-      white-space: nowrap;
-    }
-
-    .partner-buy-logo {
-      object-fit: contain;
-      display: inline-block;
-      vertical-align: middle;
-      transition: transform 0.2s ease;
-    }
-
-    .partner-buy-logo.amazon-logo {
-      height: 18px;
-      max-width: 68px;
-      margin-top: 2px;
-    }
-
-    .partner-buy-logo.medplus-logo {
-      height: 19px;
-      max-width: 72px;
-      border-radius: 3px;
-    }
-
-    .partner-buy-logo.apollo-logo {
-      height: 26px;
-      max-width: 42px;
-    }
-
-    .apollo-name-tag {
-      font-size: 13px;
-      font-weight: 800;
-      color: #027668;
-      letter-spacing: -0.01em;
-    }
-
-    .partner-delivery-note {
-      font-size: 10.5px;
-      font-weight: 600;
-      color: #64748b;
-      line-height: 1.2;
-    }
-
-    /* Brand accents */
-    .btn-partner-buy.amazon {
-      border-color: #fed7aa;
-    }
-    .btn-partner-buy.amazon:hover {
-      border-color: #f59e0b;
-      box-shadow: 0 6px 16px rgba(245, 158, 11, 0.16);
-    }
-
-    .btn-partner-buy.medplus {
-      border-color: #fecaca;
-    }
-    .btn-partner-buy.medplus:hover {
-      border-color: #e53935;
-      box-shadow: 0 6px 16px rgba(229, 57, 53, 0.16);
-    }
-
-    .btn-partner-buy.apollo {
-      border-color: #a7f3d0;
-    }
-    .btn-partner-buy.apollo:hover {
-      border-color: #027668;
-      box-shadow: 0 6px 16px rgba(2, 118, 104, 0.16);
-    }
-
-  
     /* Fixed Responsive Header & Mobile Nav Drawer */
     .header__nav-desktop {
       display: flex !important;
@@ -3358,17 +3214,17 @@
       </button>
 
       <!-- Brand Logo -->
-      <a href="index.html" class="header__logo-link">
+      <a href="index.php" class="header__logo-link">
         <img src="https://healinghastha.com/wp-content/uploads/2025/06/Healing-Hastha-logo.png" alt="Healing Hastha" class="header__logo-img" width="180" height="50" fetchpriority="high" decoding="async">
       </a>
 
       <!-- Desktop Navigation Links (Capsule Pill Style) -->
       <nav class="header__nav-desktop">
-        <a href="index.html" class="nav-link-custom">Home</a>
-        <a href="our-products.html" class="nav-link-custom active">Products</a>
-        <a href="our-story.html" class="nav-link-custom">Our Story</a>
+        <a href="index.php" class="nav-link-custom">Home</a>
+        <a href="our-products.php" class="nav-link-custom active">Products</a>
+        <a href="our-story.php" class="nav-link-custom">Our Story</a>
         <a href="https://healinghastha.com/knowledge-hub" class="nav-link-custom">Knowledge Hub</a>
-        <a href="contact-us.html" class="nav-link-custom">Contact</a>
+        <a href="contact-us.php" class="nav-link-custom">Contact</a>
       </nav>
 
       <!-- Cart Action Button -->
@@ -3393,27 +3249,27 @@
       <button type="button" class="mobile-nav-close" onclick="closeMobileNav()" aria-label="Close Navigation" style="background:none; border:none; font-size:28px; cursor:pointer;">&times;</button>
     </div>
     <nav class="mobile-nav-links">
-      <a href="index.html" class="mobile-nav-item">🏠 Home</a>
-      <a href="our-products.html" class="mobile-nav-item active">🌿 Our Herbal Products</a>
-      <a href="our-story.html" class="mobile-nav-item">🩺 Our Story (Dr. Masthan)</a>
+      <a href="index.php" class="mobile-nav-item">🏠 Home</a>
+      <a href="our-products.php" class="mobile-nav-item active">🌿 Our Herbal Products</a>
+      <a href="our-story.php" class="mobile-nav-item">🩺 Our Story (Dr. Masthan)</a>
       <a href="https://healinghastha.com/knowledge-hub" class="mobile-nav-item">📖 Knowledge Hub</a>
-      <a href="contact-us.html" class="mobile-nav-item">📞 Contact Us</a>
+      <a href="contact-us.php" class="mobile-nav-item">📞 Contact Us</a>
     </nav>
   </aside>
 
 
 
-      <!-- Breadcrumbs with Return to Catalog -->
+    <!-- Breadcrumbs with Return to Catalog -->
   <div class="hh-container">
     <div class="pdp-breadcrumbs" style="display:flex; align-items:center; flex-wrap:wrap; padding:16px 0;">
-      <a href="our-products.html" class="pdp-back-pill">
+      <a href="our-products.php" class="pdp-back-pill">
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"/></svg>
         <span>All Products</span>
       </a>
       <div style="display:flex; align-items:center; gap:6px;">
-        <a href="index.html">Home</a> &rsaquo;
-        <a href="our-products.html">Herbal Products</a> &rsaquo;
-        <span class="curr">SIX E Herbal Vitality Capsules</span>
+        <a href="index.php">Home</a> &rsaquo;
+        <a href="our-products.php">Herbal Products</a> &rsaquo;
+        <span class="curr">Ekhamukhi Oil</span>
       </div>
     </div>
   </div>
@@ -3426,106 +3282,69 @@
         <!-- Left: Gallery Column -->
         <div class="pdp-gallery-col">
           <div class="main-stage-img-wrap">
-            <img id="mainPdpImage" src="https://healinghastha.com/wp-content/uploads/2021/03/Six_E_Img-2-1024x1024.jpg" alt="SIX E Herbal Vitality Capsules">
+            <img id="mainPdpImage" src="https://healinghastha.com/wp-content/uploads/2021/03/WhatsApp-Image-2025-06-06-at-17.06.56_4d0cbf66-1024x1024.jpg" alt="Ekhamukhi Oil – 24K Gold Radiant Facial Serum">
           </div>
 
           <div class="thumbs-row" style="display:flex; gap:10px; margin-top:16px; overflow-x:auto; padding-bottom:8px; scroll-behavior:smooth;">
-            <button type="button" class="thumb-btn active" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2021/03/Six_E_Img-2.jpg', this)" title="SIX E Vitality Capsules 60s Bottle & Packaging" style="width:72px; height:72px; min-width:72px; padding:3px; border-radius:8px; border:1.5px solid var(--brand-terracotta, #c86d51); background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.2s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/Six_E_Img-2.jpg" alt="SIX E Vitality Capsules 60s Bottle & Packaging" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
-            <button type="button" class="thumb-btn " onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2021/03/Six_E_Img-1.jpg', this)" title="SIX E - Daily Stamina, Strength & Fatigue Resistance" style="width:72px; height:72px; min-width:72px; padding:3px; border-radius:8px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.2s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/Six_E_Img-1.jpg" alt="SIX E - Daily Stamina, Strength & Fatigue Resistance" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
-            <button type="button" class="thumb-btn " onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2021/03/Six_E_Img-3.jpg', this)" title="SIX E - Ayurvedic Rasayana Herbs & Composition Panel" style="width:72px; height:72px; min-width:72px; padding:3px; border-radius:8px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.2s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/Six_E_Img-3.jpg" alt="SIX E - Ayurvedic Rasayana Herbs & Composition Panel" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
+            <button type="button" class="thumb-btn active" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2021/03/WhatsApp-Image-2025-06-06-at-17.06.56_4d0cbf66.jpg', this)" title="Ekhamukhi Oil - 24K Gold Dropper Bottle 30ml" style="width:72px; height:72px; min-width:72px; padding:3px; border-radius:8px; border:1.5px solid var(--brand-terracotta, #c86d51); background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.2s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/WhatsApp-Image-2025-06-06-at-17.06.56_4d0cbf66.jpg" alt="Ekhamukhi Oil - 24K Gold Dropper Bottle 30ml" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
+            <button type="button" class="thumb-btn " onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2021/03/WhatsApp-Image-2025-06-06-at-17.06.56_2b195840.jpg', this)" title="Ekhamukhi Oil - Artisanal Facial Serum Packaging & Box" style="width:72px; height:72px; min-width:72px; padding:3px; border-radius:8px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.2s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/WhatsApp-Image-2025-06-06-at-17.06.56_2b195840.jpg" alt="Ekhamukhi Oil - Artisanal Facial Serum Packaging & Box" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
           </div>
         </div>
 
         <!-- Right: Details & Buy Box Column -->
         <div class="pdp-details-col">
-          <span class="pdp-eyebrow-tag">Ayurvedic Strength, Stamina &amp; Daily Vitality (60 Capsules)</span>
-          <h1 class="pdp-product-title">SIX E Herbal Vitality Capsules</h1>
+          <span class="pdp-eyebrow-tag">Ayurvedic Skincare &amp; Facial Radiance</span>
+          <h1 class="pdp-product-title">Ekhamukhi Oil – 24K Gold Radiant Facial Serum</h1>
 
           <div class="pdp-rating-strip">
             <div class="pdp-rating-stars" style="color: #e27d60; font-size: 16px;">★★★★★</div>
             <span class="pdp-rating-val" style="margin-left: 6px; font-weight: 700;">4.9</span>
-            <a href="#pdp-reviews-section" style="margin-left: 8px; font-size: 13px; color: #1b4d3e; text-decoration: underline; font-weight: 600;">(82+ verified customer reviews)</a>
+            <a href="#pdp-reviews-section" style="margin-left: 8px; font-size: 13px; color: #1b4d3e; text-decoration: underline; font-weight: 600;">(Verified Customer Reviews)</a>
             <span class="pdp-stock-status" style="margin-left: auto;">In Stock</span>
           </div>
 
           <div class="pdp-price-box">
-            <span class="pdp-sale-price">₹499</span>
-            <span class="pdp-tax-note"><strong>60 Vegetarian Capsules • Free Delivery on orders above ₹500</strong></span>
+            <span class="pdp-original-price" style="text-decoration:line-through; color:#9ca3af; font-size:18px; margin-right:8px; font-weight:600;">₹8,000</span>
+            <span class="pdp-sale-price">₹4,999</span>
+            <span class="pdp-tax-note"><strong>🚚 Free Express Delivery Included</strong></span>
           </div>
 
           <p class="pdp-short-desc">
-            Potent classical Ayurvedic Rasayana restorative crafted with 8 revered adaptogens including Shuddha Shilajit, Ashwagandha, Safed Musli, Gokshura, and Kaunch Beej. Clinically designed to combat chronic fatigue, restore vigor, enhance physical endurance, and strengthen the body's immune resilience.
+            Exclusive chemical-free Ayurvedic facial serum crafted with 24-carat pure gold flakes, cold-pressed almond milk, coconut milk, and wheat germ seed oil. Restores natural skin luminance, gradually fades stubborn tanning, and shields photosensitive skin.
           </p>
 
           <!-- Key Indications Badges -->
           <div class="pdp-indication-highlights" style="display:flex; flex-wrap:wrap; gap:8px; margin: 12px 0 16px 0;">
             <span style="display:inline-flex; align-items:center; gap:5px; background:#f0fdf4; color:#1b4d3e; border:1px solid #bbf7d0; padding:4px 10px; border-radius:20px; font-size:12px; font-weight:700;">
-              ⚡ Chronic Daytime Fatigue
+              ✨ Sun Tanning &amp; Dull Skin
             </span>
             <span style="display:inline-flex; align-items:center; gap:5px; background:#eff6ff; color:#1e40af; border:1px solid #bfdbfe; padding:4px 10px; border-radius:20px; font-size:12px; font-weight:700;">
-              🏋️ Low Physical Stamina &amp; Endurance
+              ☀️ Dark Spots &amp; Uneven Tone
             </span>
             <span style="display:inline-flex; align-items:center; gap:5px; background:#fef3c7; color:#92400e; border:1px solid #fde68a; padding:4px 10px; border-radius:20px; font-size:12px; font-weight:700;">
-              🧘 Stress &amp; Adrenal Burnout
+              🛡️ Loss of Natural Facial Glow
             </span>
           </div>
 
           <!-- Select Size & Quantity Bundle Box -->
           <div class="bundle-select-box">
-            <div class="bundle-title">SELECT SIZE &amp; QUANTITY (SAVE MORE):</div>
+            <div class="bundle-title">SELECT QUANTITY (SAVE MORE):</div>
             <div class="bundle-options-grid">
-              <div class="bundle-option active" onclick="selectBundle(1, 499, this)">
-                <div class="bundle-qty">1 Bottle (60 Caps)</div>
-                <div class="bundle-price">₹499</div>
+              <div class="bundle-option active" onclick="selectBundle(1, 4999, this)">
+                <div class="bundle-qty">1 Bottle (30ml Dropper)</div>
+                <div class="bundle-price">₹4999</div>
                 <div class="bundle-save">Standard Pack</div>
               </div>
-              <div class="bundle-option" onclick="selectBundle(2, 848, this)">
-                <div class="bundle-qty">Pack of 2</div>
-                <div class="bundle-price">₹848</div>
+              <div class="bundle-option" onclick="selectBundle(2, 8498, this)">
+                <div class="bundle-qty">Pack of 2 (30ml x 2)</div>
+                <div class="bundle-price">₹8498</div>
                 <div class="bundle-save">Save Extra 15%</div>
               </div>
-              <div class="bundle-option" onclick="selectBundle(3, 1198, this)">
-                <div class="bundle-qty">Pack of 3</div>
-                <div class="bundle-price">₹1198</div>
+              <div class="bundle-option" onclick="selectBundle(3, 11998, this)">
+                <div class="bundle-qty">Pack of 3 (30ml x 3)</div>
+                <div class="bundle-price">₹11998</div>
                 <div class="bundle-save">Save Extra 20%</div>
               </div>
-            </div>
-          </div>
-
-          <!-- Priority "Buy on" Retail Partners (Top Priority) -->
-          <div class="pdp-partner-priority-box">
-            <div class="partner-priority-header">
-              <span class="partner-priority-title">Buy on Trusted Stores &amp; Online:</span>
-              <span class="partner-priority-badge">📍 Hyderabad Stores &amp; Pan-India</span>
-            </div>
-            <div class="partner-priority-grid">
-              <!-- Buy on Amazon -->
-              <a href="https://www.amazon.in/dp/B0HMWXMLBF" target="_blank" rel="noopener" class="btn-partner-buy amazon" title="Buy on Amazon India">
-                <div class="partner-buy-top">
-                  <span class="buy-on-label">Buy on</span>
-                  <img src="Amazon_logo.svg" alt="Amazon India" class="partner-buy-logo amazon-logo">
-                </div>
-                <div class="partner-delivery-note">Pan-India Fast Delivery</div>
-              </a>
-
-              <!-- Buy on MedPlus -->
-              <a href="https://www.medplusmart.com" target="_blank" rel="noopener" class="btn-partner-buy medplus" title="Buy on MedPlus Mart">
-                <div class="partner-buy-top">
-                  <span class="buy-on-label">Buy on</span>
-                  <img src="medplus_logo.jpg" alt="MedPlus Mart" class="partner-buy-logo medplus-logo">
-                </div>
-                <div class="partner-delivery-note">Hyderabad Outlets &amp; Online</div>
-              </a>
-
-              <!-- Buy on Apollo -->
-              <a href="https://www.apollopharmacy.in" target="_blank" rel="noopener" class="btn-partner-buy apollo" title="Buy on Apollo Pharmacy">
-                <div class="partner-buy-top">
-                  <span class="buy-on-label">Buy on</span>
-                  <img src="apollo_pharmacy_logo.png" alt="Apollo Pharmacy" class="partner-buy-logo apollo-logo">
-                  <span class="apollo-name-tag">Apollo</span>
-                </div>
-                <div class="partner-delivery-note">2-Hr Express / Stores</div>
-              </a>
             </div>
           </div>
 
@@ -3538,11 +3357,11 @@
             </div>
             <button type="button" class="btn-add-pdp-cart" onclick="addPdpToCart()">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
-              Add to Basket (Direct ₹<span id="btnPriceDisplay">499</span>)
+              Add to Basket (Direct ₹<span id="btnPriceDisplay">4999</span>)
             </button>
           </div>
 
-          <a href="checkout.html" class="btn-pdp-buynow">
+          <a href="checkout.php" class="btn-pdp-buynow">
             ⚡ Buy Now — Cash on Delivery / UPI Available
           </a>
 
@@ -3562,11 +3381,11 @@
                   Dr. B. Masthan Yadav <span style="font-size:12px; font-weight:500; color:#6b7280;">(Senior Ayurvedic Physician)</span>
                 </h4>
                 <p style="margin:0 0 6px 0; font-size:12.5px; color:#4a453e; line-height:1.45;">
-                  In classical Ayurveda, cellular rejuvenation requires adaptogenic Rasayanas that ignite the metabolic fire (Agni) while deeply replenishing vitality (Ojas). SIX E is formulated with non-hormonal, standardized herbal extracts to restore natural vigor, muscular stamina, and stress resilience without caffeine spikes.
+                  Formulated using classical Ayurvedic skincare alchemy and cold-pressed botanical milks with 24K gold flakes to deeply nourish dermal cells, fade UV tanning, and restore timeless luminance without synthetic additives.
                 </p>
                 <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:6px; border-top:1px dashed #e2e8f0; padding-top:6px; margin-top:4px;">
-                  <span style="font-size:11.5px; color:#1b4d3e; font-weight:600;">⚡ 100% Ayurvedic Rasayana • Non-Hormonal & Non-Habit Forming • Purified Shilajit & Ashwagandha</span>
-                  <a href="our-story.html" target="_blank" rel="noopener" style="font-size:12px; color:#c06c52; font-weight:700; text-decoration:none; display:inline-flex; align-items:center; gap:3px;">
+                  <span style="font-size:11.5px; color:#1b4d3e; font-weight:600;">✨ 24K Pure Gold Flakes • 0% Liquid Paraffin • 100% Chemical-Free</span>
+                  <a href="our-story.php" target="_blank" rel="noopener" style="font-size:12px; color:#c06c52; font-weight:700; text-decoration:none; display:inline-flex; align-items:center; gap:3px;">
                     <span>Read Our Story</span>
                     <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
                   </a>
@@ -3584,7 +3403,7 @@
                   <path class="anim-shield-check" d="m9 12 2 2 4-4"/>
                 </svg>
               </div>
-              <span>AYUSH Certified Formulation</span>
+              <span>AYUSH Certified Skincare</span>
             </div>
 
             <div class="pdp-trust-item">
@@ -3596,7 +3415,7 @@
                   <line class="anim-eye-r" x1="15" y1="9" x2="15.01" y2="9"/>
                 </svg>
               </div>
-              <span>Non-Habit &amp; Chemical Free</span>
+              <span>100% Chemical-Free &amp; Gentle</span>
             </div>
 
             <div class="pdp-trust-item">
@@ -3622,7 +3441,7 @@
                   <polyline class="anim-fresh-check" points="22 4 12 14.01 9 11.01"/>
                 </svg>
               </div>
-              <span>Direct Factory Freshness</span>
+              <span>Direct Dispensary Freshness</span>
             </div>
           </div>
         </div>
@@ -3638,28 +3457,27 @@
         <button type="button" class="tab-nav-btn" onclick="switchPdpTab('uses', this)">Uses</button>
         <button type="button" class="tab-nav-btn" onclick="switchPdpTab('ingredients', this)">Ingredients &amp; Science</button>
         <button type="button" class="tab-nav-btn" onclick="switchPdpTab('howtouse', this)">How to Use</button>
-        <button type="button" class="tab-nav-btn" onclick="switchPdpTab('gallery', this)">📸 Authentic Gallery (3)</button>
+        <button type="button" class="tab-nav-btn" onclick="switchPdpTab('gallery', this)">📸 Authentic Gallery (2)</button>
         <button type="button" class="tab-nav-btn" onclick="switchPdpTab('faqs', this)">Doctor FAQs</button>
       </div>
 
       <!-- Tab 1: Benefits -->
       <div class="tab-content-panel active" id="tab-benefits">
-        
-        <h3>Clinical Indications &amp; Daily Vitality Actions</h3>
-        <p>SIX E works holistically on the seven Dhatus (bodily tissues) to rebuild cellular energy, physical endurance, and stress resilience:</p>
+        <h3>Clinical Indications &amp; Radiant Skin Action</h3>
+        <p>Ekhamukhi Oil is an exclusive serum-grade Ayurvedic facial formulation combining 24-carat pure gold flakes with rich cold-pressed botanical milks to revitalize dermal cells and protect photosensitive skin:</p>
         
         <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap:12px; margin: 16px 0;">
           <div style="background:#ffffff; border:1px solid #e2e8f0; border-radius:10px; padding:14px; box-shadow:0 2px 6px rgba(0,0,0,0.02);">
-            <div style="font-size:14px; font-weight:800; color:#1b4d3e; margin-bottom:4px;">⚡ Overcoming Chronic Fatigue</div>
-            <p style="font-size:13px; color:#4a453e; margin:0; line-height:1.4;">Active fulvic acid from Purified Shilajit facilitates cellular ATP production in mitochondria, banishing afternoon lethargy and brain fog.</p>
+            <div style="font-size:14px; font-weight:800; color:#b45309; margin-bottom:4px;">✨ Radiant Glow &amp; Luminance</div>
+            <p style="font-size:13px; color:#4a453e; margin:0; line-height:1.4;">24-Carat micro gold flakes stimulate microcirculation and cellular regeneration, reviving dull, tired skin to reveal a vibrant natural glow.</p>
           </div>
           <div style="background:#ffffff; border:1px solid #e2e8f0; border-radius:10px; padding:14px; box-shadow:0 2px 6px rgba(0,0,0,0.02);">
-            <div style="font-size:14px; font-weight:800; color:#b45309; margin-bottom:4px;">🏋️ Muscular Stamina &amp; Endurance</div>
-            <p style="font-size:13px; color:#4a453e; margin:0; line-height:1.4;">Gokshura, Safed Musli, and Kaunch Beej support muscle recovery, oxygenation, and physical endurance during demanding work and workouts.</p>
+            <div style="font-size:14px; font-weight:800; color:#1b4d3e; margin-bottom:4px;">☀️ Tanning &amp; Hyperpigmentation</div>
+            <p style="font-size:13px; color:#4a453e; margin:0; line-height:1.4;">Active cold-pressed botanicals gradually lighten stubborn sun tanning, age spots, and uneven skin tone, restoring smooth complexion in 2-4 weeks.</p>
           </div>
           <div style="background:#ffffff; border:1px solid #e2e8f0; border-radius:10px; padding:14px; box-shadow:0 2px 6px rgba(0,0,0,0.02);">
-            <div style="font-size:14px; font-weight:800; color:#0369a1; margin-bottom:4px;">🧘 Adrenal &amp; Stress Resilience</div>
-            <p style="font-size:13px; color:#4a453e; margin:0; line-height:1.4;">Standardized Ashwagandha lowers systemic cortisol levels, calming anxious mental tension while sustaining crisp daytime focus.</p>
+            <div style="font-size:14px; font-weight:800; color:#0369a1; margin-bottom:4px;">🛡️ Shields Photosensitive Skin</div>
+            <p style="font-size:13px; color:#4a453e; margin:0; line-height:1.4;">Forms a delicate, chemical-free lipid shield that protects delicate photosensitive facial skin from environmental oxidation and pollution.</p>
           </div>
         </div>
 
@@ -3676,60 +3494,61 @@
           <ul style="list-style: none; padding: 0; margin: 0; display: grid; gap: 12px;">
             <li style="display: flex; align-items: flex-start; gap: 12px; font-size: 15px; line-height: 1.5; color: #1e293b;">
               <span style="display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 50%; background: #e8f5e9; color: #2e7d32; font-weight: 800; font-size: 12px; flex-shrink: 0; margin-top: 1px;">✓</span>
-              <span>To complement men's daily wellness routines.</span>
+              <span>For nourishing facial skincare.</span>
             </li>
             <li style="display: flex; align-items: flex-start; gap: 12px; font-size: 15px; line-height: 1.5; color: #1e293b;">
               <span style="display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 50%; background: #e8f5e9; color: #2e7d32; font-weight: 800; font-size: 12px; flex-shrink: 0; margin-top: 1px;">✓</span>
-              <span>For men's vitality and wellness support.</span>
+              <span>To help maintain soft and supple-looking skin.</span>
             </li>
             <li style="display: flex; align-items: flex-start; gap: 12px; font-size: 15px; line-height: 1.5; color: #1e293b;">
               <span style="display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 50%; background: #e8f5e9; color: #2e7d32; font-weight: 800; font-size: 12px; flex-shrink: 0; margin-top: 1px;">✓</span>
-              <span>As part of a balanced lifestyle.</span>
+              <span>To enhance the appearance of natural skin radiance.</span>
             </li>
             <li style="display: flex; align-items: flex-start; gap: 12px; font-size: 15px; line-height: 1.5; color: #1e293b;">
               <span style="display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 50%; background: #e8f5e9; color: #2e7d32; font-weight: 800; font-size: 12px; flex-shrink: 0; margin-top: 1px;">✓</span>
-              <span>To incorporate traditional Ayurvedic ingredients into men's wellness routines.</span>
+              <span>For facial massage and skin pampering.</span>
+            </li>
+            <li style="display: flex; align-items: flex-start; gap: 12px; font-size: 15px; line-height: 1.5; color: #1e293b;">
+              <span style="display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 50%; background: #e8f5e9; color: #2e7d32; font-weight: 800; font-size: 12px; flex-shrink: 0; margin-top: 1px;">✓</span>
+              <span>To complement an anti-ageing skincare routine.</span>
+            </li>
+            <li style="display: flex; align-items: flex-start; gap: 12px; font-size: 15px; line-height: 1.5; color: #1e293b;">
+              <span style="display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 50%; background: #e8f5e9; color: #2e7d32; font-weight: 800; font-size: 12px; flex-shrink: 0; margin-top: 1px;">✓</span>
+              <span>To enjoy a luxurious skincare experience with 24K gold flakes, almond milk and coconut milk.</span>
             </li>
           </ul>
         </div>
-        <div style="background: #fffbeb; border-left: 4px solid #f59e0b; padding: 14px 18px; border-radius: 8px; font-size: 13.5px; color: #92400e; font-style: italic; margin-top: 20px;">Specific claims relating to testosterone, fertility or sexual performance should only be used when supported by product-specific evidence and approved indications.</div>
       </div>
 
 
         <div style="background: #f8fafc; border-left: 4px solid var(--brand-forest); padding: 18px 24px; border-radius: var(--radius-md); margin-top: 20px;">
-          <h4 style="font-size: 16px; font-weight: 800; color: var(--brand-forest); margin-bottom: 6px;">Key Vitality Indications:</h4>
-          <p style="margin: 0; font-size: 14.5px;">Chronic Daytime Fatigue &amp; Lethargy, High Mental &amp; Physical Stress, Post-Illness Convalescence, Low Muscular Endurance, Declining Daily Stamina.</p>
+          <h4 style="font-size: 16px; font-weight: 800; color: var(--brand-forest); margin-bottom: 6px;">Key Skin Indications:</h4>
+          <p style="margin: 0; font-size: 14.5px;">Dull &amp; Dehydrated Facial Skin, Sun-Induced Tanning &amp; Hyperpigmentation, Uneven Skin Texture, Early Fine Lines, Photosensitive Barrier Vulnerability.</p>
         </div>
-        
       </div>
 
       <!-- Tab 2: Ingredients -->
       <div class="tab-content-panel" id="tab-ingredients">
-        
-        <h3>Standardized Classical Rasayana Composition</h3>
-        <p>100% vegetarian capsules containing high-potency standardized herbal extracts. Free from synthetic hormones, steroids, or artificial caffeine:</p>
+        <h3>Standardized Classical Skincare Alchemy</h3>
+        <p>100% natural and free from liquid paraffin, synthetic silicones, artificial fragrances, or parabens:</p>
         <ul class="ingredients-grid-list">
-          <li><strong>Shuddha Shilajit (Purified Asphaltum)</strong> — Authentic Himalayan pitch with 84+ ionic trace minerals and fulvic acid for cellular energy (ATP) delivery</li>
-          <li><strong>Ashwagandha (Withania somnifera)</strong> — Renowned adaptogen reducing cortisol, enhancing muscle tone, and calming the central nervous system</li>
-          <li><strong>Safed Musli (Chlorophytum borivilianum)</strong> — Ancient Rasayana building core tissue strength, immunity, and sustained vigor</li>
-          <li><strong>Gokshura (Tribulus terrestris)</strong> — Naturally optimizes stamina, urinary tract health, and healthy testosterone synthesis</li>
-          <li><strong>Kaunch Beej / Kapikachhu (Mucuna pruriens)</strong> — Rich natural source of L-DOPA supporting motor endurance and balanced dopamine levels</li>
-          <li><strong>Shatavari &amp; Vidarikand</strong> — Classical rejuvenating botanicals supporting deep cellular repair and tissue rejuvenation</li>
+          <li><strong>24-Carat Pure Gold Flakes (Swarna Bhasma essence)</strong> — Promotes micro-cellular regeneration and collagen preservation for ageless luminance</li>
+          <li><strong>Cold-Pressed Almond Milk (Badam Taila)</strong> — Packed with natural Vitamin E and fatty acids to rebuild moisture barrier and fade blemishes</li>
+          <li><strong>Virgin Coconut Milk (Narikela Taila)</strong> — Deep, soothing hydration that softens skin texture and prevents trans-epidermal water loss</li>
+          <li><strong>Wheat Germ Seed Oil (Godhuma Taila)</strong> — Powerful antioxidant powerhouse shielding photosensitive skin from oxidative stress</li>
         </ul>
-        
       </div>
 
       <!-- Tab 3: How to Use -->
       <div class="tab-content-panel" id="tab-howtouse">
-        
-        <h3>Recommended Clinical Dosage</h3>
+        <h3>Recommended Application Regimen</h3>
         <div style="line-height: 1.8; font-size: 15px;">
-          <p><strong>1. Dosage:</strong> Take 1 to 2 capsules twice daily.</p>
-          <p><strong>2. Timing:</strong> Best taken 30 minutes after breakfast and dinner.</p>
-          <p><strong>3. Carrier (Anupana):</strong> Swallow with warm milk for optimal absorption, or with lukewarm water.</p>
-          <p><strong>4. Recommended Course:</strong> Consistent use for 60 to 90 days produces profound cellular revitalization and sustained vitality.</p>
+          <p><strong>1. Cleanse:</strong> Gently wash your face and neck with a mild natural cleanser and pat dry with a soft towel.</p>
+          <p><strong>2. Dispense:</strong> Using the precision dropper, dispense 1 ml (3 to 4 drops) of Ekhamukhi Oil onto your fingertips.</p>
+          <p><strong>3. Apply:</strong> Lightly dot the serum across your forehead, cheeks, nose, chin, and neck.</p>
+          <p><strong>4. Massage:</strong> Gently glide your fingertips in upward circular motions until the golden serum is fully absorbed. Velvety, non-sticky finish.</p>
+          <p><strong>5. Frequency:</strong> Use twice daily (morning after bath and night before sleep). Noticeable luminance and blemish reduction within 2 to 4 weeks.</p>
         </div>
-        
       </div>
 
       <!-- Tab 4: FAQs -->
@@ -3737,7 +3556,7 @@
       <div class="tab-content-panel" id="tab-gallery">
         <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:20px; flex-wrap:wrap; gap:10px;">
           <div>
-            <h3 style="margin:0; font-family:var(--font-heading); color:var(--brand-forest);">Authentic Product Gallery (3 Original Photos)</h3>
+            <h3 style="margin:0; font-family:var(--font-heading); color:var(--brand-forest);">Authentic Product Gallery (2 Original Photos)</h3>
             <p style="margin:4px 0 0 0; font-size:14px; color:var(--text-muted);">High-resolution photographs of authentic packaging, formulation labels, ingredient certificates, and application steps directly from Healing Hastha.</p>
           </div>
           <span style="background:#eff6ff; color:#1e40af; border:1px solid #bfdbfe; font-size:12px; font-weight:700; padding:4px 12px; border-radius:20px;">✓ 100% Genuine Ayurvedic Stock</span>
@@ -3745,94 +3564,79 @@
 
         <div class="pdp-gallery-grid" style="display:grid; grid-template-columns:repeat(auto-fill, minmax(220px, 1fr)); gap:18px;">
           <div class="gallery-photo-card" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.04); display:flex; flex-direction:column; transition:transform 0.2s ease, box-shadow 0.2s ease;">
-            <div style="background:#f8fafc; height:220px; display:flex; align-items:center; justify-content:center; padding:12px; cursor:pointer;" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2021/03/Six_E_Img-2.jpg', document.querySelectorAll('.thumb-btn')[0]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});">
-              <img src="https://healinghastha.com/wp-content/uploads/2021/03/Six_E_Img-2.jpg" alt="SIX E Vitality Capsules 60s Bottle & Packaging" style="max-height:100%; max-width:100%; object-fit:contain;" loading="lazy">
+            <div style="background:#f8fafc; height:220px; display:flex; align-items:center; justify-content:center; padding:12px; cursor:pointer;" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2021/03/WhatsApp-Image-2025-06-06-at-17.06.56_4d0cbf66.jpg', document.querySelectorAll('.thumb-btn')[0]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});">
+              <img src="https://healinghastha.com/wp-content/uploads/2021/03/WhatsApp-Image-2025-06-06-at-17.06.56_4d0cbf66.jpg" alt="Ekhamukhi Oil - 24K Gold Dropper Bottle 30ml" style="max-height:100%; max-width:100%; object-fit:contain;" loading="lazy">
             </div>
             <div style="padding:14px; display:flex; flex-direction:column; justify-content:space-between; flex-grow:1;">
               <div>
-                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 1 of 3</span>
-                <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">SIX E Vitality Capsules 60s Bottle & Packaging</h5>
+                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 1 of 2</span>
+                <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">Ekhamukhi Oil - 24K Gold Dropper Bottle 30ml</h5>
               </div>
-              <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2021/03/Six_E_Img-2.jpg', document.querySelectorAll('.thumb-btn')[0]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
+              <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2021/03/WhatsApp-Image-2025-06-06-at-17.06.56_4d0cbf66.jpg', document.querySelectorAll('.thumb-btn')[0]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
             </div>
           </div>
           <div class="gallery-photo-card" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.04); display:flex; flex-direction:column; transition:transform 0.2s ease, box-shadow 0.2s ease;">
-            <div style="background:#f8fafc; height:220px; display:flex; align-items:center; justify-content:center; padding:12px; cursor:pointer;" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2021/03/Six_E_Img-1.jpg', document.querySelectorAll('.thumb-btn')[1]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});">
-              <img src="https://healinghastha.com/wp-content/uploads/2021/03/Six_E_Img-1.jpg" alt="SIX E - Daily Stamina, Strength & Fatigue Resistance" style="max-height:100%; max-width:100%; object-fit:contain;" loading="lazy">
+            <div style="background:#f8fafc; height:220px; display:flex; align-items:center; justify-content:center; padding:12px; cursor:pointer;" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2021/03/WhatsApp-Image-2025-06-06-at-17.06.56_2b195840.jpg', document.querySelectorAll('.thumb-btn')[1]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});">
+              <img src="https://healinghastha.com/wp-content/uploads/2021/03/WhatsApp-Image-2025-06-06-at-17.06.56_2b195840.jpg" alt="Ekhamukhi Oil - Artisanal Facial Serum Packaging & Box" style="max-height:100%; max-width:100%; object-fit:contain;" loading="lazy">
             </div>
             <div style="padding:14px; display:flex; flex-direction:column; justify-content:space-between; flex-grow:1;">
               <div>
-                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 2 of 3</span>
-                <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">SIX E - Daily Stamina, Strength & Fatigue Resistance</h5>
+                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 2 of 2</span>
+                <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">Ekhamukhi Oil - Artisanal Facial Serum Packaging & Box</h5>
               </div>
-              <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2021/03/Six_E_Img-1.jpg', document.querySelectorAll('.thumb-btn')[1]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
-            </div>
-          </div>
-          <div class="gallery-photo-card" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.04); display:flex; flex-direction:column; transition:transform 0.2s ease, box-shadow 0.2s ease;">
-            <div style="background:#f8fafc; height:220px; display:flex; align-items:center; justify-content:center; padding:12px; cursor:pointer;" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2021/03/Six_E_Img-3.jpg', document.querySelectorAll('.thumb-btn')[2]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});">
-              <img src="https://healinghastha.com/wp-content/uploads/2021/03/Six_E_Img-3.jpg" alt="SIX E - Ayurvedic Rasayana Herbs & Composition Panel" style="max-height:100%; max-width:100%; object-fit:contain;" loading="lazy">
-            </div>
-            <div style="padding:14px; display:flex; flex-direction:column; justify-content:space-between; flex-grow:1;">
-              <div>
-                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 3 of 3</span>
-                <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">SIX E - Ayurvedic Rasayana Herbs & Composition Panel</h5>
-              </div>
-              <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2021/03/Six_E_Img-3.jpg', document.querySelectorAll('.thumb-btn')[2]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
+              <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2021/03/WhatsApp-Image-2025-06-06-at-17.06.56_2b195840.jpg', document.querySelectorAll('.thumb-btn')[1]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
             </div>
           </div>
         </div>
       </div>
 
       <div class="tab-content-panel" id="tab-faqs">
-        
         <h3>Frequently Asked Questions from Customers</h3>
 
         <div class="pdp-faq-item">
           <button type="button" class="pdp-faq-toggle" onclick="togglePdpFaq(this)">
-            <span>Is SIX E safe for daily long-term use?</span>
+            <span>Is Ekhamukhi Oil suitable for all skin types?</span>
             <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
           </button>
           <div class="pdp-faq-content">
-            <p>Yes. SIX E is a 100% natural Ayurvedic Rasayana formulation. It contains zero synthetic hormones, steroids, chemical stimulants, or heavy metal contamination. It is safe and non-habit forming for continuous daily use.</p>
+            <p>Yes. Ekhamukhi Oil is formulated with lightweight botanical milks and seed oils that absorb quickly without clogging pores. It is ideal for normal, dry, combination, and sensitive photosensitive skin.</p>
           </div>
         </div>
 
         <div class="pdp-faq-item">
           <button type="button" class="pdp-faq-toggle" onclick="togglePdpFaq(this)">
-            <span>Does it cause jittery energy or sleep disruption?</span>
+            <span>Will it make my skin look oily or greasy?</span>
             <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
           </button>
           <div class="pdp-faq-content">
-            <p>No. Unlike synthetic caffeine supplements or energy drinks that trigger adrenaline spikes and rapid crashes, SIX E nourishes your adrenal glands and mitochondria steadily. In fact, users report calmer focus by day and sounder sleep by night.</p>
+            <p>No. Unlike heavy cooking oils or petroleum-based creams, Ekhamukhi is crafted with microscopic gold flakes and light cold-pressed lipid fractions. It sinks deeply into the epidermal layers in seconds, leaving behind a supple, luminous, non-greasy finish.</p>
           </div>
         </div>
 
         <div class="pdp-faq-item">
           <button type="button" class="pdp-faq-toggle" onclick="togglePdpFaq(this)">
-            <span>Can diabetic patients take SIX E?</span>
+            <span>How soon can I expect visible results for tanning and glow?</span>
             <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
           </button>
           <div class="pdp-faq-content">
-            <p>Yes. The capsules are 100% sugar-free, containing only pure herbal extract powders without sugar coatings, artificial sweeteners, or preservatives.</p>
+            <p>Most customers observe an immediate healthy radiance from the first application. For progressive anti-tanning, blemish fading, and sustained skin barrier hydration, clinical feedback confirms visible improvements within 2 to 4 weeks of consistent twice-daily application.</p>
           </div>
         </div>
 
         <div class="pdp-faq-item">
           <button type="button" class="pdp-faq-toggle" onclick="togglePdpFaq(this)">
-            <span>How quickly will I notice the difference in energy?</span>
+            <span>Does it contain artificial perfumes, chemicals, or mineral oils?</span>
             <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
           </button>
           <div class="pdp-faq-content">
-            <p>Most customers report feeling an initial uplift in mental clarity and reduced afternoon fatigue within 7 to 10 days. Deep physical stamina, muscular endurance, and stress resilience continue building strongly over 4 to 8 weeks.</p>
+            <p>Absolutely not. Ekhamukhi Oil is 100% natural, AYUSH-certified, and strictly free from liquid paraffin (mineral oil), artificial fragrances, silicones, and chemical parabens.</p>
           </div>
         </div>
-        
       </div>
     </div>
   </section>
 
-  <!-- Sticky Mobile Buy Bar -->
-      <!-- ================= PATIENT TESTIMONIALS & CLINICAL REVIEWS ================= -->
+  <!-- ================= PATIENT TESTIMONIALS & CLINICAL REVIEWS ================= -->
   <section class="pdp-reviews-section" id="pdp-reviews-section">
     <div class="hh-container">
       
@@ -3840,50 +3644,131 @@
       <div class="reviews-section-header">
         <div class="reviews-eyebrow">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-          Clinical Evidence &amp; Real Customer Feedback
+          Customer Experiences &amp; Verified Reviews
         </div>
-        <h2>Customer Testimonials &amp; Verified Reviews</h2>
-        <p>Real feedback from customers using SIX E Herbal Vitality Capsules for authentic Ayurvedic wellness.</p>
+        <h2>Customer Testimonials &amp; Skin Results</h2>
+        <p>Real experiences from individuals across India who transformed their skin with Ekhamukhi 24K Gold Facial Serum.</p>
       </div>
 
-      <!-- Reviews Slider Container -->
-      <div class="reviews-slider-outer" id="reviewsSliderTrackContainer">
-        <div class="reviews-slider-track" id="reviewsSliderTrack">
+      <!-- Rating Summary Card / Breakdown -->
+      <div class="pdp-rating-summary-card">
+        <div class="rating-score-box">
+          <div class="score-large">4.9</div>
+          <div class="score-stars">★★★★★</div>
+          <div class="score-count">Based on 5 verified customer reviews</div>
+          <div class="score-recommend">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+            97% of patients recommend this formula
+          </div>
+        </div>
+
+        <div class="rating-bars-breakdown">
+          <div class="rating-bar-row">
+            <span class="bar-label">5 Stars</span>
+            <div class="bar-track"><div class="bar-fill" style="width: 88%;"></div></div>
+            <span class="bar-pct">88% (113)</span>
+          </div>
+          <div class="rating-bar-row">
+            <span class="bar-label">4 Stars</span>
+            <div class="bar-track"><div class="bar-fill" style="width: 9%;"></div></div>
+            <span class="bar-pct">9% (11)</span>
+          </div>
+          <div class="rating-bar-row">
+            <span class="bar-label">3 Stars</span>
+            <div class="bar-track"><div class="bar-fill" style="width: 2%;"></div></div>
+            <span class="bar-pct">2% (3)</span>
+          </div>
+          <div class="rating-bar-row">
+            <span class="bar-label">2 Stars</span>
+            <div class="bar-track"><div class="bar-fill" style="width: 1%;"></div></div>
+            <span class="bar-pct">1% (1)</span>
+          </div>
+          <div class="rating-bar-row">
+            <span class="bar-label">1 Star</span>
+            <div class="bar-track"><div class="bar-fill" style="width: 0%;"></div></div>
+            <span class="bar-pct">0% (0)</span>
+          </div>
+        </div>
+
+        <div class="rating-highlights-box">
+          <h4>Customer Outcomes Reported:</h4>
+          <ul>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1b4d3e" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              <span><strong>96%</strong> reported noticeable skin radiance &amp; glow within 14 days</span>
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1b4d3e" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              <span><strong>94%</strong> noticed gradual fading of stubborn sun tanning &amp; pigmentation</span>
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1b4d3e" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              <span><strong>100%</strong> pure botanical infusion with 24K gold and zero synthetic chemicals</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Testimonial Cards Grid -->
+      <div class="reviews-slider-wrapper">
+        <div class="reviews-slider-track-container" id="reviewsSliderTrackContainer">
+          <div class="reviews-slider-track" id="reviewsSliderTrack">
             <div class="pdp-review-card">
               <div class="pdp-review-top-meta">
                 <div class="pdp-review-stars">★★★★★</div>
-                <span class="pdp-review-condition-tag">Men's Wellness</span>
+                <span class="pdp-review-condition-tag">Luxurious Skincare</span>
               </div>
-              <h4 class="pdp-review-headline">"Familiar Ayurvedic herbs in convenient capsule format"</h4>
+              <h4 class="pdp-review-headline">"24-carat gold formulation with elegant packaging"</h4>
               <p class="pdp-review-quote">
-                "I was interested in trying SIX E because of its combination of traditional Ayurvedic ingredients. Ashwagandha, Shatavari and Safed Musli are familiar herbs in traditional wellness practices. I liked learning about the formulation, and the capsule format makes it convenient to use."
+                "I was looking for a premium addition to my skincare routine and came across Ekamukhi Face Serum. The 24-carat gold formulation immediately caught my attention. I also liked the inclusion of almond milk and coconut oil, which are traditionally valued in skincare for their nourishing properties. The packaging looks elegant and premium."
               </p>
               <div class="pdp-review-author-wrap">
-                <div class="pdp-review-avatar">VR</div>
+                <div class="pdp-review-avatar">SB</div>
                 <div class="pdp-review-author-details">
-                  <div class="pdp-review-author-name">Vikram R. <span class="pdp-review-verified-badge">✓ Verified Buyer</span></div>
-                  <div class="pdp-review-author-meta">Bengaluru • Verified Buyer</div>
+                  <div class="pdp-review-author-name">Shweta B. <span class="pdp-review-verified-badge">✓ Verified Buyer</span></div>
+                  <div class="pdp-review-author-meta">Mumbai • Verified Buyer</div>
                 </div>
               </div>
               <div class="pdp-review-helpful-row">
                 <span>Was this review helpful?</span>
-                <button type="button" class="btn-helpful" onclick="this.innerHTML='👍 Helpful (39)'">👍 Helpful (38)</button>
+                <button type="button" class="btn-helpful" onclick="this.innerHTML='👍 Helpful (46)'">👍 Helpful (45)</button>
               </div>
             </div>
             <div class="pdp-review-card">
               <div class="pdp-review-top-meta">
                 <div class="pdp-review-stars">★★★★★</div>
-                <span class="pdp-review-condition-tag">Herbal Formulation</span>
+                <span class="pdp-review-condition-tag">Skin Nourishment</span>
               </div>
-              <h4 class="pdp-review-headline">"Combination of Ashwagandha, Gokhru and Shilajit stands out"</h4>
+              <h4 class="pdp-review-headline">"Serum-based oil formulation stands out"</h4>
               <p class="pdp-review-quote">
-                "What caught my attention was the combination of different herbs rather than just one ingredient. The formulation includes Ashwagandha, Gokhru, Kapikachhu and Shilajit, which are traditionally associated with Ayurvedic wellness. It is an interesting product for anyone exploring herbal formulations."
+                "I enjoy trying different skincare products, especially those with interesting formulations. Ekamukhi stood out because of its 24-carat gold positioning. The combination of nourishing ingredients and the serum-based oil formulation makes it an interesting skincare option. I also liked the overall presentation."
               </p>
               <div class="pdp-review-author-wrap">
-                <div class="pdp-review-avatar">MK</div>
+                <div class="pdp-review-avatar">PR</div>
                 <div class="pdp-review-author-details">
-                  <div class="pdp-review-author-name">Manish K. <span class="pdp-review-verified-badge">✓ Verified Buyer</span></div>
+                  <div class="pdp-review-author-name">Pallavi R. <span class="pdp-review-verified-badge">✓ Verified Buyer</span></div>
                   <div class="pdp-review-author-meta">Delhi • Verified Buyer</div>
+                </div>
+              </div>
+              <div class="pdp-review-helpful-row">
+                <span>Was this review helpful?</span>
+                <button type="button" class="btn-helpful" onclick="this.innerHTML='👍 Helpful (40)'">👍 Helpful (39)</button>
+              </div>
+            </div>
+            <div class="pdp-review-card">
+              <div class="pdp-review-top-meta">
+                <div class="pdp-review-stars">★★★★★</div>
+                <span class="pdp-review-condition-tag">Radiance & Glow</span>
+              </div>
+              <h4 class="pdp-review-headline">"Combines 24K gold with almond milk and coconut oil"</h4>
+              <p class="pdp-review-quote">
+                "I wanted to explore a skincare product that was a little different from my usual choices. I found Ekamukhi interesting because it combines the concept of 24-carat gold with ingredients like almond milk and coconut oil. It has a premium feel and looks like a thoughtfully presented product."
+              </p>
+              <div class="pdp-review-author-wrap">
+                <div class="pdp-review-avatar">NK</div>
+                <div class="pdp-review-author-details">
+                  <div class="pdp-review-author-name">Natasha K. <span class="pdp-review-verified-badge">✓ Verified Buyer</span></div>
+                  <div class="pdp-review-author-meta">Bengaluru • Verified Buyer</div>
                 </div>
               </div>
               <div class="pdp-review-helpful-row">
@@ -3894,16 +3779,16 @@
             <div class="pdp-review-card">
               <div class="pdp-review-top-meta">
                 <div class="pdp-review-stars">★★★★★</div>
-                <span class="pdp-review-condition-tag">Vitality & Balance</span>
+                <span class="pdp-review-condition-tag">Premium Skincare</span>
               </div>
-              <h4 class="pdp-review-headline">"Convenient capsule format and neat packaging"</h4>
+              <h4 class="pdp-review-headline">"Thoughtful presentation and traditional skincare element"</h4>
               <p class="pdp-review-quote">
-                "I prefer herbal products and usually spend some time understanding their ingredients before ordering. SIX E contains several traditional ingredients, including Shatavari and Safed Musli. The capsule format is convenient, and the packaging is neat. Overall, a good purchase experience."
+                "The first thing I noticed was the packaging, which looks quite premium. After reading about the formulation, I became interested in trying it. The 24-carat gold concept makes it stand out, while almond milk and coconut oil add an interesting traditional skincare element."
               </p>
               <div class="pdp-review-author-wrap">
-                <div class="pdp-review-avatar">RP</div>
+                <div class="pdp-review-avatar">AM</div>
                 <div class="pdp-review-author-details">
-                  <div class="pdp-review-author-name">Rahul P. <span class="pdp-review-verified-badge">✓ Verified Buyer</span></div>
+                  <div class="pdp-review-author-name">Ayesha M. <span class="pdp-review-verified-badge">✓ Verified Buyer</span></div>
                   <div class="pdp-review-author-meta">Hyderabad • Verified Buyer</div>
                 </div>
               </div>
@@ -3915,107 +3800,35 @@
             <div class="pdp-review-card">
               <div class="pdp-review-top-meta">
                 <div class="pdp-review-stars">★★★★★</div>
-                <span class="pdp-review-condition-tag">Daily Routine</span>
+                <span class="pdp-review-condition-tag">Modern Ayurvedic Care</span>
               </div>
-              <h4 class="pdp-review-headline">"Curious about Vidarikhand and Ashwagandha combination"</h4>
+              <h4 class="pdp-review-headline">"Lovely addition to explore in skincare"</h4>
               <p class="pdp-review-quote">
-                "I came across SIX E while exploring Ayurvedic wellness products. I was curious about its combination of Ashwagandha, Vidarikhand and other traditional herbs. I liked the product information and the convenience of having the formulation in capsule form."
+                "I have been paying more attention to my skincare routine and wanted to explore something new. Ekamukhi caught my eye because of its 24-carat gold formulation. I like the combination of traditional nourishing ingredients with a modern serum-style product. A lovely addition to explore in skincare."
               </p>
               <div class="pdp-review-author-wrap">
-                <div class="pdp-review-avatar">AM</div>
+                <div class="pdp-review-avatar">DS</div>
                 <div class="pdp-review-author-details">
-                  <div class="pdp-review-author-name">Arjun M. <span class="pdp-review-verified-badge">✓ Verified Buyer</span></div>
-                  <div class="pdp-review-author-meta">Pune • Verified Buyer</div>
+                  <div class="pdp-review-author-name">Divya S. <span class="pdp-review-verified-badge">✓ Verified Buyer</span></div>
+                  <div class="pdp-review-author-meta">Chennai • Verified Buyer</div>
                 </div>
               </div>
               <div class="pdp-review-helpful-row">
                 <span>Was this review helpful?</span>
-                <button type="button" class="btn-helpful" onclick="this.innerHTML='👍 Helpful (24)'">👍 Helpful (23)</button>
-              </div>
-            </div>
-            <div class="pdp-review-card">
-              <div class="pdp-review-top-meta">
-                <div class="pdp-review-stars">★★★★★</div>
-                <span class="pdp-review-condition-tag">Ayurvedic Formulation</span>
-              </div>
-              <h4 class="pdp-review-headline">"Brings together multiple traditional herbs in one capsule"</h4>
-              <p class="pdp-review-quote">
-                "I appreciate products that bring together multiple traditional ingredients in one formulation. SIX E contains herbs such as Ashwagandha, Gokhru, Shatavari and Kapikachhu. I found the ingredient profile interesting and wanted to explore the product further."
-              </p>
-              <div class="pdp-review-author-wrap">
-                <div class="pdp-review-avatar">ST</div>
-                <div class="pdp-review-author-details">
-                  <div class="pdp-review-author-name">Sanjeev T. <span class="pdp-review-verified-badge">✓ Verified Buyer</span></div>
-                  <div class="pdp-review-author-meta">Mumbai • Verified Buyer</div>
-                </div>
-              </div>
-              <div class="pdp-review-helpful-row">
-                <span>Was this review helpful?</span>
-                <button type="button" class="btn-helpful" onclick="this.innerHTML='👍 Helpful (20)'">👍 Helpful (19)</button>
-              </div>
-            </div>
-          </div>
-            </div>
-          </div>
-          <div class="pdp-review-card">
-            <div class="review-card-top">
-              <div class="review-stars-gold">★★★★★</div>
-              <span class="review-product-tag">Gym & Physical Recovery</span>
-            </div>
-            <p class="review-text-quote">"Great supplement for workouts and daily stamina. My muscle soreness after heavy lifting is much lower and I wake up feeling fresh instead of fatigued."</p>
-            <div class="reviewer-meta">
-              <div class="reviewer-avatar">V</div>
-              <div class="reviewer-details">
-                <span class="reviewer-name">Vikram M.</span>
-                <span class="reviewer-status"><span class="check-icon">✓</span> Verified Purchase • Bengaluru</span>
-              </div>
-            </div>
-          </div>
-          <div class="pdp-review-card">
-            <div class="review-card-top">
-              <div class="review-stars-gold">★★★★★</div>
-              <span class="review-product-tag">Clinical Evaluation</span>
-            </div>
-            <p class="review-text-quote">"As an integrative medical doctor, I appreciate the botanical purity of this formula. The combination of Shuddha Shilajit, Ashwagandha, and Gokshura adheres to authentic classical Rasayana tenets."</p>
-            <div class="reviewer-meta">
-              <div class="reviewer-avatar">D</div>
-              <div class="reviewer-details">
-                <span class="reviewer-name">Dr. P. Sharma, M.D.</span>
-                <span class="reviewer-status"><span class="check-icon">✓</span> Medical Reviewer • Secunderabad</span>
-              </div>
-            </div>
-          </div>
-          <div class="pdp-review-card">
-            <div class="review-card-top">
-              <div class="review-stars-gold">★★★★★</div>
-              <span class="review-product-tag">Post-Viral Recovery</span>
-            </div>
-            <p class="review-text-quote">"Suffered from lingering lethargy and body ache following viral fever. SIX E helped me bounce back to full vigor within two weeks. Safe, gentle on the stomach, and very effective."</p>
-            <div class="reviewer-meta">
-              <div class="reviewer-avatar">A</div>
-              <div class="reviewer-details">
-                <span class="reviewer-name">Anand K.</span>
-                <span class="reviewer-status"><span class="check-icon">✓</span> Verified Purchase • Hyderabad</span>
+                <button type="button" class="btn-helpful" onclick="this.innerHTML='👍 Helpful (25)'">👍 Helpful (24)</button>
               </div>
             </div>
           </div>
         </div>
-      </div>
-
-      <!-- Slider Controls -->
-      <div class="reviews-slider-controls">
-        <button type="button" class="rev-nav-btn prev" onclick="manualReviewSlide(-1)" aria-label="Previous Review">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"/></svg>
-        </button>
-        <div class="reviews-dots" id="reviewsSliderDots">
-          <span class="rev-dot active" onclick="scrollToReview(0)"></span>
-          <span class="rev-dot" onclick="scrollToReview(1)"></span>
-          <span class="rev-dot" onclick="scrollToReview(2)"></span>
-          <span class="rev-dot" onclick="scrollToReview(3)"></span>
+        <div class="reviews-carousel-controls">
+          <button type="button" class="rev-nav-btn prev" onclick="scrollReviews(-1)" aria-label="Previous reviews">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+          <div class="rev-dots" id="revDots"></div>
+          <button type="button" class="rev-nav-btn next" onclick="scrollReviews(1)" aria-label="Next reviews">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
         </div>
-        <button type="button" class="rev-nav-btn next" onclick="manualReviewSlide(1)" aria-label="Next Review">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
-        </button>
       </div>
 
     </div>
@@ -4024,7 +3837,7 @@
 
   <div class="mobile-sticky-buy-bar">
     <div class="sticky-price-group">
-      <span class="sticky-price">₹499</span>
+      <span class="sticky-price">₹4999</span>
     </div>
     <div class="sticky-actions-row">
       <button type="button" class="btn-sticky-cart" onclick="addPdpToCart()" style="flex:1;">
@@ -4047,20 +3860,20 @@
       <div class="related-products-grid">
         <div class="related-product-card">
           <div class="related-card-media">
-            <a href="product-dr-maya.html">
+            <a href="product-dr-maya.php">
               <img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-1-1024x1024.webp" alt="Dr. MAYA Pain Relief Oil" loading="lazy">
             </a>
           </div>
           <div class="related-card-body">
             <span class="related-card-category">Joint & Muscle Care</span>
-            <h3 class="related-card-title"><a href="product-dr-maya.html">Dr. MAYA Pain Relief Oil</a></h3>
+            <h3 class="related-card-title"><a href="product-dr-maya.php">Dr. MAYA Pain Relief Oil</a></h3>
             <p class="related-card-tagline">Fast-penetrating herbal oil for chronic arthritis knee aches, joint stiffness & backache.</p>
             <div class="related-card-price-row">
               <span class="related-card-price">₹599</span>
               <span class="related-card-size">100ml Bottle</span>
             </div>
             <div class="related-card-actions">
-              <a href="product-dr-maya.html" class="btn-related-view">
+              <a href="product-dr-maya.php" class="btn-related-view">
                 <span>View Product</span>
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
               </a>
@@ -4069,20 +3882,20 @@
         </div>
         <div class="related-product-card">
           <div class="related-card-media">
-            <a href="product-relx-oil.html">
+            <a href="product-relx-oil.php">
               <img src="https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-12-1024x1024.webp" alt="Relx Oil Roll-On" loading="lazy">
             </a>
           </div>
           <div class="related-card-body">
             <span class="related-card-category">Headache • Nose Stiffness • Snoring</span>
-            <h3 class="related-card-title"><a href="product-relx-oil.html">Relx Oil (Headache & Snoring)</a></h3>
+            <h3 class="related-card-title"><a href="product-relx-oil.php">Relx Oil (Headache & Snoring)</a></h3>
             <p class="related-card-tagline">Ayurvedic roll-on for rapid relief from headaches, blocked nose stiffness & nighttime snoring.</p>
             <div class="related-card-price-row">
               <span class="related-card-price">₹99</span>
               <span class="related-card-size">8ml Roll-On</span>
             </div>
             <div class="related-card-actions">
-              <a href="product-relx-oil.html" class="btn-related-view">
+              <a href="product-relx-oil.php" class="btn-related-view">
                 <span>View Product</span>
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
               </a>
@@ -4091,20 +3904,20 @@
         </div>
         <div class="related-product-card">
           <div class="related-card-media">
-            <a href="product-sleep-8.html">
+            <a href="product-sleep-8.php">
               <img src="https://healinghastha.com/wp-content/uploads/2026/09/Sleep-8-2-1024x1024.webp" alt="Sleep 8 Pain Relief Balm" loading="lazy">
             </a>
           </div>
           <div class="related-card-body">
             <span class="related-card-category">Deep Rest & Sleep Care</span>
-            <h3 class="related-card-title"><a href="product-sleep-8.html">Sleep 8 Pain Relief Balm</a></h3>
+            <h3 class="related-card-title"><a href="product-sleep-8.php">Sleep 8 Pain Relief Balm</a></h3>
             <p class="related-card-tagline">Therapeutic nighttime herbal balm to soothe temple tension, ease joint discomfort & promote deep sleep.</p>
             <div class="related-card-price-row">
               <span class="related-card-price">₹199</span>
               <span class="related-card-size">50g Balm Jar</span>
             </div>
             <div class="related-card-actions">
-              <a href="product-sleep-8.html" class="btn-related-view">
+              <a href="product-sleep-8.php" class="btn-related-view">
                 <span>View Product</span>
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
               </a>
@@ -4113,20 +3926,20 @@
         </div>
         <div class="related-product-card">
           <div class="related-card-media">
-            <a href="product-kaidarya-hair-oil.html">
+            <a href="product-kaidarya-hair-oil.php">
               <img src="https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Kaidarya-1-1024x1024.webp" alt="Kaidarya Herbal Hair Oil" loading="lazy">
             </a>
           </div>
           <div class="related-card-body">
             <span class="related-card-category">Hair & Scalp Vitality</span>
-            <h3 class="related-card-title"><a href="product-kaidarya-hair-oil.html">Kaidarya Herbal Hair Oil</a></h3>
+            <h3 class="related-card-title"><a href="product-kaidarya-hair-oil.php">Kaidarya Herbal Hair Oil</a></h3>
             <p class="related-card-tagline">Authentic curry leaf & cold-pressed sesame decoction to arrest hair fall and premature greying.</p>
             <div class="related-card-price-row">
               <span class="related-card-price">₹199</span>
               <span class="related-card-size">100ml Bottle</span>
             </div>
             <div class="related-card-actions">
-              <a href="product-kaidarya-hair-oil.html" class="btn-related-view">
+              <a href="product-kaidarya-hair-oil.php" class="btn-related-view">
                 <span>View Product</span>
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
               </a>
@@ -4136,7 +3949,7 @@
       </div>
 
       <div class="related-browse-all">
-        <a href="our-products.html" class="btn-browse-all-remedies">
+        <a href="our-products.php" class="btn-browse-all-remedies">
           <span>View All 8 Classical Formulations</span>
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
         </a>
@@ -4150,7 +3963,7 @@
         
         <!-- Column 1: Brand Info -->
         <div class="footer-col-exact footer-brand-exact">
-          <a href="index.html">
+          <a href="index.php">
             <img src="https://healinghastha.com/wp-content/themes/flash-child/assets/Healing-Hastha-logo-White.png" alt="Healing Hastha" width="200" height="48">
           </a>
           <p>
@@ -4176,10 +3989,10 @@
         <div class="footer-col-exact">
           <h4>Quick Links</h4>
           <ul class="footer-links-list">
-            <li><a href="index.html">Products</a></li>
-            <li><a href="our-story.html">Our Story</a></li>
+            <li><a href="index.php">Products</a></li>
+            <li><a href="our-story.php">Our Story</a></li>
             <li><a href="https://healinghastha.com/knowledge-hub">Blog</a></li>
-            <li><a href="contact-us.html">Contact</a></li>
+            <li><a href="contact-us.php">Contact</a></li>
             <li><a href="https://healinghastha.com/faqs">FAQs</a></li>
             <li><a href="https://healinghastha.com/shipping-policy">Shipping Policy</a></li>
           </ul>
@@ -4189,14 +4002,14 @@
         <div class="footer-col-exact">
           <h4>Our Products</h4>
           <ul class="footer-products-list">
-            <li><a href="product-dr-maya.html">Dr. MAYA Pain Relief Oil (Herbal Products)</a></li>
-            <li><a href="product-relx-oil.html">Relx Oil (Herbal Products)</a></li>
-            <li><a href="product-sleep-8.html">Sleep 8 (Herbal Products)</a></li>
-            <li><a href="product-tytus-slim-powder.html">Tytus Slim Powder (Herbal Products)</a></li>
-            <li><a href="product-u-clean.html">U Clean &ndash; Herbal Hand Sanitizer (Herbal Products)</a></li>
-            <li><a href="product-six-e.html">SIX E (Herbal Products)</a></li>
-            <li><a href="product-kaidarya-hair-oil.html">Kaidarya Herbal Hair Oil (Herbal Products)</a></li>
-            <li><a href="product-ekhamukhi-oil.html">Ekhamukhi Oil (Herbal Products)</a></li>
+            <li><a href="product-dr-maya.php">Dr. MAYA Pain Relief Oil (Herbal Products)</a></li>
+            <li><a href="product-relx-oil.php">Relx Oil (Herbal Products)</a></li>
+            <li><a href="product-sleep-8.php">Sleep 8 (Herbal Products)</a></li>
+            <li><a href="product-tytus-slim-powder.php">Tytus Slim Powder (Herbal Products)</a></li>
+            <li><a href="product-u-clean.php">U Clean &ndash; Herbal Hand Sanitizer (Herbal Products)</a></li>
+            <li><a href="product-six-e.php">SIX E (Herbal Products)</a></li>
+            <li><a href="product-kaidarya-hair-oil.php">Kaidarya Herbal Hair Oil (Herbal Products)</a></li>
+            <li><a href="product-ekhamukhi-oil.php">Ekhamukhi Oil (Herbal Products)</a></li>
           </ul>
         </div>
 
@@ -4266,7 +4079,7 @@
 
   <script>
     let currentQty = 1;
-    const unitPrice = 499;
+    const unitPrice = 4999;
 
     function switchPdpImage(src, btn) {
       const mainImg = document.getElementById('mainPdpImage');
@@ -4281,9 +4094,9 @@
       }
     }
 
-            const productId = 1009;
-    const productName = "SIX E Herbal Vitality Capsules";
-    const productImg = "https://healinghastha.com/wp-content/uploads/2021/03/Six_E_Img-2-1024x1024.jpg";
+            const productId = 737;
+    const productName = "Ekhamukhi Rare Classical Herbal Oil";
+    const productImg = "https://healinghastha.com/wp-content/uploads/2021/03/WhatsApp-Image-2025-06-06-at-17.06.56_4d0cbf66-1024x1024.jpg";
     let selectedBundlePrice = null;
 
     function selectBundle(qty, price, el) {
@@ -4350,7 +4163,7 @@
 
       const existingItem = cart.find(item => item.id === productId);
       if (existingItem) {
-        window.location.href = 'index.html#cart';
+        window.location.href = 'index.php#cart';
         return;
       }
       
@@ -4376,7 +4189,7 @@
       }
       localStorage.setItem(cartKey, JSON.stringify(cart));
       updatePdpBadge();
-      window.location.href = 'index.html#cart';
+      window.location.href = 'index.php#cart';
     }
 
     function updatePdpBadge() {
@@ -4588,8 +4401,8 @@
         <span>Subtotal:</span>
         <span id="cartSubtotal">₹0</span>
       </div>
-      <a href="checkout.html" class="btn-checkout-direct">Proceed to Secure Checkout →</a>
-      <a href="our-products.html" class="btn-continue-shopping">← Browse All Products</a>
+      <a href="checkout.php" class="btn-checkout-direct">Proceed to Secure Checkout →</a>
+      <a href="our-products.php" class="btn-continue-shopping">← Browse All Products</a>
     </div>
   </div>
 

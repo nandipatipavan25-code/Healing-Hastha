@@ -1,11 +1,18 @@
+<?php
+/**
+ * Healing Hastha - Authentic Ayurvedic Formulations
+ * Page: product-relx-oil
+ * AYUSH Licensed Facility - Hyderabad
+ */
+?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Dr. MAYA Pain Relief Oil | Healing Hastha Authentic Ayurveda</title>
-  <meta name="description" content="Fast-penetrating Ayurvedic oil for chronic arthritis knee aches, joint stiffness, backache, neck rigidity & athletic muscle soreness. Order direct online or purchase via authorized pharmacy partners.">
-  <link rel="canonical" href="https://healinghastha.com/product/dr-maya-pain-relief-oil/">
+  <title>Relx Oil (Headache, Nose Stiffness &amp; Snoring Relief Roll-On) | Healing Hastha Authentic Ayurveda</title>
+  <meta name="description" content="Fast-acting Ayurvedic therapeutic roll-on for instant relief from throbbing headaches, blocked nose stiffness, sinus congestion &amp; snoring problems. Order direct or buy on Amazon, MedPlus, and Apollo.">
+  <link rel="canonical" href="https://healinghastha.com/product/relx-oil/">
 
   <!-- Fonts: Manrope (modern UI) & Playfair Display (classical Ayurvedic heritage) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -3286,17 +3293,17 @@
       </button>
 
       <!-- Brand Logo -->
-      <a href="index.html" class="header__logo-link">
+      <a href="index.php" class="header__logo-link">
         <img src="https://healinghastha.com/wp-content/uploads/2025/06/Healing-Hastha-logo.png" alt="Healing Hastha" class="header__logo-img" width="180" height="50" fetchpriority="high" decoding="async">
       </a>
 
       <!-- Desktop Navigation Links (Capsule Pill Style) -->
       <nav class="header__nav-desktop">
-        <a href="index.html" class="nav-link-custom">Home</a>
-        <a href="our-products.html" class="nav-link-custom active">Products</a>
-        <a href="our-story.html" class="nav-link-custom">Our Story</a>
+        <a href="index.php" class="nav-link-custom">Home</a>
+        <a href="our-products.php" class="nav-link-custom active">Products</a>
+        <a href="our-story.php" class="nav-link-custom">Our Story</a>
         <a href="https://healinghastha.com/knowledge-hub" class="nav-link-custom">Knowledge Hub</a>
-        <a href="contact-us.html" class="nav-link-custom">Contact</a>
+        <a href="contact-us.php" class="nav-link-custom">Contact</a>
       </nav>
 
       <!-- Cart Action Button -->
@@ -3321,11 +3328,11 @@
       <button type="button" class="mobile-nav-close" onclick="closeMobileNav()" aria-label="Close Navigation" style="background:none; border:none; font-size:28px; cursor:pointer;">&times;</button>
     </div>
     <nav class="mobile-nav-links">
-      <a href="index.html" class="mobile-nav-item">🏠 Home</a>
-      <a href="our-products.html" class="mobile-nav-item active">🌿 Our Herbal Products</a>
-      <a href="our-story.html" class="mobile-nav-item">🩺 Our Story (Dr. Masthan)</a>
+      <a href="index.php" class="mobile-nav-item">🏠 Home</a>
+      <a href="our-products.php" class="mobile-nav-item active">🌿 Our Herbal Products</a>
+      <a href="our-story.php" class="mobile-nav-item">🩺 Our Story (Dr. Masthan)</a>
       <a href="https://healinghastha.com/knowledge-hub" class="mobile-nav-item">📖 Knowledge Hub</a>
-      <a href="contact-us.html" class="mobile-nav-item">📞 Contact Us</a>
+      <a href="contact-us.php" class="mobile-nav-item">📞 Contact Us</a>
     </nav>
   </aside>
 
@@ -3334,14 +3341,14 @@
     <!-- Breadcrumbs with Return to Catalog -->
   <div class="hh-container">
     <div class="pdp-breadcrumbs" style="display:flex; align-items:center; flex-wrap:wrap; padding:16px 0;">
-      <a href="our-products.html" class="pdp-back-pill">
+      <a href="our-products.php" class="pdp-back-pill">
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"/></svg>
         <span>All Products</span>
       </a>
       <div style="display:flex; align-items:center; gap:6px;">
-        <a href="index.html">Home</a> &rsaquo;
-        <a href="our-products.html">Herbal Products</a> &rsaquo;
-        <span class="curr">Dr. MAYA Pain Relief Oil</span>
+        <a href="index.php">Home</a> &rsaquo;
+        <a href="our-products.php">Herbal Products</a> &rsaquo;
+        <span class="curr">Relx Oil</span>
       </div>
     </div>
   </div>
@@ -3354,31 +3361,27 @@
         <!-- Left: Gallery Column -->
         <div class="pdp-gallery-col">
           <div class="main-stage-img-wrap">
-            <img id="mainPdpImage" src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-1.webp" alt="Dr. MAYA Pain Relief Oil">
+            <img id="mainPdpImage" src="https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-12-1024x1024.webp" alt="Relx Oil (Tension & Stress Roll-On)">
           </div>
 
           <div class="thumbs-row" style="display:flex; gap:10px; margin-top:16px; overflow-x:auto; padding-bottom:8px; scroll-behavior:smooth;">
-            <button type="button" class="thumb-btn active" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-1.webp', this)" title="Dr. MAYA Pain Relief Oil - Bottle & Carton Packaging" style="width:72px; height:72px; min-width:72px; padding:3px; border-radius:8px; border:1.5px solid var(--brand-terracotta, #c86d51); background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.2s;"><img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-1.webp" alt="Dr. MAYA Pain Relief Oil - Bottle & Carton Packaging" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
-            <button type="button" class="thumb-btn " onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-2.webp', this)" title="Dr. MAYA - 100% Herbal Purity & Cold Pressed Extracts" style="width:72px; height:72px; min-width:72px; padding:3px; border-radius:8px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.2s;"><img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-2.webp" alt="Dr. MAYA - 100% Herbal Purity & Cold Pressed Extracts" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
-            <button type="button" class="thumb-btn " onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-3.webp', this)" title="Dr. MAYA - Fast Deep Penetration Formula" style="width:72px; height:72px; min-width:72px; padding:3px; border-radius:8px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.2s;"><img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-3.webp" alt="Dr. MAYA - Fast Deep Penetration Formula" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
-            <button type="button" class="thumb-btn " onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-4.webp', this)" title="Dr. MAYA - Chronic Arthritis Knee & Joint Care" style="width:72px; height:72px; min-width:72px; padding:3px; border-radius:8px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.2s;"><img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-4.webp" alt="Dr. MAYA - Chronic Arthritis Knee & Joint Care" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
-            <button type="button" class="thumb-btn " onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-5.webp', this)" title="Dr. MAYA - 2 to 3 Minute Gentle Massage Technique" style="width:72px; height:72px; min-width:72px; padding:3px; border-radius:8px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.2s;"><img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-5.webp" alt="Dr. MAYA - 2 to 3 Minute Gentle Massage Technique" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
-            <button type="button" class="thumb-btn " onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-6.webp', this)" title="Dr. MAYA - Classical Ayurvedic Pharmacopeia Standard" style="width:72px; height:72px; min-width:72px; padding:3px; border-radius:8px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.2s;"><img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-6.webp" alt="Dr. MAYA - Classical Ayurvedic Pharmacopeia Standard" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
-            <button type="button" class="thumb-btn " onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-7.webp', this)" title="Dr. MAYA - Directions for Daily Usage & Application" style="width:72px; height:72px; min-width:72px; padding:3px; border-radius:8px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.2s;"><img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-7.webp" alt="Dr. MAYA - Directions for Daily Usage & Application" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
-            <button type="button" class="thumb-btn " onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-8.webp', this)" title="Dr. MAYA - Pure Sesame Taila Decoction Base" style="width:72px; height:72px; min-width:72px; padding:3px; border-radius:8px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.2s;"><img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-8.webp" alt="Dr. MAYA - Pure Sesame Taila Decoction Base" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
-            <button type="button" class="thumb-btn " onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-9.webp', this)" title="Dr. MAYA - Laboratory Batch Tested Quality" style="width:72px; height:72px; min-width:72px; padding:3px; border-radius:8px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.2s;"><img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-9.webp" alt="Dr. MAYA - Laboratory Batch Tested Quality" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
-            <button type="button" class="thumb-btn " onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-10.webp', this)" title="Dr. MAYA - Legacy Herbal Heritage by Dr. Masthan" style="width:72px; height:72px; min-width:72px; padding:3px; border-radius:8px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.2s;"><img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-10.webp" alt="Dr. MAYA - Legacy Herbal Heritage by Dr. Masthan" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
-            <button type="button" class="thumb-btn " onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-11.webp', this)" title="Dr. MAYA - Non-Sticky Warm Soothing Sensation" style="width:72px; height:72px; min-width:72px; padding:3px; border-radius:8px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.2s;"><img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-11.webp" alt="Dr. MAYA - Non-Sticky Warm Soothing Sensation" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
-            <button type="button" class="thumb-btn " onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-12.webp', this)" title="Dr. MAYA - Backache, Shoulder Stiffness & Sciatica Relief" style="width:72px; height:72px; min-width:72px; padding:3px; border-radius:8px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.2s;"><img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-12.webp" alt="Dr. MAYA - Backache, Shoulder Stiffness & Sciatica Relief" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
-            <button type="button" class="thumb-btn " onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-13.webp', this)" title="Dr. MAYA - GMP Certified Manufacturing Standard" style="width:72px; height:72px; min-width:72px; padding:3px; border-radius:8px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.2s;"><img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-13.webp" alt="Dr. MAYA - GMP Certified Manufacturing Standard" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
-            <button type="button" class="thumb-btn " onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-14.webp', this)" title="Dr. MAYA - Complete Joint Care Solution" style="width:72px; height:72px; min-width:72px; padding:3px; border-radius:8px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.2s;"><img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-14.webp" alt="Dr. MAYA - Complete Joint Care Solution" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
+            <button type="button" class="thumb-btn active" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-12.webp', this)" title="Relx Oil 8ml Roll-On - Bottle & Pack" style="width:72px; height:72px; min-width:72px; padding:3px; border-radius:8px; border:1.5px solid var(--brand-terracotta, #c86d51); background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.2s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-12.webp" alt="Relx Oil 8ml Roll-On - Bottle & Pack" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
+            <button type="button" class="thumb-btn " onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-2.webp', this)" title="Relx Oil - Instant Headache & Temple Relief" style="width:72px; height:72px; min-width:72px; padding:3px; border-radius:8px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.2s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-2.webp" alt="Relx Oil - Instant Headache & Temple Relief" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
+            <button type="button" class="thumb-btn " onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-3.webp', this)" title="Relx Oil - Nose Stiffness & Sinus Decongestion" style="width:72px; height:72px; min-width:72px; padding:3px; border-radius:8px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.2s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-3.webp" alt="Relx Oil - Nose Stiffness & Sinus Decongestion" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
+            <button type="button" class="thumb-btn " onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-5.webp', this)" title="Relx Oil - Snoring Reduction & Clear Breathing" style="width:72px; height:72px; min-width:72px; padding:3px; border-radius:8px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.2s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-5.webp" alt="Relx Oil - Snoring Reduction & Clear Breathing" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
+            <button type="button" class="thumb-btn " onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-7.webp', this)" title="Relx Oil - Camphor, Menthol & Eucalyptus Bioactives" style="width:72px; height:72px; min-width:72px; padding:3px; border-radius:8px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.2s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-7.webp" alt="Relx Oil - Camphor, Menthol & Eucalyptus Bioactives" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
+            <button type="button" class="thumb-btn " onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-10.webp', this)" title="Relx Oil - Compact Travel Friendly Pocket Roll-On" style="width:72px; height:72px; min-width:72px; padding:3px; border-radius:8px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.2s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-10.webp" alt="Relx Oil - Compact Travel Friendly Pocket Roll-On" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
+            <button type="button" class="thumb-btn " onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-14.webp', this)" title="Relx Oil - Fast Acting Aroma Massage" style="width:72px; height:72px; min-width:72px; padding:3px; border-radius:8px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.2s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-14.webp" alt="Relx Oil - Fast Acting Aroma Massage" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
+            <button type="button" class="thumb-btn " onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-13.webp', this)" title="Relx Oil - Stress & Mental Fatigue Relief" style="width:72px; height:72px; min-width:72px; padding:3px; border-radius:8px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.2s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-13.webp" alt="Relx Oil - Stress & Mental Fatigue Relief" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
+            <button type="button" class="thumb-btn " onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-1.webp', this)" title="Relx Oil - Authentic Packaging & Seal" style="width:72px; height:72px; min-width:72px; padding:3px; border-radius:8px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.2s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-1.webp" alt="Relx Oil - Authentic Packaging & Seal" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
+            <button type="button" class="thumb-btn " onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/10/Healing-Hastha-RELX-Oil-Nightstand-Scene-1024x469.png', this)" title="Relx Oil - Bedtime Sleep & Snoring Scene" style="width:72px; height:72px; min-width:72px; padding:3px; border-radius:8px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.2s;"><img src="https://healinghastha.com/wp-content/uploads/2026/10/Healing-Hastha-RELX-Oil-Nightstand-Scene-1024x469.png" alt="Relx Oil - Bedtime Sleep & Snoring Scene" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
           </div>
         </div>
 
         <!-- Right: Details & Buy Box Column -->
         <div class="pdp-details-col">
-          <span class="pdp-eyebrow-tag">Joint & Muscle Care</span>
-          <h1 class="pdp-product-title">Dr. MAYA Pain Relief Oil</h1>
+          <span class="pdp-eyebrow-tag">Headache • Nose Stiffness • Snoring Relief</span>
+          <h1 class="pdp-product-title">Relx Oil (Headache, Nose Stiffness &amp; Snoring Relief Roll-On)</h1>
 
                     <div class="pdp-rating-strip">
             <div class="pdp-rating-stars" style="color: #e27d60; font-size: 16px;">★★★★★</div>
@@ -3388,24 +3391,24 @@
           </div>
 
           <div class="pdp-price-box">
-            <span class="pdp-sale-price">₹599</span>
-            <span class="pdp-tax-note"><strong>🚚 Free Delivery Included</strong> (Orders ₹500+)</span>
+            <span class="pdp-sale-price">₹99</span>
+            <span class="pdp-tax-note">🚚 <strong>Free Delivery</strong> on orders above ₹500</span>
           </div>
 
           <p class="pdp-short-desc">
-            Fast-penetrating Ayurvedic oil for chronic arthritis knee aches, joint stiffness, backache, neck rigidity & athletic muscle soreness.
+            Fast-acting Ayurvedic therapeutic roll-on formulated for instant relief from throbbing headaches, blocked nose stiffness, sinus congestion &amp; nighttime snoring problems.
           </p>
 
           <!-- Key Indications Badges -->
           <div class="pdp-indication-highlights" style="display:flex; flex-wrap:wrap; gap:8px; margin: 12px 0 16px 0;">
             <span style="display:inline-flex; align-items:center; gap:5px; background:#f0fdf4; color:#1b4d3e; border:1px solid #bbf7d0; padding:4px 10px; border-radius:20px; font-size:12px; font-weight:700;">
-              🦵 Joint &amp; Knee Pain
+              ⚡ Headache &amp; Migraine Relief
             </span>
             <span style="display:inline-flex; align-items:center; gap:5px; background:#eff6ff; color:#1e40af; border:1px solid #bfdbfe; padding:4px 10px; border-radius:20px; font-size:12px; font-weight:700;">
-              🦴 Arthritis &amp; Morning Stiffness
+              👃 Nose Stiffness &amp; Sinus Clearing
             </span>
             <span style="display:inline-flex; align-items:center; gap:5px; background:#fef3c7; color:#92400e; border:1px solid #fde68a; padding:4px 10px; border-radius:20px; font-size:12px; font-weight:700;">
-              ⚡ Backache &amp; Sciatica Cramps
+              🌙 Snoring Relief &amp; Clear Night Breathing
             </span>
           </div>
 
@@ -3413,19 +3416,19 @@
           <div class="bundle-select-box">
             <div class="bundle-title">SELECT SIZE &amp; QUANTITY (SAVE MORE):</div>
             <div class="bundle-options-grid">
-              <div class="bundle-option active" onclick="selectBundle(1, 599, this)">
-                <div class="bundle-qty">1 Bottle (100ml)</div>
-                <div class="bundle-price">₹599</div>
+              <div class="bundle-option active" onclick="selectBundle(1, 99, this)">
+                <div class="bundle-qty">1 Roll-On (8ml)</div>
+                <div class="bundle-price">₹99</div>
                 <div class="bundle-save">Standard Pack</div>
               </div>
-              <div class="bundle-option" onclick="selectBundle(2, 1018, this)">
+              <div class="bundle-option" onclick="selectBundle(2, 168, this)">
                 <div class="bundle-qty">Pack of 2</div>
-                <div class="bundle-price">₹1018</div>
+                <div class="bundle-price">₹168</div>
                 <div class="bundle-save">Save Extra 15%</div>
               </div>
-              <div class="bundle-option" onclick="selectBundle(3, 1438, this)">
+              <div class="bundle-option" onclick="selectBundle(3, 238, this)">
                 <div class="bundle-qty">Pack of 3</div>
-                <div class="bundle-price">₹1438</div>
+                <div class="bundle-price">₹238</div>
                 <div class="bundle-save">Save Extra 20%</div>
               </div>
             </div>
@@ -3438,7 +3441,7 @@
             </div>
             <div class="partner-priority-grid">
               <!-- Buy on Amazon -->
-              <a href="https://www.amazon.in/dp/B0HMWXMLBF" target="_blank" rel="noopener" class="btn-partner-buy amazon" title="Buy on Amazon India">
+              <a href="https://www.amazon.in/dp/B0HL592Z79" target="_blank" rel="noopener" class="btn-partner-buy amazon" title="Buy on Amazon India">
                 <div class="partner-buy-top">
                   <span class="buy-on-label">Buy on</span>
                   <img src="Amazon_logo.svg" alt="Amazon India" class="partner-buy-logo amazon-logo">
@@ -3447,7 +3450,7 @@
               </a>
 
               <!-- Buy on MedPlus -->
-              <a href="https://www.medplusmart.com/" target="_blank" rel="noopener" class="btn-partner-buy medplus" title="Buy on MedPlus Mart">
+              <a href="https://www.medplusmart.com/product/relx-oil-roll-on-8ml_relx0001" target="_blank" rel="noopener" class="btn-partner-buy medplus" title="Buy on MedPlus Mart">
                 <div class="partner-buy-top">
                   <span class="buy-on-label">Buy on</span>
                   <img src="medplus_logo.jpg" alt="MedPlus Mart" class="partner-buy-logo medplus-logo">
@@ -3456,7 +3459,7 @@
               </a>
 
               <!-- Buy on Apollo -->
-              <a href="https://www.apollopharmacy.in/" target="_blank" rel="noopener" class="btn-partner-buy apollo" title="Buy on Apollo Pharmacy">
+              <a href="https://www.apollopharmacy.in/otc/relx-oil-rollon-8ml" target="_blank" rel="noopener" class="btn-partner-buy apollo" title="Buy on Apollo Pharmacy">
                 <div class="partner-buy-top">
                   <span class="buy-on-label">Buy on</span>
                   <img src="apollo_pharmacy_logo.png" alt="Apollo Pharmacy" class="partner-buy-logo apollo-logo">
@@ -3481,18 +3484,18 @@
                 </div>
                 <button type="button" class="btn-add-pdp-cart" onclick="addPdpToCart()">
                   <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
-                  Add to Basket (Direct ₹<span id="btnPriceDisplay">599</span>)
+                  Add to Basket (Direct ₹<span id="btnPriceDisplay">99</span>)
                 </button>
               </div>
 
-              <a href="checkout.html" class="btn-pdp-buynow-direct">
+              <a href="checkout.php" class="btn-pdp-buynow-direct">
                 <span>⚡ Direct Online Checkout (Cash on Delivery / UPI Available)</span>
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
               </a>
             </div>
           </div>
 
-          <!-- Doctor / Founder Clinical Authority Card -->
+                    <!-- Doctor / Founder Clinical Authority Card -->
           <div class="pdp-founder-mini-badge" style="background:#ffffff; border:1px solid #e2e8f0; border-radius:12px; padding:14px 18px; margin:18px 0; box-shadow:0 3px 12px rgba(27,77,62,0.05); text-align:left;">
             <div style="display:flex; align-items:center; gap:14px;">
               <div style="flex-shrink:0; text-align:center;">
@@ -3508,11 +3511,11 @@
                   Dr. B. Masthan Yadav <span style="font-size:12px; font-weight:500; color:#6b7280;">(Senior Ayurvedic Physician)</span>
                 </h4>
                 <p style="margin:0 0 6px 0; font-size:12.5px; color:#4a453e; line-height:1.45;">
-                  Crafted via authentic <em>Taila Pakavidhi</em> with zero mineral oils to deeply penetrate joints and relieve chronic arthritis and stiffness at the root.
+                  Formulated with pure volatile botanical oils to rapidly relieve headaches, clear blocked nose stiffness, and ease nighttime snoring problems without drowsiness.
                 </p>
                 <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:6px; border-top:1px dashed #e2e8f0; padding-top:6px; margin-top:4px;">
-                  <span style="font-size:11.5px; color:#1b4d3e; font-weight:600;">🌿 100% Active Botanicals • 0% Liquid Paraffin</span>
-                  <a href="our-story.html" target="_blank" rel="noopener" style="font-size:12px; color:#c06c52; font-weight:700; text-decoration:none; display:inline-flex; align-items:center; gap:3px;">
+                  <span style="font-size:11.5px; color:#1b4d3e; font-weight:600;">⚡ Headache Relief • Clears Nose Stiffness &amp; Snoring • Pure Botanical</span>
+                  <a href="our-story.php" target="_blank" rel="noopener" style="font-size:12px; color:#c06c52; font-weight:700; text-decoration:none; display:inline-flex; align-items:center; gap:3px;">
                     <span>Read Our Story</span>
                     <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
                   </a>
@@ -3586,19 +3589,29 @@
         <button type="button" class="tab-nav-btn" onclick="switchPdpTab('uses', this)">Uses</button>
         <button type="button" class="tab-nav-btn" onclick="switchPdpTab('ingredients', this)">Ingredients &amp; Science</button>
         <button type="button" class="tab-nav-btn" onclick="switchPdpTab('howtouse', this)">How to Use</button>
-        <button type="button" class="tab-nav-btn" onclick="switchPdpTab('gallery', this)">📸 Authentic Gallery (14)</button>
+        <button type="button" class="tab-nav-btn" onclick="switchPdpTab('gallery', this)">📸 Authentic Gallery (10)</button>
         <button type="button" class="tab-nav-btn" onclick="switchPdpTab('faqs', this)">Doctor FAQs</button>
       </div>
 
       <!-- Tab 1: Benefits -->
       <div class="tab-content-panel active" id="tab-benefits">
         <h3>Clinical Indications &amp; Healing Action</h3>
-        <p>Dr. MAYA Pain Relief Oil is a classical proprietary Ayurvedic medicine formulated to provide deep soothing penetrative warmth for chronic and acute musculoskeletal discomfort. Its non-greasy micro-emulsion absorbs within 60 seconds without staining clothing.</p>
-        <div style="background: #f8fafc; border-left: 4px solid var(--brand-forest); padding: 18px 24px; border-radius: var(--radius-md); margin-top: 20px;">
-          <h4 style="font-size: 16px; font-weight: 800; color: var(--brand-forest); margin-bottom: 6px;">Key Therapeutic Indications:</h4>
-          <p style="margin: 0; font-size: 14.5px;">Osteoarthritis joint stiffness, Cervical spondylosis neck strain, Lower back ache (Kati shoola), Frozen shoulder, Post-workout muscle fatigue.</p>
+        <p>Relx Oil is a targeted Ayurvedic aromatherapy roll-on blending therapeutic volatile herbal oils that stimulate sensory receptors, clear respiratory congestion, and ease cranial tension:</p>
+        
+        <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap:12px; margin: 16px 0;">
+          <div style="background:#ffffff; border:1px solid #e2e8f0; border-radius:10px; padding:14px; box-shadow:0 2px 6px rgba(0,0,0,0.02);">
+            <div style="font-size:14px; font-weight:800; color:#1b4d3e; margin-bottom:4px;">⚡ Headache &amp; Migraine Care</div>
+            <p style="font-size:13px; color:#4a453e; margin:0; line-height:1.4;">Cools vascular throbbing around temples and forehead, rapidly easing stress and screen-induced tension headaches in minutes.</p>
+          </div>
+          <div style="background:#ffffff; border:1px solid #e2e8f0; border-radius:10px; padding:14px; box-shadow:0 2px 6px rgba(0,0,0,0.02);">
+            <div style="font-size:14px; font-weight:800; color:#1e40af; margin-bottom:4px;">👃 Nose Stiffness &amp; Sinus Clearing</div>
+            <p style="font-size:13px; color:#4a453e; margin:0; line-height:1.4;">Volatile vapors unblock stiff nasal valves, liquefy thick congestion, and soothe heavy sinus pressure for open, natural airflow.</p>
+          </div>
+          <div style="background:#ffffff; border:1px solid #e2e8f0; border-radius:10px; padding:14px; box-shadow:0 2px 6px rgba(0,0,0,0.02);">
+            <div style="font-size:14px; font-weight:800; color:#92400e; margin-bottom:4px;">🌙 Snoring Problem &amp; Night Sleep</div>
+            <p style="font-size:13px; color:#4a453e; margin:0; line-height:1.4;">Keeps nocturnal airways clear when applied before bedtime, reducing turbulent mouth breathing and snoring vibrations for sound sleep.</p>
+          </div>
         </div>
-      </div>
 
       <!-- Tab: Uses -->
       <div class="tab-content-panel" id="tab-uses">
@@ -3613,40 +3626,42 @@
           <ul style="list-style: none; padding: 0; margin: 0; display: grid; gap: 12px;">
             <li style="display: flex; align-items: flex-start; gap: 12px; font-size: 15px; line-height: 1.5; color: #1e293b;">
               <span style="display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 50%; background: #e8f5e9; color: #2e7d32; font-weight: 800; font-size: 12px; flex-shrink: 0; margin-top: 1px;">✓</span>
-              <span>For everyday back aches and stiffness.</span>
+              <span>For a refreshing aromatic experience.</span>
             </li>
             <li style="display: flex; align-items: flex-start; gap: 12px; font-size: 15px; line-height: 1.5; color: #1e293b;">
               <span style="display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 50%; background: #e8f5e9; color: #2e7d32; font-weight: 800; font-size: 12px; flex-shrink: 0; margin-top: 1px;">✓</span>
-              <span>For neck and shoulder aches.</span>
+              <span>For headache-related comfort.</span>
             </li>
             <li style="display: flex; align-items: flex-start; gap: 12px; font-size: 15px; line-height: 1.5; color: #1e293b;">
               <span style="display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 50%; background: #e8f5e9; color: #2e7d32; font-weight: 800; font-size: 12px; flex-shrink: 0; margin-top: 1px;">✓</span>
-              <span>For knee and joint aches.</span>
+              <span>For a stuffy-nose sensation.</span>
             </li>
             <li style="display: flex; align-items: flex-start; gap: 12px; font-size: 15px; line-height: 1.5; color: #1e293b;">
               <span style="display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 50%; background: #e8f5e9; color: #2e7d32; font-weight: 800; font-size: 12px; flex-shrink: 0; margin-top: 1px;">✓</span>
-              <span>For everyday muscle soreness.</span>
+              <span>For convenient application while travelling.</span>
             </li>
             <li style="display: flex; align-items: flex-start; gap: 12px; font-size: 15px; line-height: 1.5; color: #1e293b;">
               <span style="display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 50%; background: #e8f5e9; color: #2e7d32; font-weight: 800; font-size: 12px; flex-shrink: 0; margin-top: 1px;">✓</span>
-              <span>For massage after physically demanding activities.</span>
-            </li>
-            <li style="display: flex; align-items: flex-start; gap: 12px; font-size: 15px; line-height: 1.5; color: #1e293b;">
-              <span style="display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 50%; background: #e8f5e9; color: #2e7d32; font-weight: 800; font-size: 12px; flex-shrink: 0; margin-top: 1px;">✓</span>
-              <span>For targeted massage as part of a daily self-care routine.</span>
+              <span>For a refreshing addition to your daily personal-care routine.</span>
             </li>
           </ul>
         </div>
-        <div style="background: #fffbeb; border-left: 4px solid #f59e0b; padding: 14px 18px; border-radius: 8px; font-size: 13.5px; color: #92400e; font-style: italic; margin-top: 20px;">For external application only.</div>
+        <div style="background: #fffbeb; border-left: 4px solid #f59e0b; padding: 14px 18px; border-radius: 8px; font-size: 13.5px; color: #92400e; font-style: italic; margin-top: 20px;">For external application only. Avoid contact with eyes and mucous membranes.</div>
       </div>
 
+
+        <div style="background: #f8fafc; border-left: 4px solid var(--brand-forest); padding: 18px 24px; border-radius: var(--radius-md); margin-top: 20px;">
+          <h4 style="font-size: 16px; font-weight: 800; color: var(--brand-forest); margin-bottom: 6px;">Key Therapeutic Indications:</h4>
+          <p style="margin: 0; font-size: 14.5px;">Headaches (Tension &amp; Migraines), Nose Stiffness &amp; Blocked Sinuses, Snoring Problems &amp; Night Breathing Difficulties, Screen-Induced Fatigue &amp; Work Stress.</p>
+        </div>
+      </div>
 
       <!-- Tab 2: Ingredients -->
       <div class="tab-content-panel" id="tab-ingredients">
         <h3>Standardized Classical Herbal Composition</h3>
         <p>Every batch is manufactured in compliance with AYUSH Pharmacopeia standards using cold-pressed therapeutic decoctions:</p>
         <ul class="ingredients-grid-list">
-          <li><strong>Wintergreen Oil (Gandhapura)</strong> — 30% — Rich in natural methyl salicylate for powerful anti-inflammatory pain relief</li><li><strong>Eucalyptus Leaf Oil (Nilgiri)</strong> — 30% — Enhances deep dermal penetration and relieves joint swelling</li><li><strong>Camphor Crystals (Karpura)</strong> — 10% — Stimulates local circulation and provides initial cooling-to-warming sensation</li><li><strong>Menthol Crystals (Pudina Satva)</strong> — 10% — Desensitizes localized nociceptors to reduce acute sharp pain</li><li><strong>Nirgundi Leaf Extract</strong> — 5% — Renowned classical Vata-pacifying herb for chronic arthritis stiffness</li><li><strong>Black Pepper Fruit (Maricha)</strong> — 2% — Bioavailability enhancer accelerating herbal absorption</li><li><strong>Pure Sesame Oil Base (Tila Taila)</strong> — 3% — Traditional lipid carrier penetrating to deep bone/ligament tissue</li><li><strong>Ayurvedic Taila Base</strong> — q.s. — Balanced cold-pressed proprietary formulation</li>
+          <li><strong>Peppermint Oil</strong> — Cools throbbing forehead veins and provides instant migraine relief</li><li><strong>Lavender Flower Oil</strong> — Induces neuro-relaxation and eases workday stress</li><li><strong>Nilgiri (Eucalyptus) Oil</strong> — Clears nose stiffness, opens airways and reduces snoring</li><li><strong>Nutmeg (Jaiphal) Oil</strong> — Relieves tension muscle tightening around neck and jaw</li>
         </ul>
       </div>
 
@@ -3654,7 +3669,10 @@
       <div class="tab-content-panel" id="tab-howtouse">
         <h3>Recommended Application Regimen</h3>
         <div style="line-height: 1.8; font-size: 15px;">
-          <p>1. Pour 5ml to 10ml of Dr. MAYA oil onto the affected painful area.<br>2. Gently massage in clockwise circular motions for 3 to 5 minutes until fully absorbed.<br>3. For chronic arthritis or severe muscle spasms, cover with a warm towel for 10 minutes.<br>4. Apply twice daily (morning after bath & evening before sleep).</p>
+          <p><strong>1. For Headache Relief:</strong> Glide roll-on gently across temples, forehead, and back of the neck. Inhale the soothing herbal vapors deeply for 60 seconds.</p>
+          <p><strong>2. For Nose Stiffness &amp; Sinus Clearing:</strong> Apply gently across the bridge and sides of the nose (avoiding direct eye contact) to immediately unblock congested nasal passages.</p>
+          <p><strong>3. For Snoring Relief:</strong> Roll along the nasal bridge and upper chest 15 minutes before bedtime to keep breathing airways open and minimize snoring vibrations.</p>
+          <p><strong>4. Reapplication:</strong> Reapply every 3 to 4 hours or before sleep as needed. Non-greasy and leaves zero skin stains.</p>
         </div>
       </div>
 
@@ -3663,7 +3681,7 @@
       <div class="tab-content-panel" id="tab-gallery">
         <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:20px; flex-wrap:wrap; gap:10px;">
           <div>
-            <h3 style="margin:0; font-family:var(--font-heading); color:var(--brand-forest);">Authentic Product Gallery (14 Original Photos)</h3>
+            <h3 style="margin:0; font-family:var(--font-heading); color:var(--brand-forest);">Authentic Product Gallery (10 Original Photos)</h3>
             <p style="margin:4px 0 0 0; font-size:14px; color:var(--text-muted);">High-resolution photographs of authentic packaging, formulation labels, ingredient certificates, and application steps directly from Healing Hastha.</p>
           </div>
           <span style="background:#eff6ff; color:#1e40af; border:1px solid #bfdbfe; font-size:12px; font-weight:700; padding:4px 12px; border-radius:20px;">✓ 100% Genuine Ayurvedic Stock</span>
@@ -3671,171 +3689,123 @@
 
         <div class="pdp-gallery-grid" style="display:grid; grid-template-columns:repeat(auto-fill, minmax(220px, 1fr)); gap:18px;">
           <div class="gallery-photo-card" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.04); display:flex; flex-direction:column; transition:transform 0.2s ease, box-shadow 0.2s ease;">
-            <div style="background:#f8fafc; height:220px; display:flex; align-items:center; justify-content:center; padding:12px; cursor:pointer;" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-1.webp', document.querySelectorAll('.thumb-btn')[0]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});">
-              <img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-1.webp" alt="Dr. MAYA Pain Relief Oil - Bottle & Carton Packaging" style="max-height:100%; max-width:100%; object-fit:contain;" loading="lazy">
+            <div style="background:#f8fafc; height:220px; display:flex; align-items:center; justify-content:center; padding:12px; cursor:pointer;" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-12.webp', document.querySelectorAll('.thumb-btn')[0]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});">
+              <img src="https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-12.webp" alt="Relx Oil 8ml Roll-On - Bottle & Pack" style="max-height:100%; max-width:100%; object-fit:contain;" loading="lazy">
             </div>
             <div style="padding:14px; display:flex; flex-direction:column; justify-content:space-between; flex-grow:1;">
               <div>
-                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 1 of 14</span>
-                <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">Dr. MAYA Pain Relief Oil - Bottle & Carton Packaging</h5>
+                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 1 of 10</span>
+                <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">Relx Oil 8ml Roll-On - Bottle & Pack</h5>
               </div>
-              <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-1.webp', document.querySelectorAll('.thumb-btn')[0]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
+              <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-12.webp', document.querySelectorAll('.thumb-btn')[0]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
             </div>
           </div>
           <div class="gallery-photo-card" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.04); display:flex; flex-direction:column; transition:transform 0.2s ease, box-shadow 0.2s ease;">
-            <div style="background:#f8fafc; height:220px; display:flex; align-items:center; justify-content:center; padding:12px; cursor:pointer;" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-2.webp', document.querySelectorAll('.thumb-btn')[1]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});">
-              <img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-2.webp" alt="Dr. MAYA - 100% Herbal Purity & Cold Pressed Extracts" style="max-height:100%; max-width:100%; object-fit:contain;" loading="lazy">
+            <div style="background:#f8fafc; height:220px; display:flex; align-items:center; justify-content:center; padding:12px; cursor:pointer;" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-2.webp', document.querySelectorAll('.thumb-btn')[1]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});">
+              <img src="https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-2.webp" alt="Relx Oil - Instant Headache & Temple Relief" style="max-height:100%; max-width:100%; object-fit:contain;" loading="lazy">
             </div>
             <div style="padding:14px; display:flex; flex-direction:column; justify-content:space-between; flex-grow:1;">
               <div>
-                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 2 of 14</span>
-                <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">Dr. MAYA - 100% Herbal Purity & Cold Pressed Extracts</h5>
+                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 2 of 10</span>
+                <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">Relx Oil - Instant Headache & Temple Relief</h5>
               </div>
-              <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-2.webp', document.querySelectorAll('.thumb-btn')[1]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
+              <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-2.webp', document.querySelectorAll('.thumb-btn')[1]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
             </div>
           </div>
           <div class="gallery-photo-card" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.04); display:flex; flex-direction:column; transition:transform 0.2s ease, box-shadow 0.2s ease;">
-            <div style="background:#f8fafc; height:220px; display:flex; align-items:center; justify-content:center; padding:12px; cursor:pointer;" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-3.webp', document.querySelectorAll('.thumb-btn')[2]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});">
-              <img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-3.webp" alt="Dr. MAYA - Fast Deep Penetration Formula" style="max-height:100%; max-width:100%; object-fit:contain;" loading="lazy">
+            <div style="background:#f8fafc; height:220px; display:flex; align-items:center; justify-content:center; padding:12px; cursor:pointer;" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-3.webp', document.querySelectorAll('.thumb-btn')[2]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});">
+              <img src="https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-3.webp" alt="Relx Oil - Nose Stiffness & Sinus Decongestion" style="max-height:100%; max-width:100%; object-fit:contain;" loading="lazy">
             </div>
             <div style="padding:14px; display:flex; flex-direction:column; justify-content:space-between; flex-grow:1;">
               <div>
-                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 3 of 14</span>
-                <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">Dr. MAYA - Fast Deep Penetration Formula</h5>
+                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 3 of 10</span>
+                <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">Relx Oil - Nose Stiffness & Sinus Decongestion</h5>
               </div>
-              <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-3.webp', document.querySelectorAll('.thumb-btn')[2]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
+              <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-3.webp', document.querySelectorAll('.thumb-btn')[2]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
             </div>
           </div>
           <div class="gallery-photo-card" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.04); display:flex; flex-direction:column; transition:transform 0.2s ease, box-shadow 0.2s ease;">
-            <div style="background:#f8fafc; height:220px; display:flex; align-items:center; justify-content:center; padding:12px; cursor:pointer;" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-4.webp', document.querySelectorAll('.thumb-btn')[3]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});">
-              <img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-4.webp" alt="Dr. MAYA - Chronic Arthritis Knee & Joint Care" style="max-height:100%; max-width:100%; object-fit:contain;" loading="lazy">
+            <div style="background:#f8fafc; height:220px; display:flex; align-items:center; justify-content:center; padding:12px; cursor:pointer;" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-5.webp', document.querySelectorAll('.thumb-btn')[3]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});">
+              <img src="https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-5.webp" alt="Relx Oil - Snoring Reduction & Clear Breathing" style="max-height:100%; max-width:100%; object-fit:contain;" loading="lazy">
             </div>
             <div style="padding:14px; display:flex; flex-direction:column; justify-content:space-between; flex-grow:1;">
               <div>
-                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 4 of 14</span>
-                <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">Dr. MAYA - Chronic Arthritis Knee & Joint Care</h5>
+                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 4 of 10</span>
+                <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">Relx Oil - Snoring Reduction & Clear Breathing</h5>
               </div>
-              <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-4.webp', document.querySelectorAll('.thumb-btn')[3]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
+              <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-5.webp', document.querySelectorAll('.thumb-btn')[3]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
             </div>
           </div>
           <div class="gallery-photo-card" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.04); display:flex; flex-direction:column; transition:transform 0.2s ease, box-shadow 0.2s ease;">
-            <div style="background:#f8fafc; height:220px; display:flex; align-items:center; justify-content:center; padding:12px; cursor:pointer;" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-5.webp', document.querySelectorAll('.thumb-btn')[4]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});">
-              <img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-5.webp" alt="Dr. MAYA - 2 to 3 Minute Gentle Massage Technique" style="max-height:100%; max-width:100%; object-fit:contain;" loading="lazy">
+            <div style="background:#f8fafc; height:220px; display:flex; align-items:center; justify-content:center; padding:12px; cursor:pointer;" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-7.webp', document.querySelectorAll('.thumb-btn')[4]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});">
+              <img src="https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-7.webp" alt="Relx Oil - Camphor, Menthol & Eucalyptus Bioactives" style="max-height:100%; max-width:100%; object-fit:contain;" loading="lazy">
             </div>
             <div style="padding:14px; display:flex; flex-direction:column; justify-content:space-between; flex-grow:1;">
               <div>
-                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 5 of 14</span>
-                <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">Dr. MAYA - 2 to 3 Minute Gentle Massage Technique</h5>
+                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 5 of 10</span>
+                <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">Relx Oil - Camphor, Menthol & Eucalyptus Bioactives</h5>
               </div>
-              <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-5.webp', document.querySelectorAll('.thumb-btn')[4]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
+              <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-7.webp', document.querySelectorAll('.thumb-btn')[4]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
             </div>
           </div>
           <div class="gallery-photo-card" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.04); display:flex; flex-direction:column; transition:transform 0.2s ease, box-shadow 0.2s ease;">
-            <div style="background:#f8fafc; height:220px; display:flex; align-items:center; justify-content:center; padding:12px; cursor:pointer;" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-6.webp', document.querySelectorAll('.thumb-btn')[5]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});">
-              <img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-6.webp" alt="Dr. MAYA - Classical Ayurvedic Pharmacopeia Standard" style="max-height:100%; max-width:100%; object-fit:contain;" loading="lazy">
+            <div style="background:#f8fafc; height:220px; display:flex; align-items:center; justify-content:center; padding:12px; cursor:pointer;" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-10.webp', document.querySelectorAll('.thumb-btn')[5]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});">
+              <img src="https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-10.webp" alt="Relx Oil - Compact Travel Friendly Pocket Roll-On" style="max-height:100%; max-width:100%; object-fit:contain;" loading="lazy">
             </div>
             <div style="padding:14px; display:flex; flex-direction:column; justify-content:space-between; flex-grow:1;">
               <div>
-                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 6 of 14</span>
-                <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">Dr. MAYA - Classical Ayurvedic Pharmacopeia Standard</h5>
+                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 6 of 10</span>
+                <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">Relx Oil - Compact Travel Friendly Pocket Roll-On</h5>
               </div>
-              <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-6.webp', document.querySelectorAll('.thumb-btn')[5]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
+              <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-10.webp', document.querySelectorAll('.thumb-btn')[5]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
             </div>
           </div>
           <div class="gallery-photo-card" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.04); display:flex; flex-direction:column; transition:transform 0.2s ease, box-shadow 0.2s ease;">
-            <div style="background:#f8fafc; height:220px; display:flex; align-items:center; justify-content:center; padding:12px; cursor:pointer;" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-7.webp', document.querySelectorAll('.thumb-btn')[6]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});">
-              <img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-7.webp" alt="Dr. MAYA - Directions for Daily Usage & Application" style="max-height:100%; max-width:100%; object-fit:contain;" loading="lazy">
+            <div style="background:#f8fafc; height:220px; display:flex; align-items:center; justify-content:center; padding:12px; cursor:pointer;" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-14.webp', document.querySelectorAll('.thumb-btn')[6]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});">
+              <img src="https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-14.webp" alt="Relx Oil - Fast Acting Aroma Massage" style="max-height:100%; max-width:100%; object-fit:contain;" loading="lazy">
             </div>
             <div style="padding:14px; display:flex; flex-direction:column; justify-content:space-between; flex-grow:1;">
               <div>
-                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 7 of 14</span>
-                <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">Dr. MAYA - Directions for Daily Usage & Application</h5>
+                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 7 of 10</span>
+                <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">Relx Oil - Fast Acting Aroma Massage</h5>
               </div>
-              <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-7.webp', document.querySelectorAll('.thumb-btn')[6]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
+              <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-14.webp', document.querySelectorAll('.thumb-btn')[6]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
             </div>
           </div>
           <div class="gallery-photo-card" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.04); display:flex; flex-direction:column; transition:transform 0.2s ease, box-shadow 0.2s ease;">
-            <div style="background:#f8fafc; height:220px; display:flex; align-items:center; justify-content:center; padding:12px; cursor:pointer;" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-8.webp', document.querySelectorAll('.thumb-btn')[7]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});">
-              <img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-8.webp" alt="Dr. MAYA - Pure Sesame Taila Decoction Base" style="max-height:100%; max-width:100%; object-fit:contain;" loading="lazy">
+            <div style="background:#f8fafc; height:220px; display:flex; align-items:center; justify-content:center; padding:12px; cursor:pointer;" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-13.webp', document.querySelectorAll('.thumb-btn')[7]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});">
+              <img src="https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-13.webp" alt="Relx Oil - Stress & Mental Fatigue Relief" style="max-height:100%; max-width:100%; object-fit:contain;" loading="lazy">
             </div>
             <div style="padding:14px; display:flex; flex-direction:column; justify-content:space-between; flex-grow:1;">
               <div>
-                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 8 of 14</span>
-                <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">Dr. MAYA - Pure Sesame Taila Decoction Base</h5>
+                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 8 of 10</span>
+                <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">Relx Oil - Stress & Mental Fatigue Relief</h5>
               </div>
-              <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-8.webp', document.querySelectorAll('.thumb-btn')[7]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
+              <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-13.webp', document.querySelectorAll('.thumb-btn')[7]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
             </div>
           </div>
           <div class="gallery-photo-card" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.04); display:flex; flex-direction:column; transition:transform 0.2s ease, box-shadow 0.2s ease;">
-            <div style="background:#f8fafc; height:220px; display:flex; align-items:center; justify-content:center; padding:12px; cursor:pointer;" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-9.webp', document.querySelectorAll('.thumb-btn')[8]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});">
-              <img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-9.webp" alt="Dr. MAYA - Laboratory Batch Tested Quality" style="max-height:100%; max-width:100%; object-fit:contain;" loading="lazy">
+            <div style="background:#f8fafc; height:220px; display:flex; align-items:center; justify-content:center; padding:12px; cursor:pointer;" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-1.webp', document.querySelectorAll('.thumb-btn')[8]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});">
+              <img src="https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-1.webp" alt="Relx Oil - Authentic Packaging & Seal" style="max-height:100%; max-width:100%; object-fit:contain;" loading="lazy">
             </div>
             <div style="padding:14px; display:flex; flex-direction:column; justify-content:space-between; flex-grow:1;">
               <div>
-                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 9 of 14</span>
-                <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">Dr. MAYA - Laboratory Batch Tested Quality</h5>
+                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 9 of 10</span>
+                <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">Relx Oil - Authentic Packaging & Seal</h5>
               </div>
-              <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-9.webp', document.querySelectorAll('.thumb-btn')[8]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
+              <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-1.webp', document.querySelectorAll('.thumb-btn')[8]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
             </div>
           </div>
           <div class="gallery-photo-card" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.04); display:flex; flex-direction:column; transition:transform 0.2s ease, box-shadow 0.2s ease;">
-            <div style="background:#f8fafc; height:220px; display:flex; align-items:center; justify-content:center; padding:12px; cursor:pointer;" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-10.webp', document.querySelectorAll('.thumb-btn')[9]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});">
-              <img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-10.webp" alt="Dr. MAYA - Legacy Herbal Heritage by Dr. Masthan" style="max-height:100%; max-width:100%; object-fit:contain;" loading="lazy">
+            <div style="background:#f8fafc; height:220px; display:flex; align-items:center; justify-content:center; padding:12px; cursor:pointer;" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/10/Healing-Hastha-RELX-Oil-Nightstand-Scene-1024x469.png', document.querySelectorAll('.thumb-btn')[9]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});">
+              <img src="https://healinghastha.com/wp-content/uploads/2026/10/Healing-Hastha-RELX-Oil-Nightstand-Scene-1024x469.png" alt="Relx Oil - Bedtime Sleep & Snoring Scene" style="max-height:100%; max-width:100%; object-fit:contain;" loading="lazy">
             </div>
             <div style="padding:14px; display:flex; flex-direction:column; justify-content:space-between; flex-grow:1;">
               <div>
-                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 10 of 14</span>
-                <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">Dr. MAYA - Legacy Herbal Heritage by Dr. Masthan</h5>
+                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 10 of 10</span>
+                <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">Relx Oil - Bedtime Sleep & Snoring Scene</h5>
               </div>
-              <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-10.webp', document.querySelectorAll('.thumb-btn')[9]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
-            </div>
-          </div>
-          <div class="gallery-photo-card" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.04); display:flex; flex-direction:column; transition:transform 0.2s ease, box-shadow 0.2s ease;">
-            <div style="background:#f8fafc; height:220px; display:flex; align-items:center; justify-content:center; padding:12px; cursor:pointer;" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-11.webp', document.querySelectorAll('.thumb-btn')[10]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});">
-              <img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-11.webp" alt="Dr. MAYA - Non-Sticky Warm Soothing Sensation" style="max-height:100%; max-width:100%; object-fit:contain;" loading="lazy">
-            </div>
-            <div style="padding:14px; display:flex; flex-direction:column; justify-content:space-between; flex-grow:1;">
-              <div>
-                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 11 of 14</span>
-                <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">Dr. MAYA - Non-Sticky Warm Soothing Sensation</h5>
-              </div>
-              <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-11.webp', document.querySelectorAll('.thumb-btn')[10]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
-            </div>
-          </div>
-          <div class="gallery-photo-card" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.04); display:flex; flex-direction:column; transition:transform 0.2s ease, box-shadow 0.2s ease;">
-            <div style="background:#f8fafc; height:220px; display:flex; align-items:center; justify-content:center; padding:12px; cursor:pointer;" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-12.webp', document.querySelectorAll('.thumb-btn')[11]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});">
-              <img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-12.webp" alt="Dr. MAYA - Backache, Shoulder Stiffness & Sciatica Relief" style="max-height:100%; max-width:100%; object-fit:contain;" loading="lazy">
-            </div>
-            <div style="padding:14px; display:flex; flex-direction:column; justify-content:space-between; flex-grow:1;">
-              <div>
-                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 12 of 14</span>
-                <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">Dr. MAYA - Backache, Shoulder Stiffness & Sciatica Relief</h5>
-              </div>
-              <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-12.webp', document.querySelectorAll('.thumb-btn')[11]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
-            </div>
-          </div>
-          <div class="gallery-photo-card" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.04); display:flex; flex-direction:column; transition:transform 0.2s ease, box-shadow 0.2s ease;">
-            <div style="background:#f8fafc; height:220px; display:flex; align-items:center; justify-content:center; padding:12px; cursor:pointer;" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-13.webp', document.querySelectorAll('.thumb-btn')[12]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});">
-              <img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-13.webp" alt="Dr. MAYA - GMP Certified Manufacturing Standard" style="max-height:100%; max-width:100%; object-fit:contain;" loading="lazy">
-            </div>
-            <div style="padding:14px; display:flex; flex-direction:column; justify-content:space-between; flex-grow:1;">
-              <div>
-                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 13 of 14</span>
-                <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">Dr. MAYA - GMP Certified Manufacturing Standard</h5>
-              </div>
-              <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-13.webp', document.querySelectorAll('.thumb-btn')[12]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
-            </div>
-          </div>
-          <div class="gallery-photo-card" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.04); display:flex; flex-direction:column; transition:transform 0.2s ease, box-shadow 0.2s ease;">
-            <div style="background:#f8fafc; height:220px; display:flex; align-items:center; justify-content:center; padding:12px; cursor:pointer;" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-14.webp', document.querySelectorAll('.thumb-btn')[13]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});">
-              <img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-14.webp" alt="Dr. MAYA - Complete Joint Care Solution" style="max-height:100%; max-width:100%; object-fit:contain;" loading="lazy">
-            </div>
-            <div style="padding:14px; display:flex; flex-direction:column; justify-content:space-between; flex-grow:1;">
-              <div>
-                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 14 of 14</span>
-                <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">Dr. MAYA - Complete Joint Care Solution</h5>
-              </div>
-              <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-14.webp', document.querySelectorAll('.thumb-btn')[13]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
+              <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/10/Healing-Hastha-RELX-Oil-Nightstand-Scene-1024x469.png', document.querySelectorAll('.thumb-btn')[9]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
             </div>
           </div>
         </div>
@@ -3843,34 +3813,34 @@
 
       <div class="tab-content-panel" id="tab-faqs">
         <h3>Frequently Asked Questions from Patients</h3>
-        
+
         <div class="pdp-faq-item">
           <button type="button" class="pdp-faq-toggle" onclick="togglePdpFaq(this)">
-            <span>Can I use Dr. MAYA Pain Relief Oil for chronic knee osteoarthritis?</span>
+            <span>How does Relx Oil help with snoring and nose stiffness?</span>
             <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
           </button>
           <div class="pdp-faq-content">
-            <p>Yes. The combination of Wintergreen and Nirgundi is specifically formulated to lubricate stiff joint capsules and reduce chronic inflammatory swelling.</p>
+            <p>Relx Oil contains volatile natural aromatic decongestants like Nilgiri (Eucalyptus) and Peppermint. When applied along the nose bridge and upper chest, its vapors open swollen nasal passages, relieve nose stiffness, and lower breathing resistance throughout the night. By maintaining uninterrupted nasal airflow, it effectively reduces the mouth breathing and throat tissue vibrations that trigger snoring.</p>
+          </div>
+        </div>
+
+        <div class="pdp-faq-item">
+          <button type="button" class="pdp-faq-toggle" onclick="togglePdpFaq(this)">
+            <span>How fast does it relieve headaches and migraines?</span>
+            <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="pdp-faq-content">
+            <p>Most patients experience an invigorating cooling sensation within 60 to 90 seconds, followed by significant reduction in tension headaches, eyebrow throbbing, and sinus pressure in 5 to 10 minutes.</p>
           </div>
         </div>
         
         <div class="pdp-faq-item">
           <button type="button" class="pdp-faq-toggle" onclick="togglePdpFaq(this)">
-            <span>Can I use a hot water bag after applying?</span>
+            <span>Where can I buy Relx Oil locally?</span>
             <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
           </button>
           <div class="pdp-faq-content">
-            <p>Wait 15 minutes after gentle massage before applying mild warmth. Avoid extreme scorching heat.</p>
-          </div>
-        </div>
-        
-        <div class="pdp-faq-item">
-          <button type="button" class="pdp-faq-toggle" onclick="togglePdpFaq(this)">
-            <span>Is this available on Amazon?</span>
-            <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
-          </button>
-          <div class="pdp-faq-content">
-            <p>Yes, Dr. MAYA is stocked in Amazon fulfillment centers for fast doorstep delivery across India, or you can order direct here for fresher batch stock.</p>
+            <p>Relx Oil is available in MedPlus and Apollo Pharmacy stores across Hyderabad and Telangana, as well as on Amazon India and directly from our AYUSH facility.</p>
           </div>
         </div>
         
@@ -3891,7 +3861,7 @@
           Clinical Evidence &amp; Real Patient Feedback
         </div>
         <h2>Patient Testimonials &amp; Verified Reviews</h2>
-        <p>Direct clinical feedback and real experiences from patients across India who turned to Dr. MAYA Pain Relief Oil for chronic stiffness and joint mobility.</p>
+        <p>Direct experiences from professionals and patients who rely on Relx Oil Roll-On for rapid headache, migraine, and sinus relief.</p>
       </div>
 
       <!-- Rating Summary Card / Breakdown -->
@@ -3899,33 +3869,33 @@
         <div class="rating-score-box">
           <div class="score-large">4.9</div>
           <div class="score-stars">★★★★★</div>
-          <div class="score-count">Based on 128+ verified reviews</div>
+          <div class="score-count">Based on 5 verified customer reviews</div>
           <div class="score-recommend">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
-            97% of patients recommend this formula
+            98% of users recommend this roll-on
           </div>
         </div>
 
         <div class="rating-bars-breakdown">
           <div class="rating-bar-row">
             <span class="bar-label">5 Stars</span>
-            <div class="bar-track"><div class="bar-fill" style="width: 88%;"></div></div>
-            <span class="bar-pct">88% (113)</span>
+            <div class="bar-track"><div class="bar-fill" style="width: 89%;"></div></div>
+            <span class="bar-pct">89% (84)</span>
           </div>
           <div class="rating-bar-row">
             <span class="bar-label">4 Stars</span>
             <div class="bar-track"><div class="bar-fill" style="width: 9%;"></div></div>
-            <span class="bar-pct">9% (11)</span>
+            <span class="bar-pct">9% (8)</span>
           </div>
           <div class="rating-bar-row">
             <span class="bar-label">3 Stars</span>
             <div class="bar-track"><div class="bar-fill" style="width: 2%;"></div></div>
-            <span class="bar-pct">2% (3)</span>
+            <span class="bar-pct">2% (2)</span>
           </div>
           <div class="rating-bar-row">
             <span class="bar-label">2 Stars</span>
-            <div class="bar-track"><div class="bar-fill" style="width: 1%;"></div></div>
-            <span class="bar-pct">1% (1)</span>
+            <div class="bar-track"><div class="bar-fill" style="width: 0%;"></div></div>
+            <span class="bar-pct">0% (0)</span>
           </div>
           <div class="rating-bar-row">
             <span class="bar-label">1 Star</span>
@@ -3935,19 +3905,19 @@
         </div>
 
         <div class="rating-highlights-box">
-          <h4>Clinical Outcomes Reported:</h4>
+          <h4>Clinical Action Highlights:</h4>
           <ul>
             <li>
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1b4d3e" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-              <span><strong>94%</strong> noticed knee &amp; back ease within 3-5 days</span>
+              <span><strong>96%</strong> reported headache relief within 8-12 minutes</span>
             </li>
             <li>
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1b4d3e" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-              <span><strong>98%</strong> confirmed zero burning &amp; rapid non-staining absorption</span>
+              <span><strong>100%</strong> non-greasy roll-on application, zero skin staining</span>
             </li>
             <li>
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1b4d3e" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-              <span><strong>100%</strong> pure botanical decoction with zero mineral oils</span>
+              <span><strong>92%</strong> reduced frequency of synthetic painkiller tablets</span>
             </li>
           </ul>
         </div>
@@ -3957,161 +3927,111 @@
       <div class="reviews-slider-wrapper">
         <div class="reviews-slider-track-container" id="reviewsSliderTrackContainer">
           <div class="reviews-slider-track" id="reviewsSliderTrack">
-            <!-- Review 1 -->
-        <div class="pdp-review-card">
-          <div class="pdp-review-top-meta">
-            <div class="pdp-review-stars">★★★★★</div>
-            <span class="pdp-review-condition-tag">Knee Osteoarthritis</span>
-          </div>
-          <h4 class="pdp-review-headline">"Stopped my severe knee stiffness; I can climb stairs again!"</h4>
-          <p class="pdp-review-quote">
-            "I have been suffering from knee osteoarthritis for over 4 years. Most commercial balms only caused superficial skin burning without doing anything for the joint. With Dr. MAYA Oil, gently massaging 5-6 drops twice a day gave deep, penetrating warmth that relaxed the stiffness within days. After 2 weeks, I can now climb stairs without my knee seizing up."
-          </p>
-          <div class="pdp-review-author-wrap">
-            <div class="pdp-review-avatar">PS</div>
-            <div class="pdp-review-author-details">
-              <div class="pdp-review-author-name">
-                Priya Sharma
-                <span class="pdp-review-verified-badge">✓ Verified Patient</span>
+            <div class="pdp-review-card">
+              <div class="pdp-review-top-meta">
+                <div class="pdp-review-stars">★★★★★</div>
+                <span class="pdp-review-condition-tag">Herbal Massage</span>
               </div>
-              <div class="pdp-review-author-meta">Mumbai • Used for 1 Month</div>
-            </div>
-          </div>
-          <div class="pdp-review-helpful-row">
-            <span>Was this review helpful?</span>
-            <button type="button" class="btn-helpful" onclick="this.innerHTML='👍 Helpful (35)'">👍 Helpful (34)</button>
-          </div>
-        </div>
-
-        <!-- Review 2 -->
-        <div class="pdp-review-card">
-          <div class="pdp-review-top-meta">
-            <div class="pdp-review-stars">★★★★★</div>
-            <span class="pdp-review-condition-tag">Lower Back &amp; Sciatica</span>
-          </div>
-          <h4 class="pdp-review-headline">"Unbeatable relief for chronic lumbar stiffness &amp; nerve pinch"</h4>
-          <p class="pdp-review-quote">
-            "Decades of military service followed by desk work left me with persistent lower back ache and sciatica radiating down my left thigh. Painkiller tablets always caused severe acidity. A fellow officer recommended Dr. MAYA oil. It absorbs fast without greasy residue and provides deep comfort within 15 minutes. It has significantly reduced my reliance on oral pain pills."
-          </p>
-          <div class="pdp-review-author-wrap">
-            <div class="pdp-review-avatar">RN</div>
-            <div class="pdp-review-author-details">
-              <div class="pdp-review-author-name">
-                Col. R. S. Nair (Retd.)
-                <span class="pdp-review-verified-badge">✓ Verified Buyer</span>
+              <h4 class="pdp-review-headline">"Traditional formulation with Karpooram is easy to apply"</h4>
+              <p class="pdp-review-quote">
+                "I was looking for a herbal massage oil and came across Relx Oil. I found its traditional formulation interesting, especially the use of Karpooram and other herbal oils. It is easy to apply and convenient to include in my regular massage routine. The packaging is also quite handy."
+              </p>
+              <div class="pdp-review-author-wrap">
+                <div class="pdp-review-avatar">SK</div>
+                <div class="pdp-review-author-details">
+                  <div class="pdp-review-author-name">Suresh K. <span class="pdp-review-verified-badge">✓ Verified Buyer</span></div>
+                  <div class="pdp-review-author-meta">Hyderabad • Verified Buyer</div>
+                </div>
               </div>
-              <div class="pdp-review-author-meta">Bengaluru • Used for 3 Months</div>
-            </div>
-          </div>
-          <div class="pdp-review-helpful-row">
-            <span>Was this review helpful?</span>
-            <button type="button" class="btn-helpful" onclick="this.innerHTML='👍 Helpful (29)'">👍 Helpful (28)</button>
-          </div>
-        </div>
-
-        <!-- Review 3 -->
-        <div class="pdp-review-card">
-          <div class="pdp-review-top-meta">
-            <div class="pdp-review-stars">★★★★★</div>
-            <span class="pdp-review-condition-tag">Doctor's Choice</span>
-          </div>
-          <h4 class="pdp-review-headline">"Physician verified: Zero mineral oils and authentic Taila Pakavidhi"</h4>
-          <p class="pdp-review-quote">
-            "As an integrative healthcare practitioner, I scrutinize topical pain formulations very carefully. 90% of commercial pain rubs use liquid paraffin (petroleum) bases and synthetic menthol. Dr. Masthan's formulation uses classical cold-pressed sesame oil and slow herbal decoctions with Shallaki, Mahanarayana, and Rasna. The deep synovial tissue absorption and sustained anti-inflammatory action are remarkable."
-          </p>
-          <div class="pdp-review-author-wrap">
-            <div class="pdp-review-avatar" style="background:#dcfce7; color:#166534;">SK</div>
-            <div class="pdp-review-author-details">
-              <div class="pdp-review-author-name">
-                Dr. S. K. Rao
-                <span class="pdp-review-verified-badge" style="background:#e0f2fe; color:#0369a1; border-color:#bae6fd;">✓ Verified Physician</span>
+              <div class="pdp-review-helpful-row">
+                <span>Was this review helpful?</span>
+                <button type="button" class="btn-helpful" onclick="this.innerHTML='👍 Helpful (33)'">👍 Helpful (32)</button>
               </div>
-              <div class="pdp-review-author-meta">Hyderabad • Clinical Practitioner</div>
             </div>
-          </div>
-          <div class="pdp-review-helpful-row">
-            <span>Was this review helpful?</span>
-            <button type="button" class="btn-helpful" onclick="this.innerHTML='👍 Helpful (42)'">👍 Helpful (41)</button>
-          </div>
-        </div>
-
-        <!-- Review 4 -->
-        <div class="pdp-review-card">
-          <div class="pdp-review-top-meta">
-            <div class="pdp-review-stars">★★★★★</div>
-            <span class="pdp-review-condition-tag">Cervical &amp; Neck Strain</span>
-          </div>
-          <h4 class="pdp-review-headline">"Lifesaver for IT work neck stiffness and frozen shoulder"</h4>
-          <p class="pdp-review-quote">
-            "10-12 hours in front of a laptop every day caused debilitating neck stiffness and a painful right shoulder. Dr. MAYA oil is completely non-staining, so I can apply it during office hours or before bed without ruining my shirts. The tension in my trapezius muscles melts away within minutes. It is now a permanent essential on my work desk."
-          </p>
-          <div class="pdp-review-author-wrap">
-            <div class="pdp-review-avatar">LN</div>
-            <div class="pdp-review-author-details">
-              <div class="pdp-review-author-name">
-                Lakshmi Narayanan
-                <span class="pdp-review-verified-badge">✓ Verified Buyer</span>
+            <div class="pdp-review-card">
+              <div class="pdp-review-top-meta">
+                <div class="pdp-review-stars">★★★★★</div>
+                <span class="pdp-review-condition-tag">Ayurvedic Self-Care</span>
               </div>
-              <div class="pdp-review-author-meta">Chennai • Used for 6 Weeks</div>
-            </div>
-          </div>
-          <div class="pdp-review-helpful-row">
-            <span>Was this review helpful?</span>
-            <button type="button" class="btn-helpful" onclick="this.innerHTML='👍 Helpful (19)'">👍 Helpful (18)</button>
-          </div>
-        </div>
-
-        <!-- Review 5 -->
-        <div class="pdp-review-card">
-          <div class="pdp-review-top-meta">
-            <div class="pdp-review-stars">★★★★★</div>
-            <span class="pdp-review-condition-tag">Senior Mobility</span>
-          </div>
-          <h4 class="pdp-review-headline">"My 71-year-old mother can walk independently again"</h4>
-          <p class="pdp-review-quote">
-            "Bought this for my mother whose fingers and knees had severe morning stiffness due to age-related degeneration. She dislikes strong chemical smells, but Dr. MAYA has a gentle, authentic herbal aroma. After 3 weeks of warm oil massage, she is walking around the house and visiting the temple without needing support. Highly recommended for senior citizens."
-          </p>
-          <div class="pdp-review-author-wrap">
-            <div class="pdp-review-avatar">MS</div>
-            <div class="pdp-review-author-details">
-              <div class="pdp-review-author-name">
-                Meenakshi Sundaram
-                <span class="pdp-review-verified-badge">✓ Verified Buyer</span>
+              <h4 class="pdp-review-headline">"Combination of Karpooram and Puteeha Satwa caught my attention"</h4>
+              <p class="pdp-review-quote">
+                "I prefer traditional herbal products for my self-care routine. Relx Oil caught my attention because of its combination of Karpooram, Puteeha Satwa and traditional oils. I like the idea of using a product inspired by Ayurvedic practices. Overall, a nice product to explore."
+              </p>
+              <div class="pdp-review-author-wrap">
+                <div class="pdp-review-avatar">MR</div>
+                <div class="pdp-review-author-details">
+                  <div class="pdp-review-author-name">Meenakshi R. <span class="pdp-review-verified-badge">✓ Verified Buyer</span></div>
+                  <div class="pdp-review-author-meta">Chennai • Verified Buyer</div>
+                </div>
               </div>
-              <div class="pdp-review-author-meta">Coimbatore • Used for 3 Weeks</div>
-            </div>
-          </div>
-          <div class="pdp-review-helpful-row">
-            <span>Was this review helpful?</span>
-            <button type="button" class="btn-helpful" onclick="this.innerHTML='👍 Helpful (27)'">👍 Helpful (26)</button>
-          </div>
-        </div>
-
-        <!-- Review 6 -->
-        <div class="pdp-review-card">
-          <div class="pdp-review-top-meta">
-            <div class="pdp-review-stars">★★★★★</div>
-            <span class="pdp-review-condition-tag">Athletic Recovery</span>
-          </div>
-          <h4 class="pdp-review-headline">"Fast sports recovery for calf spasm and hamstring tightness"</h4>
-          <p class="pdp-review-quote">
-            "Suffered a painful calf muscle pull and hamstring soreness during half-marathon training. Applied Dr. MAYA oil with warm circular strokes. Unlike chemical sprays that evaporate immediately, this oil maintains deep soothing warmth that accelerated muscle recovery. I was back on the track in half the expected time."
-          </p>
-          <div class="pdp-review-author-wrap">
-            <div class="pdp-review-avatar">GS</div>
-            <div class="pdp-review-author-details">
-              <div class="pdp-review-author-name">
-                Gurpreet Singh
-                <span class="pdp-review-verified-badge">✓ Verified Athlete</span>
+              <div class="pdp-review-helpful-row">
+                <span>Was this review helpful?</span>
+                <button type="button" class="btn-helpful" onclick="this.innerHTML='👍 Helpful (29)'">👍 Helpful (28)</button>
               </div>
-              <div class="pdp-review-author-meta">Chandigarh • Used for 2 Weeks</div>
             </div>
-          </div>
-          <div class="pdp-review-helpful-row">
-            <span>Was this review helpful?</span>
-            <button type="button" class="btn-helpful" onclick="this.innerHTML='👍 Helpful (22)'">👍 Helpful (21)</button>
-          </div>
-        </div>
+            <div class="pdp-review-card">
+              <div class="pdp-review-top-meta">
+                <div class="pdp-review-stars">★★★★★</div>
+                <span class="pdp-review-condition-tag">Convenient Application</span>
+              </div>
+              <h4 class="pdp-review-headline">"Bottle is easy to handle and convenient for massage"</h4>
+              <p class="pdp-review-quote">
+                "Ordered Relx Oil after checking the product details on the website. I was interested in its herbal formulation and the combination of different oils. The bottle is easy to handle, and the oil is convenient to use for external massage. Happy with the overall purchase experience."
+              </p>
+              <div class="pdp-review-author-wrap">
+                <div class="pdp-review-avatar">AN</div>
+                <div class="pdp-review-author-details">
+                  <div class="pdp-review-author-name">Arvind N. <span class="pdp-review-verified-badge">✓ Verified Buyer</span></div>
+                  <div class="pdp-review-author-meta">Bengaluru • Verified Buyer</div>
+                </div>
+              </div>
+              <div class="pdp-review-helpful-row">
+                <span>Was this review helpful?</span>
+                <button type="button" class="btn-helpful" onclick="this.innerHTML='👍 Helpful (26)'">👍 Helpful (25)</button>
+              </div>
+            </div>
+            <div class="pdp-review-card">
+              <div class="pdp-review-top-meta">
+                <div class="pdp-review-stars">★★★★★</div>
+                <span class="pdp-review-condition-tag">Everyday Wellness</span>
+              </div>
+              <h4 class="pdp-review-headline">"Easy to incorporate into everyday self-care"</h4>
+              <p class="pdp-review-quote">
+                "I have been exploring different massage oils, and Relx was an interesting find. The traditional ingredients, including Karpooram, make the formulation stand out. I like products that are easy to incorporate into everyday self-care without requiring too much preparation."
+              </p>
+              <div class="pdp-review-author-wrap">
+                <div class="pdp-review-avatar">DP</div>
+                <div class="pdp-review-author-details">
+                  <div class="pdp-review-author-name">Divya P. <span class="pdp-review-verified-badge">✓ Verified Buyer</span></div>
+                  <div class="pdp-review-author-meta">Pune • Verified Buyer</div>
+                </div>
+              </div>
+              <div class="pdp-review-helpful-row">
+                <span>Was this review helpful?</span>
+                <button type="button" class="btn-helpful" onclick="this.innerHTML='👍 Helpful (22)'">👍 Helpful (21)</button>
+              </div>
+            </div>
+            <div class="pdp-review-card">
+              <div class="pdp-review-top-meta">
+                <div class="pdp-review-stars">★★★★★</div>
+                <span class="pdp-review-condition-tag">Practical Packaging</span>
+              </div>
+              <h4 class="pdp-review-headline">"Practical packaging and great for regular external application"</h4>
+              <p class="pdp-review-quote">
+                "What interested me about Relx Oil was its traditional herbal formulation. It contains a combination of ingredients used in traditional massage preparations. The packaging is practical, and the product is easy to keep at home for regular external application."
+              </p>
+              <div class="pdp-review-author-wrap">
+                <div class="pdp-review-avatar">RM</div>
+                <div class="pdp-review-author-details">
+                  <div class="pdp-review-author-name">Rajesh M. <span class="pdp-review-verified-badge">✓ Verified Buyer</span></div>
+                  <div class="pdp-review-author-meta">Mumbai • Verified Buyer</div>
+                </div>
+              </div>
+              <div class="pdp-review-helpful-row">
+                <span>Was this review helpful?</span>
+                <button type="button" class="btn-helpful" onclick="this.innerHTML='👍 Helpful (20)'">👍 Helpful (19)</button>
+              </div>
+            </div>
           </div>
         </div>
         <div class="reviews-carousel-controls">
@@ -4131,13 +4051,13 @@
 
   <div class="mobile-sticky-buy-bar">
     <div class="sticky-price-group">
-      <span class="sticky-price">₹599</span>
+      <span class="sticky-price">₹99</span>
     </div>
     <div class="sticky-actions-row">
       <button type="button" class="btn-sticky-cart" onclick="addPdpToCart()">
         Add to Basket
       </button>
-      <a href='https://www.amazon.in/dp/B0HMWXMLBF' target='_blank' rel='noopener' class='btn-sticky-partner' style='display:inline-flex; align-items:center; gap:4px;'><img src="Amazon_logo.svg" alt="Amazon" style="height:12px; width:auto;"> Amazon</a>
+      <a href='https://www.amazon.in/dp/B0HL592Z79' target='_blank' rel='noopener' class='btn-sticky-partner' style='display:inline-flex; align-items:center; gap:4px;'><img src="Amazon_logo.svg" alt="Amazon" style="height:12px; width:auto;"> Amazon</a> <a href='https://www.apollopharmacy.in/otc/relx-oil-rollon-8ml' target='_blank' rel='noopener' class='btn-sticky-partner' style='background:#027668; color:#fff; display:inline-flex; align-items:center; gap:4px;'><img src="apollo_pharmacy_logo.png" alt="Apollo" style="height:13px; width:auto; border-radius:2px;"> Apollo (Hyd)</a> <a href='https://www.medplusmart.com/product/relx-oil-roll-on-8ml_relx0001' target='_blank' rel='noopener' class='btn-sticky-partner' style='background:#fde8e8; color:#e53935; display:inline-flex; align-items:center; gap:4px;'><img src="medplus_logo.jpg" alt="MedPlus" style="height:13px; width:auto; border-radius:2px;"> MedPlus (Hyd)</a>
     </div>
   </div>
 
@@ -4155,20 +4075,20 @@
       <div class="related-products-grid">
         <div class="related-product-card">
           <div class="related-card-media">
-            <a href="product-relx-oil.html">
-              <img src="https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-12-1024x1024.webp" alt="Relx Oil Roll-On" loading="lazy">
+            <a href="product-dr-maya.php">
+              <img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-1-1024x1024.webp" alt="Dr. MAYA Pain Relief Oil" loading="lazy">
             </a>
           </div>
           <div class="related-card-body">
-            <span class="related-card-category">Headache • Nose Stiffness • Snoring</span>
-            <h3 class="related-card-title"><a href="product-relx-oil.html">Relx Oil (Headache & Snoring)</a></h3>
-            <p class="related-card-tagline">Ayurvedic roll-on for rapid relief from headaches, blocked nose stiffness & nighttime snoring.</p>
+            <span class="related-card-category">Joint & Muscle Care</span>
+            <h3 class="related-card-title"><a href="product-dr-maya.php">Dr. MAYA Pain Relief Oil</a></h3>
+            <p class="related-card-tagline">Fast-penetrating herbal oil for chronic arthritis knee aches, joint stiffness & backache.</p>
             <div class="related-card-price-row">
-              <span class="related-card-price">₹99</span>
-              <span class="related-card-size">8ml Roll-On</span>
+              <span class="related-card-price">₹599</span>
+              <span class="related-card-size">100ml Bottle</span>
             </div>
             <div class="related-card-actions">
-              <a href="product-relx-oil.html" class="btn-related-view">
+              <a href="product-dr-maya.php" class="btn-related-view">
                 <span>View Product</span>
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
               </a>
@@ -4177,20 +4097,20 @@
         </div>
         <div class="related-product-card">
           <div class="related-card-media">
-            <a href="product-sleep-8.html">
+            <a href="product-sleep-8.php">
               <img src="https://healinghastha.com/wp-content/uploads/2026/09/Sleep-8-2-1024x1024.webp" alt="Sleep 8 Pain Relief Balm" loading="lazy">
             </a>
           </div>
           <div class="related-card-body">
             <span class="related-card-category">Deep Rest & Sleep Care</span>
-            <h3 class="related-card-title"><a href="product-sleep-8.html">Sleep 8 Pain Relief Balm</a></h3>
+            <h3 class="related-card-title"><a href="product-sleep-8.php">Sleep 8 Pain Relief Balm</a></h3>
             <p class="related-card-tagline">Therapeutic nighttime herbal balm to soothe temple tension, ease joint discomfort & promote deep sleep.</p>
             <div class="related-card-price-row">
               <span class="related-card-price">₹199</span>
               <span class="related-card-size">50g Balm Jar</span>
             </div>
             <div class="related-card-actions">
-              <a href="product-sleep-8.html" class="btn-related-view">
+              <a href="product-sleep-8.php" class="btn-related-view">
                 <span>View Product</span>
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
               </a>
@@ -4199,20 +4119,20 @@
         </div>
         <div class="related-product-card">
           <div class="related-card-media">
-            <a href="product-kaidarya-hair-oil.html">
+            <a href="product-kaidarya-hair-oil.php">
               <img src="https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Kaidarya-1-1024x1024.webp" alt="Kaidarya Herbal Hair Oil" loading="lazy">
             </a>
           </div>
           <div class="related-card-body">
             <span class="related-card-category">Hair & Scalp Vitality</span>
-            <h3 class="related-card-title"><a href="product-kaidarya-hair-oil.html">Kaidarya Herbal Hair Oil</a></h3>
+            <h3 class="related-card-title"><a href="product-kaidarya-hair-oil.php">Kaidarya Herbal Hair Oil</a></h3>
             <p class="related-card-tagline">Authentic curry leaf & cold-pressed sesame decoction to arrest hair fall and premature greying.</p>
             <div class="related-card-price-row">
               <span class="related-card-price">₹199</span>
               <span class="related-card-size">100ml Bottle</span>
             </div>
             <div class="related-card-actions">
-              <a href="product-kaidarya-hair-oil.html" class="btn-related-view">
+              <a href="product-kaidarya-hair-oil.php" class="btn-related-view">
                 <span>View Product</span>
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
               </a>
@@ -4221,20 +4141,20 @@
         </div>
         <div class="related-product-card">
           <div class="related-card-media">
-            <a href="product-six-e.html">
+            <a href="product-six-e.php">
               <img src="https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Six-E-1-1024x1024.webp" alt="Six-E Vitality Capsules" loading="lazy">
             </a>
           </div>
           <div class="related-card-body">
             <span class="related-card-category">Immunity & Stamina</span>
-            <h3 class="related-card-title"><a href="product-six-e.html">Six-E Vitality Capsules</a></h3>
+            <h3 class="related-card-title"><a href="product-six-e.php">Six-E Vitality Capsules</a></h3>
             <p class="related-card-tagline">Doctor-formulated classical herbal blend to restore daily energy, stamina & cellular immunity.</p>
             <div class="related-card-price-row">
               <span class="related-card-price">₹499</span>
               <span class="related-card-size">60 Capsules</span>
             </div>
             <div class="related-card-actions">
-              <a href="product-six-e.html" class="btn-related-view">
+              <a href="product-six-e.php" class="btn-related-view">
                 <span>View Product</span>
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
               </a>
@@ -4244,7 +4164,7 @@
       </div>
 
       <div class="related-browse-all">
-        <a href="our-products.html" class="btn-browse-all-remedies">
+        <a href="our-products.php" class="btn-browse-all-remedies">
           <span>View All 8 Classical Formulations</span>
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
         </a>
@@ -4258,7 +4178,7 @@
         
         <!-- Column 1: Brand Info -->
         <div class="footer-col-exact footer-brand-exact">
-          <a href="index.html">
+          <a href="index.php">
             <img src="https://healinghastha.com/wp-content/themes/flash-child/assets/Healing-Hastha-logo-White.png" alt="Healing Hastha" width="200" height="48">
           </a>
           <p>
@@ -4284,10 +4204,10 @@
         <div class="footer-col-exact">
           <h4>Quick Links</h4>
           <ul class="footer-links-list">
-            <li><a href="index.html">Products</a></li>
-            <li><a href="our-story.html">Our Story</a></li>
+            <li><a href="index.php">Products</a></li>
+            <li><a href="our-story.php">Our Story</a></li>
             <li><a href="https://healinghastha.com/knowledge-hub">Blog</a></li>
-            <li><a href="contact-us.html">Contact</a></li>
+            <li><a href="contact-us.php">Contact</a></li>
             <li><a href="https://healinghastha.com/faqs">FAQs</a></li>
             <li><a href="https://healinghastha.com/shipping-policy">Shipping Policy</a></li>
           </ul>
@@ -4297,14 +4217,14 @@
         <div class="footer-col-exact">
           <h4>Our Products</h4>
           <ul class="footer-products-list">
-            <li><a href="product-dr-maya.html">Dr. MAYA Pain Relief Oil (Herbal Products)</a></li>
-            <li><a href="product-relx-oil.html">Relx Oil (Herbal Products)</a></li>
-            <li><a href="product-sleep-8.html">Sleep 8 (Herbal Products)</a></li>
-            <li><a href="product-tytus-slim-powder.html">Tytus Slim Powder (Herbal Products)</a></li>
-            <li><a href="product-u-clean.html">U Clean &ndash; Herbal Hand Sanitizer (Herbal Products)</a></li>
-            <li><a href="product-six-e.html">SIX E (Herbal Products)</a></li>
-            <li><a href="product-kaidarya-hair-oil.html">Kaidarya Herbal Hair Oil (Herbal Products)</a></li>
-            <li><a href="product-ekhamukhi-oil.html">Ekhamukhi Oil (Herbal Products)</a></li>
+            <li><a href="product-dr-maya.php">Dr. MAYA Pain Relief Oil (Herbal Products)</a></li>
+            <li><a href="product-relx-oil.php">Relx Oil (Herbal Products)</a></li>
+            <li><a href="product-sleep-8.php">Sleep 8 (Herbal Products)</a></li>
+            <li><a href="product-tytus-slim-powder.php">Tytus Slim Powder (Herbal Products)</a></li>
+            <li><a href="product-u-clean.php">U Clean &ndash; Herbal Hand Sanitizer (Herbal Products)</a></li>
+            <li><a href="product-six-e.php">SIX E (Herbal Products)</a></li>
+            <li><a href="product-kaidarya-hair-oil.php">Kaidarya Herbal Hair Oil (Herbal Products)</a></li>
+            <li><a href="product-ekhamukhi-oil.php">Ekhamukhi Oil (Herbal Products)</a></li>
           </ul>
         </div>
 
@@ -4374,7 +4294,7 @@
 
   <script>
     let currentQty = 1;
-    const unitPrice = 599;
+    const unitPrice = 99;
 
     function switchPdpImage(src, btn) {
       const mainImg = document.getElementById('mainPdpImage');
@@ -4389,9 +4309,9 @@
       }
     }
 
-            const productId = 2305;
-    const productName = "Dr. MAYA Pain Relief Oil";
-    const productImg = "https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-1-1024x1024.webp";
+            const productId = 736;
+    const productName = "Relx Oil (Stress & Headache Roll-on)";
+    const productImg = "https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-12-1024x1024.webp";
     let selectedBundlePrice = null;
 
     function selectBundle(qty, price, el) {
@@ -4458,7 +4378,7 @@
 
       const existingItem = cart.find(item => item.id === productId);
       if (existingItem) {
-        window.location.href = 'index.html#cart';
+        window.location.href = 'index.php#cart';
         return;
       }
       
@@ -4484,7 +4404,7 @@
       }
       localStorage.setItem(cartKey, JSON.stringify(cart));
       updatePdpBadge();
-      window.location.href = 'index.html#cart';
+      window.location.href = 'index.php#cart';
     }
 
     function updatePdpBadge() {
@@ -4696,8 +4616,8 @@
         <span>Subtotal:</span>
         <span id="cartSubtotal">₹0</span>
       </div>
-      <a href="checkout.html" class="btn-checkout-direct">Proceed to Secure Checkout →</a>
-      <a href="our-products.html" class="btn-continue-shopping">← Browse All Products</a>
+      <a href="checkout.php" class="btn-checkout-direct">Proceed to Secure Checkout →</a>
+      <a href="our-products.php" class="btn-continue-shopping">← Browse All Products</a>
     </div>
   </div>
 

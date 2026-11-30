@@ -1,3 +1,10 @@
+<?php
+/**
+ * Healing Hastha - Authentic Ayurvedic Formulations
+ * Page: product-tytus-slim-powder
+ * AYUSH Licensed Facility - Hyderabad
+ */
+?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -3358,17 +3365,17 @@
       </button>
 
       <!-- Brand Logo -->
-      <a href="index.html" class="header__logo-link">
+      <a href="index.php" class="header__logo-link">
         <img src="https://healinghastha.com/wp-content/uploads/2025/06/Healing-Hastha-logo.png" alt="Healing Hastha" class="header__logo-img" width="180" height="50" fetchpriority="high" decoding="async">
       </a>
 
       <!-- Desktop Navigation Links (Capsule Pill Style) -->
       <nav class="header__nav-desktop">
-        <a href="index.html" class="nav-link-custom">Home</a>
-        <a href="our-products.html" class="nav-link-custom active">Products</a>
-        <a href="our-story.html" class="nav-link-custom">Our Story</a>
+        <a href="index.php" class="nav-link-custom">Home</a>
+        <a href="our-products.php" class="nav-link-custom active">Products</a>
+        <a href="our-story.php" class="nav-link-custom">Our Story</a>
         <a href="https://healinghastha.com/knowledge-hub" class="nav-link-custom">Knowledge Hub</a>
-        <a href="contact-us.html" class="nav-link-custom">Contact</a>
+        <a href="contact-us.php" class="nav-link-custom">Contact</a>
       </nav>
 
       <!-- Cart Action Button -->
@@ -3393,11 +3400,11 @@
       <button type="button" class="mobile-nav-close" onclick="closeMobileNav()" aria-label="Close Navigation" style="background:none; border:none; font-size:28px; cursor:pointer;">&times;</button>
     </div>
     <nav class="mobile-nav-links">
-      <a href="index.html" class="mobile-nav-item">🏠 Home</a>
-      <a href="our-products.html" class="mobile-nav-item active">🌿 Our Herbal Products</a>
-      <a href="our-story.html" class="mobile-nav-item">🩺 Our Story (Dr. Masthan)</a>
+      <a href="index.php" class="mobile-nav-item">🏠 Home</a>
+      <a href="our-products.php" class="mobile-nav-item active">🌿 Our Herbal Products</a>
+      <a href="our-story.php" class="mobile-nav-item">🩺 Our Story (Dr. Masthan)</a>
       <a href="https://healinghastha.com/knowledge-hub" class="mobile-nav-item">📖 Knowledge Hub</a>
-      <a href="contact-us.html" class="mobile-nav-item">📞 Contact Us</a>
+      <a href="contact-us.php" class="mobile-nav-item">📞 Contact Us</a>
     </nav>
   </aside>
 
@@ -3406,13 +3413,13 @@
       <!-- Breadcrumbs with Return to Catalog -->
   <div class="hh-container">
     <div class="pdp-breadcrumbs" style="display:flex; align-items:center; flex-wrap:wrap; padding:16px 0;">
-      <a href="our-products.html" class="pdp-back-pill">
+      <a href="our-products.php" class="pdp-back-pill">
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"/></svg>
         <span>All Products</span>
       </a>
       <div style="display:flex; align-items:center; gap:6px;">
-        <a href="index.html">Home</a> &rsaquo;
-        <a href="our-products.html">Herbal Products</a> &rsaquo;
+        <a href="index.php">Home</a> &rsaquo;
+        <a href="our-products.php">Herbal Products</a> &rsaquo;
         <span class="curr">Tytus Slim Powder (120g)</span>
       </div>
     </div>
@@ -3542,7 +3549,7 @@
             </button>
           </div>
 
-          <a href="checkout.html" class="btn-pdp-buynow">
+          <a href="checkout.php" class="btn-pdp-buynow">
             ⚡ Buy Now — Cash on Delivery / UPI Available
           </a>
 
@@ -3566,7 +3573,7 @@
                 </p>
                 <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:6px; border-top:1px dashed #e2e8f0; padding-top:6px; margin-top:4px;">
                   <span style="font-size:11.5px; color:#1b4d3e; font-weight:600;">🍵 100% Herbal Thermogenic • Zero Harsh Laxatives • Garcinia & Green Tea Infusion</span>
-                  <a href="our-story.html" target="_blank" rel="noopener" style="font-size:12px; color:#c06c52; font-weight:700; text-decoration:none; display:inline-flex; align-items:center; gap:3px;">
+                  <a href="our-story.php" target="_blank" rel="noopener" style="font-size:12px; color:#c06c52; font-weight:700; text-decoration:none; display:inline-flex; align-items:center; gap:3px;">
                     <span>Read Our Story</span>
                     <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
                   </a>
@@ -4041,20 +4048,20 @@
       <div class="related-products-grid">
         <div class="related-product-card">
           <div class="related-card-media">
-            <a href="product-dr-maya.html">
+            <a href="product-dr-maya.php">
               <img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-1-1024x1024.webp" alt="Dr. MAYA Pain Relief Oil" loading="lazy">
             </a>
           </div>
           <div class="related-card-body">
             <span class="related-card-category">Joint & Muscle Care</span>
-            <h3 class="related-card-title"><a href="product-dr-maya.html">Dr. MAYA Pain Relief Oil</a></h3>
+            <h3 class="related-card-title"><a href="product-dr-maya.php">Dr. MAYA Pain Relief Oil</a></h3>
             <p class="related-card-tagline">Fast-penetrating herbal oil for chronic arthritis knee aches, joint stiffness & backache.</p>
             <div class="related-card-price-row">
               <span class="related-card-price">₹599</span>
               <span class="related-card-size">100ml Bottle</span>
             </div>
             <div class="related-card-actions">
-              <a href="product-dr-maya.html" class="btn-related-view">
+              <a href="product-dr-maya.php" class="btn-related-view">
                 <span>View Product</span>
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
               </a>
@@ -4063,20 +4070,20 @@
         </div>
         <div class="related-product-card">
           <div class="related-card-media">
-            <a href="product-relx-oil.html">
+            <a href="product-relx-oil.php">
               <img src="https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-12-1024x1024.webp" alt="Relx Oil Roll-On" loading="lazy">
             </a>
           </div>
           <div class="related-card-body">
             <span class="related-card-category">Headache • Nose Stiffness • Snoring</span>
-            <h3 class="related-card-title"><a href="product-relx-oil.html">Relx Oil (Headache & Snoring)</a></h3>
+            <h3 class="related-card-title"><a href="product-relx-oil.php">Relx Oil (Headache & Snoring)</a></h3>
             <p class="related-card-tagline">Ayurvedic roll-on for rapid relief from headaches, blocked nose stiffness & nighttime snoring.</p>
             <div class="related-card-price-row">
               <span class="related-card-price">₹99</span>
               <span class="related-card-size">8ml Roll-On</span>
             </div>
             <div class="related-card-actions">
-              <a href="product-relx-oil.html" class="btn-related-view">
+              <a href="product-relx-oil.php" class="btn-related-view">
                 <span>View Product</span>
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
               </a>
@@ -4085,20 +4092,20 @@
         </div>
         <div class="related-product-card">
           <div class="related-card-media">
-            <a href="product-sleep-8.html">
+            <a href="product-sleep-8.php">
               <img src="https://healinghastha.com/wp-content/uploads/2026/09/Sleep-8-2-1024x1024.webp" alt="Sleep 8 Pain Relief Balm" loading="lazy">
             </a>
           </div>
           <div class="related-card-body">
             <span class="related-card-category">Deep Rest & Sleep Care</span>
-            <h3 class="related-card-title"><a href="product-sleep-8.html">Sleep 8 Pain Relief Balm</a></h3>
+            <h3 class="related-card-title"><a href="product-sleep-8.php">Sleep 8 Pain Relief Balm</a></h3>
             <p class="related-card-tagline">Therapeutic nighttime herbal balm to soothe temple tension, ease joint discomfort & promote deep sleep.</p>
             <div class="related-card-price-row">
               <span class="related-card-price">₹199</span>
               <span class="related-card-size">50g Balm Jar</span>
             </div>
             <div class="related-card-actions">
-              <a href="product-sleep-8.html" class="btn-related-view">
+              <a href="product-sleep-8.php" class="btn-related-view">
                 <span>View Product</span>
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
               </a>
@@ -4107,20 +4114,20 @@
         </div>
         <div class="related-product-card">
           <div class="related-card-media">
-            <a href="product-kaidarya-hair-oil.html">
+            <a href="product-kaidarya-hair-oil.php">
               <img src="https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Kaidarya-1-1024x1024.webp" alt="Kaidarya Herbal Hair Oil" loading="lazy">
             </a>
           </div>
           <div class="related-card-body">
             <span class="related-card-category">Hair & Scalp Vitality</span>
-            <h3 class="related-card-title"><a href="product-kaidarya-hair-oil.html">Kaidarya Herbal Hair Oil</a></h3>
+            <h3 class="related-card-title"><a href="product-kaidarya-hair-oil.php">Kaidarya Herbal Hair Oil</a></h3>
             <p class="related-card-tagline">Authentic curry leaf & cold-pressed sesame decoction to arrest hair fall and premature greying.</p>
             <div class="related-card-price-row">
               <span class="related-card-price">₹199</span>
               <span class="related-card-size">100ml Bottle</span>
             </div>
             <div class="related-card-actions">
-              <a href="product-kaidarya-hair-oil.html" class="btn-related-view">
+              <a href="product-kaidarya-hair-oil.php" class="btn-related-view">
                 <span>View Product</span>
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
               </a>
@@ -4130,7 +4137,7 @@
       </div>
 
       <div class="related-browse-all">
-        <a href="our-products.html" class="btn-browse-all-remedies">
+        <a href="our-products.php" class="btn-browse-all-remedies">
           <span>View All 8 Classical Formulations</span>
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
         </a>
@@ -4144,7 +4151,7 @@
         
         <!-- Column 1: Brand Info -->
         <div class="footer-col-exact footer-brand-exact">
-          <a href="index.html">
+          <a href="index.php">
             <img src="https://healinghastha.com/wp-content/themes/flash-child/assets/Healing-Hastha-logo-White.png" alt="Healing Hastha" width="200" height="48">
           </a>
           <p>
@@ -4170,10 +4177,10 @@
         <div class="footer-col-exact">
           <h4>Quick Links</h4>
           <ul class="footer-links-list">
-            <li><a href="index.html">Products</a></li>
-            <li><a href="our-story.html">Our Story</a></li>
+            <li><a href="index.php">Products</a></li>
+            <li><a href="our-story.php">Our Story</a></li>
             <li><a href="https://healinghastha.com/knowledge-hub">Blog</a></li>
-            <li><a href="contact-us.html">Contact</a></li>
+            <li><a href="contact-us.php">Contact</a></li>
             <li><a href="https://healinghastha.com/faqs">FAQs</a></li>
             <li><a href="https://healinghastha.com/shipping-policy">Shipping Policy</a></li>
           </ul>
@@ -4183,14 +4190,14 @@
         <div class="footer-col-exact">
           <h4>Our Products</h4>
           <ul class="footer-products-list">
-            <li><a href="product-dr-maya.html">Dr. MAYA Pain Relief Oil (Herbal Products)</a></li>
-            <li><a href="product-relx-oil.html">Relx Oil (Herbal Products)</a></li>
-            <li><a href="product-sleep-8.html">Sleep 8 (Herbal Products)</a></li>
-            <li><a href="product-tytus-slim-powder.html">Tytus Slim Powder (Herbal Products)</a></li>
-            <li><a href="product-u-clean.html">U Clean &ndash; Herbal Hand Sanitizer (Herbal Products)</a></li>
-            <li><a href="product-six-e.html">SIX E (Herbal Products)</a></li>
-            <li><a href="product-kaidarya-hair-oil.html">Kaidarya Herbal Hair Oil (Herbal Products)</a></li>
-            <li><a href="product-ekhamukhi-oil.html">Ekhamukhi Oil (Herbal Products)</a></li>
+            <li><a href="product-dr-maya.php">Dr. MAYA Pain Relief Oil (Herbal Products)</a></li>
+            <li><a href="product-relx-oil.php">Relx Oil (Herbal Products)</a></li>
+            <li><a href="product-sleep-8.php">Sleep 8 (Herbal Products)</a></li>
+            <li><a href="product-tytus-slim-powder.php">Tytus Slim Powder (Herbal Products)</a></li>
+            <li><a href="product-u-clean.php">U Clean &ndash; Herbal Hand Sanitizer (Herbal Products)</a></li>
+            <li><a href="product-six-e.php">SIX E (Herbal Products)</a></li>
+            <li><a href="product-kaidarya-hair-oil.php">Kaidarya Herbal Hair Oil (Herbal Products)</a></li>
+            <li><a href="product-ekhamukhi-oil.php">Ekhamukhi Oil (Herbal Products)</a></li>
           </ul>
         </div>
 
@@ -4344,7 +4351,7 @@
 
       const existingItem = cart.find(item => item.id === productId);
       if (existingItem) {
-        window.location.href = 'index.html#cart';
+        window.location.href = 'index.php#cart';
         return;
       }
       
@@ -4370,7 +4377,7 @@
       }
       localStorage.setItem(cartKey, JSON.stringify(cart));
       updatePdpBadge();
-      window.location.href = 'index.html#cart';
+      window.location.href = 'index.php#cart';
     }
 
     function updatePdpBadge() {
@@ -4582,8 +4589,8 @@
         <span>Subtotal:</span>
         <span id="cartSubtotal">₹0</span>
       </div>
-      <a href="checkout.html" class="btn-checkout-direct">Proceed to Secure Checkout →</a>
-      <a href="our-products.html" class="btn-continue-shopping">← Browse All Products</a>
+      <a href="checkout.php" class="btn-checkout-direct">Proceed to Secure Checkout →</a>
+      <a href="our-products.php" class="btn-continue-shopping">← Browse All Products</a>
     </div>
   </div>
 

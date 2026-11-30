@@ -1,11 +1,18 @@
+<?php
+/**
+ * Healing Hastha - Authentic Ayurvedic Formulations
+ * Page: product-dr-maya-pain-relief-oil
+ * AYUSH Licensed Facility - Hyderabad
+ */
+?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>U Clean – Herbal Hand Sanitizer (Neem & Tulsi) | Healing Hastha Herbals</title>
-  <meta name="description" content="WHO-compliant antimicrobial herbal hand sanitizer with 70% IPA, Neem, Tulsi, Aloe Vera, and Vitamin E. Kills 99.9% germs while protecting skin moisture.">
-  <link rel="canonical" href="https://healinghastha.com/product/u-clean/">
+  <title>Dr. MAYA Pain Relief Oil | Healing Hastha Authentic Ayurveda</title>
+  <meta name="description" content="Fast-penetrating Ayurvedic oil for chronic arthritis knee aches, joint stiffness, backache, neck rigidity & athletic muscle soreness. Order direct online or purchase via authorized pharmacy partners.">
+  <link rel="canonical" href="https://healinghastha.com/product/dr-maya-pain-relief-oil/">
 
   <!-- Fonts: Manrope (modern UI) & Playfair Display (classical Ayurvedic heritage) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -507,135 +514,207 @@
       transform: translateY(-2px);
     }
 
-    .btn-pdp-buynow {
-      width: 100%;
-      background: var(--brand-forest);
-      color: #ffffff;
-      border: none;
-      padding: 14px;
-      border-radius: var(--radius-md);
-      font-size: 15px;
-      font-weight: 800;
-      cursor: pointer;
+    /* Primary "Buy on" Retail Partners Box */
+    .pdp-partner-priority-box {
+      background: #fcfbf9;
+      border: 1.5px solid #e7e5e4;
+      border-radius: 14px;
+      padding: 18px 20px 20px;
       margin-bottom: 24px;
-      display: block;
-      text-align: center;
+      box-shadow: 0 2px 12px rgba(27,77,62,0.04);
+      box-sizing: border-box;
+    }
+
+    .partner-priority-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .partner-priority-title {
+      font-size: 13px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #1c1917;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .partner-priority-badge {
+      background: #e8f5e9;
+      color: #1b4d3e;
+      border: 1px solid #bbf7d0;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 9999px;
+    }
+
+    .partner-priority-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+    }
+
+    .btn-partner-buy {
+      background: #ffffff;
+      border: 1.5px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 10px 8px;
       text-decoration: none;
-      box-shadow: 0 4px 14px rgba(27, 77, 62, 0.25);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      transition: all 0.2s ease;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.03);
+      min-height: 76px;
+      text-align: center;
+      box-sizing: border-box;
     }
 
-    .btn-pdp-buynow:hover {
-      background: var(--brand-forest-dark);
+    .btn-partner-buy:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 16px rgba(0,0,0,0.08);
     }
 
-    /* Omnichannel Partner Buy Box on PDP */
-    .partner-card-logo {
-      width: 40px;
-      height: 36px;
-      background: transparent;
-      border: none;
-      box-shadow: none;
-      padding: 0;
+    .partner-buy-top {
       display: flex;
       align-items: center;
       justify-content: center;
-      flex-shrink: 0;
+      gap: 5px;
+      width: 100%;
+      min-height: 28px;
     }
 
-    .partner-brand-logo-img {
-      max-width: 100%;
-      max-height: 100%;
+    .buy-on-label {
+      font-size: 13px;
+      font-weight: 800;
+      color: #1c1917;
+      letter-spacing: 0.01em;
+      white-space: nowrap;
+    }
+
+    .partner-buy-logo {
       object-fit: contain;
+      display: inline-block;
+      vertical-align: middle;
+      transition: transform 0.2s ease;
     }
 
-    .pdp-partner-box {
-      background: #fafaf9;
-      border: 1px solid #e7e5e4;
-      border-radius: var(--radius-md);
-      padding: 18px;
-      margin-bottom: 24px;
+    .partner-buy-logo.amazon-logo {
+      height: 18px;
+      max-width: 68px;
+      margin-top: 2px;
     }
 
-    .partner-box-header {
+    .partner-buy-logo.medplus-logo {
+      height: 19px;
+      max-width: 72px;
+      border-radius: 3px;
+    }
+
+    .partner-buy-logo.apollo-logo {
+      height: 26px;
+      max-width: 42px;
+    }
+
+    .apollo-name-tag {
+      font-size: 13px;
+      font-weight: 800;
+      color: #027668;
+      letter-spacing: -0.01em;
+    }
+
+    .partner-delivery-note {
+      font-size: 10.5px;
+      font-weight: 600;
+      color: #64748b;
+      line-height: 1.2;
+    }
+
+    /* Brand accents */
+    .btn-partner-buy.amazon {
+      border-color: #fed7aa;
+    }
+    .btn-partner-buy.amazon:hover {
+      border-color: #f59e0b;
+      box-shadow: 0 6px 16px rgba(245, 158, 11, 0.16);
+    }
+
+    .btn-partner-buy.medplus {
+      border-color: #fecaca;
+    }
+    .btn-partner-buy.medplus:hover {
+      border-color: #e53935;
+      box-shadow: 0 6px 16px rgba(229, 57, 53, 0.16);
+    }
+
+    .btn-partner-buy.apollo {
+      border-color: #a7f3d0;
+    }
+    .btn-partner-buy.apollo:hover {
+      border-color: #027668;
+      box-shadow: 0 6px 16px rgba(2, 118, 104, 0.16);
+    }
+
+    /* Secondary direct dispensary order wrap */
+    .pdp-direct-order-wrap {
+      border-top: 1px dashed #e2e8f0;
+      padding-top: 16px;
+      margin-top: 16px;
+    }
+
+    .direct-order-subhead {
       display: flex;
       align-items: center;
       justify-content: space-between;
       margin-bottom: 12px;
     }
 
-    .partner-box-title {
-      font-size: 12px;
+    .direct-order-title {
+      font-size: 11.5px;
       font-weight: 800;
       text-transform: uppercase;
       letter-spacing: 0.05em;
-      color: #44403c;
+      color: #64748b;
     }
 
-    .partner-box-badge {
-      background: #e2e8f0;
-      color: #475569;
-      font-size: 10.5px;
-      font-weight: 700;
-      padding: 2px 8px;
-      border-radius: 4px;
-      text-transform: uppercase;
+    .direct-order-badge {
+      font-size: 11px;
+      font-weight: 600;
+      color: #1b4d3e;
     }
 
-        .partner-grid-options {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
-      gap: 12px;
-    }
-
-    .partner-buy-card {
-      border: 1.5px solid #e2e8f0;
-      background: #ffffff;
-      border-radius: var(--radius-md, 10px);
-      padding: 10px 14px;
-      height: 48px;
-      text-decoration: none;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      transition: all 0.2s ease;
-      box-shadow: 0 1px 3px rgba(0,0,0,0.03);
-    }
-
-    .partner-buy-card:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 4px 12px rgba(0,0,0,0.07);
-    }
-
-    .partner-buy-card.apollo:hover {
-      border-color: #027668;
-    }
-
-    .partner-buy-card.medplus:hover {
-      border-color: #e53935;
-    }
-
-    .partner-buy-card.amazon:hover {
-      border-color: #f59e0b;
-    }
-
-    .partner-card-logo {
-      display: flex;
-      align-items: center;
-      justify-content: center;
+    .btn-pdp-buynow-direct {
       width: 100%;
-      height: 100%;
+      background: #ffffff;
+      color: #1b4d3e;
+      border: 1.5px solid #1b4d3e;
+      padding: 11px 16px;
+      border-radius: 8px;
+      font-size: 13.5px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      text-decoration: none;
+      box-sizing: border-box;
+      transition: all 0.2s ease;
+      margin-top: 10px;
     }
 
-    .partner-brand-logo-img {
-      max-width: 100%;
-      max-height: 32px;
-      object-fit: contain;
-      display: block;
-      transition: transform 0.2s ease;
-    }
-
-    .partner-buy-card:hover .partner-brand-logo-img {
-      transform: scale(1.05);
+    .btn-pdp-buynow-direct:hover {
+      background: #f0fdf4;
+      color: #153c30;
+      border-color: #153c30;
     }
 
     .partner-card-icon {
@@ -2327,18 +2406,25 @@
       }
 
       /* Partner Cards on Mobile */
-      .partner-grid-options {
+      .partner-priority-grid {
         grid-template-columns: 1fr;
         gap: 8px;
       }
 
-      .pdp-partner-box {
-        padding: 14px 12px;
-        margin-bottom: 20px;
+      .btn-partner-buy {
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 10px 16px;
+        min-height: 50px;
       }
 
-      .partner-buy-card {
-        padding: 10px 12px;
+      .partner-buy-top {
+        justify-content: flex-start;
+        width: auto;
+      }
+
+      .partner-delivery-note {
+        text-align: right;
       }
 
       /* Sticky Mobile Buy Bar */
@@ -2863,157 +2949,6 @@
     }
 
   
-    /* Primary "Buy on" Retail Partners Box */
-    .pdp-partner-priority-box {
-      background: #fcfbf9;
-      border: 1.5px solid #e7e5e4;
-      border-radius: 14px;
-      padding: 18px 20px 20px;
-      margin-bottom: 24px;
-      box-shadow: 0 2px 12px rgba(27,77,62,0.04);
-      box-sizing: border-box;
-    }
-
-    .partner-priority-header {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 14px;
-    }
-
-    .partner-priority-title {
-      font-size: 13px;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      color: #1c1917;
-      display: flex;
-      align-items: center;
-      gap: 6px;
-    }
-
-    .partner-priority-badge {
-      background: #e8f5e9;
-      color: #1b4d3e;
-      border: 1px solid #bbf7d0;
-      font-size: 11px;
-      font-weight: 700;
-      padding: 3px 9px;
-      border-radius: 9999px;
-    }
-
-    .partner-priority-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 10px;
-    }
-
-    .btn-partner-buy {
-      background: #ffffff;
-      border: 1.5px solid #e2e8f0;
-      border-radius: 10px;
-      padding: 10px 8px;
-      text-decoration: none;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      gap: 4px;
-      transition: all 0.2s ease;
-      box-shadow: 0 1px 3px rgba(0,0,0,0.03);
-      min-height: 76px;
-      text-align: center;
-      box-sizing: border-box;
-    }
-
-    .btn-partner-buy:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 6px 16px rgba(0,0,0,0.08);
-    }
-
-    .partner-buy-top {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 5px;
-      width: 100%;
-      min-height: 28px;
-    }
-
-    .buy-on-label {
-      font-size: 13px;
-      font-weight: 800;
-      color: #1c1917;
-      letter-spacing: 0.01em;
-      white-space: nowrap;
-    }
-
-    .partner-buy-logo {
-      object-fit: contain;
-      display: inline-block;
-      vertical-align: middle;
-      transition: transform 0.2s ease;
-    }
-
-    .partner-buy-logo.amazon-logo {
-      height: 18px;
-      max-width: 68px;
-      margin-top: 2px;
-    }
-
-    .partner-buy-logo.medplus-logo {
-      height: 19px;
-      max-width: 72px;
-      border-radius: 3px;
-    }
-
-    .partner-buy-logo.apollo-logo {
-      height: 26px;
-      max-width: 42px;
-    }
-
-    .apollo-name-tag {
-      font-size: 13px;
-      font-weight: 800;
-      color: #027668;
-      letter-spacing: -0.01em;
-    }
-
-    .partner-delivery-note {
-      font-size: 10.5px;
-      font-weight: 600;
-      color: #64748b;
-      line-height: 1.2;
-    }
-
-    /* Brand accents */
-    .btn-partner-buy.amazon {
-      border-color: #fed7aa;
-    }
-    .btn-partner-buy.amazon:hover {
-      border-color: #f59e0b;
-      box-shadow: 0 6px 16px rgba(245, 158, 11, 0.16);
-    }
-
-    .btn-partner-buy.medplus {
-      border-color: #fecaca;
-    }
-    .btn-partner-buy.medplus:hover {
-      border-color: #e53935;
-      box-shadow: 0 6px 16px rgba(229, 57, 53, 0.16);
-    }
-
-    .btn-partner-buy.apollo {
-      border-color: #a7f3d0;
-    }
-    .btn-partner-buy.apollo:hover {
-      border-color: #027668;
-      box-shadow: 0 6px 16px rgba(2, 118, 104, 0.16);
-    }
-
-  
     /* Fixed Responsive Header & Mobile Nav Drawer */
     .header__nav-desktop {
       display: flex !important;
@@ -3358,17 +3293,17 @@
       </button>
 
       <!-- Brand Logo -->
-      <a href="index.html" class="header__logo-link">
+      <a href="index.php" class="header__logo-link">
         <img src="https://healinghastha.com/wp-content/uploads/2025/06/Healing-Hastha-logo.png" alt="Healing Hastha" class="header__logo-img" width="180" height="50" fetchpriority="high" decoding="async">
       </a>
 
       <!-- Desktop Navigation Links (Capsule Pill Style) -->
       <nav class="header__nav-desktop">
-        <a href="index.html" class="nav-link-custom">Home</a>
-        <a href="our-products.html" class="nav-link-custom active">Products</a>
-        <a href="our-story.html" class="nav-link-custom">Our Story</a>
+        <a href="index.php" class="nav-link-custom">Home</a>
+        <a href="our-products.php" class="nav-link-custom active">Products</a>
+        <a href="our-story.php" class="nav-link-custom">Our Story</a>
         <a href="https://healinghastha.com/knowledge-hub" class="nav-link-custom">Knowledge Hub</a>
-        <a href="contact-us.html" class="nav-link-custom">Contact</a>
+        <a href="contact-us.php" class="nav-link-custom">Contact</a>
       </nav>
 
       <!-- Cart Action Button -->
@@ -3393,27 +3328,27 @@
       <button type="button" class="mobile-nav-close" onclick="closeMobileNav()" aria-label="Close Navigation" style="background:none; border:none; font-size:28px; cursor:pointer;">&times;</button>
     </div>
     <nav class="mobile-nav-links">
-      <a href="index.html" class="mobile-nav-item">🏠 Home</a>
-      <a href="our-products.html" class="mobile-nav-item active">🌿 Our Herbal Products</a>
-      <a href="our-story.html" class="mobile-nav-item">🩺 Our Story (Dr. Masthan)</a>
+      <a href="index.php" class="mobile-nav-item">🏠 Home</a>
+      <a href="our-products.php" class="mobile-nav-item active">🌿 Our Herbal Products</a>
+      <a href="our-story.php" class="mobile-nav-item">🩺 Our Story (Dr. Masthan)</a>
       <a href="https://healinghastha.com/knowledge-hub" class="mobile-nav-item">📖 Knowledge Hub</a>
-      <a href="contact-us.html" class="mobile-nav-item">📞 Contact Us</a>
+      <a href="contact-us.php" class="mobile-nav-item">📞 Contact Us</a>
     </nav>
   </aside>
 
 
 
-      <!-- Breadcrumbs with Return to Catalog -->
+    <!-- Breadcrumbs with Return to Catalog -->
   <div class="hh-container">
     <div class="pdp-breadcrumbs" style="display:flex; align-items:center; flex-wrap:wrap; padding:16px 0;">
-      <a href="our-products.html" class="pdp-back-pill">
+      <a href="our-products.php" class="pdp-back-pill">
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"/></svg>
         <span>All Products</span>
       </a>
       <div style="display:flex; align-items:center; gap:6px;">
-        <a href="index.html">Home</a> &rsaquo;
-        <a href="our-products.html">Herbal Products</a> &rsaquo;
-        <span class="curr">U Clean – Herbal Hand Sanitizer (100ml)</span>
+        <a href="index.php">Home</a> &rsaquo;
+        <a href="our-products.php">Herbal Products</a> &rsaquo;
+        <span class="curr">Dr. MAYA Pain Relief Oil</span>
       </div>
     </div>
   </div>
@@ -3426,45 +3361,58 @@
         <!-- Left: Gallery Column -->
         <div class="pdp-gallery-col">
           <div class="main-stage-img-wrap">
-            <img id="mainPdpImage" src="https://healinghastha.com/wp-content/uploads/2021/04/WhatsApp-Image-2025-06-06-at-17.17.23_171c8683-1024x1024.jpg" alt="U Clean – Herbal Hand Sanitizer (100ml)">
+            <img id="mainPdpImage" src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-1.webp" alt="Dr. MAYA Pain Relief Oil">
           </div>
 
           <div class="thumbs-row" style="display:flex; gap:10px; margin-top:16px; overflow-x:auto; padding-bottom:8px; scroll-behavior:smooth;">
-            <button type="button" class="thumb-btn active" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2021/04/WhatsApp-Image-2025-06-06-at-17.17.23_171c8683.jpg', this)" title="U Clean Herbal Hand Sanitizer 100ml Neem & Tulsi Bottle" style="width:72px; height:72px; min-width:72px; padding:3px; border-radius:8px; border:1.5px solid var(--brand-terracotta, #c86d51); background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.2s;"><img src="https://healinghastha.com/wp-content/uploads/2021/04/WhatsApp-Image-2025-06-06-at-17.17.23_171c8683.jpg" alt="U Clean Herbal Hand Sanitizer 100ml Neem & Tulsi Bottle" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
+            <button type="button" class="thumb-btn active" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-1.webp', this)" title="Dr. MAYA Pain Relief Oil - Bottle & Carton Packaging" style="width:72px; height:72px; min-width:72px; padding:3px; border-radius:8px; border:1.5px solid var(--brand-terracotta, #c86d51); background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.2s;"><img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-1.webp" alt="Dr. MAYA Pain Relief Oil - Bottle & Carton Packaging" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
+            <button type="button" class="thumb-btn " onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-2.webp', this)" title="Dr. MAYA - 100% Herbal Purity & Cold Pressed Extracts" style="width:72px; height:72px; min-width:72px; padding:3px; border-radius:8px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.2s;"><img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-2.webp" alt="Dr. MAYA - 100% Herbal Purity & Cold Pressed Extracts" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
+            <button type="button" class="thumb-btn " onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-3.webp', this)" title="Dr. MAYA - Fast Deep Penetration Formula" style="width:72px; height:72px; min-width:72px; padding:3px; border-radius:8px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.2s;"><img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-3.webp" alt="Dr. MAYA - Fast Deep Penetration Formula" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
+            <button type="button" class="thumb-btn " onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-4.webp', this)" title="Dr. MAYA - Chronic Arthritis Knee & Joint Care" style="width:72px; height:72px; min-width:72px; padding:3px; border-radius:8px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.2s;"><img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-4.webp" alt="Dr. MAYA - Chronic Arthritis Knee & Joint Care" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
+            <button type="button" class="thumb-btn " onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-5.webp', this)" title="Dr. MAYA - 2 to 3 Minute Gentle Massage Technique" style="width:72px; height:72px; min-width:72px; padding:3px; border-radius:8px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.2s;"><img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-5.webp" alt="Dr. MAYA - 2 to 3 Minute Gentle Massage Technique" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
+            <button type="button" class="thumb-btn " onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-6.webp', this)" title="Dr. MAYA - Classical Ayurvedic Pharmacopeia Standard" style="width:72px; height:72px; min-width:72px; padding:3px; border-radius:8px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.2s;"><img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-6.webp" alt="Dr. MAYA - Classical Ayurvedic Pharmacopeia Standard" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
+            <button type="button" class="thumb-btn " onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-7.webp', this)" title="Dr. MAYA - Directions for Daily Usage & Application" style="width:72px; height:72px; min-width:72px; padding:3px; border-radius:8px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.2s;"><img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-7.webp" alt="Dr. MAYA - Directions for Daily Usage & Application" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
+            <button type="button" class="thumb-btn " onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-8.webp', this)" title="Dr. MAYA - Pure Sesame Taila Decoction Base" style="width:72px; height:72px; min-width:72px; padding:3px; border-radius:8px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.2s;"><img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-8.webp" alt="Dr. MAYA - Pure Sesame Taila Decoction Base" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
+            <button type="button" class="thumb-btn " onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-9.webp', this)" title="Dr. MAYA - Laboratory Batch Tested Quality" style="width:72px; height:72px; min-width:72px; padding:3px; border-radius:8px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.2s;"><img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-9.webp" alt="Dr. MAYA - Laboratory Batch Tested Quality" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
+            <button type="button" class="thumb-btn " onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-10.webp', this)" title="Dr. MAYA - Legacy Herbal Heritage by Dr. Masthan" style="width:72px; height:72px; min-width:72px; padding:3px; border-radius:8px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.2s;"><img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-10.webp" alt="Dr. MAYA - Legacy Herbal Heritage by Dr. Masthan" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
+            <button type="button" class="thumb-btn " onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-11.webp', this)" title="Dr. MAYA - Non-Sticky Warm Soothing Sensation" style="width:72px; height:72px; min-width:72px; padding:3px; border-radius:8px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.2s;"><img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-11.webp" alt="Dr. MAYA - Non-Sticky Warm Soothing Sensation" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
+            <button type="button" class="thumb-btn " onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-12.webp', this)" title="Dr. MAYA - Backache, Shoulder Stiffness & Sciatica Relief" style="width:72px; height:72px; min-width:72px; padding:3px; border-radius:8px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.2s;"><img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-12.webp" alt="Dr. MAYA - Backache, Shoulder Stiffness & Sciatica Relief" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
+            <button type="button" class="thumb-btn " onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-13.webp', this)" title="Dr. MAYA - GMP Certified Manufacturing Standard" style="width:72px; height:72px; min-width:72px; padding:3px; border-radius:8px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.2s;"><img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-13.webp" alt="Dr. MAYA - GMP Certified Manufacturing Standard" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
+            <button type="button" class="thumb-btn " onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-14.webp', this)" title="Dr. MAYA - Complete Joint Care Solution" style="width:72px; height:72px; min-width:72px; padding:3px; border-radius:8px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.2s;"><img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-14.webp" alt="Dr. MAYA - Complete Joint Care Solution" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
           </div>
         </div>
 
         <!-- Right: Details & Buy Box Column -->
         <div class="pdp-details-col">
-          <span class="pdp-eyebrow-tag">Ayurvedic Antiseptic &amp; Hydrating Skin Protection</span>
-          <h1 class="pdp-product-title">U Clean – Herbal Hand Sanitizer (100ml)</h1>
+          <span class="pdp-eyebrow-tag">Joint & Muscle Care</span>
+          <h1 class="pdp-product-title">Dr. MAYA Pain Relief Oil</h1>
 
-          <div class="pdp-rating-strip">
+                    <div class="pdp-rating-strip">
             <div class="pdp-rating-stars" style="color: #e27d60; font-size: 16px;">★★★★★</div>
             <span class="pdp-rating-val" style="margin-left: 6px; font-weight: 700;">4.9</span>
-            <a href="#pdp-reviews-section" style="margin-left: 8px; font-size: 13px; color: #1b4d3e; text-decoration: underline; font-weight: 600;">(46+ verified customer reviews)</a>
+            <a href="#pdp-reviews-section" style="margin-left: 8px; font-size: 13px; color: #1b4d3e; text-decoration: underline; font-weight: 600;">(Verified Patient Reviews)</a>
             <span class="pdp-stock-status" style="margin-left: auto;">In Stock</span>
           </div>
 
           <div class="pdp-price-box">
-            <span class="pdp-sale-price">₹50</span>
-            <span class="pdp-tax-note"><strong>100ml Flip-Top Bottle • Free Delivery on orders above ₹500</strong></span>
+            <span class="pdp-sale-price">₹599</span>
+            <span class="pdp-tax-note"><strong>🚚 Free Delivery Included</strong> (Orders ₹500+)</span>
           </div>
 
           <p class="pdp-short-desc">
-            WHO-formulation compliant antimicrobial herbal hand sanitizer infused with Neem, Tulsi, Aloe Vera, and Pure Turmeric. Effectively destroys 99.9% of bacteria and viruses while soothing plant humectants and Vitamin E prevent skin dryness, cracked cuticles, and irritation from frequent sanitizing.
+            Fast-penetrating Ayurvedic oil for chronic arthritis knee aches, joint stiffness, backache, neck rigidity & athletic muscle soreness.
           </p>
 
           <!-- Key Indications Badges -->
           <div class="pdp-indication-highlights" style="display:flex; flex-wrap:wrap; gap:8px; margin: 12px 0 16px 0;">
             <span style="display:inline-flex; align-items:center; gap:5px; background:#f0fdf4; color:#1b4d3e; border:1px solid #bbf7d0; padding:4px 10px; border-radius:20px; font-size:12px; font-weight:700;">
-              🦠 99.9% Pathogen &amp; Viral Defense
+              🦵 Joint &amp; Knee Pain
             </span>
             <span style="display:inline-flex; align-items:center; gap:5px; background:#eff6ff; color:#1e40af; border:1px solid #bfdbfe; padding:4px 10px; border-radius:20px; font-size:12px; font-weight:700;">
-              💧 Alcohol Hand Dryness &amp; Peeling
+              🦴 Arthritis &amp; Morning Stiffness
             </span>
             <span style="display:inline-flex; align-items:center; gap:5px; background:#fef3c7; color:#92400e; border:1px solid #fde68a; padding:4px 10px; border-radius:20px; font-size:12px; font-weight:700;">
-              🌿 Cracked Skin &amp; Barrier Breakdown
+              ⚡ Backache &amp; Sciatica Cramps
             </span>
           </div>
 
@@ -3472,24 +3420,23 @@
           <div class="bundle-select-box">
             <div class="bundle-title">SELECT SIZE &amp; QUANTITY (SAVE MORE):</div>
             <div class="bundle-options-grid">
-              <div class="bundle-option active" onclick="selectBundle(1, 50, this)">
+              <div class="bundle-option active" onclick="selectBundle(1, 599, this)">
                 <div class="bundle-qty">1 Bottle (100ml)</div>
-                <div class="bundle-price">₹50</div>
+                <div class="bundle-price">₹599</div>
                 <div class="bundle-save">Standard Pack</div>
               </div>
-              <div class="bundle-option" onclick="selectBundle(2, 85, this)">
+              <div class="bundle-option" onclick="selectBundle(2, 1018, this)">
                 <div class="bundle-qty">Pack of 2</div>
-                <div class="bundle-price">₹85</div>
+                <div class="bundle-price">₹1018</div>
                 <div class="bundle-save">Save Extra 15%</div>
               </div>
-              <div class="bundle-option" onclick="selectBundle(3, 120, this)">
+              <div class="bundle-option" onclick="selectBundle(3, 1438, this)">
                 <div class="bundle-qty">Pack of 3</div>
-                <div class="bundle-price">₹120</div>
+                <div class="bundle-price">₹1438</div>
                 <div class="bundle-save">Save Extra 20%</div>
               </div>
             </div>
           </div>
-
           <!-- Priority "Buy on" Retail Partners (Top Priority) -->
           <div class="pdp-partner-priority-box">
             <div class="partner-priority-header">
@@ -3507,7 +3454,7 @@
               </a>
 
               <!-- Buy on MedPlus -->
-              <a href="https://www.medplusmart.com" target="_blank" rel="noopener" class="btn-partner-buy medplus" title="Buy on MedPlus Mart">
+              <a href="https://www.medplusmart.com/" target="_blank" rel="noopener" class="btn-partner-buy medplus" title="Buy on MedPlus Mart">
                 <div class="partner-buy-top">
                   <span class="buy-on-label">Buy on</span>
                   <img src="medplus_logo.jpg" alt="MedPlus Mart" class="partner-buy-logo medplus-logo">
@@ -3516,7 +3463,7 @@
               </a>
 
               <!-- Buy on Apollo -->
-              <a href="https://www.apollopharmacy.in" target="_blank" rel="noopener" class="btn-partner-buy apollo" title="Buy on Apollo Pharmacy">
+              <a href="https://www.apollopharmacy.in/" target="_blank" rel="noopener" class="btn-partner-buy apollo" title="Buy on Apollo Pharmacy">
                 <div class="partner-buy-top">
                   <span class="buy-on-label">Buy on</span>
                   <img src="apollo_pharmacy_logo.png" alt="Apollo Pharmacy" class="partner-buy-logo apollo-logo">
@@ -3525,24 +3472,32 @@
                 <div class="partner-delivery-note">2-Hr Express / Stores</div>
               </a>
             </div>
-          </div>
 
-          <!-- Direct Add to Cart Action -->
-          <div class="pdp-direct-actions">
-            <div class="qty-picker">
-              <button type="button" class="qty-btn" onclick="adjustQty(-1)">&minus;</button>
-              <input type="text" class="qty-input" id="pdpQtyInput" value="1" readonly>
-              <button type="button" class="qty-btn" onclick="adjustQty(1)">&plus;</button>
+            <!-- Direct AYUSH Order Section (Secondary to Retail Partners) -->
+            <div class="pdp-direct-order-wrap">
+              <div class="direct-order-subhead">
+                <span class="direct-order-title">Or Order Direct from AYUSH Dispensary:</span>
+                <span class="direct-order-badge">Fresh Batch • Direct Dispatch</span>
+              </div>
+              
+              <div class="pdp-direct-actions">
+                <div class="qty-picker">
+                  <button type="button" class="qty-btn" onclick="adjustQty(-1)">&minus;</button>
+                  <input type="text" class="qty-input" id="pdpQtyInput" value="1" readonly>
+                  <button type="button" class="qty-btn" onclick="adjustQty(1)">&plus;</button>
+                </div>
+                <button type="button" class="btn-add-pdp-cart" onclick="addPdpToCart()">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+                  Add to Basket (Direct ₹<span id="btnPriceDisplay">599</span>)
+                </button>
+              </div>
+
+              <a href="checkout.php" class="btn-pdp-buynow-direct">
+                <span>⚡ Direct Online Checkout (Cash on Delivery / UPI Available)</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
             </div>
-            <button type="button" class="btn-add-pdp-cart" onclick="addPdpToCart()">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
-              Add to Basket (Direct ₹<span id="btnPriceDisplay">50</span>)
-            </button>
           </div>
-
-          <a href="checkout.html" class="btn-pdp-buynow">
-            ⚡ Buy Now — Cash on Delivery / UPI Available
-          </a>
 
           <!-- Doctor / Founder Clinical Authority Card -->
           <div class="pdp-founder-mini-badge" style="background:#ffffff; border:1px solid #e2e8f0; border-radius:12px; padding:14px 18px; margin:18px 0; box-shadow:0 3px 12px rgba(27,77,62,0.05); text-align:left;">
@@ -3560,11 +3515,11 @@
                   Dr. B. Masthan Yadav <span style="font-size:12px; font-weight:500; color:#6b7280;">(Senior Ayurvedic Physician)</span>
                 </h4>
                 <p style="margin:0 0 6px 0; font-size:12.5px; color:#4a453e; line-height:1.45;">
-                  Frequent sanitization with standard chemical alcohols strips natural epidermal lipids, leading to hand eczema and skin barrier cracking. U Clean combines 70% IPA conforming to WHO standards with organic Neem, Tulsi, Aloe Vera, and Vitamin E to eradicate 99.9% pathogens while locking in natural hydration.
+                  Crafted via authentic <em>Taila Pakavidhi</em> with zero mineral oils to deeply penetrate joints and relieve chronic arthritis and stiffness at the root.
                 </p>
                 <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:6px; border-top:1px dashed #e2e8f0; padding-top:6px; margin-top:4px;">
-                  <span style="font-size:11.5px; color:#1b4d3e; font-weight:600;">🛡️ WHO Formulation Standard • 70% IPA with Neem & Tulsi • Non-Drying Moisture Shield</span>
-                  <a href="our-story.html" target="_blank" rel="noopener" style="font-size:12px; color:#c06c52; font-weight:700; text-decoration:none; display:inline-flex; align-items:center; gap:3px;">
+                  <span style="font-size:11.5px; color:#1b4d3e; font-weight:600;">🌿 100% Active Botanicals • 0% Liquid Paraffin</span>
+                  <a href="our-story.php" target="_blank" rel="noopener" style="font-size:12px; color:#c06c52; font-weight:700; text-decoration:none; display:inline-flex; align-items:center; gap:3px;">
                     <span>Read Our Story</span>
                     <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
                   </a>
@@ -3573,7 +3528,7 @@
             </div>
           </div>
 
-          <!-- Trust Badges (Animated) -->
+                    <!-- Trust Badges (Animated) -->
           <div class="pdp-trust-grid">
             <div class="pdp-trust-item">
               <div class="trust-anim-icon-wrap anim-shield">
@@ -3623,7 +3578,9 @@
               <span>Direct Factory Freshness</span>
             </div>
           </div>
+
         </div>
+
       </div>
     </div>
   </section>
@@ -3636,30 +3593,19 @@
         <button type="button" class="tab-nav-btn" onclick="switchPdpTab('uses', this)">Uses</button>
         <button type="button" class="tab-nav-btn" onclick="switchPdpTab('ingredients', this)">Ingredients &amp; Science</button>
         <button type="button" class="tab-nav-btn" onclick="switchPdpTab('howtouse', this)">How to Use</button>
-        <button type="button" class="tab-nav-btn" onclick="switchPdpTab('gallery', this)">📸 Authentic Gallery (1)</button>
+        <button type="button" class="tab-nav-btn" onclick="switchPdpTab('gallery', this)">📸 Authentic Gallery (14)</button>
         <button type="button" class="tab-nav-btn" onclick="switchPdpTab('faqs', this)">Doctor FAQs</button>
       </div>
 
       <!-- Tab 1: Benefits -->
       <div class="tab-content-panel active" id="tab-benefits">
-        
-        <h3>Clinical Antiseptic &amp; Dermal Protection Action</h3>
-        <p>U Clean combines hospital-grade alcohol sterilization with classical skin-soothing Ayurvedic herbs:</p>
-        
-        <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap:12px; margin: 16px 0;">
-          <div style="background:#ffffff; border:1px solid #e2e8f0; border-radius:10px; padding:14px; box-shadow:0 2px 6px rgba(0,0,0,0.02);">
-            <div style="font-size:14px; font-weight:800; color:#1b4d3e; margin-bottom:4px;">🦠 99.9% Pathogen Eradication</div>
-            <p style="font-size:13px; color:#4a453e; margin:0; line-height:1.4;">70% Isopropyl Alcohol rapidly neutralizes envelope viruses, bacterial pathogens, and fungal spores in under 15 seconds.</p>
-          </div>
-          <div style="background:#ffffff; border:1px solid #e2e8f0; border-radius:10px; padding:14px; box-shadow:0 2px 6px rgba(0,0,0,0.02);">
-            <div style="font-size:14px; font-weight:800; color:#b45309; margin-bottom:4px;">💧 Dermal Hydration Shield</div>
-            <p style="font-size:13px; color:#4a453e; margin:0; line-height:1.4;">Pure Aloe Vera gel and vegetable glycerin lock moisture into the stratum corneum, preventing cracked cuticles and hand peeling.</p>
-          </div>
-          <div style="background:#ffffff; border:1px solid #e2e8f0; border-radius:10px; padding:14px; box-shadow:0 2px 6px rgba(0,0,0,0.02);">
-            <div style="font-size:14px; font-weight:800; color:#0369a1; margin-bottom:4px;">🌿 Classical Neem &amp; Tulsi Defense</div>
-            <p style="font-size:13px; color:#4a453e; margin:0; line-height:1.4;">Natural bioactive nimbin and eugenol leave a prolonged protective mantle with a refreshing, non-chemical botanical aroma.</p>
-          </div>
+        <h3>Clinical Indications &amp; Healing Action</h3>
+        <p>Dr. MAYA Pain Relief Oil is a classical proprietary Ayurvedic medicine formulated to provide deep soothing penetrative warmth for chronic and acute musculoskeletal discomfort. Its non-greasy micro-emulsion absorbs within 60 seconds without staining clothing.</p>
+        <div style="background: #f8fafc; border-left: 4px solid var(--brand-forest); padding: 18px 24px; border-radius: var(--radius-md); margin-top: 20px;">
+          <h4 style="font-size: 16px; font-weight: 800; color: var(--brand-forest); margin-bottom: 6px;">Key Therapeutic Indications:</h4>
+          <p style="margin: 0; font-size: 14.5px;">Osteoarthritis joint stiffness, Cervical spondylosis neck strain, Lower back ache (Kati shoola), Frozen shoulder, Post-workout muscle fatigue.</p>
         </div>
+      </div>
 
       <!-- Tab: Uses -->
       <div class="tab-content-panel" id="tab-uses">
@@ -3674,64 +3620,49 @@
           <ul style="list-style: none; padding: 0; margin: 0; display: grid; gap: 12px;">
             <li style="display: flex; align-items: flex-start; gap: 12px; font-size: 15px; line-height: 1.5; color: #1e293b;">
               <span style="display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 50%; background: #e8f5e9; color: #2e7d32; font-weight: 800; font-size: 12px; flex-shrink: 0; margin-top: 1px;">✓</span>
-              <span>For sanitising hands when soap and water are unavailable.</span>
+              <span>For everyday back aches and stiffness.</span>
             </li>
             <li style="display: flex; align-items: flex-start; gap: 12px; font-size: 15px; line-height: 1.5; color: #1e293b;">
               <span style="display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 50%; background: #e8f5e9; color: #2e7d32; font-weight: 800; font-size: 12px; flex-shrink: 0; margin-top: 1px;">✓</span>
-              <span>For everyday hand hygiene.</span>
+              <span>For neck and shoulder aches.</span>
             </li>
             <li style="display: flex; align-items: flex-start; gap: 12px; font-size: 15px; line-height: 1.5; color: #1e293b;">
               <span style="display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 50%; background: #e8f5e9; color: #2e7d32; font-weight: 800; font-size: 12px; flex-shrink: 0; margin-top: 1px;">✓</span>
-              <span>For hand sanitisation while travelling.</span>
+              <span>For knee and joint aches.</span>
             </li>
             <li style="display: flex; align-items: flex-start; gap: 12px; font-size: 15px; line-height: 1.5; color: #1e293b;">
               <span style="display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 50%; background: #e8f5e9; color: #2e7d32; font-weight: 800; font-size: 12px; flex-shrink: 0; margin-top: 1px;">✓</span>
-              <span>For use at workplaces, schools and public places.</span>
+              <span>For everyday muscle soreness.</span>
             </li>
             <li style="display: flex; align-items: flex-start; gap: 12px; font-size: 15px; line-height: 1.5; color: #1e293b;">
               <span style="display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 50%; background: #e8f5e9; color: #2e7d32; font-weight: 800; font-size: 12px; flex-shrink: 0; margin-top: 1px;">✓</span>
-              <span>For maintaining hand hygiene after touching commonly used surfaces.</span>
+              <span>For massage after physically demanding activities.</span>
+            </li>
+            <li style="display: flex; align-items: flex-start; gap: 12px; font-size: 15px; line-height: 1.5; color: #1e293b;">
+              <span style="display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 50%; background: #e8f5e9; color: #2e7d32; font-weight: 800; font-size: 12px; flex-shrink: 0; margin-top: 1px;">✓</span>
+              <span>For targeted massage as part of a daily self-care routine.</span>
             </li>
           </ul>
         </div>
-        <div style="background: #fffbeb; border-left: 4px solid #f59e0b; padding: 14px 18px; border-radius: 8px; font-size: 13.5px; color: #92400e; font-style: italic; margin-top: 20px;">Use according to the product label.</div>
+        <div style="background: #fffbeb; border-left: 4px solid #f59e0b; padding: 14px 18px; border-radius: 8px; font-size: 13.5px; color: #92400e; font-style: italic; margin-top: 20px;">For external application only.</div>
       </div>
 
-
-        <div style="background: #f8fafc; border-left: 4px solid var(--brand-forest); padding: 18px 24px; border-radius: var(--radius-md); margin-top: 20px;">
-          <h4 style="font-size: 16px; font-weight: 800; color: var(--brand-forest); margin-bottom: 6px;">Key Hygiene Indications:</h4>
-          <p style="margin: 0; font-size: 14.5px;">Everyday Hand Sanitization, Hospital &amp; Clinic Ward Visits, Travel &amp; Commute Protection, Dry Skin-Prone Frequent Sanitization.</p>
-        </div>
-        
-      </div>
 
       <!-- Tab 2: Ingredients -->
       <div class="tab-content-panel" id="tab-ingredients">
-        
-        <h3>Standardized Antiseptic Botanical Formulation</h3>
-        <p>WHO-guideline compliant antiseptic formula enriched with skin-conditioning Ayurvedic herbs:</p>
+        <h3>Standardized Classical Herbal Composition</h3>
+        <p>Every batch is manufactured in compliance with AYUSH Pharmacopeia standards using cold-pressed therapeutic decoctions:</p>
         <ul class="ingredients-grid-list">
-          <li><strong>70% Isopropyl Alcohol (v/v)</strong> — Hospital-grade broad-spectrum antimicrobial standard destroying 99.9% of bacteria and viruses</li>
-          <li><strong>Nimba (Azadirachta indica / Neem)</strong> — Ancient Ayurvedic anti-infective botanical rich in natural antibacterial alkaloids</li>
-          <li><strong>Tulsi (Ocimum sanctum / Holy Basil)</strong> — Natural germicidal extract imparting refreshing purity and prolonged protection</li>
-          <li><strong>Ghrita Kumari (Aloe Barbadensis / Aloe Vera)</strong> — Deeply soothes skin barrier, preventing erythema and trans-epidermal moisture loss</li>
-          <li><strong>Haridra (Curcuma longa / Turmeric)</strong> — Natural antioxidant providing cellular micro-defense against oxidative stress</li>
-          <li><strong>Plant Glycerin &amp; Vitamin E</strong> — Natural emollient humectants keeping palms soft, supple, and healthy</li>
+          <li><strong>Wintergreen Oil (Gandhapura)</strong> — 30% — Rich in natural methyl salicylate for powerful anti-inflammatory pain relief</li><li><strong>Eucalyptus Leaf Oil (Nilgiri)</strong> — 30% — Enhances deep dermal penetration and relieves joint swelling</li><li><strong>Camphor Crystals (Karpura)</strong> — 10% — Stimulates local circulation and provides initial cooling-to-warming sensation</li><li><strong>Menthol Crystals (Pudina Satva)</strong> — 10% — Desensitizes localized nociceptors to reduce acute sharp pain</li><li><strong>Nirgundi Leaf Extract</strong> — 5% — Renowned classical Vata-pacifying herb for chronic arthritis stiffness</li><li><strong>Black Pepper Fruit (Maricha)</strong> — 2% — Bioavailability enhancer accelerating herbal absorption</li><li><strong>Pure Sesame Oil Base (Tila Taila)</strong> — 3% — Traditional lipid carrier penetrating to deep bone/ligament tissue</li><li><strong>Ayurvedic Taila Base</strong> — q.s. — Balanced cold-pressed proprietary formulation</li>
         </ul>
-        
       </div>
 
       <!-- Tab 3: How to Use -->
       <div class="tab-content-panel" id="tab-howtouse">
-        
-        <h3>Recommended Application Method</h3>
+        <h3>Recommended Application Regimen</h3>
         <div style="line-height: 1.8; font-size: 15px;">
-          <p><strong>1. Dispense:</strong> Pour a coin-sized quantity (approx. 2 to 3 ml) of U Clean onto the palm.</p>
-          <p><strong>2. Rub:</strong> Rub hands palm to palm, ensuring full coverage across backs of hands, wrists, fingers, and nail beds.</p>
-          <p><strong>3. Dry:</strong> Continue rubbing for 15 to 20 seconds until the liquid-gel evaporates completely.</p>
-          <p><strong>4. Finish:</strong> Leaves hands sanitized, silky smooth, and lightly scented without towel drying or water rinse.</p>
+          <p>1. Pour 5ml to 10ml of Dr. MAYA oil onto the affected painful area.<br>2. Gently massage in clockwise circular motions for 3 to 5 minutes until fully absorbed.<br>3. For chronic arthritis or severe muscle spasms, cover with a warm towel for 10 minutes.<br>4. Apply twice daily (morning after bath & evening before sleep).</p>
         </div>
-        
       </div>
 
       <!-- Tab 4: FAQs -->
@@ -3739,7 +3670,7 @@
       <div class="tab-content-panel" id="tab-gallery">
         <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:20px; flex-wrap:wrap; gap:10px;">
           <div>
-            <h3 style="margin:0; font-family:var(--font-heading); color:var(--brand-forest);">Authentic Product Gallery (1 Original Photos)</h3>
+            <h3 style="margin:0; font-family:var(--font-heading); color:var(--brand-forest);">Authentic Product Gallery (14 Original Photos)</h3>
             <p style="margin:4px 0 0 0; font-size:14px; color:var(--text-muted);">High-resolution photographs of authentic packaging, formulation labels, ingredient certificates, and application steps directly from Healing Hastha.</p>
           </div>
           <span style="background:#eff6ff; color:#1e40af; border:1px solid #bfdbfe; font-size:12px; font-weight:700; padding:4px 12px; border-radius:20px;">✓ 100% Genuine Ayurvedic Stock</span>
@@ -3747,60 +3678,216 @@
 
         <div class="pdp-gallery-grid" style="display:grid; grid-template-columns:repeat(auto-fill, minmax(220px, 1fr)); gap:18px;">
           <div class="gallery-photo-card" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.04); display:flex; flex-direction:column; transition:transform 0.2s ease, box-shadow 0.2s ease;">
-            <div style="background:#f8fafc; height:220px; display:flex; align-items:center; justify-content:center; padding:12px; cursor:pointer;" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2021/04/WhatsApp-Image-2025-06-06-at-17.17.23_171c8683.jpg', document.querySelectorAll('.thumb-btn')[0]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});">
-              <img src="https://healinghastha.com/wp-content/uploads/2021/04/WhatsApp-Image-2025-06-06-at-17.17.23_171c8683.jpg" alt="U Clean Herbal Hand Sanitizer 100ml Neem & Tulsi Bottle" style="max-height:100%; max-width:100%; object-fit:contain;" loading="lazy">
+            <div style="background:#f8fafc; height:220px; display:flex; align-items:center; justify-content:center; padding:12px; cursor:pointer;" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-1.webp', document.querySelectorAll('.thumb-btn')[0]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});">
+              <img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-1.webp" alt="Dr. MAYA Pain Relief Oil - Bottle & Carton Packaging" style="max-height:100%; max-width:100%; object-fit:contain;" loading="lazy">
             </div>
             <div style="padding:14px; display:flex; flex-direction:column; justify-content:space-between; flex-grow:1;">
               <div>
-                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 1 of 1</span>
-                <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">U Clean Herbal Hand Sanitizer 100ml Neem & Tulsi Bottle</h5>
+                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 1 of 14</span>
+                <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">Dr. MAYA Pain Relief Oil - Bottle & Carton Packaging</h5>
               </div>
-              <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2021/04/WhatsApp-Image-2025-06-06-at-17.17.23_171c8683.jpg', document.querySelectorAll('.thumb-btn')[0]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
+              <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-1.webp', document.querySelectorAll('.thumb-btn')[0]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
+            </div>
+          </div>
+          <div class="gallery-photo-card" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.04); display:flex; flex-direction:column; transition:transform 0.2s ease, box-shadow 0.2s ease;">
+            <div style="background:#f8fafc; height:220px; display:flex; align-items:center; justify-content:center; padding:12px; cursor:pointer;" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-2.webp', document.querySelectorAll('.thumb-btn')[1]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});">
+              <img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-2.webp" alt="Dr. MAYA - 100% Herbal Purity & Cold Pressed Extracts" style="max-height:100%; max-width:100%; object-fit:contain;" loading="lazy">
+            </div>
+            <div style="padding:14px; display:flex; flex-direction:column; justify-content:space-between; flex-grow:1;">
+              <div>
+                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 2 of 14</span>
+                <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">Dr. MAYA - 100% Herbal Purity & Cold Pressed Extracts</h5>
+              </div>
+              <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-2.webp', document.querySelectorAll('.thumb-btn')[1]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
+            </div>
+          </div>
+          <div class="gallery-photo-card" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.04); display:flex; flex-direction:column; transition:transform 0.2s ease, box-shadow 0.2s ease;">
+            <div style="background:#f8fafc; height:220px; display:flex; align-items:center; justify-content:center; padding:12px; cursor:pointer;" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-3.webp', document.querySelectorAll('.thumb-btn')[2]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});">
+              <img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-3.webp" alt="Dr. MAYA - Fast Deep Penetration Formula" style="max-height:100%; max-width:100%; object-fit:contain;" loading="lazy">
+            </div>
+            <div style="padding:14px; display:flex; flex-direction:column; justify-content:space-between; flex-grow:1;">
+              <div>
+                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 3 of 14</span>
+                <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">Dr. MAYA - Fast Deep Penetration Formula</h5>
+              </div>
+              <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-3.webp', document.querySelectorAll('.thumb-btn')[2]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
+            </div>
+          </div>
+          <div class="gallery-photo-card" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.04); display:flex; flex-direction:column; transition:transform 0.2s ease, box-shadow 0.2s ease;">
+            <div style="background:#f8fafc; height:220px; display:flex; align-items:center; justify-content:center; padding:12px; cursor:pointer;" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-4.webp', document.querySelectorAll('.thumb-btn')[3]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});">
+              <img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-4.webp" alt="Dr. MAYA - Chronic Arthritis Knee & Joint Care" style="max-height:100%; max-width:100%; object-fit:contain;" loading="lazy">
+            </div>
+            <div style="padding:14px; display:flex; flex-direction:column; justify-content:space-between; flex-grow:1;">
+              <div>
+                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 4 of 14</span>
+                <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">Dr. MAYA - Chronic Arthritis Knee & Joint Care</h5>
+              </div>
+              <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-4.webp', document.querySelectorAll('.thumb-btn')[3]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
+            </div>
+          </div>
+          <div class="gallery-photo-card" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.04); display:flex; flex-direction:column; transition:transform 0.2s ease, box-shadow 0.2s ease;">
+            <div style="background:#f8fafc; height:220px; display:flex; align-items:center; justify-content:center; padding:12px; cursor:pointer;" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-5.webp', document.querySelectorAll('.thumb-btn')[4]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});">
+              <img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-5.webp" alt="Dr. MAYA - 2 to 3 Minute Gentle Massage Technique" style="max-height:100%; max-width:100%; object-fit:contain;" loading="lazy">
+            </div>
+            <div style="padding:14px; display:flex; flex-direction:column; justify-content:space-between; flex-grow:1;">
+              <div>
+                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 5 of 14</span>
+                <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">Dr. MAYA - 2 to 3 Minute Gentle Massage Technique</h5>
+              </div>
+              <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-5.webp', document.querySelectorAll('.thumb-btn')[4]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
+            </div>
+          </div>
+          <div class="gallery-photo-card" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.04); display:flex; flex-direction:column; transition:transform 0.2s ease, box-shadow 0.2s ease;">
+            <div style="background:#f8fafc; height:220px; display:flex; align-items:center; justify-content:center; padding:12px; cursor:pointer;" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-6.webp', document.querySelectorAll('.thumb-btn')[5]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});">
+              <img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-6.webp" alt="Dr. MAYA - Classical Ayurvedic Pharmacopeia Standard" style="max-height:100%; max-width:100%; object-fit:contain;" loading="lazy">
+            </div>
+            <div style="padding:14px; display:flex; flex-direction:column; justify-content:space-between; flex-grow:1;">
+              <div>
+                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 6 of 14</span>
+                <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">Dr. MAYA - Classical Ayurvedic Pharmacopeia Standard</h5>
+              </div>
+              <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-6.webp', document.querySelectorAll('.thumb-btn')[5]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
+            </div>
+          </div>
+          <div class="gallery-photo-card" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.04); display:flex; flex-direction:column; transition:transform 0.2s ease, box-shadow 0.2s ease;">
+            <div style="background:#f8fafc; height:220px; display:flex; align-items:center; justify-content:center; padding:12px; cursor:pointer;" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-7.webp', document.querySelectorAll('.thumb-btn')[6]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});">
+              <img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-7.webp" alt="Dr. MAYA - Directions for Daily Usage & Application" style="max-height:100%; max-width:100%; object-fit:contain;" loading="lazy">
+            </div>
+            <div style="padding:14px; display:flex; flex-direction:column; justify-content:space-between; flex-grow:1;">
+              <div>
+                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 7 of 14</span>
+                <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">Dr. MAYA - Directions for Daily Usage & Application</h5>
+              </div>
+              <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-7.webp', document.querySelectorAll('.thumb-btn')[6]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
+            </div>
+          </div>
+          <div class="gallery-photo-card" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.04); display:flex; flex-direction:column; transition:transform 0.2s ease, box-shadow 0.2s ease;">
+            <div style="background:#f8fafc; height:220px; display:flex; align-items:center; justify-content:center; padding:12px; cursor:pointer;" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-8.webp', document.querySelectorAll('.thumb-btn')[7]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});">
+              <img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-8.webp" alt="Dr. MAYA - Pure Sesame Taila Decoction Base" style="max-height:100%; max-width:100%; object-fit:contain;" loading="lazy">
+            </div>
+            <div style="padding:14px; display:flex; flex-direction:column; justify-content:space-between; flex-grow:1;">
+              <div>
+                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 8 of 14</span>
+                <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">Dr. MAYA - Pure Sesame Taila Decoction Base</h5>
+              </div>
+              <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-8.webp', document.querySelectorAll('.thumb-btn')[7]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
+            </div>
+          </div>
+          <div class="gallery-photo-card" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.04); display:flex; flex-direction:column; transition:transform 0.2s ease, box-shadow 0.2s ease;">
+            <div style="background:#f8fafc; height:220px; display:flex; align-items:center; justify-content:center; padding:12px; cursor:pointer;" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-9.webp', document.querySelectorAll('.thumb-btn')[8]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});">
+              <img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-9.webp" alt="Dr. MAYA - Laboratory Batch Tested Quality" style="max-height:100%; max-width:100%; object-fit:contain;" loading="lazy">
+            </div>
+            <div style="padding:14px; display:flex; flex-direction:column; justify-content:space-between; flex-grow:1;">
+              <div>
+                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 9 of 14</span>
+                <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">Dr. MAYA - Laboratory Batch Tested Quality</h5>
+              </div>
+              <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-9.webp', document.querySelectorAll('.thumb-btn')[8]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
+            </div>
+          </div>
+          <div class="gallery-photo-card" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.04); display:flex; flex-direction:column; transition:transform 0.2s ease, box-shadow 0.2s ease;">
+            <div style="background:#f8fafc; height:220px; display:flex; align-items:center; justify-content:center; padding:12px; cursor:pointer;" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-10.webp', document.querySelectorAll('.thumb-btn')[9]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});">
+              <img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-10.webp" alt="Dr. MAYA - Legacy Herbal Heritage by Dr. Masthan" style="max-height:100%; max-width:100%; object-fit:contain;" loading="lazy">
+            </div>
+            <div style="padding:14px; display:flex; flex-direction:column; justify-content:space-between; flex-grow:1;">
+              <div>
+                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 10 of 14</span>
+                <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">Dr. MAYA - Legacy Herbal Heritage by Dr. Masthan</h5>
+              </div>
+              <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-10.webp', document.querySelectorAll('.thumb-btn')[9]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
+            </div>
+          </div>
+          <div class="gallery-photo-card" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.04); display:flex; flex-direction:column; transition:transform 0.2s ease, box-shadow 0.2s ease;">
+            <div style="background:#f8fafc; height:220px; display:flex; align-items:center; justify-content:center; padding:12px; cursor:pointer;" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-11.webp', document.querySelectorAll('.thumb-btn')[10]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});">
+              <img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-11.webp" alt="Dr. MAYA - Non-Sticky Warm Soothing Sensation" style="max-height:100%; max-width:100%; object-fit:contain;" loading="lazy">
+            </div>
+            <div style="padding:14px; display:flex; flex-direction:column; justify-content:space-between; flex-grow:1;">
+              <div>
+                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 11 of 14</span>
+                <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">Dr. MAYA - Non-Sticky Warm Soothing Sensation</h5>
+              </div>
+              <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-11.webp', document.querySelectorAll('.thumb-btn')[10]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
+            </div>
+          </div>
+          <div class="gallery-photo-card" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.04); display:flex; flex-direction:column; transition:transform 0.2s ease, box-shadow 0.2s ease;">
+            <div style="background:#f8fafc; height:220px; display:flex; align-items:center; justify-content:center; padding:12px; cursor:pointer;" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-12.webp', document.querySelectorAll('.thumb-btn')[11]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});">
+              <img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-12.webp" alt="Dr. MAYA - Backache, Shoulder Stiffness & Sciatica Relief" style="max-height:100%; max-width:100%; object-fit:contain;" loading="lazy">
+            </div>
+            <div style="padding:14px; display:flex; flex-direction:column; justify-content:space-between; flex-grow:1;">
+              <div>
+                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 12 of 14</span>
+                <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">Dr. MAYA - Backache, Shoulder Stiffness & Sciatica Relief</h5>
+              </div>
+              <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-12.webp', document.querySelectorAll('.thumb-btn')[11]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
+            </div>
+          </div>
+          <div class="gallery-photo-card" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.04); display:flex; flex-direction:column; transition:transform 0.2s ease, box-shadow 0.2s ease;">
+            <div style="background:#f8fafc; height:220px; display:flex; align-items:center; justify-content:center; padding:12px; cursor:pointer;" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-13.webp', document.querySelectorAll('.thumb-btn')[12]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});">
+              <img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-13.webp" alt="Dr. MAYA - GMP Certified Manufacturing Standard" style="max-height:100%; max-width:100%; object-fit:contain;" loading="lazy">
+            </div>
+            <div style="padding:14px; display:flex; flex-direction:column; justify-content:space-between; flex-grow:1;">
+              <div>
+                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 13 of 14</span>
+                <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">Dr. MAYA - GMP Certified Manufacturing Standard</h5>
+              </div>
+              <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-13.webp', document.querySelectorAll('.thumb-btn')[12]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
+            </div>
+          </div>
+          <div class="gallery-photo-card" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.04); display:flex; flex-direction:column; transition:transform 0.2s ease, box-shadow 0.2s ease;">
+            <div style="background:#f8fafc; height:220px; display:flex; align-items:center; justify-content:center; padding:12px; cursor:pointer;" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-14.webp', document.querySelectorAll('.thumb-btn')[13]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});">
+              <img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-14.webp" alt="Dr. MAYA - Complete Joint Care Solution" style="max-height:100%; max-width:100%; object-fit:contain;" loading="lazy">
+            </div>
+            <div style="padding:14px; display:flex; flex-direction:column; justify-content:space-between; flex-grow:1;">
+              <div>
+                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 14 of 14</span>
+                <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">Dr. MAYA - Complete Joint Care Solution</h5>
+              </div>
+              <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-14.webp', document.querySelectorAll('.thumb-btn')[13]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
             </div>
           </div>
         </div>
       </div>
 
       <div class="tab-content-panel" id="tab-faqs">
+        <h3>Frequently Asked Questions from Patients</h3>
         
-        <h3>Frequently Asked Questions from Customers</h3>
-
         <div class="pdp-faq-item">
           <button type="button" class="pdp-faq-toggle" onclick="togglePdpFaq(this)">
-            <span>Will frequent use of U Clean cause my hands to peel or dry out?</span>
+            <span>Can I use Dr. MAYA Pain Relief Oil for chronic knee osteoarthritis?</span>
             <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
           </button>
           <div class="pdp-faq-content">
-            <p>No. While standard cheap sanitisers strip your skin of natural oils, U Clean contains pure Aloe Vera gel, vegetable glycerin, and Vitamin E. It actively shields your epidermal barrier so your skin remains supple even after 20+ applications a day.</p>
+            <p>Yes. The combination of Wintergreen and Nirgundi is specifically formulated to lubricate stiff joint capsules and reduce chronic inflammatory swelling.</p>
           </div>
         </div>
-
+        
         <div class="pdp-faq-item">
           <button type="button" class="pdp-faq-toggle" onclick="togglePdpFaq(this)">
-            <span>Does it conform to WHO hygiene standards?</span>
+            <span>Can I use a hot water bag after applying?</span>
             <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
           </button>
           <div class="pdp-faq-content">
-            <p>Yes. U Clean is formulated with 70% Isopropyl Alcohol v/v as recommended by the World Health Organization (WHO) and the Indian Pharmacopoeia for optimal microbial and viral kill rates.</p>
+            <p>Wait 15 minutes after gentle massage before applying mild warmth. Avoid extreme scorching heat.</p>
           </div>
         </div>
-
+        
         <div class="pdp-faq-item">
           <button type="button" class="pdp-faq-toggle" onclick="togglePdpFaq(this)">
-            <span>Is it safe for children?</span>
+            <span>Is this available on Amazon?</span>
             <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
           </button>
           <div class="pdp-faq-content">
-            <p>Yes, under adult supervision. The soothing Aloe Vera and herbal Neem make it much gentler on children's tender skin than harsh industrial sanitizers.</p>
+            <p>Yes, Dr. MAYA is stocked in Amazon fulfillment centers for fast doorstep delivery across India, or you can order direct here for fresher batch stock.</p>
           </div>
         </div>
         
       </div>
+
     </div>
   </section>
 
   <!-- Sticky Mobile Buy Bar -->
-      <!-- ================= PATIENT TESTIMONIALS & CLINICAL REVIEWS ================= -->
+    <!-- ================= PATIENT TESTIMONIALS & CLINICAL REVIEWS ================= -->
   <section class="pdp-reviews-section" id="pdp-reviews-section">
     <div class="hh-container">
       
@@ -3808,182 +3895,241 @@
       <div class="reviews-section-header">
         <div class="reviews-eyebrow">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-          Clinical Evidence &amp; Real Customer Feedback
+          Clinical Evidence &amp; Real Patient Feedback
         </div>
-        <h2>Customer Testimonials &amp; Verified Reviews</h2>
-        <p>Real feedback from customers using U Clean – Herbal Hand Sanitizer for authentic Ayurvedic wellness.</p>
+        <h2>Patient Testimonials &amp; Verified Reviews</h2>
+        <p>Direct clinical feedback and real experiences from patients across India who turned to Dr. MAYA Pain Relief Oil for chronic stiffness and joint mobility.</p>
       </div>
 
-      <!-- Reviews Slider Container -->
-      <div class="reviews-slider-outer" id="reviewsSliderTrackContainer">
-        <div class="reviews-slider-track" id="reviewsSliderTrack">
-            <div class="pdp-review-card">
-              <div class="pdp-review-top-meta">
-                <div class="pdp-review-stars">★★★★★</div>
-                <span class="pdp-review-condition-tag">Travel Essential</span>
-              </div>
-              <h4 class="pdp-review-headline">"Compact packaging fits easily into handbag"</h4>
-              <p class="pdp-review-quote">
-                "I always keep a sanitizer in my handbag, especially when travelling or spending long hours outside. I came across U Clean and liked its herbal positioning. The compact packaging makes it easy to carry, and it is a practical addition to my everyday essentials."
-              </p>
-              <div class="pdp-review-author-wrap">
-                <div class="pdp-review-avatar">PM</div>
-                <div class="pdp-review-author-details">
-                  <div class="pdp-review-author-name">Priya M. <span class="pdp-review-verified-badge">✓ Verified Buyer</span></div>
-                  <div class="pdp-review-author-meta">Mumbai • Verified Buyer</div>
-                </div>
-              </div>
-              <div class="pdp-review-helpful-row">
-                <span>Was this review helpful?</span>
-                <button type="button" class="btn-helpful" onclick="this.innerHTML='👍 Helpful (36)'">👍 Helpful (35)</button>
-              </div>
-            </div>
-            <div class="pdp-review-card">
-              <div class="pdp-review-top-meta">
-                <div class="pdp-review-stars">★★★★★</div>
-                <span class="pdp-review-condition-tag">Everyday Hygiene</span>
-              </div>
-              <h4 class="pdp-review-headline">"Convenient bottle size for home and travel"</h4>
-              <p class="pdp-review-quote">
-                "Bought this for regular use at home and while travelling. I liked the convenient bottle size and the product's herbal positioning. It is always useful to have a sanitizer within reach, especially when using public transport or visiting crowded places."
-              </p>
-              <div class="pdp-review-author-wrap">
-                <div class="pdp-review-avatar">DG</div>
-                <div class="pdp-review-author-details">
-                  <div class="pdp-review-author-name">Deepak G. <span class="pdp-review-verified-badge">✓ Verified Buyer</span></div>
-                  <div class="pdp-review-author-meta">Hyderabad • Verified Buyer</div>
-                </div>
-              </div>
-              <div class="pdp-review-helpful-row">
-                <span>Was this review helpful?</span>
-                <button type="button" class="btn-helpful" onclick="this.innerHTML='👍 Helpful (31)'">👍 Helpful (30)</button>
-              </div>
-            </div>
-            <div class="pdp-review-card">
-              <div class="pdp-review-top-meta">
-                <div class="pdp-review-stars">★★★★★</div>
-                <span class="pdp-review-condition-tag">Hand Hygiene</span>
-              </div>
-              <h4 class="pdp-review-headline">"Simple, practical, and fits easily into office bag"</h4>
-              <p class="pdp-review-quote">
-                "I was looking for a convenient hand sanitizer and decided to try U Clean. The packaging is simple and practical, and it fits easily into my office bag. I like keeping everyday hygiene essentials handy, and this product serves that purpose."
-              </p>
-              <div class="pdp-review-author-wrap">
-                <div class="pdp-review-avatar">NT</div>
-                <div class="pdp-review-author-details">
-                  <div class="pdp-review-author-name">Neha T. <span class="pdp-review-verified-badge">✓ Verified Buyer</span></div>
-                  <div class="pdp-review-author-meta">Pune • Verified Buyer</div>
-                </div>
-              </div>
-              <div class="pdp-review-helpful-row">
-                <span>Was this review helpful?</span>
-                <button type="button" class="btn-helpful" onclick="this.innerHTML='👍 Helpful (25)'">👍 Helpful (24)</button>
-              </div>
-            </div>
-            <div class="pdp-review-card">
-              <div class="pdp-review-top-meta">
-                <div class="pdp-review-stars">★★★★★</div>
-                <span class="pdp-review-condition-tag">Daily Protection</span>
-              </div>
-              <h4 class="pdp-review-headline">"Convenient to store and carry while travelling"</h4>
-              <p class="pdp-review-quote">
-                "A useful product for daily life. I travel frequently and prefer carrying a small sanitizer wherever I go. U Clean is convenient to store and carry. I also liked that the brand offers a herbal-positioned alternative."
-              </p>
-              <div class="pdp-review-author-wrap">
-                <div class="pdp-review-avatar">AS</div>
-                <div class="pdp-review-author-details">
-                  <div class="pdp-review-author-name">Amit S. <span class="pdp-review-verified-badge">✓ Verified Buyer</span></div>
-                  <div class="pdp-review-author-meta">Delhi • Verified Buyer</div>
-                </div>
-              </div>
-              <div class="pdp-review-helpful-row">
-                <span>Was this review helpful?</span>
-                <button type="button" class="btn-helpful" onclick="this.innerHTML='👍 Helpful (22)'">👍 Helpful (21)</button>
-              </div>
-            </div>
-            <div class="pdp-review-card">
-              <div class="pdp-review-top-meta">
-                <div class="pdp-review-stars">★★★★★</div>
-                <span class="pdp-review-condition-tag">Family Care</span>
-              </div>
-              <h4 class="pdp-review-headline">"Compact, easy to handle and practical for family"</h4>
-              <p class="pdp-review-quote">
-                "I purchased U Clean for my family because having a sanitizer handy is important in our daily routine. The bottle is compact, easy to handle and doesn't occupy much space. Overall, a practical everyday hygiene product."
-              </p>
-              <div class="pdp-review-author-wrap">
-                <div class="pdp-review-avatar">SR</div>
-                <div class="pdp-review-author-details">
-                  <div class="pdp-review-author-name">Sunita R. <span class="pdp-review-verified-badge">✓ Verified Buyer</span></div>
-                  <div class="pdp-review-author-meta">Chennai • Verified Buyer</div>
-                </div>
-              </div>
-              <div class="pdp-review-helpful-row">
-                <span>Was this review helpful?</span>
-                <button type="button" class="btn-helpful" onclick="this.innerHTML='👍 Helpful (18)'">👍 Helpful (17)</button>
-              </div>
-            </div>
+      <!-- Rating Summary Card / Breakdown -->
+      <div class="pdp-rating-summary-card">
+        <div class="rating-score-box">
+          <div class="score-large">4.9</div>
+          <div class="score-stars">★★★★★</div>
+          <div class="score-count">Based on 128+ verified reviews</div>
+          <div class="score-recommend">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+            97% of patients recommend this formula
           </div>
-            </div>
+        </div>
+
+        <div class="rating-bars-breakdown">
+          <div class="rating-bar-row">
+            <span class="bar-label">5 Stars</span>
+            <div class="bar-track"><div class="bar-fill" style="width: 88%;"></div></div>
+            <span class="bar-pct">88% (113)</span>
           </div>
-          <div class="pdp-review-card">
-            <div class="review-card-top">
-              <div class="review-stars-gold">★★★★★</div>
-              <span class="review-product-tag">Non-Sticky & Fresh</span>
-            </div>
-            <p class="review-text-quote">"Zero sticky residue and doesn't smell like cheap chemical spirit. The Tulsi and Neem give it a wonderful clean aroma. Perfect for my office bag."</p>
-            <div class="reviewer-meta">
-              <div class="reviewer-avatar">R</div>
-              <div class="reviewer-details">
-                <span class="reviewer-name">Rajesh T.</span>
-                <span class="reviewer-status"><span class="check-icon">✓</span> Verified Purchase • Secunderabad</span>
-              </div>
-            </div>
+          <div class="rating-bar-row">
+            <span class="bar-label">4 Stars</span>
+            <div class="bar-track"><div class="bar-fill" style="width: 9%;"></div></div>
+            <span class="bar-pct">9% (11)</span>
           </div>
-          <div class="pdp-review-card">
-            <div class="review-card-top">
-              <div class="review-stars-gold">★★★★★</div>
-              <span class="review-product-tag">Travel Staple</span>
-            </div>
-            <p class="review-text-quote">"Convenient 100ml flip bottle. Fast drying, completely non-drying on knuckles, and very reasonably priced for the exceptional quality."</p>
-            <div class="reviewer-meta">
-              <div class="reviewer-avatar">S</div>
-              <div class="reviewer-details">
-                <span class="reviewer-name">Sowmya N.</span>
-                <span class="reviewer-status"><span class="check-icon">✓</span> Verified Purchase • Cyberabad</span>
-              </div>
-            </div>
+          <div class="rating-bar-row">
+            <span class="bar-label">3 Stars</span>
+            <div class="bar-track"><div class="bar-fill" style="width: 2%;"></div></div>
+            <span class="bar-pct">2% (3)</span>
           </div>
-          <div class="pdp-review-card">
-            <div class="review-card-top">
-              <div class="review-stars-gold">★★★★★</div>
-              <span class="review-product-tag">Exceptional Value</span>
-            </div>
-            <p class="review-text-quote">"Bought a pack of 3 for the family. Much better quality and comfort than commercial pharmacy brands. Pure Aloe and Neem really show."</p>
-            <div class="reviewer-meta">
-              <div class="reviewer-avatar">K</div>
-              <div class="reviewer-details">
-                <span class="reviewer-name">K. Venkat</span>
-                <span class="reviewer-status"><span class="check-icon">✓</span> Verified Purchase • Hyderabad</span>
-              </div>
-            </div>
+          <div class="rating-bar-row">
+            <span class="bar-label">2 Stars</span>
+            <div class="bar-track"><div class="bar-fill" style="width: 1%;"></div></div>
+            <span class="bar-pct">1% (1)</span>
           </div>
+          <div class="rating-bar-row">
+            <span class="bar-label">1 Star</span>
+            <div class="bar-track"><div class="bar-fill" style="width: 0%;"></div></div>
+            <span class="bar-pct">0% (0)</span>
+          </div>
+        </div>
+
+        <div class="rating-highlights-box">
+          <h4>Clinical Outcomes Reported:</h4>
+          <ul>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1b4d3e" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              <span><strong>94%</strong> noticed knee &amp; back ease within 3-5 days</span>
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1b4d3e" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              <span><strong>98%</strong> confirmed zero burning &amp; rapid non-staining absorption</span>
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1b4d3e" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              <span><strong>100%</strong> pure botanical decoction with zero mineral oils</span>
+            </li>
+          </ul>
         </div>
       </div>
 
-      <!-- Slider Controls -->
-      <div class="reviews-slider-controls">
-        <button type="button" class="rev-nav-btn prev" onclick="manualReviewSlide(-1)" aria-label="Previous Review">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"/></svg>
-        </button>
-        <div class="reviews-dots" id="reviewsSliderDots">
-          <span class="rev-dot active" onclick="scrollToReview(0)"></span>
-          <span class="rev-dot" onclick="scrollToReview(1)"></span>
-          <span class="rev-dot" onclick="scrollToReview(2)"></span>
-          <span class="rev-dot" onclick="scrollToReview(3)"></span>
+      <!-- Testimonial Cards Grid -->
+      <div class="reviews-slider-wrapper">
+        <div class="reviews-slider-track-container" id="reviewsSliderTrackContainer">
+          <div class="reviews-slider-track" id="reviewsSliderTrack">
+            <!-- Review 1 -->
+        <div class="pdp-review-card">
+          <div class="pdp-review-top-meta">
+            <div class="pdp-review-stars">★★★★★</div>
+            <span class="pdp-review-condition-tag">Knee Osteoarthritis</span>
+          </div>
+          <h4 class="pdp-review-headline">"Stopped my severe knee stiffness; I can climb stairs again!"</h4>
+          <p class="pdp-review-quote">
+            "I have been suffering from knee osteoarthritis for over 4 years. Most commercial balms only caused superficial skin burning without doing anything for the joint. With Dr. MAYA Oil, gently massaging 5-6 drops twice a day gave deep, penetrating warmth that relaxed the stiffness within days. After 2 weeks, I can now climb stairs without my knee seizing up."
+          </p>
+          <div class="pdp-review-author-wrap">
+            <div class="pdp-review-avatar">PS</div>
+            <div class="pdp-review-author-details">
+              <div class="pdp-review-author-name">
+                Priya Sharma
+                <span class="pdp-review-verified-badge">✓ Verified Patient</span>
+              </div>
+              <div class="pdp-review-author-meta">Mumbai • Used for 1 Month</div>
+            </div>
+          </div>
+          <div class="pdp-review-helpful-row">
+            <span>Was this review helpful?</span>
+            <button type="button" class="btn-helpful" onclick="this.innerHTML='👍 Helpful (35)'">👍 Helpful (34)</button>
+          </div>
         </div>
-        <button type="button" class="rev-nav-btn next" onclick="manualReviewSlide(1)" aria-label="Next Review">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
-        </button>
+
+        <!-- Review 2 -->
+        <div class="pdp-review-card">
+          <div class="pdp-review-top-meta">
+            <div class="pdp-review-stars">★★★★★</div>
+            <span class="pdp-review-condition-tag">Lower Back &amp; Sciatica</span>
+          </div>
+          <h4 class="pdp-review-headline">"Unbeatable relief for chronic lumbar stiffness &amp; nerve pinch"</h4>
+          <p class="pdp-review-quote">
+            "Decades of military service followed by desk work left me with persistent lower back ache and sciatica radiating down my left thigh. Painkiller tablets always caused severe acidity. A fellow officer recommended Dr. MAYA oil. It absorbs fast without greasy residue and provides deep comfort within 15 minutes. It has significantly reduced my reliance on oral pain pills."
+          </p>
+          <div class="pdp-review-author-wrap">
+            <div class="pdp-review-avatar">RN</div>
+            <div class="pdp-review-author-details">
+              <div class="pdp-review-author-name">
+                Col. R. S. Nair (Retd.)
+                <span class="pdp-review-verified-badge">✓ Verified Buyer</span>
+              </div>
+              <div class="pdp-review-author-meta">Bengaluru • Used for 3 Months</div>
+            </div>
+          </div>
+          <div class="pdp-review-helpful-row">
+            <span>Was this review helpful?</span>
+            <button type="button" class="btn-helpful" onclick="this.innerHTML='👍 Helpful (29)'">👍 Helpful (28)</button>
+          </div>
+        </div>
+
+        <!-- Review 3 -->
+        <div class="pdp-review-card">
+          <div class="pdp-review-top-meta">
+            <div class="pdp-review-stars">★★★★★</div>
+            <span class="pdp-review-condition-tag">Doctor's Choice</span>
+          </div>
+          <h4 class="pdp-review-headline">"Physician verified: Zero mineral oils and authentic Taila Pakavidhi"</h4>
+          <p class="pdp-review-quote">
+            "As an integrative healthcare practitioner, I scrutinize topical pain formulations very carefully. 90% of commercial pain rubs use liquid paraffin (petroleum) bases and synthetic menthol. Dr. Masthan's formulation uses classical cold-pressed sesame oil and slow herbal decoctions with Shallaki, Mahanarayana, and Rasna. The deep synovial tissue absorption and sustained anti-inflammatory action are remarkable."
+          </p>
+          <div class="pdp-review-author-wrap">
+            <div class="pdp-review-avatar" style="background:#dcfce7; color:#166534;">SK</div>
+            <div class="pdp-review-author-details">
+              <div class="pdp-review-author-name">
+                Dr. S. K. Rao
+                <span class="pdp-review-verified-badge" style="background:#e0f2fe; color:#0369a1; border-color:#bae6fd;">✓ Verified Physician</span>
+              </div>
+              <div class="pdp-review-author-meta">Hyderabad • Clinical Practitioner</div>
+            </div>
+          </div>
+          <div class="pdp-review-helpful-row">
+            <span>Was this review helpful?</span>
+            <button type="button" class="btn-helpful" onclick="this.innerHTML='👍 Helpful (42)'">👍 Helpful (41)</button>
+          </div>
+        </div>
+
+        <!-- Review 4 -->
+        <div class="pdp-review-card">
+          <div class="pdp-review-top-meta">
+            <div class="pdp-review-stars">★★★★★</div>
+            <span class="pdp-review-condition-tag">Cervical &amp; Neck Strain</span>
+          </div>
+          <h4 class="pdp-review-headline">"Lifesaver for IT work neck stiffness and frozen shoulder"</h4>
+          <p class="pdp-review-quote">
+            "10-12 hours in front of a laptop every day caused debilitating neck stiffness and a painful right shoulder. Dr. MAYA oil is completely non-staining, so I can apply it during office hours or before bed without ruining my shirts. The tension in my trapezius muscles melts away within minutes. It is now a permanent essential on my work desk."
+          </p>
+          <div class="pdp-review-author-wrap">
+            <div class="pdp-review-avatar">LN</div>
+            <div class="pdp-review-author-details">
+              <div class="pdp-review-author-name">
+                Lakshmi Narayanan
+                <span class="pdp-review-verified-badge">✓ Verified Buyer</span>
+              </div>
+              <div class="pdp-review-author-meta">Chennai • Used for 6 Weeks</div>
+            </div>
+          </div>
+          <div class="pdp-review-helpful-row">
+            <span>Was this review helpful?</span>
+            <button type="button" class="btn-helpful" onclick="this.innerHTML='👍 Helpful (19)'">👍 Helpful (18)</button>
+          </div>
+        </div>
+
+        <!-- Review 5 -->
+        <div class="pdp-review-card">
+          <div class="pdp-review-top-meta">
+            <div class="pdp-review-stars">★★★★★</div>
+            <span class="pdp-review-condition-tag">Senior Mobility</span>
+          </div>
+          <h4 class="pdp-review-headline">"My 71-year-old mother can walk independently again"</h4>
+          <p class="pdp-review-quote">
+            "Bought this for my mother whose fingers and knees had severe morning stiffness due to age-related degeneration. She dislikes strong chemical smells, but Dr. MAYA has a gentle, authentic herbal aroma. After 3 weeks of warm oil massage, she is walking around the house and visiting the temple without needing support. Highly recommended for senior citizens."
+          </p>
+          <div class="pdp-review-author-wrap">
+            <div class="pdp-review-avatar">MS</div>
+            <div class="pdp-review-author-details">
+              <div class="pdp-review-author-name">
+                Meenakshi Sundaram
+                <span class="pdp-review-verified-badge">✓ Verified Buyer</span>
+              </div>
+              <div class="pdp-review-author-meta">Coimbatore • Used for 3 Weeks</div>
+            </div>
+          </div>
+          <div class="pdp-review-helpful-row">
+            <span>Was this review helpful?</span>
+            <button type="button" class="btn-helpful" onclick="this.innerHTML='👍 Helpful (27)'">👍 Helpful (26)</button>
+          </div>
+        </div>
+
+        <!-- Review 6 -->
+        <div class="pdp-review-card">
+          <div class="pdp-review-top-meta">
+            <div class="pdp-review-stars">★★★★★</div>
+            <span class="pdp-review-condition-tag">Athletic Recovery</span>
+          </div>
+          <h4 class="pdp-review-headline">"Fast sports recovery for calf spasm and hamstring tightness"</h4>
+          <p class="pdp-review-quote">
+            "Suffered a painful calf muscle pull and hamstring soreness during half-marathon training. Applied Dr. MAYA oil with warm circular strokes. Unlike chemical sprays that evaporate immediately, this oil maintains deep soothing warmth that accelerated muscle recovery. I was back on the track in half the expected time."
+          </p>
+          <div class="pdp-review-author-wrap">
+            <div class="pdp-review-avatar">GS</div>
+            <div class="pdp-review-author-details">
+              <div class="pdp-review-author-name">
+                Gurpreet Singh
+                <span class="pdp-review-verified-badge">✓ Verified Athlete</span>
+              </div>
+              <div class="pdp-review-author-meta">Chandigarh • Used for 2 Weeks</div>
+            </div>
+          </div>
+          <div class="pdp-review-helpful-row">
+            <span>Was this review helpful?</span>
+            <button type="button" class="btn-helpful" onclick="this.innerHTML='👍 Helpful (22)'">👍 Helpful (21)</button>
+          </div>
+        </div>
+          </div>
+        </div>
+        <div class="reviews-carousel-controls">
+          <button type="button" class="rev-nav-btn prev" onclick="scrollReviews(-1)" aria-label="Previous reviews">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+          <div class="rev-dots" id="revDots"></div>
+          <button type="button" class="rev-nav-btn next" onclick="scrollReviews(1)" aria-label="Next reviews">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+        </div>
       </div>
 
     </div>
@@ -3992,12 +4138,13 @@
 
   <div class="mobile-sticky-buy-bar">
     <div class="sticky-price-group">
-      <span class="sticky-price">₹50</span>
+      <span class="sticky-price">₹599</span>
     </div>
     <div class="sticky-actions-row">
-      <button type="button" class="btn-sticky-cart" onclick="addPdpToCart()" style="flex:1;">
+      <button type="button" class="btn-sticky-cart" onclick="addPdpToCart()">
         Add to Basket
       </button>
+      <a href='https://www.amazon.in/dp/B0HMWXMLBF' target='_blank' rel='noopener' class='btn-sticky-partner' style='display:inline-flex; align-items:center; gap:4px;'><img src="Amazon_logo.svg" alt="Amazon" style="height:12px; width:auto;"> Amazon</a>
     </div>
   </div>
 
@@ -4015,42 +4162,20 @@
       <div class="related-products-grid">
         <div class="related-product-card">
           <div class="related-card-media">
-            <a href="product-dr-maya.html">
-              <img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-1-1024x1024.webp" alt="Dr. MAYA Pain Relief Oil" loading="lazy">
-            </a>
-          </div>
-          <div class="related-card-body">
-            <span class="related-card-category">Joint & Muscle Care</span>
-            <h3 class="related-card-title"><a href="product-dr-maya.html">Dr. MAYA Pain Relief Oil</a></h3>
-            <p class="related-card-tagline">Fast-penetrating herbal oil for chronic arthritis knee aches, joint stiffness & backache.</p>
-            <div class="related-card-price-row">
-              <span class="related-card-price">₹599</span>
-              <span class="related-card-size">100ml Bottle</span>
-            </div>
-            <div class="related-card-actions">
-              <a href="product-dr-maya.html" class="btn-related-view">
-                <span>View Product</span>
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-              </a>
-            </div>
-          </div>
-        </div>
-        <div class="related-product-card">
-          <div class="related-card-media">
-            <a href="product-relx-oil.html">
+            <a href="product-relx-oil.php">
               <img src="https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-12-1024x1024.webp" alt="Relx Oil Roll-On" loading="lazy">
             </a>
           </div>
           <div class="related-card-body">
             <span class="related-card-category">Headache • Nose Stiffness • Snoring</span>
-            <h3 class="related-card-title"><a href="product-relx-oil.html">Relx Oil (Headache & Snoring)</a></h3>
+            <h3 class="related-card-title"><a href="product-relx-oil.php">Relx Oil (Headache & Snoring)</a></h3>
             <p class="related-card-tagline">Ayurvedic roll-on for rapid relief from headaches, blocked nose stiffness & nighttime snoring.</p>
             <div class="related-card-price-row">
               <span class="related-card-price">₹99</span>
               <span class="related-card-size">8ml Roll-On</span>
             </div>
             <div class="related-card-actions">
-              <a href="product-relx-oil.html" class="btn-related-view">
+              <a href="product-relx-oil.php" class="btn-related-view">
                 <span>View Product</span>
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
               </a>
@@ -4059,20 +4184,20 @@
         </div>
         <div class="related-product-card">
           <div class="related-card-media">
-            <a href="product-sleep-8.html">
+            <a href="product-sleep-8.php">
               <img src="https://healinghastha.com/wp-content/uploads/2026/09/Sleep-8-2-1024x1024.webp" alt="Sleep 8 Pain Relief Balm" loading="lazy">
             </a>
           </div>
           <div class="related-card-body">
             <span class="related-card-category">Deep Rest & Sleep Care</span>
-            <h3 class="related-card-title"><a href="product-sleep-8.html">Sleep 8 Pain Relief Balm</a></h3>
+            <h3 class="related-card-title"><a href="product-sleep-8.php">Sleep 8 Pain Relief Balm</a></h3>
             <p class="related-card-tagline">Therapeutic nighttime herbal balm to soothe temple tension, ease joint discomfort & promote deep sleep.</p>
             <div class="related-card-price-row">
               <span class="related-card-price">₹199</span>
               <span class="related-card-size">50g Balm Jar</span>
             </div>
             <div class="related-card-actions">
-              <a href="product-sleep-8.html" class="btn-related-view">
+              <a href="product-sleep-8.php" class="btn-related-view">
                 <span>View Product</span>
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
               </a>
@@ -4081,20 +4206,42 @@
         </div>
         <div class="related-product-card">
           <div class="related-card-media">
-            <a href="product-kaidarya-hair-oil.html">
+            <a href="product-kaidarya-hair-oil.php">
               <img src="https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Kaidarya-1-1024x1024.webp" alt="Kaidarya Herbal Hair Oil" loading="lazy">
             </a>
           </div>
           <div class="related-card-body">
             <span class="related-card-category">Hair & Scalp Vitality</span>
-            <h3 class="related-card-title"><a href="product-kaidarya-hair-oil.html">Kaidarya Herbal Hair Oil</a></h3>
+            <h3 class="related-card-title"><a href="product-kaidarya-hair-oil.php">Kaidarya Herbal Hair Oil</a></h3>
             <p class="related-card-tagline">Authentic curry leaf & cold-pressed sesame decoction to arrest hair fall and premature greying.</p>
             <div class="related-card-price-row">
               <span class="related-card-price">₹199</span>
               <span class="related-card-size">100ml Bottle</span>
             </div>
             <div class="related-card-actions">
-              <a href="product-kaidarya-hair-oil.html" class="btn-related-view">
+              <a href="product-kaidarya-hair-oil.php" class="btn-related-view">
+                <span>View Product</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="related-product-card">
+          <div class="related-card-media">
+            <a href="product-six-e.php">
+              <img src="https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Six-E-1-1024x1024.webp" alt="Six-E Vitality Capsules" loading="lazy">
+            </a>
+          </div>
+          <div class="related-card-body">
+            <span class="related-card-category">Immunity & Stamina</span>
+            <h3 class="related-card-title"><a href="product-six-e.php">Six-E Vitality Capsules</a></h3>
+            <p class="related-card-tagline">Doctor-formulated classical herbal blend to restore daily energy, stamina & cellular immunity.</p>
+            <div class="related-card-price-row">
+              <span class="related-card-price">₹499</span>
+              <span class="related-card-size">60 Capsules</span>
+            </div>
+            <div class="related-card-actions">
+              <a href="product-six-e.php" class="btn-related-view">
                 <span>View Product</span>
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
               </a>
@@ -4104,7 +4251,7 @@
       </div>
 
       <div class="related-browse-all">
-        <a href="our-products.html" class="btn-browse-all-remedies">
+        <a href="our-products.php" class="btn-browse-all-remedies">
           <span>View All 8 Classical Formulations</span>
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
         </a>
@@ -4118,7 +4265,7 @@
         
         <!-- Column 1: Brand Info -->
         <div class="footer-col-exact footer-brand-exact">
-          <a href="index.html">
+          <a href="index.php">
             <img src="https://healinghastha.com/wp-content/themes/flash-child/assets/Healing-Hastha-logo-White.png" alt="Healing Hastha" width="200" height="48">
           </a>
           <p>
@@ -4144,10 +4291,10 @@
         <div class="footer-col-exact">
           <h4>Quick Links</h4>
           <ul class="footer-links-list">
-            <li><a href="index.html">Products</a></li>
-            <li><a href="our-story.html">Our Story</a></li>
+            <li><a href="index.php">Products</a></li>
+            <li><a href="our-story.php">Our Story</a></li>
             <li><a href="https://healinghastha.com/knowledge-hub">Blog</a></li>
-            <li><a href="contact-us.html">Contact</a></li>
+            <li><a href="contact-us.php">Contact</a></li>
             <li><a href="https://healinghastha.com/faqs">FAQs</a></li>
             <li><a href="https://healinghastha.com/shipping-policy">Shipping Policy</a></li>
           </ul>
@@ -4157,14 +4304,14 @@
         <div class="footer-col-exact">
           <h4>Our Products</h4>
           <ul class="footer-products-list">
-            <li><a href="product-dr-maya.html">Dr. MAYA Pain Relief Oil (Herbal Products)</a></li>
-            <li><a href="product-relx-oil.html">Relx Oil (Herbal Products)</a></li>
-            <li><a href="product-sleep-8.html">Sleep 8 (Herbal Products)</a></li>
-            <li><a href="product-tytus-slim-powder.html">Tytus Slim Powder (Herbal Products)</a></li>
-            <li><a href="product-u-clean.html">U Clean &ndash; Herbal Hand Sanitizer (Herbal Products)</a></li>
-            <li><a href="product-six-e.html">SIX E (Herbal Products)</a></li>
-            <li><a href="product-kaidarya-hair-oil.html">Kaidarya Herbal Hair Oil (Herbal Products)</a></li>
-            <li><a href="product-ekhamukhi-oil.html">Ekhamukhi Oil (Herbal Products)</a></li>
+            <li><a href="product-dr-maya.php">Dr. MAYA Pain Relief Oil (Herbal Products)</a></li>
+            <li><a href="product-relx-oil.php">Relx Oil (Herbal Products)</a></li>
+            <li><a href="product-sleep-8.php">Sleep 8 (Herbal Products)</a></li>
+            <li><a href="product-tytus-slim-powder.php">Tytus Slim Powder (Herbal Products)</a></li>
+            <li><a href="product-u-clean.php">U Clean &ndash; Herbal Hand Sanitizer (Herbal Products)</a></li>
+            <li><a href="product-six-e.php">SIX E (Herbal Products)</a></li>
+            <li><a href="product-kaidarya-hair-oil.php">Kaidarya Herbal Hair Oil (Herbal Products)</a></li>
+            <li><a href="product-ekhamukhi-oil.php">Ekhamukhi Oil (Herbal Products)</a></li>
           </ul>
         </div>
 
@@ -4234,7 +4381,7 @@
 
   <script>
     let currentQty = 1;
-    const unitPrice = 50;
+    const unitPrice = 599;
 
     function switchPdpImage(src, btn) {
       const mainImg = document.getElementById('mainPdpImage');
@@ -4249,9 +4396,9 @@
       }
     }
 
-            const productId = 1107;
-    const productName = "U Clean – Herbal Hand Sanitizer";
-    const productImg = "https://healinghastha.com/wp-content/uploads/2021/04/WhatsApp-Image-2025-06-06-at-17.17.23_171c8683-1024x1024.jpg";
+            const productId = 2305;
+    const productName = "Dr. MAYA Pain Relief Oil";
+    const productImg = "https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-1-1024x1024.webp";
     let selectedBundlePrice = null;
 
     function selectBundle(qty, price, el) {
@@ -4318,7 +4465,7 @@
 
       const existingItem = cart.find(item => item.id === productId);
       if (existingItem) {
-        window.location.href = 'index.html#cart';
+        window.location.href = 'index.php#cart';
         return;
       }
       
@@ -4344,7 +4491,7 @@
       }
       localStorage.setItem(cartKey, JSON.stringify(cart));
       updatePdpBadge();
-      window.location.href = 'index.html#cart';
+      window.location.href = 'index.php#cart';
     }
 
     function updatePdpBadge() {
@@ -4556,8 +4703,8 @@
         <span>Subtotal:</span>
         <span id="cartSubtotal">₹0</span>
       </div>
-      <a href="checkout.html" class="btn-checkout-direct">Proceed to Secure Checkout →</a>
-      <a href="our-products.html" class="btn-continue-shopping">← Browse All Products</a>
+      <a href="checkout.php" class="btn-checkout-direct">Proceed to Secure Checkout →</a>
+      <a href="our-products.php" class="btn-continue-shopping">← Browse All Products</a>
     </div>
   </div>
 

@@ -1,3 +1,10 @@
+<?php
+/**
+ * Healing Hastha - Authentic Ayurvedic Formulations
+ * Page: contact-us
+ * AYUSH Licensed Facility - Hyderabad
+ */
+?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -5,7 +12,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Contact Us &amp; Ayurvedic Consultation Desk | Healing Hastha</title>
   <meta name="description" content="Get in touch with Healing Hastha Ayurvedic clinic and formulation team. WhatsApp doctor guidance, clinic visit in Kukatpally Hyderabad, and customer support.">
-  <link rel="canonical" href="contact-us.html">
+  <link rel="canonical" href="contact-us.php">
 
   <!-- Fonts: Plus Jakarta Sans (Modern Clinical UI) & Playfair Display (Heritage Accent) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -1218,17 +1225,17 @@
       </button>
 
       <!-- Brand Logo -->
-      <a href="index.html" class="header__logo-link">
+      <a href="index.php" class="header__logo-link">
         <img src="https://healinghastha.com/wp-content/uploads/2025/06/Healing-Hastha-logo.png" alt="Healing Hastha" class="header__logo-img" width="180" height="50" fetchpriority="high" decoding="async">
       </a>
 
       <!-- Desktop Navigation Links (Capsule Pill Style) -->
       <nav class="header__nav-desktop">
-        <a href="index.html" class="nav-link-custom">Home</a>
-        <a href="our-products.html" class="nav-link-custom">Products</a>
-        <a href="our-story.html" class="nav-link-custom">Our Story</a>
+        <a href="index.php" class="nav-link-custom">Home</a>
+        <a href="our-products.php" class="nav-link-custom">Products</a>
+        <a href="our-story.php" class="nav-link-custom">Our Story</a>
         <a href="https://healinghastha.com/knowledge-hub" class="nav-link-custom">Knowledge Hub</a>
-        <a href="contact-us.html" class="nav-link-custom active">Contact</a>
+        <a href="contact-us.php" class="nav-link-custom active">Contact</a>
       </nav>
 
       <!-- Cart Action Button -->
@@ -1253,11 +1260,11 @@
       <button type="button" class="mobile-nav-close" onclick="closeMobileNav()" aria-label="Close Navigation" style="background:none; border:none; font-size:28px; cursor:pointer;">&times;</button>
     </div>
     <nav class="mobile-nav-links">
-      <a href="index.html" class="mobile-nav-item">🏠 Home</a>
-      <a href="our-products.html" class="mobile-nav-item">🌿 Our Herbal Products</a>
-      <a href="our-story.html" class="mobile-nav-item">🩺 Our Story (Dr. Masthan)</a>
+      <a href="index.php" class="mobile-nav-item">🏠 Home</a>
+      <a href="our-products.php" class="mobile-nav-item">🌿 Our Herbal Products</a>
+      <a href="our-story.php" class="mobile-nav-item">🩺 Our Story (Dr. Masthan)</a>
       <a href="https://healinghastha.com/knowledge-hub" class="mobile-nav-item">📖 Knowledge Hub</a>
-      <a href="contact-us.html" class="mobile-nav-item active">📞 Contact Us</a>
+      <a href="contact-us.php" class="mobile-nav-item active">📞 Contact Us</a>
     </nav>
   </aside>
 
@@ -1265,7 +1272,7 @@
   <!-- Breadcrumb -->
   <div class="breadcrumb-nav">
     <div class="hh-container">
-      <a href="index.html">Home</a> &rsaquo; <span class="curr">Contact Us</span>
+      <a href="index.php">Home</a> &rsaquo; <span class="curr">Contact Us</span>
     </div>
   </div>
 
@@ -1522,7 +1529,7 @@
         <span id="cartSubtotal" style="font-weight: 800; color: var(--brand-forest); font-size: 20px;">₹0</span>
       </div>
       <p style="font-size: 11.5px; color: #64748b; margin: 0;">Taxes and shipping calculated at checkout. Free shipping on orders ₹500+.</p>
-      <a href="checkout.html" class="btn-checkout-direct">Proceed to Secure Checkout →</a>
+      <a href="checkout.php" class="btn-checkout-direct">Proceed to Secure Checkout →</a>
     </div>
   </aside>
 
@@ -1532,7 +1539,7 @@
       <div class="footer-grid-exact">
         
         <div class="footer-col-exact">
-          <a href="index.html">
+          <a href="index.php">
             <img src="https://healinghastha.com/wp-content/themes/flash-child/assets/Healing-Hastha-logo-White.png" alt="Healing Hastha" width="200" height="48">
           </a>
           <p style="margin-top:14px; font-size:13.5px; color:#cbd5e1;">
@@ -1543,10 +1550,10 @@
         <div class="footer-col-exact">
           <h4>Quick Links</h4>
           <ul class="footer-links-list">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="our-products.html">Herbal Remedies</a></li>
-            <li><a href="our-story.html">Our Story &amp; Dr. Masthan</a></li>
-            <li><a href="contact-us.html">Contact Us</a></li>
+            <li><a href="index.php">Home</a></li>
+            <li><a href="our-products.php">Herbal Remedies</a></li>
+            <li><a href="our-story.php">Our Story &amp; Dr. Masthan</a></li>
+            <li><a href="contact-us.php">Contact Us</a></li>
             <li><a href="https://healinghastha.com/shipping-policy">Shipping Policy</a></li>
           </ul>
         </div>
@@ -1554,12 +1561,12 @@
         <div class="footer-col-exact">
           <h4>Our Remedies</h4>
           <ul class="footer-products-list">
-            <li><a href="product-dr-maya.html">Dr. MAYA Pain Relief Oil</a></li>
-            <li><a href="product-relx-oil.html">Relx Oil (Stress &amp; Headache)</a></li>
-            <li><a href="product-sleep-8.html">Sleep 8 Pain Relief Balm</a></li>
-            <li><a href="product-kaidarya-hair-oil.html">Kaidarya Herbal Hair Oil</a></li>
-            <li><a href="product-six-e.html">Six-E Immunity Capsules</a></li>
-            <li><a href="product-tytus-slim-powder.html">Tytus Slim Powder</a></li>
+            <li><a href="product-dr-maya.php">Dr. MAYA Pain Relief Oil</a></li>
+            <li><a href="product-relx-oil.php">Relx Oil (Stress &amp; Headache)</a></li>
+            <li><a href="product-sleep-8.php">Sleep 8 Pain Relief Balm</a></li>
+            <li><a href="product-kaidarya-hair-oil.php">Kaidarya Herbal Hair Oil</a></li>
+            <li><a href="product-six-e.php">Six-E Immunity Capsules</a></li>
+            <li><a href="product-tytus-slim-powder.php">Tytus Slim Powder</a></li>
           </ul>
         </div>
 
