@@ -351,36 +351,39 @@
       box-shadow: 0 0 0 3px rgba(27, 77, 62, 0.1);
     }
 
-    /* Products Grid Section - Minimal Product Cards (No images, No descriptions) */
+    /* Products Grid Section - Compact & Unified Product Cards */
     .products-grid-section {
       background: #faf8f5;
-      padding: 10px 0 60px 0;
+      padding: 10px 0 36px 0;
     }
     .products-grid {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
-      gap: 20px;
+      gap: 14px;
     }
     @media (max-width: 1200px) {
       .products-grid {
         grid-template-columns: repeat(3, 1fr);
+        gap: 14px;
       }
     }
     @media (max-width: 900px) {
       .products-grid {
         grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
       }
     }
     @media (max-width: 580px) {
       .products-grid {
         grid-template-columns: 1fr;
+        gap: 12px;
       }
     }
     .product-card {
       background: #ffffff;
-      border-radius: 18px;
+      border-radius: 16px;
       border: 1px solid #ede8e1;
-      padding: 18px;
+      padding: 13px 13px 11px 13px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
@@ -396,17 +399,17 @@
     }
     .card-media-box {
       display: block !important;
-      margin-bottom: 12px;
+      margin-bottom: 8px;
     }
     .card-media-link {
       display: flex;
       align-items: center;
       justify-content: center;
       background: #fbf9f6;
-      border-radius: 14px;
+      border-radius: 12px;
       overflow: hidden;
       aspect-ratio: 1 / 1;
-      padding: 14px;
+      padding: 8px;
       text-decoration: none;
       border: 1px solid #f1ede7;
       transition: all 0.28s ease;
@@ -425,7 +428,7 @@
       display: flex !important;
       align-items: center;
       justify-content: space-between;
-      padding: 8px 2px 0 2px;
+      padding: 4px 2px 0 2px;
     }
     .card-mini-thumb {
       cursor: pointer;
@@ -440,11 +443,11 @@
       -webkit-line-clamp: 2;
       -webkit-box-orient: vertical;
       overflow: hidden;
-      font-size: 12.5px;
+      font-size: 12px;
       color: #64748b;
-      line-height: 1.5;
-      margin-bottom: 10px;
-      min-height: 38px;
+      line-height: 1.4;
+      margin-bottom: 6px;
+      min-height: 34px;
     }
     .card-body {
       padding: 0 !important;
@@ -454,13 +457,13 @@
       justify-content: space-between;
     }
     .product-title {
-      font-size: 18px;
+      font-size: 16px;
       font-weight: 700;
       color: var(--brand-forest, #1b4d3e);
-      margin: 8px 0 10px 0;
-      line-height: 1.35;
+      margin: 4px 0 6px 0;
+      line-height: 1.3;
       font-family: var(--font-display, serif);
-      min-height: 50px;
+      min-height: 42px;
       display: flex;
       align-items: center;
     }
@@ -478,12 +481,12 @@
       justify-content: space-between;
       gap: 6px;
       margin-top: auto;
-      margin-bottom: 14px;
-      padding-top: 12px;
+      margin-bottom: 8px;
+      padding-top: 8px;
       border-top: 1px dashed #e8e3dc;
     }
     .current-price {
-      font-size: 21px;
+      font-size: 20px;
       font-weight: 800;
       color: var(--brand-forest, #1b4d3e);
     }
@@ -498,7 +501,7 @@
     .card-action-buttons {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 8px;
+      gap: 6px;
       margin-bottom: 0;
     }
     .btn-view-product {
@@ -507,12 +510,12 @@
       justify-content: center;
       gap: 4px;
       padding: 0 8px;
-      height: 38px;
-      border-radius: 10px;
+      height: 36px;
+      border-radius: 9px;
       background: #ffffff;
       border: 1.5px solid #cbd5e1;
       color: #334155;
-      font-size: 12px;
+      font-size: 11.5px;
       font-weight: 700;
       text-decoration: none;
       transition: all 0.2s ease;
@@ -531,12 +534,12 @@
       justify-content: center;
       gap: 5px;
       padding: 0 8px;
-      height: 38px;
-      border-radius: 10px;
+      height: 36px;
+      border-radius: 9px;
       background: var(--brand-terracotta, #c06c52);
       border: none;
       color: #ffffff;
-      font-size: 12px;
+      font-size: 11.5px;
       font-weight: 700;
       cursor: pointer;
       transition: all 0.2s ease;
@@ -560,10 +563,10 @@
     .retail-channels-box {
       background: #fafaf9;
       border: 1px solid #e7e5e4;
-      border-radius: 10px;
-      padding: 7px 10px;
-      margin-top: 8px;
-      min-height: 54px;
+      border-radius: 9px;
+      padding: 5px 8px;
+      margin-top: 6px;
+      min-height: 46px;
       box-sizing: border-box;
       display: flex;
       flex-direction: column;
@@ -573,11 +576,11 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      margin-bottom: 5px;
+      margin-bottom: 3px;
       gap: 4px;
     }
     .retail-channels-title {
-      font-size: 10.5px;
+      font-size: 10px;
       font-weight: 700;
       color: #57534e;
       text-transform: uppercase;
@@ -585,7 +588,7 @@
       white-space: nowrap;
     }
     .btn-where-to-buy-link {
-      font-size: 10.5px;
+      font-size: 10px;
       color: var(--brand-terracotta, #c06c52);
       font-weight: 700;
       text-decoration: underline;
@@ -606,7 +609,7 @@
       min-width: 0;
       padding: 3px 6px;
       border-radius: 6px;
-      font-size: 10.5px;
+      font-size: 10px;
       font-weight: 700;
       text-decoration: none;
       text-align: center;
@@ -617,7 +620,7 @@
       border: 1px solid transparent;
       transition: all 0.2s ease;
       white-space: nowrap;
-      height: 26px;
+      height: 24px;
       box-sizing: border-box;
       overflow: hidden;
     }
@@ -627,7 +630,7 @@
       display: none;
     }
     .btn-retailer-chip img.chip-logo {
-      height: 15px;
+      height: 14px;
       width: auto;
       max-width: 58px;
       object-fit: contain;
@@ -1104,25 +1107,25 @@
     .products-grid {
       display: grid !important;
       grid-template-columns: repeat(4, 1fr) !important;
-      gap: 24px !important;
+      gap: 14px !important;
       width: 100% !important;
     }
     @media (max-width: 1200px) {
       .products-grid {
         grid-template-columns: repeat(3, 1fr) !important;
-        gap: 20px !important;
+        gap: 14px !important;
       }
     }
     @media (max-width: 860px) {
       .products-grid {
         grid-template-columns: repeat(2, 1fr) !important;
-        gap: 16px !important;
+        gap: 12px !important;
       }
     }
     @media (max-width: 520px) {
       .products-grid {
         grid-template-columns: 1fr !important;
-        gap: 16px !important;
+        gap: 12px !important;
       }
     }
 
@@ -2650,7 +2653,15 @@
                   <span>Add to Cart</span>
                 </button>
               </div>
-
+              <div class="retail-channels-box">
+                <div class="retail-channels-header">
+                  <span class="retail-channels-title">Available At:</span>
+                  <span style="font-size:10px; font-weight:700; color:var(--brand-forest, #1b4d3e); white-space:nowrap;">Direct Dispatch</span>
+                </div>
+                <div class="retail-buttons-group">
+                  <span class="btn-retailer-chip direct-only">🚚 100% Authentic • Direct Delivery</span>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -2699,7 +2710,15 @@
                   <span>Add to Cart</span>
                 </button>
               </div>
-
+              <div class="retail-channels-box">
+                <div class="retail-channels-header">
+                  <span class="retail-channels-title">Available At:</span>
+                  <span style="font-size:10px; font-weight:700; color:var(--brand-forest, #1b4d3e); white-space:nowrap;">Direct Dispatch</span>
+                </div>
+                <div class="retail-buttons-group">
+                  <span class="btn-retailer-chip direct-only">🚚 100% Authentic • Direct Delivery</span>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -2747,7 +2766,15 @@
                   <span>Add to Cart</span>
                 </button>
               </div>
-
+              <div class="retail-channels-box">
+                <div class="retail-channels-header">
+                  <span class="retail-channels-title">Available At:</span>
+                  <span style="font-size:10px; font-weight:700; color:var(--brand-forest, #1b4d3e); white-space:nowrap;">Direct Dispatch</span>
+                </div>
+                <div class="retail-buttons-group">
+                  <span class="btn-retailer-chip direct-only">🚚 100% Authentic • Direct Delivery</span>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -2794,7 +2821,15 @@
                   <span>Add to Cart</span>
                 </button>
               </div>
-
+              <div class="retail-channels-box">
+                <div class="retail-channels-header">
+                  <span class="retail-channels-title">Available At:</span>
+                  <span style="font-size:10px; font-weight:700; color:var(--brand-forest, #1b4d3e); white-space:nowrap;">Direct Dispatch</span>
+                </div>
+                <div class="retail-buttons-group">
+                  <span class="btn-retailer-chip direct-only">🚚 100% Authentic • Direct Delivery</span>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -2840,7 +2875,15 @@
                   <span>Add to Cart</span>
                 </button>
               </div>
-
+              <div class="retail-channels-box">
+                <div class="retail-channels-header">
+                  <span class="retail-channels-title">Available At:</span>
+                  <span style="font-size:10px; font-weight:700; color:var(--brand-forest, #1b4d3e); white-space:nowrap;">Direct Dispatch</span>
+                </div>
+                <div class="retail-buttons-group">
+                  <span class="btn-retailer-chip direct-only">🚚 100% Authentic • Direct Delivery</span>
+                </div>
+              </div>
             </div>
           </div>
         </div>
