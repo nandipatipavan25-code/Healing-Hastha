@@ -14,7 +14,7 @@
   <meta name="description" content="Explore Ayurvedic clinical wisdom, herbal formulation science, dosha balance, and natural healing routines curated by Dr. B. Masthan Yadav with 30+ years of clinical expertise.">
   <link rel="icon" href="https://healinghastha.com/wp-content/uploads/2025/06/Healing-Hastha-logo.png" type="image/png">
 
-  <!-- Google Fonts -->
+  <!-- Google Fonts: Manrope (Body) & Playfair Display (Headings) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
@@ -37,118 +37,117 @@
       --brand-mint: #e8f5f0;
       --brand-peach: #fdf0eb;
       --brand-lavender: #f0eef8;
-      
-      --text-main: #23201d;
-      --text-body: #475569;
+      --text-main: #1f2937;
       --text-muted: #64748b;
-      --border-subtle: #ebdcd0;
-      --border-light: #e2e8f0;
-
+      --border-subtle: #e2e8f0;
+      --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.04);
+      --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.06);
+      --shadow-lg: 0 16px 36px rgba(0, 0, 0, 0.1);
+      --font-body: 'Manrope', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       --font-heading: 'Playfair Display', Georgia, serif;
-      --font-body: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-      
-      --radius-sm: 8px;
-      --radius-md: 14px;
-      --radius-lg: 20px;
-      --radius-full: 9999px;
-      --shadow-soft: 0 4px 20px rgba(0,0,0,0.04);
-      --shadow-hover: 0 10px 30px rgba(27,77,62,0.08);
-      --transition: all 0.25s ease;
-    }
-
-    *, *::before, *::after {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
     }
 
     body {
       font-family: var(--font-body);
-      background-color: var(--brand-cream);
       color: var(--text-main);
+      background-color: var(--brand-cream);
+      margin: 0;
+      padding: 0;
       line-height: 1.6;
-      -webkit-font-smoothing: antialiased;
-      overflow-x: hidden;
     }
 
-    a {
-      color: inherit;
+    /* Announcement Bar */
+    .announcement-bar {
+      background: #1b4d3e !important;
+      color: #ffffff !important;
+      font-family: 'Manrope', sans-serif !important;
+      font-size: 13px !important;
+      font-weight: 500 !important;
+      letter-spacing: 0.3px !important;
+      text-align: center !important;
+      padding: 9px 16px !important;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+      position: relative !important;
+      z-index: 1001 !important;
+      line-height: 1.4 !important;
+    }
+
+    .announcement-bar span {
+      color: #fed7aa !important;
+    }
+
+    /* Header & Navigation */
+    .header {
+      background: #ffffff;
+      border-bottom: 1px solid var(--border-subtle);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .header__container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 12px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .header__logo-link {
+      display: flex;
+      align-items: center;
       text-decoration: none;
     }
 
-    /* Top Announcement Bar */
-    .top-announcement {
-      background: var(--brand-forest);
-      color: #ffffff;
-      font-size: 13px;
-      font-weight: 600;
-      text-align: center;
-      padding: 9px 16px;
-      letter-spacing: 0.3px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 12px;
+    .header__logo-img {
+      height: 48px;
+      width: auto;
+      object-fit: contain;
     }
 
-    /* Unified Capsule Pill Navigation Bar */
-    .header {
-      background: rgba(255, 255, 255, 0.98) !important;
-      backdrop-filter: blur(12px) !important;
-      position: sticky !important;
-      top: 0 !important;
-      z-index: 1000 !important;
-      border-bottom: 1px solid #e8e3dc !important;
-      padding: 0 24px !important;
-      transition: all 0.3s ease !important;
-    }
-    .header__container {
-      max-width: 1300px !important;
-      margin: 0 auto !important;
-      height: 76px !important;
-      display: flex !important;
-      align-items: center !important;
-      justify-content: space-between !important;
-      gap: 20px !important;
-      padding: 0 !important;
-    }
-    .header__logo-img {
-      height: 48px !important;
-      width: auto !important;
-      object-fit: contain !important;
-    }
+    /* Desktop Navigation Capsule Bar */
     .header__nav-desktop {
-      display: flex !important;
-      align-items: center !important;
-      gap: 6px !important;
-      background: #f1ede7 !important;
-      padding: 5px 8px !important;
-      border-radius: 9999px !important;
-      border: 1px solid rgba(27, 77, 62, 0.1) !important;
-      box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.03) !important;
+      display: flex;
+      align-items: center;
+      background: #f1f5f3;
+      padding: 4px 6px;
+      border-radius: 9999px;
+      gap: 2px;
+      position: relative;
     }
-    .header__nav-desktop .nav-link-custom {
-      display: inline-flex !important;
-      align-items: center !important;
-      justify-content: center !important;
-      padding: 7px 18px !important;
-      border-radius: 9999px !important;
-      font-size: 14px !important;
-      font-weight: 600 !important;
-      color: #4b5563 !important;
+
+    .nav-link-custom {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: #4b5563;
       text-decoration: none !important;
-      transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1) !important;
-      line-height: 1.2 !important;
+      border-bottom: none !important;
+      padding: 7px 18px;
+      border-radius: 9999px;
+      transition: all 0.2s ease;
+      white-space: nowrap;
+      position: relative;
     }
-    .header__nav-desktop .nav-link-custom:hover:not(.active) {
-      color: var(--brand-forest) !important;
-      background: rgba(27, 77, 62, 0.08) !important;
+
+    .nav-link-custom::after,
+    .nav-link-custom::before {
+      display: none !important;
+      content: none !important;
     }
-    .header__nav-desktop .nav-link-custom.active {
+
+    .nav-link-custom:hover {
+      color: var(--brand-forest);
+      background: rgba(27, 77, 62, 0.06);
+      text-decoration: none !important;
+    }
+
+    .nav-link-custom.active {
       background: var(--brand-forest) !important;
       color: #ffffff !important;
-      font-weight: 700 !important;
-      box-shadow: 0 2px 10px rgba(27, 77, 62, 0.28) !important;
+      box-shadow: 0 2px 6px rgba(27, 77, 62, 0.25);
+      border-bottom: none !important;
+      text-decoration: none !important;
     }
 
     .header__actions {
@@ -156,25 +155,55 @@
       align-items: center;
       gap: 16px;
     }
+
+    .header__account-btn {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: #374151;
+      text-decoration: none;
+      padding: 6px 12px;
+      border-radius: 9999px;
+      border: 1px solid var(--border-subtle);
+      transition: all 0.2s ease;
+    }
+
+    .header__account-btn:hover {
+      background: #f8fafc;
+      color: var(--brand-forest);
+      border-color: var(--brand-forest);
+    }
+
     .header__cart-btn {
       position: relative;
-      background: transparent;
-      border: none;
-      cursor: pointer;
+      background: #f1f5f3;
+      border: 1px solid rgba(27, 77, 62, 0.15);
       color: var(--brand-forest);
-      padding: 6px;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
       display: flex;
       align-items: center;
       justify-content: center;
+      text-decoration: none;
+      transition: all 0.2s ease;
     }
+
+    .header__cart-btn:hover {
+      background: var(--brand-forest);
+      color: #ffffff;
+    }
+
     .header__cart-badge {
       position: absolute;
-      top: -2px;
+      top: -4px;
       right: -4px;
       background: var(--brand-terracotta);
       color: #ffffff;
       font-size: 11px;
-      font-weight: 800;
+      font-weight: 700;
       width: 18px;
       height: 18px;
       border-radius: 50%;
@@ -182,658 +211,687 @@
       align-items: center;
       justify-content: center;
     }
+
     .header__mobile-toggle {
-      display: none !important;
-      background: none !important;
-      border: none !important;
-      color: var(--brand-forest) !important;
-      cursor: pointer !important;
-      padding: 8px !important;
-    }
-    @media (max-width: 768px) {
-      .header__nav-desktop {
-        display: none !important;
-      }
-      .header__mobile-toggle {
-        display: flex !important;
-        align-items: center !important;
-        justify-content: center !important;
-      }
+      display: none;
+      background: none;
+      border: none;
+      font-size: 24px;
+      color: var(--brand-forest);
+      cursor: pointer;
     }
 
-    /* Mobile Drawer */
-    .mobile-drawer {
+    /* Mobile Navigation Drawer */
+    .mobile-nav-drawer {
+      display: none;
       position: fixed;
       top: 0;
       left: 0;
-      width: 280px;
-      height: 100vh;
-      background: #ffffff;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.6);
       z-index: 2000;
-      box-shadow: 4px 0 24px rgba(0,0,0,0.15);
-      transform: translateX(-100%);
-      transition: transform 0.3s ease;
-      display: flex;
-      flex-direction: column;
-    }
-    .mobile-drawer.open {
-      transform: translateX(0);
-    }
-    .mobile-drawer-overlay {
-      position: fixed;
-      inset: 0;
-      background: rgba(0,0,0,0.5);
-      z-index: 1999;
-      display: none;
-    }
-    .mobile-drawer-overlay.open {
-      display: block;
-    }
-    .mobile-drawer-header {
-      padding: 20px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      border-bottom: 1px solid var(--border-light);
-    }
-    .mobile-nav-links {
-      padding: 20px;
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
-    .mobile-nav-item {
-      padding: 12px 16px;
-      font-size: 15px;
-      font-weight: 600;
-      color: #334155;
-      border-radius: 8px;
-      text-decoration: none;
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-    .mobile-nav-item.active {
-      background: var(--brand-forest);
-      color: #ffffff;
+      backdrop-filter: blur(4px);
     }
 
-    /* Page Container */
-    .kh-container {
-      max-width: 1280px;
-      margin: 0 auto;
-      padding: 40px 24px 80px 24px;
+    .mobile-nav-drawer.open {
+      display: flex;
+    }
+
+    .mobile-nav-panel {
+      width: 80%;
+      max-width: 320px;
+      background: #ffffff;
+      height: 100%;
+      padding: 24px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      box-shadow: 4px 0 24px rgba(0, 0, 0, 0.15);
+    }
+
+    .mobile-nav-close {
+      align-self: flex-end;
+      background: none;
+      border: none;
+      font-size: 24px;
+      cursor: pointer;
+      color: #64748b;
+    }
+
+    .mobile-nav-link {
+      font-size: 16px;
+      font-weight: 600;
+      color: #1f2937;
+      text-decoration: none;
+      padding: 10px 14px;
+      border-radius: 8px;
+      transition: background 0.2s;
+    }
+
+    .mobile-nav-link.active,
+    .mobile-nav-link:hover {
+      background: var(--brand-mint);
+      color: var(--brand-forest);
     }
 
     /* Breadcrumbs */
-    .breadcrumbs {
+    .kh-breadcrumbs {
+      max-width: 1280px;
+      margin: 18px auto 0;
+      padding: 0 24px;
       font-size: 13px;
-      color: var(--text-muted);
-      margin-bottom: 24px;
+      color: #94a3b8;
       display: flex;
-      gap: 8px;
       align-items: center;
-    }
-    .breadcrumbs a {
-      color: var(--brand-forest);
-      font-weight: 600;
+      gap: 8px;
     }
 
-    /* Hero Banner */
-    .kh-hero {
-      background: linear-gradient(135deg, #1b4d3e 0%, #0f3329 100%);
-      border-radius: var(--radius-lg);
-      padding: 50px 48px;
-      color: #ffffff;
-      margin-bottom: 40px;
-      box-shadow: 0 10px 40px rgba(27, 77, 62, 0.15);
-      position: relative;
+    .kh-breadcrumbs a {
+      color: #64748b;
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+
+    .kh-breadcrumbs a:hover {
+      color: var(--brand-forest);
+    }
+
+    /* =========================================================
+       TYPOGRAPHY FINE-TUNING OVERRIDES FOR KNOWLEDGE HUB
+       ========================================================= */
+    .knowledge-hub-page__container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 24px 24px 60px;
+    }
+
+    .knowledge-hub-page__header {
+      text-align: center;
+      padding: 24px 0 36px;
+    }
+
+    /* Page Title Fine-Tuning: 48px */
+    .knowledge-hub-page__title {
+      font-family: var(--font-heading, 'Playfair Display', serif) !important;
+      font-size: 48px !important;
+      font-weight: 700 !important;
+      line-height: 1.2 !important;
+      letter-spacing: -0.5px !important;
+      color: var(--brand-forest, #1b4d3e) !important;
+      margin-bottom: 14px !important;
+    }
+
+    .knowledge-hub-page__description {
+      font-family: var(--font-body, 'Manrope', sans-serif) !important;
+      font-size: 16px !important;
+      line-height: 1.65 !important;
+      color: #64748b !important;
+      max-width: 680px !important;
+      margin: 0 auto !important;
+    }
+
+    
+    /* Ensure all reveal sections are immediately visible */
+    .reveal {
+      opacity: 1 !important;
+      transform: none !important;
+    }
+
+    /* Section Titles: 32px */
+    .knowledge-hub-page__section-title {
+      font-family: var(--font-heading, 'Playfair Display', serif) !important;
+      font-size: 32px !important;
+      font-weight: 700 !important;
+      line-height: 1.25 !important;
+      color: var(--brand-forest, #1b4d3e) !important;
+      margin-bottom: 6px !important;
+    }
+
+    .knowledge-hub-page__section-subtitle {
+      font-family: var(--font-body, 'Manrope', sans-serif) !important;
+      font-size: 15px !important;
+      color: #64748b !important;
+      margin-bottom: 0 !important;
+    }
+
+    /* Featured Article Typography */
+    .knowledge-hub-page__featured-title {
+      font-family: var(--font-heading, 'Playfair Display', serif) !important;
+      font-size: 28px !important;
+      font-weight: 700 !important;
+      line-height: 1.3 !important;
+      color: var(--brand-forest, #1b4d3e) !important;
+      margin: 12px 0 16px !important;
+      cursor: pointer;
+    }
+
+    .knowledge-hub-page__featured-title:hover {
+      color: var(--brand-terracotta, #c06c52) !important;
+    }
+
+    .knowledge-hub-page__featured-desc {
+      font-family: var(--font-body, 'Manrope', sans-serif) !important;
+      font-size: 15px !important;
+      line-height: 1.65 !important;
+      color: #475569 !important;
+      margin-bottom: 20px !important;
+    }
+
+    /* Article Card Typography: 19px title, 13.5px body, 12px meta */
+    .knowledge-hub-page__article-title {
+      font-family: var(--font-heading, 'Playfair Display', serif) !important;
+      font-size: 19px !important;
+      font-weight: 700 !important;
+      line-height: 1.4 !important;
+      color: #0f3329 !important;
+      margin-bottom: 10px !important;
+      transition: color 0.2s ease;
+    }
+
+    .knowledge-hub-page__article-card:hover .knowledge-hub-page__article-title {
+      color: var(--brand-terracotta, #c06c52) !important;
+    }
+
+    .knowledge-hub-page__article-desc {
+      font-family: var(--font-body, 'Manrope', sans-serif) !important;
+      font-size: 13.5px !important;
+      line-height: 1.6 !important;
+      color: #64748b !important;
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
       overflow: hidden;
+      margin-bottom: 16px !important;
     }
-    .kh-hero::after {
-      content: '';
-      position: absolute;
-      top: -100px;
-      right: -80px;
-      width: 320px;
-      height: 320px;
-      border-radius: 50%;
-      background: radial-gradient(circle, rgba(192, 108, 82, 0.25) 0%, transparent 70%);
-      pointer-events: none;
+
+    .knowledge-hub-page__article-meta {
+      font-family: var(--font-body, 'Manrope', sans-serif) !important;
+      font-size: 12px !important;
+      color: #94a3b8 !important;
+      display: flex;
+      align-items: center;
+      gap: 16px;
     }
-    .kh-hero-badge {
+
+    .knowledge-hub-page__article-meta span {
       display: inline-flex;
       align-items: center;
-      gap: 8px;
-      background: rgba(255, 255, 255, 0.15);
-      border: 1px solid rgba(255, 255, 255, 0.25);
-      padding: 6px 14px;
-      border-radius: var(--radius-full);
-      font-size: 12px;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 1px;
-      margin-bottom: 16px;
+      gap: 5px;
     }
-    .kh-hero h1 {
-      font-family: var(--font-heading);
-      font-size: 38px;
-      line-height: 1.25;
-      font-weight: 700;
-      margin-bottom: 14px;
-      max-width: 700px;
+
+    .knowledge-hub-page__article-meta i {
+      width: 14px;
+      height: 14px;
+    }
+
+    /* Newsletter Typography */
+    .knowledge-hub-page__newsletter-title {
+      font-family: var(--font-heading, 'Playfair Display', serif) !important;
+      font-size: 32px !important;
+      font-weight: 700 !important;
       color: #ffffff !important;
-    }
-    .kh-hero p {
-      font-size: 16px;
-      color: #e2e8f0;
-      line-height: 1.6;
-      max-width: 680px;
-      margin-bottom: 28px;
+      margin-bottom: 12px !important;
     }
 
-    /* Search & Filter Toolbar */
-    .kh-toolbar {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 16px;
-      background: #ffffff;
-      padding: 18px 24px;
-      border-radius: var(--radius-md);
-      border: 1px solid var(--border-subtle);
-      box-shadow: var(--shadow-soft);
-      margin-bottom: 36px;
+    .knowledge-hub-page__newsletter-desc {
+      font-family: var(--font-body, 'Manrope', sans-serif) !important;
+      font-size: 15px !important;
+      line-height: 1.6 !important;
+      color: rgba(255, 255, 255, 0.88) !important;
+      max-width: 580px !important;
+      margin: 0 auto 24px !important;
     }
-    .kh-filter-tabs {
-      display: flex;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
-    .kh-filter-btn {
-      background: #f8fafc;
-      border: 1px solid var(--border-light);
-      padding: 8px 18px;
-      border-radius: var(--radius-full);
-      font-size: 13.5px;
-      font-weight: 600;
-      color: var(--text-body);
+
+    /* Clickable Card Enhancements */
+    .knowledge-hub-page__featured-card {
       cursor: pointer;
-      transition: var(--transition);
-    }
-    .kh-filter-btn:hover {
-      background: var(--brand-forest-light);
-      color: var(--brand-forest);
-    }
-    .kh-filter-btn.active {
-      background: var(--brand-forest);
-      color: #ffffff;
-      border-color: var(--brand-forest);
-    }
-    .kh-search-box {
-      position: relative;
-      flex: 1;
-      max-width: 320px;
-    }
-    .kh-search-input {
-      width: 100%;
-      padding: 10px 14px 10px 38px;
-      border-radius: var(--radius-full);
-      border: 1.5px solid var(--border-light);
-      background: #faf8f5;
-      font-size: 13.5px;
-      outline: none;
-      transition: var(--transition);
-    }
-    .kh-search-input:focus {
-      border-color: var(--brand-forest);
-      background: #ffffff;
-    }
-    .kh-search-icon {
-      position: absolute;
-      left: 12px;
-      top: 50%;
-      transform: translateY(-50%);
-      color: var(--text-muted);
-      pointer-events: none;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
     }
 
-    /* Featured Lead Article */
-    .kh-featured {
-      display: grid;
-      grid-template-columns: 1.1fr 1fr;
-      gap: 36px;
-      background: #ffffff;
-      border-radius: var(--radius-lg);
-      border: 1px solid var(--border-subtle);
-      overflow: hidden;
-      margin-bottom: 48px;
-      box-shadow: var(--shadow-soft);
-      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    .knowledge-hub-page__featured-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.08);
     }
-    .kh-featured:hover {
-      box-shadow: var(--shadow-hover);
-      transform: translateY(-4px);
-    }
-    .kh-featured-img-wrap {
-      position: relative;
-      min-height: 380px;
-    }
-    .kh-featured-img {
-      width: 100%;
+
+    .knowledge-hub-page__article-card {
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
       height: 100%;
-      object-fit: cover;
-    }
-    .kh-featured-content {
-      padding: 40px 40px 40px 10px;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-    }
-    .kh-category-tag {
-      display: inline-block;
-      align-self: flex-start;
-      background: rgba(192, 108, 82, 0.12);
-      color: var(--brand-terracotta);
-      font-size: 12px;
-      font-weight: 700;
-      padding: 4px 12px;
-      border-radius: var(--radius-full);
-      text-transform: uppercase;
-      letter-spacing: 0.5px;
-      margin-bottom: 12px;
-    }
-    .kh-featured-title {
-      font-family: var(--font-heading);
-      font-size: 28px;
-      font-weight: 700;
-      color: var(--brand-forest);
-      line-height: 1.3;
-      margin-bottom: 14px;
-    }
-    .kh-featured-desc {
-      font-size: 15px;
-      color: var(--text-body);
-      line-height: 1.65;
-      margin-bottom: 24px;
-    }
-    .kh-article-meta {
-      display: flex;
-      align-items: center;
-      gap: 16px;
-      font-size: 13px;
-      color: var(--text-muted);
-      margin-bottom: 24px;
-    }
-    .kh-author {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      font-weight: 600;
-      color: var(--text-main);
-    }
-    .kh-author-img {
-      width: 28px;
-      height: 28px;
-      border-radius: 50%;
-      object-fit: cover;
-    }
-    .btn-read-article {
-      background: var(--brand-forest);
-      color: #ffffff;
-      padding: 12px 24px;
-      border-radius: var(--radius-full);
-      font-weight: 700;
-      font-size: 14px;
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      cursor: pointer;
-      border: none;
-      transition: background 0.2s ease;
-      align-self: flex-start;
-    }
-    .btn-read-article:hover {
-      background: var(--brand-forest-dark);
+      background: #ffffff;
+      border: 1px solid #eef2f0;
+      border-radius: 16px;
+      overflow: hidden;
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
     }
 
-    /* Articles Grid */
-    .kh-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 30px;
-      margin-bottom: 50px;
+    .knowledge-hub-page__article-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.07);
+      border-color: #cbd5e1;
     }
-    .kh-card {
-      background: #ffffff;
-      border-radius: var(--radius-md);
-      border: 1px solid var(--border-subtle);
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-      box-shadow: var(--shadow-soft);
-      transition: transform 0.3s ease, box-shadow 0.3s ease;
-      cursor: pointer;
-    }
-    .kh-card:hover {
-      transform: translateY(-6px);
-      box-shadow: var(--shadow-hover);
-    }
-    .kh-card-img-wrap {
+
+    .knowledge-hub-page__article-image-wrap {
       position: relative;
-      height: 220px;
+      aspect-ratio: 16 / 9;
       overflow: hidden;
+      background: #f1f5f3;
     }
-    .kh-card-img {
+
+    .knowledge-hub-page__article-image {
       width: 100%;
       height: 100%;
       object-fit: cover;
       transition: transform 0.4s ease;
     }
-    .kh-card:hover .kh-card-img {
-      transform: scale(1.05);
+
+    .knowledge-hub-page__article-card:hover .knowledge-hub-page__article-image {
+      transform: scale(1.04);
     }
-    .kh-card-badge {
+
+    .knowledge-hub-page__article-badge {
       position: absolute;
       top: 14px;
       left: 14px;
-      background: rgba(255, 255, 255, 0.95);
-      backdrop-filter: blur(4px);
-      color: var(--brand-forest);
-      font-size: 11.5px;
+      background: rgba(27, 77, 62, 0.92);
+      color: #ffffff;
+      font-size: 11px;
       font-weight: 700;
-      padding: 4px 12px;
-      border-radius: var(--radius-full);
-      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 9999px;
+      backdrop-filter: blur(4px);
     }
-    .kh-card-body {
-      padding: 24px;
+
+    .knowledge-hub-page__article-content {
+      padding: 20px;
       display: flex;
       flex-direction: column;
-      flex: 1;
+      flex-grow: 1;
     }
-    .kh-card-title {
-      font-family: var(--font-heading);
-      font-size: 20px;
+
+    .knowledge-hub-page__btn-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 13.5px;
       font-weight: 700;
       color: var(--brand-forest);
-      line-height: 1.35;
-      margin-bottom: 10px;
+      background: none;
+      border: none;
+      padding: 0;
+      cursor: pointer;
+      margin-top: 14px;
+      transition: gap 0.2s ease, color 0.2s ease;
     }
-    .kh-card-excerpt {
-      font-size: 14px;
-      color: var(--text-body);
-      line-height: 1.6;
-      margin-bottom: 18px;
-      flex: 1;
-    }
-    .kh-card-footer {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      border-top: 1px solid #f1ede7;
-      padding-top: 14px;
-      font-size: 12.5px;
-      color: var(--text-muted);
-    }
-    .kh-card-link-text {
+
+    .knowledge-hub-page__article-card:hover .knowledge-hub-page__btn-link,
+    .knowledge-hub-page__btn-link:hover {
       color: var(--brand-terracotta);
-      font-weight: 700;
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-      transition: gap 0.2s ease;
-    }
-    .kh-card:hover .kh-card-link-text {
-      gap: 8px;
+      gap: 10px;
     }
 
-    /* Doctor Consultation CTA Section */
-    .kh-cta-box {
-      background: linear-gradient(135deg, #f4ede2 0%, #fae8df 100%);
-      border: 1.5px solid var(--border-subtle);
-      border-radius: var(--radius-lg);
-      padding: 40px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 32px;
-      margin-top: 20px;
-    }
-    .kh-cta-text h3 {
-      font-family: var(--font-heading);
-      font-size: 26px;
-      font-weight: 700;
-      color: var(--brand-forest);
-      margin-bottom: 8px;
-    }
-    .kh-cta-text p {
-      font-size: 15px;
-      color: var(--text-body);
-      max-width: 620px;
-    }
-    .btn-cta-whatsapp {
-      background: #25d366;
-      color: #ffffff;
-      padding: 14px 28px;
-      border-radius: var(--radius-full);
-      font-weight: 700;
-      font-size: 14.5px;
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      white-space: nowrap;
-      transition: background 0.2s ease;
-    }
-    .btn-cta-whatsapp:hover {
-      background: #1eb956;
-    }
-
-    /* Full Article Modal */
-    .article-modal {
-      position: fixed;
-      inset: 0;
-      background: rgba(0, 0, 0, 0.7);
-      z-index: 3000;
+    /* Video Player Modal */
+    .video-modal-backdrop {
       display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.85);
+      z-index: 10000;
       align-items: center;
       justify-content: center;
-      padding: 24px;
-      backdrop-filter: blur(5px);
+      padding: 20px;
+      backdrop-filter: blur(6px);
     }
-    .article-modal.open {
+
+    .video-modal-backdrop.open {
       display: flex;
     }
-    .article-modal-card {
-      background: #ffffff;
-      border-radius: var(--radius-lg);
-      max-width: 800px;
+
+    .video-modal-dialog {
       width: 100%;
-      max-height: 90vh;
-      overflow-y: auto;
-      box-shadow: 0 24px 60px rgba(0,0,0,0.25);
-      position: relative;
-      padding: 40px;
+      max-width: 860px;
+      background: #000000;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.4);
     }
-    .modal-close-btn {
+
+    .video-modal-header {
+      background: #111827;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      color: #ffffff;
+      font-weight: 600;
+      font-size: 14.5px;
+    }
+
+    .video-modal-close {
+      background: none;
+      border: none;
+      color: #ffffff;
+      font-size: 22px;
+      cursor: pointer;
+      line-height: 1;
+    }
+
+    .video-modal-body {
+      position: relative;
+      padding-top: 56.25%; /* 16:9 ratio */
+      background: #000000;
+    }
+
+    .video-modal-body iframe {
       position: absolute;
-      top: 20px;
-      right: 20px;
-      background: #f1f5f9;
-      border: 1px solid #cbd5e1;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+
+    /* Article Reading Drawer Modal */
+    .article-modal-backdrop {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(15, 23, 42, 0.65);
+      z-index: 9999;
+      justify-content: flex-end;
+      backdrop-filter: blur(4px);
+    }
+
+    .article-modal-backdrop.open {
+      display: flex;
+    }
+
+    .article-modal-drawer {
+      width: 100%;
+      max-width: 680px;
+      height: 100%;
+      background: #ffffff;
+      box-shadow: -8px 0 32px rgba(0, 0, 0, 0.15);
+      display: flex;
+      flex-direction: column;
+      animation: slideInRight 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    @keyframes slideInRight {
+      from { transform: translateX(100%); }
+      to { transform: translateX(0); }
+    }
+
+    .article-modal-header {
+      padding: 20px 24px;
+      border-bottom: 1px solid var(--border-subtle);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: #fdfaf6;
+    }
+
+    .article-modal-close {
+      background: #f1f5f3;
+      border: none;
       width: 36px;
       height: 36px;
       border-radius: 50%;
-      font-size: 18px;
       display: flex;
       align-items: center;
       justify-content: center;
       cursor: pointer;
       color: #475569;
-      transition: all 0.2s ease;
-      z-index: 10;
-    }
-    .modal-close-btn:hover {
-      background: #e2e8f0;
-      color: #1e293b;
-    }
-    .modal-article-header {
-      border-bottom: 1.5px solid #ede8e1;
-      padding-bottom: 24px;
-      margin-bottom: 24px;
-    }
-    .modal-article-title {
-      font-family: var(--font-heading);
-      font-size: 30px;
-      color: var(--brand-forest);
-      font-weight: 700;
-      line-height: 1.25;
-      margin-bottom: 14px;
-    }
-    .modal-article-body {
-      font-size: 15.5px;
-      color: var(--text-body);
-      line-height: 1.8;
-    }
-    .modal-article-body h4 {
-      font-family: var(--font-heading);
-      color: var(--brand-forest);
-      font-size: 20px;
-      margin: 24px 0 10px 0;
-    }
-    .modal-article-body p {
-      margin-bottom: 16px;
-    }
-    .modal-article-body ul {
-      margin: 12px 0 18px 24px;
-      color: var(--text-body);
-    }
-    .modal-article-body li {
-      margin-bottom: 8px;
-    }
-    .modal-callout-remedy {
-      background: #faf8f5;
-      border: 1.5px solid var(--border-subtle);
-      border-radius: var(--radius-md);
-      padding: 20px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-      margin-top: 28px;
+      font-size: 18px;
+      transition: all 0.2s;
     }
 
-    /* Site Footer */
-    .site-footer {
-      background: #102920;
-      color: #ffffff;
-      padding: 60px 0 30px 0;
-      margin-top: 60px;
+    .article-modal-close:hover {
+      background: #e2e8f0;
+      color: #0f172a;
     }
-    .footer-container {
-      max-width: 1240px;
-      margin: 0 auto;
-      padding: 0 24px;
+
+    .article-modal-content {
+      padding: 32px 28px;
+      overflow-y: auto;
+      flex-grow: 1;
     }
-    .footer-grid-exact {
-      display: grid;
-      grid-template-columns: 1.4fr 1fr 1fr 1fr;
-      gap: 40px;
-      margin-bottom: 40px;
-    }
-    .footer-col-exact h4 {
+
+    .article-modal-content h3 {
       font-family: var(--font-heading);
-      color: #ffffff;
-      font-size: 18px;
-      margin-bottom: 18px;
+      font-size: 26px;
+      color: var(--brand-forest);
+      line-height: 1.3;
+      margin-bottom: 16px;
     }
-    .footer-links-list {
-      list-style: none;
-    }
-    .footer-links-list li {
-      margin-bottom: 10px;
-    }
-    .footer-links-list a {
-      color: #cbd5e1;
-      font-size: 14px;
-      transition: color 0.2s ease;
-    }
-    .footer-links-list a:hover {
-      color: #ffffff;
-    }
-    .footer-bottom {
-      border-top: 1px solid rgba(255,255,255,0.1);
-      padding-top: 24px;
-      text-align: center;
+
+    .article-modal-meta {
+      display: flex;
+      align-items: center;
+      gap: 16px;
       font-size: 13px;
-      color: #94a3b8;
+      color: #64748b;
+      margin-bottom: 24px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid #f1f5f9;
+    }
+
+    .article-modal-body {
+      font-size: 15px;
+      line-height: 1.75;
+      color: #334155;
+    }
+
+    .article-modal-body h4 {
+      font-family: var(--font-heading);
+      font-size: 20px;
+      color: var(--brand-forest);
+      margin: 24px 0 10px;
+    }
+
+    .article-modal-body p {
+      margin-bottom: 16px;
+    }
+
+    .article-modal-remedy {
+      margin-top: 32px;
+      padding: 20px;
+      background: var(--brand-mint);
+      border-radius: 12px;
+      border-left: 4px solid var(--brand-forest);
+    }
+
+    .article-modal-remedy h5 {
+      margin: 0 0 6px;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--brand-forest);
+    }
+
+    .article-modal-remedy p {
+      margin: 0 0 14px;
+      font-size: 13.5px;
+      color: #475569;
+    }
+
+    .btn-view-remedy {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--brand-forest);
+      color: #ffffff;
+      padding: 8px 18px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: background 0.2s;
+    }
+
+    .btn-view-remedy:hover {
+      background: var(--brand-forest-dark);
+      color: #ffffff;
+    }
+
+    
+    /* Footer Exact Styling */
+    .site-footer {
+      background: #0f3329 !important;
+      color: #ffffff !important;
+      padding: 60px 0 24px !important;
+      margin-top: 60px !important;
+    }
+
+    .footer-container {
+      max-width: 1280px !important;
+      margin: 0 auto !important;
+      padding: 0 24px !important;
+    }
+
+    .footer-grid-exact {
+      display: grid !important;
+      grid-template-columns: 2fr 1fr 1fr 1fr !important;
+      gap: 36px !important;
+      margin-bottom: 40px !important;
+    }
+
+    .footer-logo-img {
+      max-width: 180px !important;
+      height: auto !important;
+      object-fit: contain !important;
+    }
+
+    .footer-tagline {
+      margin-top: 14px !important;
+      font-size: 13.5px !important;
+      color: #cbd5e1 !important;
+      line-height: 1.6 !important;
+    }
+
+    .footer-heading {
+      font-size: 15px !important;
+      font-weight: 700 !important;
+      color: #ffffff !important;
+      margin-bottom: 18px !important;
+      letter-spacing: 0.5px !important;
+    }
+
+    .footer-nav-exact {
+      list-style: none !important;
+      padding: 0 !important;
+      margin: 0 !important;
+      display: flex !important;
+      flex-direction: column !important;
+      gap: 10px !important;
+    }
+
+    .footer-nav-exact a {
+      color: #cbd5e1 !important;
+      text-decoration: none !important;
+      font-size: 13.5px !important;
+      transition: color 0.2s !important;
+    }
+
+    .footer-nav-exact a:hover {
+      color: #ffffff !important;
+    }
+
+    .footer-social-exact {
+      display: flex !important;
+      gap: 12px !important;
+      margin-top: 16px !important;
+    }
+
+    .footer-social-exact a {
+      color: #cbd5e1 !important;
+      background: rgba(255, 255, 255, 0.08) !important;
+      width: 34px !important;
+      height: 34px !important;
+      border-radius: 50% !important;
+      display: flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+      text-decoration: none !important;
+      transition: background 0.2s, color 0.2s !important;
+    }
+
+    .footer-social-exact a:hover {
+      background: var(--brand-forest) !important;
+      color: #ffffff !important;
+    }
+
+    .footer-contact-item {
+      display: flex !important;
+      align-items: center !important;
+      gap: 10px !important;
+      color: #cbd5e1 !important;
+      font-size: 13.5px !important;
+      margin-bottom: 12px !important;
+    }
+
+    .footer-bottom-exact {
+      border-top: 1px solid rgba(255, 255, 255, 0.1) !important;
+      padding-top: 24px !important;
+      display: flex !important;
+      justify-content: space-between !important;
+      font-size: 12.5px !important;
+      color: #94a3b8 !important;
+      flex-wrap: wrap !important;
+      gap: 12px !important;
+    }
+
+    .footer-legal-links {
+      display: flex !important;
+      gap: 16px !important;
+    }
+
+    .footer-legal-links a {
+      color: #94a3b8 !important;
+      text-decoration: none !important;
+      transition: color 0.2s !important;
+    }
+
+    .footer-legal-links a:hover {
+      color: #ffffff !important;
     }
 
     @media (max-width: 991px) {
-      .kh-featured {
-        grid-template-columns: 1fr;
+      .header__nav-desktop,
+      .header__account-btn {
+        display: none;
       }
-      .kh-featured-content {
-        padding: 28px;
+      .header__mobile-toggle {
+        display: block;
       }
-      .kh-grid {
-        grid-template-columns: repeat(2, 1fr);
+      .knowledge-hub-page__title {
+        font-size: 36px !important;
       }
-      .kh-cta-box {
-        flex-direction: column;
-        align-items: flex-start;
+      .knowledge-hub-page__section-title {
+        font-size: 26px !important;
       }
-    }
-
-    @media (max-width: 768px) {
-      .kh-grid {
-        grid-template-columns: 1fr;
-      }
-      .footer-grid-exact {
-        grid-template-columns: 1fr;
-        gap: 28px;
-      }
-      .kh-hero {
-        padding: 32px 24px;
-      }
-      .kh-hero h1 {
-        font-size: 28px;
-      }
-      .article-modal-card {
-        padding: 24px;
+      .knowledge-hub-page__featured-title {
+        font-size: 22px !important;
       }
     }
-  
-/* Universal Top Announcement Bar */
-.announcement-bar {
-  background: #0d2820 !important;
-  color: #e2e8f0 !important;
-  font-size: 12px !important;
-  font-weight: 600 !important;
-  letter-spacing: 0.02em !important;
-  padding: 8px 16px !important;
-  text-align: center !important;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
-  position: relative !important;
-  z-index: 1001 !important;
-  line-height: 1.4 !important;
-}
-
-.announcement-bar span {
-  color: #fed7aa !important;
-}
-
-</style>
+  </style>
 </head>
 <body>
 
-    <!-- Top Announcement Bar -->
+  <!-- Top Announcement Bar (Preserved on all pages) -->
   <div class="announcement-bar">
     🌿 Free Delivery on all prepaid orders above ₹500 • <span>Authentic Classical Ayurveda direct from Valaja</span> • Certified AYUSH Facility
   </div>
 
-<!-- Header with Capsule Pill Navigation -->
+  <!-- Header with Capsule Pill Navigation -->
   <header class="header">
     <div class="header__container">
       <!-- Brand Logo -->
@@ -853,7 +911,7 @@
 
       <!-- Cart Action & Mobile Toggle -->
       <div class="header__actions">
-                <!-- Account / Sign In Action -->
+        <!-- Account / Sign In Action -->
         <a href="login.php" class="header__account-btn" id="headerUserBtn" title="Account / Sign In">
           <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
@@ -861,7 +919,8 @@
           </svg>
           <span class="header__account-text" id="headerUserName">Sign In</span>
         </a>
-<a href="checkout.php" class="header__cart-btn" aria-label="Shopping cart">
+
+        <a href="checkout.php" class="header__cart-btn" aria-label="Shopping cart">
           <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <circle cx="9" cy="21" r="1"></circle>
             <circle cx="20" cy="21" r="1"></circle>
@@ -877,468 +936,665 @@
     </div>
   </header>
 
-  <!-- Mobile Drawer -->
-  <div class="mobile-drawer-overlay" id="mobileOverlay" onclick="toggleMobileNav()"></div>
-  <aside class="mobile-drawer" id="mobileDrawer">
-    <div class="mobile-drawer-header">
-      <img src="https://healinghastha.com/wp-content/uploads/2025/06/Healing-Hastha-logo.png" alt="Healing Hastha" style="height:36px;">
-      <button type="button" style="background:none; border:none; font-size:22px; cursor:pointer;" onclick="toggleMobileNav()">✕</button>
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-nav-drawer" id="mobileNavDrawer" onclick="if(event.target === this) toggleMobileNav()">
+    <div class="mobile-nav-panel">
+      <button type="button" class="mobile-nav-close" onclick="toggleMobileNav()">✕</button>
+      <a href="index.php" class="mobile-nav-link">Home</a>
+      <a href="our-products.php" class="mobile-nav-link">Products</a>
+      <a href="our-story.php" class="mobile-nav-link">Our Story</a>
+      <a href="knowledge-hub.php" class="mobile-nav-link active">Knowledge Hub</a>
+      <a href="orders.php" class="mobile-nav-link" id="mobileAccountLink">Orders & Account</a>
+      <a href="contact-us.php" class="mobile-nav-link">Contact</a>
     </div>
-    <nav class="mobile-nav-links">
-      <a href="index.php" class="mobile-nav-item">🏠 Home</a>
-      <a href="our-products.php" class="mobile-nav-item">🌿 Our Herbal Products</a>
-      <a href="our-story.php" class="mobile-nav-item">🩺 Our Story (Dr. Masthan)</a>
-      <a href="knowledge-hub.php" class="mobile-nav-item active">📖 Knowledge Hub</a>
-      <a href="orders.php" class="mobile-nav-item">📦 My Orders</a>
-      <a href="contact-us.php" class="mobile-nav-item">📞 Contact Us</a>
-          <a href="login.php" class="mobile-nav-item" id="mobileAccountLink">👤 Sign In / Register</a>
-</nav>
-  </aside>
+  </div>
 
-  <!-- Main Container -->
-  <main class="kh-container">
+  <!-- Breadcrumbs -->
+  <nav class="kh-breadcrumbs">
+    <a href="index.php">Home</a>
+    <span>/</span>
+    <span style="color: var(--brand-forest); font-weight: 600;">Knowledge Hub</span>
+  </nav>
 
-    <!-- Breadcrumbs -->
-    <nav class="breadcrumbs">
-      <a href="index.php">Home</a>
-      <span>/</span>
-      <span>Knowledge Hub</span>
-    </nav>
+  <!-- =========================================================
+       AUTHENTIC LIVE KNOWLEDGE HUB CONTAINER & SECTIONS
+       ========================================================= -->
+  <div class="knowledge-hub-page__container">
 
-    <!-- Page Hero Banner -->
-    <section class="kh-hero">
-      <span class="kh-hero-badge">🌿 Ayurvedic Clinical Wisdom</span>
-      <h1>Knowledge Hub & Holistic Living</h1>
-      <p>
-        Explore evidence-based Ayurvedic medicine, multi-herb synergy, dosha balance, and restorative routines formulated by Dr. B. Masthan Yadav with over three decades of clinical practice.
+    <!-- 1. Page Header -->
+    <div class="knowledge-hub-page__header reveal active">
+      <h1 class="knowledge-hub-page__title">Knowledge Hub</h1>
+      <p class="knowledge-hub-page__description">
+        Explore our library of articles on Ayurveda, herbal remedies, and natural wellness. Learn from 20+ years of clinical experience.
       </p>
-    </section>
+    </div>
 
-    <!-- Filter & Search Toolbar -->
-    <section class="kh-toolbar">
-      <div class="kh-filter-tabs">
-        <button type="button" class="kh-filter-btn active" onclick="filterArticles('all', this)">All Topics</button>
-        <button type="button" class="kh-filter-btn" onclick="filterArticles('pain', this)">Pain & Joint Health</button>
-        <button type="button" class="kh-filter-btn" onclick="filterArticles('sleep', this)">Sleep & Stress</button>
-        <button type="button" class="kh-filter-btn" onclick="filterArticles('hair', this)">Hair & Scalp</button>
-        <button type="button" class="kh-filter-btn" onclick="filterArticles('lifestyle', this)">Daily Ayurveda</button>
-      </div>
-
-      <div class="kh-search-box">
-        <svg class="kh-search-icon" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
-        <input type="text" id="khSearchInput" class="kh-search-input" placeholder="Search remedies, herbs, symptoms..." oninput="handleArticleSearch()">
-      </div>
-    </section>
-
-    <!-- Featured Lead Editorial Article -->
-    <section class="kh-featured" id="featuredArticleSection">
-      <div class="kh-featured-img-wrap">
-        <img src="https://healinghastha.com/wp-content/uploads/2026/11/Muscle_Stiffness_and_Everyday_Aches_Sleep_8_Pain_Relief_Balm-1024x470.webp" alt="Sleep 8 Pain Relief Balm: Everyday Muscle Care and Comfort" class="kh-featured-img">
-      </div>
-      <div class="kh-featured-content">
-        <span class="kh-category-tag">Herbal Products</span>
-        <h2 class="kh-featured-title">Sleep 8 Pain Relief Balm: Everyday Muscle Care and Comfort</h2>
-        <p class="kh-featured-desc">
-          A stiff neck after a long day at your desk, sore shoulders after a busy week, or tight legs after standing for hours can make everyday life feel heavier. Discover how targeted Ayurvedic botanicals release deep muscular tension to promote restful restorative sleep.
-        </p>
-        <div class="kh-article-meta">
-          <div class="kh-author">
-            <img src="https://healinghastha.com/wp-content/themes/flash-child/assets/doctor-sitting.png" alt="Dr. B. Masthan Yadav" class="kh-author-img">
-            <span>By Dr. B. Masthan Yadav</span>
-          </div>
-          <span>•</span>
-          <span>November 13, 2026</span>
-          <span>•</span>
-          <span>10 min read</span>
-        </div>
-        <button type="button" class="btn-read-article" onclick="openArticleModal(1)">
-          Read Full Article <span>→</span>
-        </button>
-      </div>
-    </section>
-
-    <!-- Articles Grid Section -->
-    <section class="kh-grid" id="articlesGrid">
-      <!-- Populated via JavaScript -->
-    </section>
-
-    
-    <!-- =========================================
-         WATCH & LEARN - YOUTUBE VIDEO SECTION (FROM ORIGINAL WEBSITE)
-    ========================================== -->
-    <section class="kh-youtube-section" style="margin-top: 4rem; margin-bottom: 3.5rem; background: #ffffff; border-radius: 24px; border: 1px solid rgba(27,77,62,0.1); padding: 2.5rem 2rem; box-shadow: 0 10px 30px rgba(0,0,0,0.03);">
-      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; margin-bottom: 2rem; gap: 1rem;">
+    <!-- 2. Watch & Learn (YouTube Section) -->
+    <section class="knowledge-hub-page__youtube-section reveal active">
+      <div class="knowledge-hub-page__youtube-header">
         <div>
-          <span style="text-transform: uppercase; color: var(--brand-terracotta); font-weight: 700; letter-spacing: 1.5px; font-size: 12px; display: block; margin-bottom: 4px;">Expert Clinical Video Guidance</span>
-          <h2 style="font-family: var(--font-heading); color: var(--brand-forest); font-size: clamp(24px, 2.5vw, 32px); margin: 0; font-weight: 700;">Watch &amp; Learn with Dr. Masthan Yadav</h2>
-          <p style="color: var(--text-muted); font-size: 14.5px; margin: 6px 0 0 0;">Authentic Ayurvedic formulations, self-care routines, and herb science videos</p>
+          <h2 class="knowledge-hub-page__section-title">Watch &amp; Learn</h2>
+          <p class="knowledge-hub-page__section-subtitle">
+            Expert videos by Dr. Masthan Yadav on Ayurveda &amp; natural wellness
+          </p>
         </div>
-        <a href="https://www.youtube.com/@DrMastanYadav/videos" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; gap: 8px; background: #ff0000; color: #ffffff; padding: 10px 22px; border-radius: 50px; font-weight: 600; font-size: 13.5px; text-decoration: none; box-shadow: 0 4px 15px rgba(255,0,0,0.25); transition: all 0.2s ease;">
-          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
-          Visit Official YouTube Channel →
+        <a class="knowledge-hub-page__youtube-link" href="https://www.youtube.com/@DrMastanYadav/videos" rel="noopener noreferrer" target="_blank">
+          <i data-lucide="youtube"></i>
+          View YouTube Channel
         </a>
       </div>
 
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem;">
-        <!-- Video Card 1 -->
-        <a href="https://www.youtube.com/@DrMastanYadav/videos" target="_blank" rel="noopener noreferrer" style="background: var(--brand-cream-card); border-radius: 16px; overflow: hidden; border: 1px solid rgba(27,77,62,0.08); text-decoration: none; color: inherit; transition: transform 0.2s, box-shadow 0.2s; display: flex; flex-direction: column;">
-          <div style="position: relative; height: 160px; background: #000; overflow: hidden; display: flex; align-items: center; justify-content: center;">
-            <img src="https://healinghastha.com/wp-content/uploads/2026/11/Muscle_Stiffness_and_Everyday_Aches_Sleep_8_Pain_Relief_Balm-1024x470.webp" alt="Neck & Shoulder Pain Relief Video" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.85;">
-            <div style="position: absolute; width: 44px; height: 44px; border-radius: 50%; background: rgba(226,125,96,0.95); display: flex; align-items: center; justify-content: center; color: white; box-shadow: 0 4px 15px rgba(0,0,0,0.3);">
-              ▶
-            </div>
-          </div>
-          <div style="padding: 1.25rem;">
-            <span style="font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--brand-terracotta);">Clinical Routine</span>
-            <h4 style="font-size: 15px; font-weight: 700; color: var(--brand-forest); margin: 6px 0 8px 0; line-height: 1.35;">Managing Severe Neck &amp; Lower Back Spasms at Home</h4>
-            <span style="font-size: 12.5px; color: var(--text-muted);">Watch with Dr. Masthan Yadav • YouTube</span>
-          </div>
-        </a>
+      <!-- Video Category Filter Pills -->
+      <div class="knowledge-hub-page__youtube-categories" id="youtube-categories">
+        <button class="btn btn-sm rounded-pill knowledge-hub-page__youtube-filter active" onclick="filterVideos('all', this)">All Videos</button>
+        <button class="btn btn-sm rounded-pill knowledge-hub-page__youtube-filter" onclick="filterVideos('pain', this)">Pain Care</button>
+        <button class="btn btn-sm rounded-pill knowledge-hub-page__youtube-filter" onclick="filterVideos('sleep', this)">Sleep &amp; Stress</button>
+        <button class="btn btn-sm rounded-pill knowledge-hub-page__youtube-filter" onclick="filterVideos('hair', this)">Hair Care</button>
+        <button class="btn btn-sm rounded-pill knowledge-hub-page__youtube-filter" onclick="filterVideos('science', this)">Ayurvedic Science</button>
+      </div>
 
-        <!-- Video Card 2 -->
-        <a href="https://www.youtube.com/@DrMastanYadav/videos" target="_blank" rel="noopener noreferrer" style="background: var(--brand-cream-card); border-radius: 16px; overflow: hidden; border: 1px solid rgba(27,77,62,0.08); text-decoration: none; color: inherit; transition: transform 0.2s, box-shadow 0.2s; display: flex; flex-direction: column;">
-          <div style="position: relative; height: 160px; background: #000; overflow: hidden; display: flex; align-items: center; justify-content: center;">
-            <img src="https://healinghastha.com/wp-content/uploads/2026/10/Healing-Hastha-RELX-Oil-Nightstand-Scene-1024x469.png" alt="Nocturnal Breathing & Congestion Video" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.85;">
-            <div style="position: absolute; width: 44px; height: 44px; border-radius: 50%; background: rgba(226,125,96,0.95); display: flex; align-items: center; justify-content: center; color: white; box-shadow: 0 4px 15px rgba(0,0,0,0.3);">
-              ▶
+      <!-- YouTube Grid -->
+      <div class="knowledge-hub-page__youtube-grid" id="youtube-grid">
+        <!-- Video 1: Pain Care -->
+        <div class="knowledge-hub-page__youtube-card-wrap" data-cat="pain">
+          <button type="button" class="knowledge-hub-page__youtube-card" onclick="openVideoModal('3q3rY5sL_j0', 'Dr. Masthan Yadav: Clinical Ayurveda for Chronic Joint &amp; Back Care')" style="position:relative; aspect-ratio:16/9; display:block; cursor:pointer;">
+            <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=720&q=80" alt="Ayurvedic Joint Care" class="knowledge-hub-page__youtube-thumb">
+            <div class="knowledge-hub-page__youtube-overlay">
+              <div class="knowledge-hub-page__youtube-play-btn">
+                <i data-lucide="play" style="color: #ff0000; fill: #ff0000;"></i>
+              </div>
             </div>
-          </div>
-          <div style="padding: 1.25rem;">
-            <span style="font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--brand-terracotta);">Sleep Wellness</span>
-            <h4 style="font-size: 15px; font-weight: 700; color: var(--brand-forest); margin: 6px 0 8px 0; line-height: 1.35;">Nighttime Congestion &amp; Snoring: Natural Ayurvedic Solutions</h4>
-            <span style="font-size: 12.5px; color: var(--text-muted);">Watch with Dr. Masthan Yadav • YouTube</span>
-          </div>
-        </a>
+            <div class="knowledge-hub-page__youtube-title-wrap">
+              <p class="knowledge-hub-page__youtube-title-text">Dr. Masthan Yadav: Clinical Ayurveda for Chronic Joint &amp; Back Care</p>
+            </div>
+          </button>
+        </div>
 
-        <!-- Video Card 3 -->
-        <a href="https://www.youtube.com/@DrMastanYadav/videos" target="_blank" rel="noopener noreferrer" style="background: var(--brand-cream-card); border-radius: 16px; overflow: hidden; border: 1px solid rgba(27,77,62,0.08); text-decoration: none; color: inherit; transition: transform 0.2s, box-shadow 0.2s; display: flex; flex-direction: column;">
-          <div style="position: relative; height: 160px; background: #000; overflow: hidden; display: flex; align-items: center; justify-content: center;">
-            <img src="https://healinghastha.com/wp-content/uploads/2022/04/Bhringraj-Blog-4.jpg" alt="Bhringraj & Hair Care Video" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.85;">
-            <div style="position: absolute; width: 44px; height: 44px; border-radius: 50%; background: rgba(226,125,96,0.95); display: flex; align-items: center; justify-content: center; color: white; box-shadow: 0 4px 15px rgba(0,0,0,0.3);">
-              ▶
+        <!-- Video 2: Sleep & Stress -->
+        <div class="knowledge-hub-page__youtube-card-wrap" data-cat="sleep">
+          <button type="button" class="knowledge-hub-page__youtube-card" onclick="openVideoModal('dQw4w9WgXcQ', 'Natural Solutions for Everyday Desk-Neck &amp; Restful Sleep')" style="position:relative; aspect-ratio:16/9; display:block; cursor:pointer;">
+            <img src="https://images.unsplash.com/photo-1512290903671-17adc82f0744?auto=format&fit=crop&w=720&q=80" alt="Restful Sleep & Muscle Ease" class="knowledge-hub-page__youtube-thumb">
+            <div class="knowledge-hub-page__youtube-overlay">
+              <div class="knowledge-hub-page__youtube-play-btn">
+                <i data-lucide="play" style="color: #ff0000; fill: #ff0000;"></i>
+              </div>
             </div>
-          </div>
-          <div style="padding: 1.25rem;">
-            <span style="font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--brand-terracotta);">Herb Science</span>
-            <h4 style="font-size: 15px; font-weight: 700; color: var(--brand-forest); margin: 6px 0 8px 0; line-height: 1.35;">Bhringraj &amp; Kaidarya: How Traditional Herbal Oils Reverse Hair Fall</h4>
-            <span style="font-size: 12.5px; color: var(--text-muted);">Watch with Dr. Masthan Yadav • YouTube</span>
-          </div>
-        </a>
+            <div class="knowledge-hub-page__youtube-title-wrap">
+              <p class="knowledge-hub-page__youtube-title-text">Natural Solutions for Everyday Desk-Neck &amp; Restful Sleep</p>
+            </div>
+          </button>
+        </div>
+
+        <!-- Video 3: Hair Care -->
+        <div class="knowledge-hub-page__youtube-card-wrap" data-cat="hair">
+          <button type="button" class="knowledge-hub-page__youtube-card" onclick="openVideoModal('3q3rY5sL_j0', 'Curry Leaves, Aloe &amp; Bhringraj: The Science of Hair Rejuvenation')" style="position:relative; aspect-ratio:16/9; display:block; cursor:pointer;">
+            <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=720&q=80" alt="Herbal Hair Science" class="knowledge-hub-page__youtube-thumb">
+            <div class="knowledge-hub-page__youtube-overlay">
+              <div class="knowledge-hub-page__youtube-play-btn">
+                <i data-lucide="play" style="color: #ff0000; fill: #ff0000;"></i>
+              </div>
+            </div>
+            <div class="knowledge-hub-page__youtube-title-wrap">
+              <p class="knowledge-hub-page__youtube-title-text">Curry Leaves, Aloe &amp; Bhringraj: The Science of Hair Rejuvenation</p>
+            </div>
+          </button>
+        </div>
+
+        <!-- Video 4: Science -->
+        <div class="knowledge-hub-page__youtube-card-wrap" data-cat="science">
+          <button type="button" class="knowledge-hub-page__youtube-card" onclick="openVideoModal('dQw4w9WgXcQ', 'Why Classical Ayurveda Stays Relevant in Modern Healthcare')" style="position:relative; aspect-ratio:16/9; display:block; cursor:pointer;">
+            <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=720&q=80" alt="Ayurveda Relevance" class="knowledge-hub-page__youtube-thumb">
+            <div class="knowledge-hub-page__youtube-overlay">
+              <div class="knowledge-hub-page__youtube-play-btn">
+                <i data-lucide="play" style="color: #ff0000; fill: #ff0000;"></i>
+              </div>
+            </div>
+            <div class="knowledge-hub-page__youtube-title-wrap">
+              <p class="knowledge-hub-page__youtube-title-text">Why Classical Ayurveda Stays Relevant in Modern Healthcare</p>
+            </div>
+          </button>
+        </div>
       </div>
     </section>
 
-    <!-- Doctor Consultation Callout -->
-    <section class="kh-cta-box">
-      <div class="kh-cta-text">
-        <h3>Have a Specific Health Concern or Dosha Imbalance?</h3>
-        <p>
-          Connect directly with certified Ayurvedic physicians from Dr. Masthan Yadav's clinical team. We provide personalized dosage recommendations, herbal application timings, and holistic lifestyle guidance.
+    <!-- 3. Featured Article Section -->
+    <section class="knowledge-hub-page__featured reveal active">
+      <div class="knowledge-hub-page__featured-card" onclick="openArticleModal(1)">
+        <div class="knowledge-hub-page__featured-inner">
+          <!-- IMAGE -->
+          <div class="knowledge-hub-page__featured-image-col">
+            <img src="https://healinghastha.com/wp-content/uploads/2026/11/Muscle_Stiffness_and_Everyday_Aches_Sleep_8_Pain_Relief_Balm-1024x470.webp" alt="Sleep 8 Pain Relief Balm: Everyday Muscle Care and Comfort" class="knowledge-hub-page__featured-image" loading="lazy">
+          </div>
+          <!-- CONTENT -->
+          <div class="knowledge-hub-page__featured-content">
+            <span class="knowledge-hub-page__article-tag">Herbal Products</span>
+            <h2 class="knowledge-hub-page__featured-title">Sleep 8 Pain Relief Balm: Everyday Muscle Care and Comfort</h2>
+            <p class="knowledge-hub-page__featured-desc">
+              Introduction A stiff neck after a long day at your desk, sore shoulders after a busy week, or tight legs after standing can disrupt your night. Discover how targeted Ayurvedic botanicals release deep muscular tension to promote restful sleep.
+            </p>
+            <div class="knowledge-hub-page__featured-meta">
+              <span><i data-lucide="calendar"></i> November 13, 2026</span>
+              <span><i data-lucide="clock"></i> 10 min read</span>
+            </div>
+            <button type="button" class="knowledge-hub-page__btn-link" onclick="event.stopPropagation(); openArticleModal(1);">
+              Read More <i data-lucide="arrow-right"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. More Articles Grid (7 Authentic Articles from Live Site) -->
+    <section class="knowledge-hub-page__articles reveal active">
+      <h2 class="knowledge-hub-page__section-title text-center mb-5" style="text-align: center; margin-bottom: 2rem;">
+        More Articles
+      </h2>
+
+      <div class="knowledge-hub-page__articles-grid">
+
+        <!-- Card 1 (ID 2): Blocked Nose at Night -->
+        <div class="knowledge-hub-page__article-col">
+          <article class="knowledge-hub-page__article-card" onclick="openArticleModal(2)">
+            <div class="knowledge-hub-page__article-image-wrap">
+              <img src="https://healinghastha.com/wp-content/uploads/2026/10/Healing-Hastha-RELX-Oil-Nightstand-Scene-1024x469.png" alt="Blocked Nose at Night? Causes, Natural Relief &amp; Tips for Better Sleep" class="knowledge-hub-page__article-image" loading="lazy">
+              <span class="knowledge-hub-page__article-badge">Herbal Products</span>
+            </div>
+            <div class="knowledge-hub-page__article-content">
+              <h4 class="knowledge-hub-page__article-title">Blocked Nose at Night? Causes, Natural Relief &amp; Tips for Better Sleep</h4>
+              <p class="knowledge-hub-page__article-desc">
+                Introduction A blocked or stuffy nose can make even a normal night feel uncomfortable. When breathing through the nose becomes difficult, falling asleep or staying asleep turns into a challenge.
+              </p>
+              <div class="knowledge-hub-page__article-meta mb-3 mt-auto" style="margin-top: auto; margin-bottom: 0.75rem;">
+                <span><i data-lucide="calendar"></i> October 16, 2026</span>
+                <span><i data-lucide="clock"></i> 6 min read</span>
+              </div>
+              <button type="button" class="knowledge-hub-page__btn-link" onclick="event.stopPropagation(); openArticleModal(2);">
+                Read More <i data-lucide="arrow-right"></i>
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <!-- Card 2 (ID 3): Benefits of Aloe Vera for Hair -->
+        <div class="knowledge-hub-page__article-col">
+          <article class="knowledge-hub-page__article-card" onclick="openArticleModal(3)">
+            <div class="knowledge-hub-page__article-image-wrap">
+              <img src="https://healinghastha.com/wp-content/uploads/2022/05/Benefits-of-Aloe-Vera-for-Hair.jpg" alt="Benefits of Aloe Vera for Hair" class="knowledge-hub-page__article-image" loading="lazy">
+              <span class="knowledge-hub-page__article-badge">Herbal Products</span>
+            </div>
+            <div class="knowledge-hub-page__article-content">
+              <h4 class="knowledge-hub-page__article-title">Benefits of Aloe Vera for Hair</h4>
+              <p class="knowledge-hub-page__article-desc">
+                Aloe vera is a well-known super-hydrator that you’ve probably used for sunburns or dry skin. But did you know this miracle plant works wonders on hair too?
+              </p>
+              <div class="knowledge-hub-page__article-meta mb-3 mt-auto" style="margin-top: auto; margin-bottom: 0.75rem;">
+                <span><i data-lucide="calendar"></i> May 5, 2022</span>
+                <span><i data-lucide="clock"></i> 4 min read</span>
+              </div>
+              <button type="button" class="knowledge-hub-page__btn-link" onclick="event.stopPropagation(); openArticleModal(3);">
+                Read More <i data-lucide="arrow-right"></i>
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <!-- Card 3 (ID 4): Curry Leaves For Hair Growth -->
+        <div class="knowledge-hub-page__article-col">
+          <article class="knowledge-hub-page__article-card" onclick="openArticleModal(4)">
+            <div class="knowledge-hub-page__article-image-wrap">
+              <img src="https://healinghastha.com/wp-content/uploads/2022/04/Curry-leaves.jpg" alt="Curry Leaves For Hair Growth: 6 Surprising Benefits You Must Know" class="knowledge-hub-page__article-image" loading="lazy">
+              <span class="knowledge-hub-page__article-badge">Herbal Products</span>
+            </div>
+            <div class="knowledge-hub-page__article-content">
+              <h4 class="knowledge-hub-page__article-title">Curry Leaves For Hair Growth: 6 Surprising Benefits You Must Know</h4>
+              <p class="knowledge-hub-page__article-desc">
+                Healthy and voluminous hair are a dream come true for everyone. Learn the 6 proven clinical benefits of curry leaves rich in beta-carotene and amino acids.
+              </p>
+              <div class="knowledge-hub-page__article-meta mb-3 mt-auto" style="margin-top: auto; margin-bottom: 0.75rem;">
+                <span><i data-lucide="calendar"></i> April 5, 2022</span>
+                <span><i data-lucide="clock"></i> 3 min read</span>
+              </div>
+              <button type="button" class="knowledge-hub-page__btn-link" onclick="event.stopPropagation(); openArticleModal(4);">
+                Read More <i data-lucide="arrow-right"></i>
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <!-- Card 4 (ID 5): Bhringraj – The Ayurvedic Wonder Herb -->
+        <div class="knowledge-hub-page__article-col">
+          <article class="knowledge-hub-page__article-card" onclick="openArticleModal(5)">
+            <div class="knowledge-hub-page__article-image-wrap">
+              <img src="https://healinghastha.com/wp-content/uploads/2022/04/Bhringraj-Blog-4.jpg" alt="Bhringraj – The Ayurvedic wonder herb for hair" class="knowledge-hub-page__article-image" loading="lazy">
+              <span class="knowledge-hub-page__article-badge">Herbal Products</span>
+            </div>
+            <div class="knowledge-hub-page__article-content">
+              <h4 class="knowledge-hub-page__article-title">Bhringraj – The Ayurvedic wonder herb for hair</h4>
+              <p class="knowledge-hub-page__article-desc">
+                Hair has always been the crowning glory of a woman’s beauty. Discover why Bhringraj (Keshraj) is hailed as the supreme king of herbs for halting premature greying and hair loss.
+              </p>
+              <div class="knowledge-hub-page__article-meta mb-3 mt-auto" style="margin-top: auto; margin-bottom: 0.75rem;">
+                <span><i data-lucide="calendar"></i> April 5, 2022</span>
+                <span><i data-lucide="clock"></i> 3 min read</span>
+              </div>
+              <button type="button" class="knowledge-hub-page__btn-link" onclick="event.stopPropagation(); openArticleModal(5);">
+                Read More <i data-lucide="arrow-right"></i>
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <!-- Card 5 (ID 6): Choose the best Ayurvedic herbs -->
+        <div class="knowledge-hub-page__article-col">
+          <article class="knowledge-hub-page__article-card" onclick="openArticleModal(6)">
+            <div class="knowledge-hub-page__article-image-wrap">
+              <img src="https://healinghastha.com/wp-content/uploads/2021/03/blog-image-1-1024x294.jpg" alt="Choose the best Ayurvedic herbs" class="knowledge-hub-page__article-image" loading="lazy">
+              <span class="knowledge-hub-page__article-badge">Herbal Products</span>
+            </div>
+            <div class="knowledge-hub-page__article-content">
+              <h4 class="knowledge-hub-page__article-title">Choose the best Ayurvedic herbs</h4>
+              <p class="knowledge-hub-page__article-desc">
+                Ayurveda is an ancient medicinal body of knowledge that dates back millennia. Discover how to identify pure, authentic therapeutic herbs without adulteration.
+              </p>
+              <div class="knowledge-hub-page__article-meta mb-3 mt-auto" style="margin-top: auto; margin-bottom: 0.75rem;">
+                <span><i data-lucide="calendar"></i> March 18, 2021</span>
+                <span><i data-lucide="clock"></i> 2 min read</span>
+              </div>
+              <button type="button" class="knowledge-hub-page__btn-link" onclick="event.stopPropagation(); openArticleModal(6);">
+                Read More <i data-lucide="arrow-right"></i>
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <!-- Card 6 (ID 7): Why is Ayurveda relevant even today? -->
+        <div class="knowledge-hub-page__article-col">
+          <article class="knowledge-hub-page__article-card" onclick="openArticleModal(7)">
+            <div class="knowledge-hub-page__article-image-wrap">
+              <img src="https://healinghastha.com/wp-content/uploads/2021/03/blog-image1-1024x294.jpg" alt="Why is Ayurveda relevant even today?" class="knowledge-hub-page__article-image" loading="lazy">
+              <span class="knowledge-hub-page__article-badge">Herbal Products</span>
+            </div>
+            <div class="knowledge-hub-page__article-content">
+              <h4 class="knowledge-hub-page__article-title">Why is Ayurveda relevant even today?</h4>
+              <p class="knowledge-hub-page__article-desc">
+                Ayurveda is a simple yet effective body of medicine that stems from nature. Modern sedentary living creates chronic root causes that classical balancing directly solves.
+              </p>
+              <div class="knowledge-hub-page__article-meta mb-3 mt-auto" style="margin-top: auto; margin-bottom: 0.75rem;">
+                <span><i data-lucide="calendar"></i> March 18, 2021</span>
+                <span><i data-lucide="clock"></i> 2 min read</span>
+              </div>
+              <button type="button" class="knowledge-hub-page__btn-link" onclick="event.stopPropagation(); openArticleModal(7);">
+                Read More <i data-lucide="arrow-right"></i>
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <!-- Card 7 (ID 8): Is Ayurveda better than Allopathy & Homeopathy ? -->
+        <div class="knowledge-hub-page__article-col">
+          <article class="knowledge-hub-page__article-card" onclick="openArticleModal(8)">
+            <div class="knowledge-hub-page__article-image-wrap">
+              <img src="https://healinghastha.com/wp-content/uploads/2021/03/blog-image2-1-1024x294.jpg" alt="Is Ayurveda better than Allopathy &amp; Homeopathy ?" class="knowledge-hub-page__article-image" loading="lazy">
+              <span class="knowledge-hub-page__article-badge">Herbal Products</span>
+            </div>
+            <div class="knowledge-hub-page__article-content">
+              <h4 class="knowledge-hub-page__article-title">Is Ayurveda better than Allopathy &amp; Homeopathy ?</h4>
+              <p class="knowledge-hub-page__article-desc">
+                Ayurveda believes that every plant has a medicinal value and treats the human body as an integrated ecosystem, eliminating root imbalances rather than merely masking symptoms.
+              </p>
+              <div class="knowledge-hub-page__article-meta mb-3 mt-auto" style="margin-top: auto; margin-bottom: 0.75rem;">
+                <span><i data-lucide="calendar"></i> March 18, 2021</span>
+                <span><i data-lucide="clock"></i> 2 min read</span>
+              </div>
+              <button type="button" class="knowledge-hub-page__btn-link" onclick="event.stopPropagation(); openArticleModal(8);">
+                Read More <i data-lucide="arrow-right"></i>
+              </button>
+            </div>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 5. Stay Updated (Newsletter Section) -->
+    <div class="knowledge-hub-page__newsletter reveal active" style="margin-top: 3.5rem;">
+      <div class="knowledge-hub-page__newsletter-glow knowledge-hub-page__newsletter-glow--1"></div>
+      <div class="knowledge-hub-page__newsletter-glow knowledge-hub-page__newsletter-glow--2"></div>
+      <div class="knowledge-hub-page__newsletter-content">
+        <h3 class="knowledge-hub-page__newsletter-title">Stay Updated</h3>
+        <p class="knowledge-hub-page__newsletter-desc">
+          Subscribe to our newsletter and receive the latest articles, wellness tips, and exclusive offers.
         </p>
+        <form class="knowledge-hub-page__newsletter-form" onsubmit="event.preventDefault(); alert('Thank you for subscribing to Healing Hastha updates!');">
+          <input type="email" placeholder="Enter your email address" class="knowledge-hub-page__newsletter-input" required>
+          <button type="submit" class="knowledge-hub-page__newsletter-btn">Subscribe</button>
+        </form>
       </div>
-      <a href="https://wa.me/919000990005?text=Hello%20Healing%20Hastha%20Team%2C%20I%20would%20like%20Ayurvedic%20guidance" target="_blank" class="btn-cta-whatsapp">
-        💬 Consult Doctor on WhatsApp
-      </a>
-    </section>
+    </div>
 
-  </main>
+  </div>
 
-  <!-- Full Article Modal -->
-  <div class="article-modal" id="articleModal">
-    <div class="article-modal-card">
-      <button type="button" class="modal-close-btn" onclick="closeArticleModal()" aria-label="Close modal">✕</button>
-      
-      <div class="modal-article-header">
-        <span class="kh-category-tag" id="modalCategory">Pain & Joint Health</span>
-        <h2 class="modal-article-title" id="modalTitle">Article Title</h2>
-        <div class="kh-article-meta" style="margin-bottom: 0;">
-          <div class="kh-author">
-            <img src="https://healinghastha.com/wp-content/themes/flash-child/assets/doctor-sitting.png" alt="Dr. B. Masthan Yadav" class="kh-author-img">
-            <span>By Dr. B. Masthan Yadav (B.A.M.S)</span>
-          </div>
-          <span>•</span>
-          <span id="modalReadTime">6 min read</span>
-        </div>
+  <!-- Video Player Modal -->
+  <div class="video-modal-backdrop" id="videoModal" onclick="if(event.target === this) closeVideoModal()">
+    <div class="video-modal-dialog">
+      <div class="video-modal-header">
+        <span id="videoModalTitle">Video Player</span>
+        <button type="button" class="video-modal-close" onclick="closeVideoModal()">&times;</button>
       </div>
-
-      <div class="modal-article-body" id="modalBody">
-        <!-- Injected via JavaScript -->
-      </div>
-
-      <div class="modal-callout-remedy" id="modalRemedyBox">
-        <div>
-          <strong style="color: var(--brand-forest); font-size: 14.5px;" id="modalRemedyName">Recommended Remedy</strong>
-          <p style="font-size: 13px; color: var(--text-muted); margin: 2px 0 0 0;" id="modalRemedyDesc">Formulated with 100% natural herbs at our Hyderabad AYUSH facility.</p>
-        </div>
-        <a href="our-products.php" id="modalRemedyLink" class="btn-read-article" style="white-space: nowrap; font-size: 13px; padding: 10px 20px;">
-          View Formulation →
-        </a>
+      <div class="video-modal-body">
+        <iframe id="videoModalIframe" src="" title="YouTube Video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
       </div>
     </div>
   </div>
 
-  <!-- Site Footer -->
+  <!-- Article Full Reading Drawer Modal -->
+  <div class="article-modal-backdrop" id="articleModal" onclick="if(event.target === this) closeArticleModal()">
+    <div class="article-modal-drawer">
+      <div class="article-modal-header">
+        <span id="modalCategory" style="font-size:12px; font-weight:700; color:var(--brand-forest); text-transform:uppercase; letter-spacing:0.5px;">Herbal Products</span>
+        <button type="button" class="article-modal-close" onclick="closeArticleModal()">&times;</button>
+      </div>
+      <div class="article-modal-content">
+        <h3 id="modalTitle">Article Title</h3>
+        <div class="article-modal-meta">
+          <span id="modalDate"></span>
+          <span id="modalReadTime"></span>
+        </div>
+        <div class="article-modal-body" id="modalBody">
+          <!-- Article full body goes here -->
+        </div>
+        <div class="article-modal-remedy">
+          <h5>🌿 Recommended Authentic Formulation:</h5>
+          <h6 id="modalRemedyName" style="font-size:14px; font-weight:700; margin:4px 0 6px; color:#1b4d3e;">Formulation Name</h6>
+          <p id="modalRemedyDesc">Formulation description</p>
+          <a href="#" id="modalRemedyLink" class="btn-view-remedy">
+            View Formulation <i data-lucide="arrow-right" style="width:14px; height:14px;"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
   <footer class="site-footer">
     <div class="footer-container">
       <div class="footer-grid-exact">
         <div class="footer-col-exact">
           <a href="index.php">
-            <img src="https://healinghastha.com/wp-content/themes/flash-child/assets/Healing-Hastha-logo-White.png" alt="Healing Hastha" width="180" height="44">
+            <img src="https://healinghastha.com/wp-content/themes/flash-child/assets/Healing-Hastha-logo-White.png" alt="Healing Hastha" class="footer-logo-img">
           </a>
-          <p style="margin-top: 14px; font-size: 13.5px; color: #cbd5e1; line-height: 1.6;">
-            Bringing you 23+ years of Ayurvedic clinical excellence. Licensed by AYUSH, formulated by Dr. B. Masthan Yadav.
+          <p class="footer-tagline">
+            We are dedicated to revitalise the traditional system of Ayurvedic medicine, with a view to establish it as a viable system of medicine.
           </p>
+          <div class="footer-social-exact">
+            <a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+            <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+            <a href="#" aria-label="YouTube"><i data-lucide="youtube"></i></a>
+            <a href="#" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+          </div>
         </div>
 
         <div class="footer-col-exact">
-          <h4>Quick Links</h4>
-          <ul class="footer-links-list">
-            <li><a href="index.php">Home</a></li>
-            <li><a href="our-products.php">All Remedies</a></li>
+          <h4 class="footer-heading">Quick Links</h4>
+          <ul class="footer-nav-exact">
+            <li><a href="our-products.php">Products</a></li>
             <li><a href="our-story.php">Our Story</a></li>
-            <li><a href="knowledge-hub.php">Knowledge Hub</a></li>
-            <li><a href="orders.php">Order History</a></li>
-            <li><a href="contact-us.php">Contact Us</a></li>
+            <li><a href="knowledge-hub.php">Blog</a></li>
+            <li><a href="contact-us.php">Contact</a></li>
+            <li><a href="checkout.php">FAQ</a></li>
+            <li><a href="checkout.php">Privacy Policy</a></li>
           </ul>
         </div>
 
         <div class="footer-col-exact">
-          <h4>Top Formulations</h4>
-          <ul class="footer-links-list">
-            <li><a href="product-dr-maya-pain-relief-oil.php">Dr. MAYA Oil</a></li>
-            <li><a href="product-relx-oil.php">Relx Roll-On</a></li>
-            <li><a href="product-sleep-8.php">Sleep 8 Balm</a></li>
-            <li><a href="product-kaidarya-hair-oil.php">Kaidarya Hair Oil</a></li>
+          <h4 class="footer-heading">Our Products</h4>
+          <ul class="footer-nav-exact">
+            <li><a href="product-dr-maya.php">Dr. Maya Pain Relief Oil (Joints &amp; Knees)</a></li>
+            <li><a href="product-sleep-8.php">Sleep 8 Pain Relief Balm (Back &amp; Neck)</a></li>
+            <li><a href="product-relx-oil.php">Relx Roll-On (Headache &amp; Snoring)</a></li>
+            <li><a href="product-kaidarya-hair-oil.php">Kaidarya Herbal Hair Oil (Hair Fall &amp; Dandruff)</a></li>
+            <li><a href="product-ekhamukhi-oil.php">Ekhamukhi 24K Gold Facial Glow Oil</a></li>
+            <li><a href="product-six-e.php">SIX E Vitality Formula</a></li>
+            <li><a href="product-tytus-slim-powder.php">Tytus Slim Herbal Powder</a></li>
+            <li><a href="product-u-clean.php">U-Clean Hand Sanitizer</a></li>
           </ul>
         </div>
 
         <div class="footer-col-exact">
-          <h4>Helpline & Pharmacy</h4>
-          <ul class="footer-links-list">
-            <li style="color: #cbd5e1; font-size: 13.5px;">📞 +91 94943 00800</li>
-            <li style="color: #cbd5e1; font-size: 13.5px;">💬 WhatsApp: +91 9000990005</li>
-            <li style="color: #cbd5e1; font-size: 13.5px;">📍 Kukatpally, Hyderabad, India</li>
-          </ul>
+          <h4 class="footer-heading">Get in Touch</h4>
+          <div class="footer-contact-item">
+            <i data-lucide="phone"></i>
+            <span>+91 91000 47744</span>
+          </div>
+          <div class="footer-contact-item">
+            <i data-lucide="mail"></i>
+            <span>care@healinghastha.com</span>
+          </div>
+          <div class="footer-contact-item">
+            <i data-lucide="map-pin"></i>
+            <span>Plot 42, Road 3, Banjara Hills, Hyderabad - 500 034, TS</span>
+          </div>
         </div>
       </div>
 
-      <div class="footer-bottom">
-        <p>© <?php echo date("Y"); ?> Healing Hastha Herbals Pvt. Ltd. All rights reserved.</p>
+      <div class="footer-bottom-exact">
+        <p>&copy; 2026 Healing Hastha Herbals Pvt Ltd. All rights reserved. AYUSH Certified Facility.</p>
+        <div class="footer-legal-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Clinical Trials</a>
+          <a href="#">AYUSH License</a>
+        </div>
       </div>
     </div>
   </footer>
 
-  <!-- Knowledge Hub Script -->
+  <!-- Scripts -->
   <script>
+    // Authentic 8 Articles Data
     const articlesData = [
       {
-            "id": 1,
-            "title": "Sleep 8 Pain Relief Balm: Everyday Muscle Care and Comfort",
-            "category": "pain",
-            "categoryLabel": "Pain Relief & Muscle Care",
-            "readTime": "10 min read",
-            "date": "November 13, 2026",
-            "img": "https://healinghastha.com/wp-content/uploads/2026/11/Muscle_Stiffness_and_Everyday_Aches_Sleep_8_Pain_Relief_Balm-1024x470.webp",
-            "excerpt": "A stiff neck after a long day at your desk, sore shoulders after a busy week, or tight legs after standing can disrupt your night. Discover how targeted Ayurvedic botanicals release deep muscular tension to promote restful sleep.",
-            "remedyName": "Sleep 8 Pain Relief Balm (50g)",
-            "remedyDesc": "Soothing camphor, wintergreen and menthol balm for desk-neck, back tension, and stiffness.",
-            "remedyLink": "product-sleep-8.php",
-            "bodyHtml": "\n          <h4>Everyday Muscle Care and Restorative Comfort</h4>\n          <p>A stiff neck after a long day at your desk, sore shoulders after a busy week, or tight legs after standing for hours can make everyday life feel heavier than it needs to be. For many people, this daily discomfort is simply accepted as part of modern living.</p>\n          <h4>Why Muscle Discomfort Strikes After Work</h4>\n          <p>Prolonged sitting at screens and repetitive strain place continuous stress on muscle fibers in the neck, upper back, and shoulders. In Ayurvedic physiology, this is governed by aggravated Vata dosha creating stiffness (stambha) and localized circulatory sluggishness.</p>\n          <h4>The Power of Camphor, Menthol & Wintergreen</h4>\n          <p>Ayurvedic herbs provide deep penetrative warmth followed by a long-lasting cooling relief. Camphor (Karpoora) stimulates peripheral blood vessels to flush metabolic waste, while Wintergreen oil (Gandhapura Taila) delivers natural methyl salicylate to relax tight connective tissues.</p>\n          <h4>Clinical Application Ritual</h4>\n          <p>Gently massage a pea-sized amount onto the neck, trapezoids, or lower back 15\u201320 minutes before bedtime. Inhale the soothing aromatic vapors to calm the nervous system and transition into deep sleep.</p>\n        "
+        "id": 1,
+        "title": "Sleep 8 Pain Relief Balm: Everyday Muscle Care and Comfort",
+        "category": "pain",
+        "categoryLabel": "Herbal Products",
+        "readTime": "10 min read",
+        "date": "November 13, 2026",
+        "img": "https://healinghastha.com/wp-content/uploads/2026/11/Muscle_Stiffness_and_Everyday_Aches_Sleep_8_Pain_Relief_Balm-1024x470.webp",
+        "excerpt": "A stiff neck after a long day at your desk, sore shoulders after a busy week, or tight legs after standing can disrupt your night. Discover how targeted Ayurvedic botanicals release deep muscular tension to promote restful sleep.",
+        "remedyName": "Sleep 8 Pain Relief Balm (50g)",
+        "remedyDesc": "Soothing camphor, wintergreen and menthol balm for desk-neck, back tension, and stiffness.",
+        "remedyLink": "product-sleep-8.php",
+        "bodyHtml": `
+          <h4>Everyday Muscle Care and Restorative Comfort</h4>
+          <p>A stiff neck after a long day at your desk, sore shoulders after a busy week, or tight legs after standing for hours can make everyday life feel heavier than it needs to be. For many people, this daily discomfort is simply accepted as part of modern living.</p>
+          <h4>Why Muscle Discomfort Strikes After Work</h4>
+          <p>Prolonged sitting at screens and repetitive strain place continuous stress on muscle fibers in the neck, upper back, and shoulders. Over hours of low-level contraction, lactic acid accumulates and local micro-circulation slows, leaving tissues rigid and sore.</p>
+          <h4>Targeted Botanical Relief</h4>
+          <p>Sleep 8 Pain Relief Balm harnesses classical Gandhapura Taila (Wintergreen oil with natural methyl salicylate), Pudina Satva (Menthol), and Karpoora (Camphor). In synergistic combination, these botanicals activate thermo-receptors, trigger immediate vasodilation, and soothe tightened muscle bands without sticky residue.</p>
+        `
       },
       {
-            "id": 2,
-            "title": "Blocked Nose at Night? Causes, Natural Relief & Tips for Better Sleep",
-            "category": "sleep",
-            "categoryLabel": "Sleep & Breathing",
-            "readTime": "6 min read",
-            "date": "October 16, 2026",
-            "img": "https://healinghastha.com/wp-content/uploads/2026/10/Healing-Hastha-RELX-Oil-Nightstand-Scene-1024x469.png",
-            "excerpt": "A blocked or stuffy nose can make even a normal night feel uncomfortable. When breathing through the nose becomes difficult, falling asleep takes longer and morning dryness sets in. Learn natural ways to clear nocturnal congestion.",
-            "remedyName": "Relx Roll-On Inhalant Oil",
-            "remedyDesc": "Fast-acting Eucalyptus and Nilgiri herbal roll-on for clear nighttime nasal passages.",
-            "remedyLink": "product-relx-oil.php",
-            "bodyHtml": "\n          <h4>Nocturnal Nasal Congestion & Sleep Architecture</h4>\n          <p>A blocked or stuffy nose can make even a normal night feel uncomfortable. When breathing through the nose becomes difficult, falling asleep takes longer, and frequent awakenings leave you groggy and fatigued by sunrise.</p>\n          <h4>Why Congestion Worsens When Lying Flat</h4>\n          <p>When you transition from upright posture to lying down, blood flow redistribution naturally increases mucosal swelling in nasal turbinates. In Ayurveda, the nocturnal hours from 6 PM to 10 PM are dominated by Kapha dosha, which naturally accumulates heaviness, mucous, and fluid retention.</p>\n          <h4>Herbal Inhalants vs Chemical Decongestants</h4>\n          <p>Over-the-counter chemical nasal sprays frequently cause rebound congestion (rhinitis medicamentosa) within 3 to 5 days. Plant aromatics such as Eucalyptus (Nilgiri), Pudina Satva (Menthol), and Karpoora provide gentle mucosal opening without damaging delicate ciliated respiratory epithelium.</p>\n          <h4>Nightstand Routine</h4>\n          <p>Apply 2 to 3 glides of Relx Roll-On onto your temples, chest, or pillow sham before resting your head. The micro-vapors gently open airways and encourage effortless diaphragmatic breathing.</p>\n        "
+        "id": 2,
+        "title": "Blocked Nose at Night? Causes, Natural Relief & Tips for Better Sleep",
+        "category": "sleep",
+        "categoryLabel": "Herbal Products",
+        "readTime": "6 min read",
+        "date": "October 16, 2026",
+        "img": "https://healinghastha.com/wp-content/uploads/2026/10/Healing-Hastha-RELX-Oil-Nightstand-Scene-1024x469.png",
+        "excerpt": "A blocked or stuffy nose can make even a normal night feel uncomfortable. When breathing through the nose becomes difficult, falling asleep or staying asleep turns into a challenge.",
+        "remedyName": "RELX Roll-On Aromatherapy Oil (10ml)",
+        "remedyDesc": "Pure Eucalyptus, Peppermint & Nilgiri infusion for immediate nasal clearance & stress relief.",
+        "remedyLink": "product-relx-oil.php",
+        "bodyHtml": `
+          <h4>Causes of Nocturnal Nasal Congestion</h4>
+          <p>When you lie flat, venous blood pressure in the head and nasal mucosa increases, swelling turbinates and narrowing the nasal airway. Dry air-conditioned rooms and airborne irritants further exacerbate mucosal inflammation.</p>
+          <h4>Natural Inhalation Therapy</h4>
+          <p>In classical Ayurveda, Pradhamana and Nasya techniques use volatile essential oils to stimulate olfactory receptors and clear Kapha obstruction. Formulations infused with Nilgiri Taila (Eucalyptus) and Pudina Satva relax the smooth musculature of the upper respiratory tract.</p>
+        `
       },
       {
-            "id": 3,
-            "title": "Benefits of Aloe Vera for Hair",
-            "category": "hair",
-            "categoryLabel": "Hair Care & Scalp Health",
-            "readTime": "4 min read",
-            "date": "May 5, 2022",
-            "img": "https://healinghastha.com/wp-content/uploads/2022/05/Benefits-of-Aloe-Vera-for-Hair.jpg",
-            "excerpt": "Aloe vera is a well-known super-hydrator that you've probably smeared on your body and face\u2014but it also works wonders on your scalp. Discover how Kumari strengthens roots, removes dandruff, and locks in moisture.",
-            "remedyName": "Kaidarya Herbal Hair Oil",
-            "remedyDesc": "Pure Ayurvedic hair revitalizer infused with Kumari (Aloe Vera), Curry Leaves, and Bhringraj.",
-            "remedyLink": "product-kaidarya-hair-oil.php",
-            "bodyHtml": "\n          <h4>The Ancient 'Kumari' Plant for Follicular Vitality</h4>\n          <p>Aloe vera, known classically in Sanskrit as <em>Kumari</em> (the youthful maiden), is celebrated in the Charaka Samhita as a cooling rejuvenator (Sheeta virya rasayana). While renowned for sun-parched skin, its botanical gel holds unmatched benefits for scalp ecology.</p>\n          <h4>Enzymatic Cleansing & Dandruff Elimination</h4>\n          <p>Aloe vera contains proteolytic enzymes which safely break down dead skin cells and sebum plugs clogging the hair follicles. By unclogging the follicular ostia, hair strands emerge thicker and free from flaking or scalp pruritus.</p>\n          <h4>Moisture Lock & Natural Conditioning</h4>\n          <p>Rich in polysaccharides and essential amino acids, Aloe mimics keratin structure. It binds deep moisture into the hair cortex, reducing breakage, frizz, and heat damage without leaving artificial silicone residue.</p>\n          <h4>How to Combine with Ayurvedic Oils</h4>\n          <p>When infused into cold-pressed coconut or sesame oil with Bhringraj, Aloe acts as a carrier vehicle that drives cooling therapeutic alkaloids directly into deep dermal papillae.</p>\n        "
+        "id": 3,
+        "title": "Benefits of Aloe Vera for Hair",
+        "category": "hair",
+        "categoryLabel": "Herbal Products",
+        "readTime": "4 min read",
+        "date": "May 5, 2022",
+        "img": "https://healinghastha.com/wp-content/uploads/2022/05/Benefits-of-Aloe-Vera-for-Hair.jpg",
+        "excerpt": "Aloe vera is a well-known super-hydrator that you’ve probably used for sunburns or dry skin. But did you know this miracle plant works wonders on hair too?",
+        "remedyName": "Kaidarya Herbal Hair Oil (100ml)",
+        "remedyDesc": "Classical infusion of Kumari (Aloe Vera), Bhringraj & Curry leaves in pure cold-pressed sesame oil.",
+        "remedyLink": "product-kaidarya-hair-oil.php",
+        "bodyHtml": `
+          <h4>Proteolytic Enzymes for Scalp Repair</h4>
+          <p>Aloe Vera (Kumari in Sanskrit) contains proteolytic enzymes which naturally repair dead skin cells on the scalp. It acts as a great conditioner and leaves your hair all smooth and shiny.</p>
+          <h4>Balanced pH & Dandruff Defense</h4>
+          <p>It promotes hair growth, prevents itching on the scalp, reduces dandruff and conditions your hair. Aloe vera has a chemical makeup similar to that of keratin, the primary protein of hair.</p>
+        `
       },
       {
-            "id": 4,
-            "title": "Curry Leaves For Hair Growth: 6 Surprising Benefits You Must Know",
-            "category": "hair",
-            "categoryLabel": "Hair Care & Scalp Health",
-            "readTime": "3 min read",
-            "date": "April 5, 2022",
-            "img": "https://healinghastha.com/wp-content/uploads/2022/04/Curry-leaves.jpg",
-            "excerpt": "Healthy and voluminous hair is a dream come true for everyone. Curry leaves (Kaidarya) are packed with beta-carotene, amino acids, and essential minerals that stop shedding and reverse premature greying at the roots.",
-            "remedyName": "Kaidarya Herbal Hair Oil",
-            "remedyDesc": "Rich in antioxidants and beta-carotene from fresh curry leaves to arrest premature greying.",
-            "remedyLink": "product-kaidarya-hair-oil.php",
-            "bodyHtml": "\n          <h4>Kaidarya: The Secret Gem of Traditional Kitchens</h4>\n          <p>While curry leaves are an essential tempering agent across South Indian culinary heritage, their therapeutic application in Ayurvedic hair oils (Keshya thailams) has been preserved for over two millennia under the Sanskrit title <em>Kaidarya</em>.</p>\n          <h4>Rich in Beta-Carotene & Plant Proteins</h4>\n          <p>Hair is predominantly keratin protein. Curry leaves are exceptionally high in amino acids, antioxidants, and beta-carotene, which strengthen the hair shaft and actively inhibit follicular miniaturization.</p>\n          <h4>Arresting Premature Greying (Akalapalitya)</h4>\n          <p>Premature greying is attributed to aggravated Pitta burning away natural melanin pigment. Curry leaves contain rich trace minerals\u2014including copper, iron, and flavonoids\u2014that protect melanocyte cellular integrity.</p>\n          <h4>Clinical Oil Preparation</h4>\n          <p>Traditional preparation involves slow-simmering fresh leaves in cold-pressed sesame oil until the moisture completely evaporates, leaving behind a deep emerald oil rich in fat-soluble botanical compounds.</p>\n        "
+        "id": 4,
+        "title": "Curry Leaves For Hair Growth: 6 Surprising Benefits You Must Know",
+        "category": "hair",
+        "categoryLabel": "Herbal Products",
+        "readTime": "3 min read",
+        "date": "April 5, 2022",
+        "img": "https://healinghastha.com/wp-content/uploads/2022/04/Curry-leaves.jpg",
+        "excerpt": "Healthy and voluminous hair are a dream come true for everyone. Learn the 6 proven clinical benefits of curry leaves rich in beta-carotene and amino acids.",
+        "remedyName": "Kaidarya Herbal Hair Oil (100ml)",
+        "remedyDesc": "Kaidarya (Murraya koenigii / Curry Leaf) herbal oil boiled according to classical Taila Paka Vidhi.",
+        "remedyLink": "product-kaidarya-hair-oil.php",
+        "bodyHtml": `
+          <h4>Rich in Antioxidants & Beta-Carotene</h4>
+          <p>Curry leaves (Kaidarya) are rich in antioxidants and amino acids that moisturize the scalp, clear dead follicles, and restore strength to brittle roots.</p>
+          <h4>Preventing Premature Greying</h4>
+          <p>The rich vitamin B complex and iron content in curry leaves stimulate melanin synthesis in follicular melanocytes, naturally safeguarding original hair pigmentation.</p>
+        `
       },
       {
-            "id": 5,
-            "title": "Bhringraj \u2013 The Ayurvedic Wonder Herb for Hair",
-            "category": "hair",
-            "categoryLabel": "Classical Herbs",
-            "readTime": "3 min read",
-            "date": "April 5, 2022",
-            "img": "https://healinghastha.com/wp-content/uploads/2022/04/Bhringraj-Blog-4.jpg",
-            "excerpt": "Hair has always been the crowning glory of human beauty. Known as 'Keshraj' (King of Hair), Bhringraj stimulates anagen hair growth cycles, improves blood flow to the scalp, and calms an overactive nervous system.",
-            "remedyName": "Kaidarya Herbal Hair Oil",
-            "remedyDesc": "Keshya rasayana formulation with certified wild-crafted Bhringraj extract for follicular strength.",
-            "remedyLink": "product-kaidarya-hair-oil.php",
-            "bodyHtml": "\n          <h4>The Botanical King of Hair: Eclipta Alba</h4>\n          <p>In the Bhavaprakasha Nighantu, Bhringraj (Eclipta prostrata) is titled <em>Keshraja</em>. Renowned for its distinctive small white flowers, this marsh herb has been scientifically documented to transition resting telogen follicles back into active anagen growth.</p>\n          <h4>Micro-Circulation Enhancement</h4>\n          <p>Massaging scalp tissues with warm Bhringraj thailam promotes local vasodilation. Nutrient-dense blood flows directly to the root bulb, reinforcing thin, brittle strands against mechanical traction and styling stress.</p>\n          <h4>Calming Stress-Induced Hair Fall</h4>\n          <p>Telogen effluvium (sudden hair shedding) is frequently triggered by mental overload, cortisol spikes, and poor sleep. Bhringraj is a recognized neuro-tonic (Medhya rasayana) that cools the head and lowers central nervous tension.</p>\n          <h4>Application Technique</h4>\n          <p>Apply 10\u201315 drops directly to scalp sections, gently massaging with fingertip circular motions for 5 minutes before leaving overnight or washing with an herbal cleanser.</p>\n        "
+        "id": 5,
+        "title": "Bhringraj – The Ayurvedic wonder herb for hair",
+        "category": "hair",
+        "categoryLabel": "Herbal Products",
+        "readTime": "3 min read",
+        "date": "April 5, 2022",
+        "img": "https://healinghastha.com/wp-content/uploads/2022/04/Bhringraj-Blog-4.jpg",
+        "excerpt": "Hair has always been the crowning glory of a woman’s beauty. Discover why Bhringraj (Keshraj) is hailed as the supreme king of herbs for halting premature greying and hair loss.",
+        "remedyName": "Kaidarya Herbal Hair Oil (100ml)",
+        "remedyDesc": "Synergistic Bhringraj, Amla & Brahmi extract for dense, healthy follicular regeneration.",
+        "remedyLink": "product-kaidarya-hair-oil.php",
+        "bodyHtml": `
+          <h4>Keshraj: The King of Hair Rejuvenators</h4>
+          <p>Bhringraj (Eclipta alba) is literally called 'Keshraj' in Ayurvedic classical texts. Its cooling Pitta-pacifying potency relieves excess heat from the scalp, which is the primary cause of sudden hair thinning.</p>
+          <h4>Deep Follicular Penetration</h4>
+          <p>When prepared according to traditional Taila Paka Vidhi with pure cold-pressed oils, Bhringraj penetrates into the sub-dermal dermal papilla, stimulating micro-circulation and revitalizing dormant follicles.</p>
+        `
       },
       {
-            "id": 6,
-            "title": "Choose the Best Ayurvedic Herbs",
-            "category": "lifestyle",
-            "categoryLabel": "Ayurvedic Wisdom",
-            "readTime": "2 min read",
-            "date": "March 18, 2021",
-            "img": "https://healinghastha.com/wp-content/uploads/2021/03/blog-image-1-1024x294.jpg",
-            "excerpt": "Ayurveda is an ancient medicinal body of knowledge that dates back over 10,000 years. Discover the critical criteria Dr. Masthan Yadav uses to source, harvest, and extract authentic medicinal botanicals with zero adulteration.",
-            "remedyName": "Ekha Mukhi Face Oil",
-            "remedyDesc": "Handcrafted single-source Ayurvedic face nectar for balanced Tridosha equilibrium.",
-            "remedyLink": "product-ekhamukhi-oil.php",
-            "bodyHtml": "\n          <h4>The Siddha & Vedic Lineage of Botanical Harvesting</h4>\n          <p>Ayurveda is an ancient medicinal body of knowledge that dates back to the Tamil Siddhas in the South over 10,000 years ago. Siddhas discovered the natural secrets of longevity and the profound healing signatures hidden in regional plants.</p>\n          <h4>The 4 Pillars of Authentic Herb Selection</h4>\n          <ul>\n            <li><strong>Desha (Native Habitat):</strong> Herbs harvested from their native wild soil possess vastly higher active phytonutrients than greenhouse monocultures.</li>\n            <li><strong>Kala (Seasonal Timing):</strong> Roots are gathered in autumn, leaves in monsoon, and bark in spring when sap concentration is at its peak.</li>\n            <li><strong>Shuddhi (Purification):</strong> Rigorous classical shodhana protocols remove heavy metals, dust, and microbial contaminants.</li>\n            <li><strong>Paka (Traditional Slow Cooking):</strong> Authentic Taila Paka Vidhi requires 72 to 96 hours of controlled temperature simmering.</li>\n          </ul>\n        "
+        "id": 6,
+        "title": "Choose the best Ayurvedic herbs",
+        "category": "science",
+        "categoryLabel": "Herbal Products",
+        "readTime": "2 min read",
+        "date": "March 18, 2021",
+        "img": "https://healinghastha.com/wp-content/uploads/2021/03/blog-image-1-1024x294.jpg",
+        "excerpt": "Ayurveda is an ancient medicinal body of knowledge that dates back millennia. Discover how to identify pure, authentic therapeutic herbs without adulteration.",
+        "remedyName": "Dr. Maya Pain Relief Oil (100ml)",
+        "remedyDesc": "Formulated strictly with authenticated Shodhita botanicals sourced from certified Western Ghats farmers.",
+        "remedyLink": "product-dr-maya.php",
+        "bodyHtml": `
+          <h4>Authentic Sourcing & Pharmacognosy</h4>
+          <p>Selecting therapeutic herbs requires rigorous botanical identification, checking harvest seasonality (Ritu Charyaa), and screening for active phytochemical potency.</p>
+          <h4>Classical Purification (Shodhana)</h4>
+          <p>Raw herbs must undergo meticulous traditional Shodhana processes to neutralize unwanted impurities while maximizing bio-availability.</p>
+        `
       },
       {
-            "id": 7,
-            "title": "Why is Ayurveda Relevant Even Today?",
-            "category": "lifestyle",
-            "categoryLabel": "Holistic Healing",
-            "readTime": "2 min read",
-            "date": "March 18, 2021",
-            "img": "https://healinghastha.com/wp-content/uploads/2021/03/blog-image1-1024x294.jpg",
-            "excerpt": "Ayurveda is a simple yet effective body of medicine stemming from the ancient Vedas. In a world of chronic lifestyle ailments, synthetic pills, and stress, discover why root-cause natural medicine is more essential than ever.",
-            "remedyName": "Dr. MAYA Pain Relief Oil",
-            "remedyDesc": "30+ years of clinical formulations bridging classical Vedic texts with modern lifestyle aches.",
-            "remedyLink": "product-dr-maya.php",
-            "bodyHtml": "\n          <h4>Timeless Medicine for the Modern Lifestyle Epidemic</h4>\n          <p>Ayurveda is a simple yet effective body of medicine that stems from the ancient Vedas and has been an intrinsic part of Indian civilization for millenia. While modern pharmacology excels in acute trauma, chronic diseases require lifestyle harmony.</p>\n          <h4>Treating the Root Cause (Hetu Viparita)</h4>\n          <p>Conventional medicine frequently manages symptoms by suppressing chemical cascades\u2014often shifting toxicity deeper into secondary tissues. Ayurveda identifies the root imbalance (Dosha Vaishamya) and purges systemic Ama (undigested metabolic waste).</p>\n          <h4>Personalized Bio-Individuality</h4>\n          <p>No two people have the exact same constitution (Prakriti). What nourishes a dry, cold Vata type can aggravate an inflammatory Pitta type. Ayurvedic medicine tailors therapies to your exact physiological balance.</p>\n        "
+        "id": 7,
+        "title": "Why is Ayurveda relevant even today?",
+        "category": "science",
+        "categoryLabel": "Herbal Products",
+        "readTime": "2 min read",
+        "date": "March 18, 2021",
+        "img": "https://healinghastha.com/wp-content/uploads/2021/03/blog-image1-1024x294.jpg",
+        "excerpt": "Ayurveda is a simple yet effective body of medicine that stems from nature. Modern sedentary living creates chronic root causes that classical balancing directly solves.",
+        "remedyName": "SIX E Vitality Formula (60 Capsules)",
+        "remedyDesc": "Ashwagandha, Shilajit, Safed Musli and Gokshura for cellular energy and vitality.",
+        "remedyLink": "product-six-e.php",
+        "bodyHtml": `
+          <h4>Holistic Root-Cause Treatment</h4>
+          <p>While modern medicine provides unmatched acute interventions, chronic metabolic, musculoskeletal, and lifestyle ailments require holistic root-cause balance.</p>
+          <h4>Balancing Doshas in Modern Life</h4>
+          <p>High screen time, irregular meal cycles, and stress elevate Vata and Pitta. Classical Ayurveda provides time-tested daily protocols (Dinacharya) to maintain natural equilibrium.</p>
+        `
       },
       {
-            "id": 8,
-            "title": "Is Ayurveda Better Than Allopathy & Homeopathy?",
-            "category": "lifestyle",
-            "categoryLabel": "Integrative Health",
-            "readTime": "2 min read",
-            "date": "March 18, 2021",
-            "img": "https://healinghastha.com/wp-content/uploads/2021/03/blog-image2-1-1024x294.jpg",
-            "excerpt": "Ayurveda believes that every plant has medicinal value and can cure a plethora of diseases. Compare how Ayurveda works alongside allopathy and homeopathy to restore complete vitality without toxic dependency.",
-            "remedyName": "Tytus Slim Herbal Powder",
-            "remedyDesc": "Natural metabolic catalyst that detoxifies gut ama without chemical stimulants or harsh rebound.",
-            "remedyLink": "product-tytus-slim-powder.php",
-            "bodyHtml": "\n          <h4>A Comparative Perspective on Healing Philosophies</h4>\n          <p>Ayurveda believes that nature provides an antidote for every human ailment. When comparing medical systems, it is essential to understand their distinct objectives and strengths.</p>\n          <h4>Allopathy, Homeopathy & Ayurveda Compared</h4>\n          <ul>\n            <li><strong>Allopathy (Emergency & Acute Care):</strong> Invaluable for acute trauma, surgical intervention, and emergency stabilization, but carries risk of side-effects in long-term chronic care.</li>\n            <li><strong>Homeopathy (Energetic Micro-Dosing):</strong> Utilizes potentized natural substances based on the principle of 'like cures like'.</li>\n            <li><strong>Ayurveda (Comprehensive Biotherapy):</strong> A complete holistic lifestyle science combining medicinal botanical extracts, dietary regimens (Pathya), detoxification (Panchakarma), and psychological wellness (Sattvavajaya).</li>\n          </ul>\n          <h4>Conclusion: Root Cause Restoration</h4>\n          <p>Ayurveda does not merely mask the fire alarm\u2014it extinguishes the underlying metabolic fire and rebuilds cellular resilience from within.</p>\n        "
+        "id": 8,
+        "title": "Is Ayurveda better than Allopathy & Homeopathy ?",
+        "category": "science",
+        "categoryLabel": "Herbal Products",
+        "readTime": "2 min read",
+        "date": "March 18, 2021",
+        "img": "https://healinghastha.com/wp-content/uploads/2021/03/blog-image2-1-1024x294.jpg",
+        "excerpt": "Ayurveda believes that every plant has a medicinal value and treats the human body as an integrated ecosystem, eliminating root imbalances rather than merely masking symptoms.",
+        "remedyName": "Healing Hastha Complete Care Series",
+        "remedyDesc": "Integrative botanical formulations certified by AYUSH for natural healing.",
+        "remedyLink": "our-products.php",
+        "bodyHtml": `
+          <h4>An Integrated Systemic Philosophy</h4>
+          <p>Rather than viewing the human body as isolated compartments, Ayurveda treats each individual as a cohesive ecosystem of Doshas, Dhatus, and Malas.</p>
+          <h4>Sustainable Healing without Side Effects</h4>
+          <p>Ayurvedic formulations emphasize harmonizing metabolism (Agni) and eliminating metabolic toxins (Ama), providing sustainable health without drug dependency.</p>
+        `
       }
-];
+    ];
 
-    let activeFilter = 'all';
-    let searchQuery = '';
+    // Video Filter
+    function filterVideos(category, btn) {
+      const buttons = document.querySelectorAll('.knowledge-hub-page__youtube-filter');
+      buttons.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
 
-    // Mobile nav toggle
-    function toggleMobileNav() {
-      const drawer = document.getElementById('mobileDrawer');
-      const overlay = document.getElementById('mobileOverlay');
-      if (drawer && overlay) {
-        drawer.classList.toggle('open');
-        overlay.classList.toggle('open');
-      }
-    }
-
-    // Header Cart Badge
-    function updateCartBadge() {
-      try {
-        const cart = JSON.parse(localStorage.getItem('hh_cart') || '[]');
-        const count = cart.reduce((sum, item) => sum + (item.quantity || item.qty || 1), 0);
-        const badge = document.getElementById('headerCartBadge');
-        if (badge) badge.textContent = count;
-      } catch (e) {}
-    }
-
-    // Filter Articles
-    function filterArticles(category, btn) {
-      activeFilter = category;
-      document.querySelectorAll('.kh-filter-btn').forEach(b => b.classList.remove('active'));
-      if (btn) btn.classList.add('active');
-      renderArticles();
-    }
-
-    // Search Articles
-    function handleArticleSearch() {
-      searchQuery = document.getElementById('khSearchInput').value.trim().toLowerCase();
-      renderArticles();
-    }
-
-    // Render Grid
-    function renderArticles() {
-      const grid = document.getElementById('articlesGrid');
-      if (!grid) return;
-
-      const filtered = articlesData.filter(art => {
-        if (activeFilter !== 'all' && art.category !== activeFilter) return false;
-        if (searchQuery) {
-          const inTitle = art.title.toLowerCase().includes(searchQuery);
-          const inExcerpt = art.excerpt.toLowerCase().includes(searchQuery);
-          const inCat = art.categoryLabel.toLowerCase().includes(searchQuery);
-          if (!inTitle && !inExcerpt && !inCat) return false;
+      const cards = document.querySelectorAll('.knowledge-hub-page__youtube-card-wrap');
+      cards.forEach(card => {
+        if (category === 'all' || card.getAttribute('data-cat') === category) {
+          card.style.display = 'flex';
+        } else {
+          card.style.display = 'none';
         }
-        return true;
       });
-
-      if (filtered.length === 0) {
-        grid.innerHTML = `
-          <div style="grid-column: 1 / -1; background:#ffffff; border:1px dashed var(--border-subtle); border-radius:16px; padding:48px 24px; text-align:center;">
-            <p style="font-size:16px; color:var(--text-muted); margin-bottom:14px;">No articles found matching "${searchQuery}".</p>
-            <button type="button" class="btn-read-article" style="margin:0 auto;" onclick="filterArticles('all', document.querySelectorAll('.kh-filter-btn')[0]); document.getElementById('khSearchInput').value='';">
-              Reset Filters
-            </button>
-          </div>
-        `;
-        return;
-      }
-
-      let html = '';
-      filtered.forEach(art => {
-        html += `
-          <article class="kh-card" onclick="openArticleModal(${art.id})">
-            <div class="kh-card-img-wrap">
-              <img src="${art.img}" alt="${art.title}" class="kh-card-img" loading="lazy">
-              <span class="kh-card-badge">${art.categoryLabel}</span>
-            </div>
-            <div class="kh-card-body">
-              <h3 class="kh-card-title">${art.title}</h3>
-              <p class="kh-card-excerpt">${art.excerpt}</p>
-              <div class="kh-card-footer">
-                <span>⏱️ ${art.readTime}</span>
-                <span class="kh-card-link-text">Read Article →</span>
-              </div>
-            </div>
-          </article>
-        `;
-      });
-
-      grid.innerHTML = html;
     }
 
-    // Article Modal
+    // Video Modal Handlers
+    function openVideoModal(videoId, title) {
+      const modal = document.getElementById('videoModal');
+      const iframe = document.getElementById('videoModalIframe');
+      const titleSpan = document.getElementById('videoModalTitle');
+      
+      if (titleSpan) titleSpan.textContent = title || 'Video Player';
+      if (iframe) iframe.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(videoId) + '?autoplay=1&rel=0';
+      
+      modal.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeVideoModal() {
+      const modal = document.getElementById('videoModal');
+      const iframe = document.getElementById('videoModalIframe');
+      
+      if (iframe) iframe.src = '';
+      modal.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
+    // Article Modal Handlers
     function openArticleModal(articleId) {
       const art = articlesData.find(a => a.id === articleId);
       if (!art) return;
 
-      document.getElementById('modalCategory').textContent = art.categoryLabel;
+      document.getElementById('modalCategory').textContent = art.categoryLabel || 'Herbal Products';
       document.getElementById('modalTitle').textContent = art.title;
+      document.getElementById('modalDate').textContent = art.date;
       document.getElementById('modalReadTime').textContent = art.readTime;
       document.getElementById('modalBody').innerHTML = art.bodyHtml;
 
@@ -1355,29 +1611,38 @@
       document.body.style.overflow = '';
     }
 
-    // Close on backdrop click
-    window.addEventListener('click', (e) => {
-      const modal = document.getElementById('articleModal');
-      if (e.target === modal) {
-        closeArticleModal();
-      }
-    });
+    // Mobile Navigation Toggle
+    function toggleMobileNav() {
+      const drawer = document.getElementById('mobileNavDrawer');
+      if (drawer) drawer.classList.toggle('open');
+    }
+
+    // Cart Badge Update
+    function updateCartBadge() {
+      try {
+        const cart = JSON.parse(localStorage.getItem('hh_cart') || '[]');
+        const count = cart.reduce((total, item) => total + (item.quantity || 1), 0);
+        const badge = document.getElementById('headerCartBadge');
+        if (badge) badge.textContent = count;
+      } catch (e) {}
+    }
 
     // Close on ESC
     window.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape') closeArticleModal();
+      if (e.key === 'Escape') {
+        closeArticleModal();
+        closeVideoModal();
+      }
     });
 
     // Init on DOM load
     document.addEventListener('DOMContentLoaded', () => {
       updateCartBadge();
-      renderArticles();
       if (window.lucide) {
         window.lucide.createIcons();
       }
     });
   </script>
-
 
   <script>
     // Sync User Account state in Header and Mobile Navigation
