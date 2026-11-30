@@ -947,7 +947,7 @@
       <div class="progress-divider"></div>
       <div class="progress-step active">
         <div class="progress-step-num">2</div>
-        <span>2. Delivery & Doctor Guidance</span>
+        <span>2. Shipping & Payment</span>
       </div>
       <div class="progress-divider"></div>
       <div class="progress-step">
@@ -1047,62 +1047,11 @@
         </div>
       </div>
 
-      <!-- Step 3: Complimentary Doctor Consultation Option -->
-      <div class="doctor-consult-banner">
-        <div class="doctor-consult-header">
-          <img src="https://healinghastha.com/wp-content/themes/flash-child/assets/doctor-sitting.png" alt="Ayurvedic Doctor" class="doctor-avatar">
-          <div class="doctor-text-content">
-            <h4>
-              🌿 Complimentary Ayurvedic Doctor Guidance <span class="badge-free">100% Free</span>
-            </h4>
-            <p>
-              Would you like our certified B.A.M.S physician (Dr. Masthan Yadav's clinic team) to call you before dispatch to explain personalized application, ideal timings, and complementary remedies?
-            </p>
-            <label class="consult-checkbox-label">
-              <input type="checkbox" id="doctorConsultCheckbox" checked>
-              <span>Yes, please schedule my complimentary Ayurvedic guidance call</span>
-            </label>
-            <div id="consultSlotSelector" style="margin-top: 10px; display: flex; gap: 10px; font-size: 12.5px;">
-              <label><input type="radio" name="consultSlot" value="Morning" checked> Morning (10 AM - 1 PM)</label>
-              <label><input type="radio" name="consultSlot" value="Afternoon"> Afternoon (2 PM - 5 PM)</label>
-              <label><input type="radio" name="consultSlot" value="Evening"> Evening (5 PM - 8 PM)</label>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Step 4: Shipping Method -->
+      <!-- Step 3: Payment Method -->
       <div class="checkout-box">
         <div class="checkout-box-header">
           <h2 class="checkout-box-title">
-            <span class="badge-num">3</span> Delivery Speed
-          </h2>
-        </div>
-
-        <div class="delivery-options-grid">
-          <div class="delivery-card active" id="deliveryStandard" onclick="selectDelivery('standard')">
-            <div class="delivery-card-top">
-              <span class="delivery-title">🚚 Standard AYUSH Direct</span>
-              <span class="delivery-price" id="standardDeliveryLabel">FREE</span>
-            </div>
-            <p class="delivery-desc">Dispatched directly from licensed Hyderabad facility. 2–4 business days across India.</p>
-          </div>
-
-          <div class="delivery-card" id="deliveryExpress" onclick="selectDelivery('express')">
-            <div class="delivery-card-top">
-              <span class="delivery-title">⚡ Express Metro Priority</span>
-              <span class="delivery-price">₹99</span>
-            </div>
-            <p class="delivery-desc">Priority packaging & express air courier. 24–48 hours in Hyderabad & metro hubs.</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- Step 5: Payment Method -->
-      <div class="checkout-box">
-        <div class="checkout-box-header">
-          <h2 class="checkout-box-title">
-            <span class="badge-num">4</span> Payment Method
+            <span class="badge-num">3</span> Payment Method
           </h2>
           <span style="font-size: 12px; color: var(--text-muted);">Encrypted & Verified</span>
         </div>
@@ -1203,10 +1152,6 @@
           <div class="cost-row discount-row" id="discountRow" style="display: none;">
             <span>Coupon Discount</span>
             <span id="summaryDiscount">-₹0</span>
-          </div>
-          <div class="cost-row consult-row">
-            <span>Doctor Consultation</span>
-            <span>FREE <s style="color: #94a3b8; font-size: 12px;">₹250</s></span>
           </div>
           <div class="cost-row">
             <span>Estimated Taxes (GST 12%)</span>
@@ -1478,14 +1423,10 @@
       const freeShippingThreshold = 500;
       let shippingFee = 0;
 
-      if (selectedDeliverySpeed === 'express') {
-        shippingFee = 99;
+      if (subtotal >= freeShippingThreshold || appliedPromo === 'FREESHIP' || subtotal === 0) {
+        shippingFee = 0;
       } else {
-        if (subtotal >= freeShippingThreshold || appliedPromo === 'FREESHIP' || subtotal === 0) {
-          shippingFee = 0;
-        } else {
-          shippingFee = 50;
-        }
+        shippingFee = 50;
       }
 
       // Shipping progress bar
@@ -1544,13 +1485,8 @@
       }
 
       const subtotal = cart.reduce((sum, item) => sum + (item.price * (item.quantity || 1)), 0);
-      const deliveryFee = selectedDeliverySpeed === 'express' ? 99 : (subtotal >= 500 ? 0 : 50);
+      const deliveryFee = (subtotal >= 500 || appliedPromo === 'FREESHIP' || subtotal === 0) ? 0 : 50;
       const grandTotal = Math.max(0, subtotal + deliveryFee - discountAmount);
-
-      const doctorConsultRequested = document.getElementById('doctorConsultCheckbox').checked;
-      let consultSlot = 'Morning';
-      const slotRadio = document.querySelector('input[name="consultSlot"]:checked');
-      if (slotRadio) consultSlot = slotRadio.value;
 
       // Generate order ID
       const orderId = 'HH-' + Math.floor(100000 + Math.random() * 900000);
@@ -1563,7 +1499,7 @@
         discount: discountAmount,
         grandTotal: grandTotal,
         paymentMethod: selectedPayment.toUpperCase(),
-        deliverySpeed: selectedDeliverySpeed,
+        deliverySpeed: 'standard',
         customer: {
           name: firstName + ' ' + (document.getElementById('lastName').value.trim()),
           email: email,
@@ -1572,10 +1508,6 @@
           city: city,
           state: document.getElementById('state').value,
           pinCode: pinCode
-        },
-        doctorConsult: {
-          requested: doctorConsultRequested,
-          slot: consultSlot
         }
       };
 

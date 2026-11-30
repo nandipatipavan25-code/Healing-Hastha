@@ -630,11 +630,7 @@
           </div>
           <div class="total-line" id="displayDiscountRow" style="color: #16a34a; font-weight: 600; display: none;">
             <span>Coupon Savings:</span>
-            <span id="displayDiscount">-₹0</span>
-          </div>
-          <div class="total-line" style="color: #16a34a; font-weight: 600;">
-            <span>Ayurvedic Doctor Guidance:</span>
-            <span>FREE (₹250 Waived)</span>
+            <span>-₹0</span>
           </div>
           <div class="total-line grand">
             <span>Total Amount:</span>
@@ -645,16 +641,6 @@
 
       <!-- Right Column: Consultation & Shipping Details -->
       <div>
-
-        <!-- Doctor Consultation Confirmation -->
-        <div class="consult-confirmed-card" id="doctorCard">
-          <h4>
-            🌿 Complimentary Doctor Guidance Scheduled
-          </h4>
-          <p id="consultDetails">
-            Our certified B.A.M.S physician from Dr. B. Masthan Yadav's clinic will reach out to you via WhatsApp / Phone to provide personalized application guidance, recommended frequency, and answer questions.
-          </p>
-        </div>
 
         <!-- Shipping Address Details -->
         <div class="shipping-summary-card">
@@ -826,16 +812,6 @@
           ${order.customer.city || 'Hyderabad'}, ${order.customer.state || 'Telangana'} - ${order.customer.pinCode || '500084'}<br>
           📞 ${order.customer.phone || '+91 94943 00800'}
         `;
-      }
-
-      // Populate Doctor Consultation
-      if (order.doctorConsult && order.doctorConsult.requested) {
-        const slotText = order.doctorConsult.slot || 'Morning (10 AM - 1 PM)';
-        document.getElementById('consultDetails').innerHTML = `
-          Our certified B.A.M.S physician from Dr. B. Masthan Yadav's clinic will call you during your requested window — <strong>${slotText}</strong> — prior to courier dispatch to provide personalized application guidance.
-        `;
-      } else {
-        document.getElementById('doctorCard').style.display = 'none';
       }
     });
   </script>
