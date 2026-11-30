@@ -1666,6 +1666,270 @@
 
     
 </style>
+<style id="unified-navbar-styles">
+
+    /* ==========================================================
+       UNIFIED HEADER & NAVIGATION BAR STYLES (EXACT ACROSS ALL PAGES)
+       ========================================================== */
+    .announcement-bar {
+      background: #0d2820 !important;
+      color: #e2e8f0 !important;
+      font-size: 12px !important;
+      font-weight: 600 !important;
+      letter-spacing: 0.02em !important;
+      padding: 8px 16px !important;
+      text-align: center !important;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+      position: relative !important;
+      z-index: 1001 !important;
+      line-height: 1.4 !important;
+    }
+    .announcement-bar span {
+      color: #fed7aa !important;
+    }
+
+    .header {
+      background: rgba(255, 255, 255, 0.98) !important;
+      backdrop-filter: blur(12px) !important;
+      -webkit-backdrop-filter: blur(12px) !important;
+      position: sticky !important;
+      top: 0 !important;
+      z-index: 1000 !important;
+      border-bottom: 1px solid #e8e3dc !important;
+      padding: 0 24px !important;
+      margin: 0 !important;
+      width: 100% !important;
+      box-sizing: border-box !important;
+      transition: all 0.3s ease !important;
+    }
+    .header__container {
+      max-width: 1300px !important;
+      margin: 0 auto !important;
+      height: 76px !important;
+      display: flex !important;
+      align-items: center !important;
+      justify-content: space-between !important;
+      gap: 20px !important;
+      padding: 0 !important;
+      box-sizing: border-box !important;
+    }
+    .header__logo-link {
+      display: flex !important;
+      align-items: center !important;
+      text-decoration: none !important;
+      flex-shrink: 0 !important;
+    }
+    .header__logo-img {
+      height: 48px !important;
+      width: auto !important;
+      object-fit: contain !important;
+    }
+    .header__nav-desktop {
+      display: flex !important;
+      align-items: center !important;
+      gap: 6px !important;
+      background: #f1ede7 !important;
+      padding: 5px 8px !important;
+      border-radius: 9999px !important;
+      border: 1px solid rgba(27, 77, 62, 0.1) !important;
+      box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.03) !important;
+      box-sizing: border-box !important;
+    }
+    .header__nav-desktop .nav-link-custom {
+      display: inline-flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+      padding: 7px 18px !important;
+      border-radius: 9999px !important;
+      font-size: 13.5px !important;
+      font-weight: 600 !important;
+      color: #4b5563 !important;
+      text-decoration: none !important;
+      transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1) !important;
+      position: relative !important;
+      line-height: 1.2 !important;
+      white-space: nowrap !important;
+      border: none !important;
+      outline: none !important;
+      box-sizing: border-box !important;
+    }
+    .header__nav-desktop .nav-link-custom::after {
+      display: none !important;
+      content: none !important;
+    }
+    .header__nav-desktop .nav-link-custom:hover:not(.active) {
+      color: var(--brand-forest, #1B4D3E) !important;
+      background: rgba(27, 77, 62, 0.08) !important;
+      transform: none !important;
+    }
+    .header__nav-desktop .nav-link-custom.active {
+      background: var(--brand-forest, #1B4D3E) !important;
+      color: #ffffff !important;
+      font-weight: 700 !important;
+      box-shadow: 0 2px 10px rgba(27, 77, 62, 0.28) !important;
+      transform: none !important;
+    }
+    .header__actions {
+      display: flex !important;
+      align-items: center !important;
+      gap: 16px !important;
+      flex-shrink: 0 !important;
+    }
+    .header__account-btn {
+      display: inline-flex !important;
+      align-items: center !important;
+      gap: 6px !important;
+      padding: 7px 14px !important;
+      border-radius: 9999px !important;
+      background: transparent !important;
+      border: 1px solid #d1d5db !important;
+      color: #374151 !important;
+      font-size: 13px !important;
+      font-weight: 600 !important;
+      text-decoration: none !important;
+      transition: all 0.2s ease !important;
+      white-space: nowrap !important;
+      line-height: 1.2 !important;
+    }
+    .header__account-btn:hover {
+      background: #f3f4f6 !important;
+      border-color: #9ca3af !important;
+      color: var(--brand-forest, #1B4D3E) !important;
+    }
+    .header__cart-btn {
+      position: relative !important;
+      display: flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+      width: 44px !important;
+      height: 44px !important;
+      border-radius: 50% !important;
+      background: #f4efe9 !important;
+      color: var(--brand-forest, #1B4D3E) !important;
+      text-decoration: none !important;
+      border: none !important;
+      cursor: pointer !important;
+      transition: all 0.2s ease !important;
+      flex-shrink: 0 !important;
+      padding: 0 !important;
+    }
+    .header__cart-btn:hover {
+      background: var(--brand-forest, #1B4D3E) !important;
+      color: #ffffff !important;
+      transform: translateY(-1px) !important;
+    }
+    .header__cart-badge {
+      position: absolute !important;
+      top: -2px !important;
+      right: -2px !important;
+      background: var(--brand-terracotta, #e27d60) !important;
+      color: #ffffff !important;
+      font-size: 11px !important;
+      font-weight: 800 !important;
+      height: 20px !important;
+      min-width: 20px !important;
+      border-radius: 10px !important;
+      display: flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+      padding: 0 5px !important;
+      border: 2px solid #ffffff !important;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.15) !important;
+    }
+    .header__mobile-toggle {
+      display: none !important;
+      background: none !important;
+      border: none !important;
+      color: var(--brand-forest, #1B4D3E) !important;
+      cursor: pointer !important;
+      padding: 8px !important;
+    }
+    .mobile-nav-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.5);
+      backdrop-filter: blur(4px);
+      z-index: 1998;
+      display: none;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+    .mobile-nav-overlay.active {
+      display: block;
+      opacity: 1;
+    }
+    .mobile-nav-drawer {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 300px;
+      max-width: 85vw;
+      height: 100vh;
+      background: #ffffff;
+      box-shadow: 4px 0 24px rgba(0,0,0,0.15);
+      z-index: 1999;
+      transform: translateX(-100%);
+      transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+      display: flex;
+      flex-direction: column;
+    }
+    .mobile-nav-drawer.active {
+      transform: translateX(0);
+    }
+    .mobile-nav-header {
+      padding: 20px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid #f1f5f9;
+    }
+    .mobile-nav-links {
+      display: flex;
+      flex-direction: column;
+      padding: 16px 0;
+      overflow-y: auto;
+    }
+    .mobile-nav-item {
+      padding: 14px 24px;
+      font-size: 15px;
+      font-weight: 600;
+      color: #334155;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      transition: all 0.2s ease;
+    }
+    .mobile-nav-item:hover {
+      background: #f8fafc;
+      color: var(--brand-forest, #1B4D3E);
+    }
+    .mobile-nav-item.active {
+      background: var(--brand-forest, #1B4D3E) !important;
+      color: #ffffff !important;
+    }
+    @media (max-width: 1024px) {
+      .header__nav-desktop {
+        display: none !important;
+      }
+      .header__mobile-toggle {
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+      }
+      .header__account-text {
+        display: none !important;
+      }
+      .header__account-btn {
+        padding: 7px !important;
+        border-radius: 50% !important;
+        width: 36px !important;
+        height: 36px !important;
+        justify-content: center !important;
+      }
+    }
+
+  </style>
 </head>
 <body>
 
@@ -1674,7 +1938,6 @@
     🌿 Free Delivery on all prepaid orders above ₹500 • <span>Authentic Classical Ayurveda direct from Valaja</span> • Certified AYUSH Facility
   </div>
 
-<!-- Main Site Header -->
   <header class="header">
     <div class="header__container">
       <!-- Mobile Menu Toggle Button -->
@@ -1691,18 +1954,26 @@
         <img src="https://healinghastha.com/wp-content/uploads/2025/06/Healing-Hastha-logo.png" alt="Healing Hastha" class="header__logo-img" width="180" height="50" fetchpriority="high" decoding="async">
       </a>
 
-      <!-- Desktop Navigation links -->
+      <!-- Desktop Navigation Links (Capsule Pill Style) -->
       <nav class="header__nav-desktop">
         <a href="index.php" class="nav-link-custom">Home</a>
         <a href="our-products.php" class="nav-link-custom active">Products</a>
-        <a href="orders.php" class="nav-link-custom">Orders</a>
         <a href="our-story.php" class="nav-link-custom">Our Story</a>
         <a href="knowledge-hub.php" class="nav-link-custom">Knowledge Hub</a>
+        <a href="orders.php" class="nav-link-custom">Orders</a>
         <a href="contact-us.php" class="nav-link-custom">Contact</a>
       </nav>
 
-      <!-- Cart Button -->
+      <!-- Header Actions -->
       <div class="header__actions">
+        <!-- Account / Sign In Action -->
+        <a href="login.php" class="header__account-btn" id="headerUserBtn" title="Account / Sign In">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+            <circle cx="12" cy="7" r="4"></circle>
+          </svg>
+          <span class="header__account-text" id="headerUserName">Sign In</span>
+        </a>
         <button type="button" class="header__cart-btn" onclick="openCart()" aria-label="Shopping cart">
           <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <circle cx="9" cy="21" r="1"></circle>
@@ -1714,6 +1985,24 @@
       </div>
     </div>
   </header>
+
+  <!-- Mobile Nav Drawer -->
+  <div class="mobile-nav-overlay" id="mobileNavOverlay" onclick="closeMobileNav()"></div>
+  <aside class="mobile-nav-drawer" id="mobileNavDrawer" aria-label="Mobile Navigation Drawer">
+    <div class="mobile-nav-header">
+      <img src="https://healinghastha.com/wp-content/uploads/2025/06/Healing-Hastha-logo.png" alt="Healing Hastha" style="height: 38px;">
+      <button type="button" class="mobile-nav-close" onclick="closeMobileNav()" aria-label="Close Navigation" style="background:none; border:none; font-size:28px; cursor:pointer;">&times;</button>
+    </div>
+    <nav class="mobile-nav-links">
+      <a href="index.php" class="mobile-nav-item">🏠 Home</a>
+      <a href="our-products.php" class="mobile-nav-item active">🌿 Our Herbal Products</a>
+      <a href="our-story.php" class="mobile-nav-item">🩺 Our Story (Dr. Masthan)</a>
+      <a href="knowledge-hub.php" class="mobile-nav-item">📖 Knowledge Hub</a>
+      <a href="orders.php" class="mobile-nav-item">📦 My Orders</a>
+      <a href="contact-us.php" class="mobile-nav-item">📞 Contact Us</a>
+      <a href="login.php" class="mobile-nav-item" id="mobileAccountLink">👤 Sign In / Register</a>
+    </nav>
+  </aside>
 
   <!-- Mobile Nav Drawer -->
   <div class="mobile-nav-overlay" id="mobileNavOverlay" onclick="closeMobileNav()"></div>
@@ -2694,6 +2983,87 @@
         });
       });
     }
+  </script>
+
+
+  <!-- Unified Mobile Nav Drawer & Cart Controls -->
+  <script>
+    function openMobileNav() {
+      const drawer = document.getElementById('mobileNavDrawer');
+      const overlay = document.getElementById('mobileNavOverlay');
+      if (drawer) drawer.classList.add('active');
+      if (overlay) overlay.classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeMobileNav() {
+      const drawer = document.getElementById('mobileNavDrawer');
+      const overlay = document.getElementById('mobileNavOverlay');
+      if (drawer) drawer.classList.remove('active');
+      if (overlay) overlay.classList.remove('active');
+      document.body.style.overflow = '';
+    }
+
+    if (typeof window.openCart !== 'function') {
+      window.openCart = function() {
+        const drawer = document.getElementById('cartDrawer');
+        const overlay = document.getElementById('cartDrawerOverlay');
+        if (drawer && overlay) {
+          drawer.classList.add('active');
+          overlay.classList.add('active');
+          document.body.style.overflow = 'hidden';
+        } else {
+          window.location.href = 'our-products.php';
+        }
+      };
+    }
+    if (typeof window.closeCart !== 'function') {
+      window.closeCart = function() {
+        const drawer = document.getElementById('cartDrawer');
+        const overlay = document.getElementById('cartDrawerOverlay');
+        if (drawer) drawer.classList.remove('active');
+        if (overlay) overlay.classList.remove('active');
+        document.body.style.overflow = '';
+      };
+    }
+
+    function updateNavCartBadges() {
+      try {
+        const saved = localStorage.getItem('hh_cart') || localStorage.getItem('cart');
+        let count = 0;
+        if (saved) {
+          const items = JSON.parse(saved);
+          if (Array.isArray(items)) {
+            count = items.reduce((acc, item) => acc + (item.qty || item.quantity || 1), 0);
+          }
+        }
+        document.querySelectorAll('[data-cart-badge], .header__cart-badge').forEach(function(b) {
+          b.textContent = count;
+        });
+      } catch(e) {}
+    }
+
+    document.addEventListener('DOMContentLoaded', function() {
+      updateNavCartBadges();
+      const currentUser = localStorage.getItem('hh_user');
+      if (currentUser) {
+        try {
+          const user = JSON.parse(currentUser);
+          const headerName = document.getElementById('headerUserName');
+          const headerBtn = document.getElementById('headerUserBtn');
+          const mobLink = document.getElementById('mobileAccountLink');
+          const shortName = user.name ? user.name.split(' ')[0] : 'Account';
+          if (headerName) headerName.textContent = shortName;
+          if (headerBtn) {
+            headerBtn.title = 'Signed in as ' + (user.name || user.email);
+            headerBtn.href = 'orders.php';
+          }
+          if (mobLink) {
+            mobLink.innerHTML = '👤 ' + shortName + ' (Account)';
+            mobLink.href = 'orders.php';
+          }
+        } catch(e) {}
+      }
+    });
   </script>
 
 </body>
