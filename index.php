@@ -131,8 +131,17 @@
       margin-bottom: 1.25rem !important;
     }
     .hero__actions {
+      display: flex !important;
+      justify-content: flex-start !important;
+      align-items: center !important;
+      flex-wrap: wrap !important;
       margin-bottom: 1.5rem !important;
       gap: 0.85rem !important;
+    }
+    @media (max-width: 991px) {
+      .hero__actions {
+        justify-content: center !important;
+      }
     }
     .hero__btn-primary, .hero__btn-secondary {
       padding: 0.65rem 1.6rem !important;
