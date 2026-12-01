@@ -1199,11 +1199,11 @@
       -webkit-line-clamp: 2;
       -webkit-box-orient: vertical;
       overflow: hidden;
-      font-size: 12px;
+      font-size: 13.5px !important;
       color: #64748b;
-      line-height: 1.4;
-      margin-bottom: 6px;
-      min-height: 34px;
+      line-height: 1.5;
+      margin-bottom: 8px;
+      min-height: 41px;
     }
     .card-body {
       padding: 0 !important;
@@ -1246,12 +1246,12 @@
       border-top: 1px dashed #e8e3dc;
     }
     .current-price {
-      font-size: 20px;
+      font-size: 22px !important;
       font-weight: 800;
       color: var(--brand-forest, #1b4d3e);
     }
     .taxes-note {
-      font-size: 11px;
+      font-size: 12px !important;
       color: #78716c;
       white-space: nowrap;
     }
@@ -1270,12 +1270,12 @@
       justify-content: center;
       gap: 4px;
       padding: 0 8px;
-      height: 36px;
+      height: 38px;
       border-radius: 9px;
       background: #ffffff;
       border: 1.5px solid #cbd5e1;
       color: #334155;
-      font-size: 11.5px;
+      font-size: 13px !important;
       font-weight: 700;
       text-decoration: none;
       transition: all 0.2s ease;
@@ -1294,12 +1294,12 @@
       justify-content: center;
       gap: 5px;
       padding: 0 8px;
-      height: 36px;
+      height: 38px;
       border-radius: 9px;
       background: var(--brand-terracotta, #c06c52);
       border: none;
       color: #ffffff;
-      font-size: 11.5px;
+      font-size: 13px !important;
       font-weight: 700;
       cursor: pointer;
       transition: all 0.2s ease;
