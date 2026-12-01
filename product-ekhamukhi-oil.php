@@ -3849,7 +3849,6 @@
           <div class="pdp-price-box">
             <span class="pdp-original-price" style="text-decoration:line-through; color:#9ca3af; font-size:18px; margin-right:8px; font-weight:600;">₹8,000</span>
             <span class="pdp-sale-price">₹4,999</span>
-            <span class="pdp-tax-note"><strong>🚚 Free Express Delivery Included</strong></span>
           </div>
 
           <p class="pdp-short-desc">

@@ -2678,7 +2678,7 @@
             </p>
             <div class="price-row">
               <span class="current-price">₹599</span>
-              <span class="taxes-note">100ml • <strong>Free Delivery Included</strong></span>
+              <span class="taxes-note">100ml</span>
             </div>
             <div class="card-actions-hub">
               <div class="card-action-buttons">
@@ -2738,7 +2738,7 @@
             </p>
             <div class="price-row">
               <span class="current-price">₹99</span>
-              <span class="taxes-note">8ml Roll-on • Free Delivery on ₹500+</span>
+              <span class="taxes-note">8ml Roll-on</span>
             </div>
             <div class="card-actions-hub">
               <div class="card-action-buttons">
@@ -2806,7 +2806,7 @@
             </p>
             <div class="price-row">
               <span class="current-price">₹199</span>
-              <span class="taxes-note">50g Balm • Free Delivery on ₹500+</span>
+              <span class="taxes-note">50g Balm</span>
             </div>
             <div class="card-actions-hub">
               <div class="card-action-buttons">
@@ -2869,7 +2869,7 @@
             </p>
             <div class="price-row">
               <span class="current-price">₹750</span>
-              <span class="taxes-note">200g • <strong>Free Delivery Included</strong></span>
+              <span class="taxes-note">200g</span>
             </div>
             <div class="card-actions-hub">
               <div class="card-action-buttons">
@@ -2917,7 +2917,7 @@
             </p>
             <div class="price-row">
               <span class="current-price">₹199</span>
-              <span class="taxes-note">100ml • Free Delivery on ₹500+</span>
+              <span class="taxes-note">100ml</span>
             </div>
             <div class="card-actions-hub">
               <div class="card-action-buttons">
@@ -2964,7 +2964,7 @@
             </p>
             <div class="price-row">
               <span class="current-price">₹499</span>
-              <span class="taxes-note">60 Caps • Free Delivery on ₹500+</span>
+              <span class="taxes-note">60 Caps</span>
             </div>
             <div class="card-actions-hub">
               <div class="card-action-buttons">
@@ -3010,7 +3010,7 @@
             </p>
             <div class="price-row">
               <span class="current-price">₹4999</span>
-              <span class="taxes-note">30ml Dropper • Free Delivery</span>
+              <span class="taxes-note">30ml Dropper</span>
             </div>
             <div class="card-actions-hub">
               <div class="card-action-buttons">
@@ -3055,7 +3055,7 @@
             </p>
             <div class="price-row">
               <span class="current-price">₹50</span>
-              <span class="taxes-note">100ml • Free Delivery on ₹500+</span>
+              <span class="taxes-note">100ml</span>
             </div>
             <div class="card-actions-hub">
               <div class="card-action-buttons">

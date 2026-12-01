@@ -3936,7 +3936,6 @@
 
           <div class="pdp-price-box">
             <span class="pdp-sale-price">₹199</span>
-            <span class="pdp-tax-note">🚚 <strong>Free Delivery</strong> on orders above ₹500</span>
           </div>
 
           <p class="pdp-short-desc">

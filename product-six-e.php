@@ -4000,7 +4000,7 @@
 
           <div class="pdp-price-box">
             <span class="pdp-sale-price">₹499</span>
-            <span class="pdp-tax-note"><strong>60 Vegetarian Capsules • Free Delivery on orders above ₹500</strong></span>
+            <span class="pdp-tax-note"><strong>60 Vegetarian Capsules</strong></span>
           </div>
 
           <p class="pdp-short-desc">

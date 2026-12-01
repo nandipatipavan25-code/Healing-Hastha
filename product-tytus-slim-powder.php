@@ -4000,7 +4000,7 @@
 
           <div class="pdp-price-box">
             <span class="pdp-sale-price">₹750</span>
-            <span class="pdp-tax-note"><strong>120g Jar (Regular ₹1,179 • Save 36%) • Free Delivery Included</strong></span>
+            <span class="pdp-tax-note"><strong>120g Jar (Regular ₹1,179 • Save 36%)</strong></span>
           </div>
 
           <p class="pdp-short-desc">

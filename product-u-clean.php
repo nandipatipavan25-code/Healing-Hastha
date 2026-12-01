@@ -3998,7 +3998,7 @@
 
           <div class="pdp-price-box">
             <span class="pdp-sale-price">₹50</span>
-            <span class="pdp-tax-note"><strong>100ml Flip-Top Bottle • Free Delivery on orders above ₹500</strong></span>
+            <span class="pdp-tax-note"><strong>100ml Flip-Top Bottle</strong></span>
           </div>
 
           <p class="pdp-short-desc">
