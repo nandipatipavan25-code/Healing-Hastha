@@ -463,7 +463,7 @@
       display: flex;
       flex-direction: column;
       flex-grow: 1;
-      justify-content: space-between;
+      justify-content: flex-start;
     }
     .product-title {
       font-size: 21px !important;
@@ -509,7 +509,7 @@
       white-space: nowrap;
     }
     .card-actions-hub {
-      margin-top: auto;
+      margin-top: 0;
     }
     .card-action-buttons {
       display: grid;
