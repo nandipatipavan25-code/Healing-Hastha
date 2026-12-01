@@ -144,7 +144,22 @@
     }
     .hero__badge-card {
       width: clamp(72px, 7vw, 92px) !important;
-      padding: 0.65rem 0.35rem !important;
+      padding: 0.35rem 0.2rem !important;
+      background: transparent !important;
+      border: none !important;
+      box-shadow: none !important;
+    }
+    .founder__metric-card {
+      background: transparent !important;
+      border: none !important;
+      box-shadow: none !important;
+      border-radius: 0 !important;
+      padding: 1rem 0.75rem !important;
+      text-align: center !important;
+    }
+    .founder__metric-card:hover {
+      transform: none !important;
+      box-shadow: none !important;
     }
     .hero__badge-icon-wrapper {
       width: 38px !important;
@@ -839,15 +854,16 @@
     }
     /* Omnichannel Pharmacy & Online Platforms Trust Ribbon */
     .omnichannel-trust-ribbon {
-      background: #ffffff;
-      border: 1px solid #e8e2d9;
-      border-radius: 16px;
-      padding: 20px 28px;
+      background: transparent;
+      border: none;
+      border-bottom: 1px solid #e8e2d9;
+      border-radius: 0;
+      padding: 0 0 20px 0;
       margin-top: 0;
-      margin-bottom: 24px;
+      margin-bottom: 22px;
       position: relative;
       z-index: 20;
-      box-shadow: 0 4px 18px rgba(0, 0, 0, 0.04);
+      box-shadow: none;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -923,11 +939,11 @@
     }
 
     .founder-bio-card {
-      background: #ffffff;
-      border-radius: 18px;
-      border: 1px solid #e2e8f0;
-      box-shadow: 0 10px 30px rgba(27, 77, 62, 0.06);
-      padding: 38px 44px;
+      background: transparent;
+      border-radius: 0;
+      border: none;
+      box-shadow: none;
+      padding: 16px 0;
       display: grid;
       grid-template-columns: 220px 1fr;
       gap: 36px;
@@ -1154,18 +1170,19 @@
       }
     }
     .faq-card {
-      background: #faf8f5;
-      border: 1px solid #e8e2d9;
-      border-radius: 14px;
-      padding: 24px 26px;
+      background: transparent;
+      border: none;
+      border-bottom: 1px solid #e8e2d9;
+      border-radius: 0;
+      padding: 18px 8px;
       transition: all 0.2s ease;
       display: flex;
       flex-direction: column;
     }
     .faq-card:hover {
-      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.05);
-      border-color: #cbd5e1;
-      transform: translateY(-2px);
+      box-shadow: none;
+      border-color: var(--brand-terracotta, #c06c52);
+      transform: none;
     }
     .faq-card h4 {
       font-family: var(--font-heading, 'Playfair Display', serif);
@@ -4800,6 +4817,19 @@
         }
       });
     }
+
+    function switchCardImage(productId, imgUrl, btnEl) {
+      const img = document.getElementById('card-img-' + productId);
+      if (img) {
+        img.src = imgUrl;
+      }
+      if (btnEl && btnEl.parentElement) {
+        const siblings = btnEl.parentElement.querySelectorAll('.card-mini-thumb');
+        siblings.forEach(s => { s.style.borderColor = '#cbd5e1'; });
+        btnEl.style.borderColor = 'var(--brand-terracotta, #c86d51)';
+      }
+    }
+    window.switchCardImage = switchCardImage;
 
     window.filterByCondition = function(cat, label, btnElement) {
       conditionPills.forEach(p => p.classList.remove('active'));

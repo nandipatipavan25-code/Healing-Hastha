@@ -3159,7 +3159,228 @@
   color: #fed7aa !important;
 }
 
-</style>
+
+    /* ================= PDP DEDICATED FAQ & CTA SECTIONS ================= */
+    .pdp-faq-section {
+      background: #fdfaf6;
+      padding: 64px 0;
+      border-top: 1px solid #ede8e1;
+    }
+    .pdp-faq-header {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 38px auto;
+    }
+    .pdp-faq-eyebrow {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--brand-terracotta, #c06c52);
+      background: #fdf2ee;
+      padding: 4px 12px;
+      border-radius: 20px;
+      margin-bottom: 10px;
+    }
+    .pdp-faq-header h2 {
+      font-family: var(--font-heading, 'Playfair Display', Georgia, serif);
+      font-size: clamp(24px, 3vw, 32px);
+      color: var(--brand-forest, #1b4d3e);
+      margin: 0 0 10px 0;
+      font-weight: 700;
+    }
+    .pdp-faq-header p {
+      font-size: 14.5px;
+      color: #64748b;
+      margin: 0;
+      line-height: 1.6;
+    }
+    .pdp-faq-list {
+      max-width: 860px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .pdp-faq-item {
+      background: #ffffff;
+      border: 1px solid #e8e2d9;
+      border-radius: 14px;
+      overflow: hidden;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .pdp-faq-item.open {
+      border-color: var(--brand-forest, #1b4d3e);
+      box-shadow: 0 6px 20px rgba(27, 77, 62, 0.06);
+    }
+    .pdp-faq-question {
+      width: 100%;
+      background: none;
+      border: none;
+      padding: 18px 22px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      text-align: left;
+      cursor: pointer;
+      font-family: var(--font-body, 'Manrope', sans-serif);
+      font-size: 15.5px;
+      font-weight: 700;
+      color: var(--brand-forest, #1b4d3e);
+    }
+    .pdp-faq-icon {
+      flex-shrink: 0;
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: #f1ede7;
+      color: var(--brand-forest, #1b4d3e);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+      font-weight: 700;
+      transition: transform 0.25s ease, background 0.25s ease, color 0.25s ease;
+    }
+    .pdp-faq-item.open .pdp-faq-icon {
+      background: var(--brand-forest, #1b4d3e);
+      color: #ffffff;
+      transform: rotate(45deg);
+    }
+    .pdp-faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease, padding 0.3s ease;
+      padding: 0 22px;
+    }
+    .pdp-faq-item.open .pdp-faq-answer {
+      max-height: 320px;
+      padding: 0 22px 18px 22px;
+    }
+    .pdp-faq-answer p {
+      margin: 0;
+      font-size: 14px;
+      color: #475569;
+      line-height: 1.65;
+    }
+
+    /* Strategic PDP CTA Section */
+    .pdp-cta-section {
+      background: #faf8f5;
+      padding: 20px 0 68px 0;
+    }
+    .pdp-cta-banner {
+      background: linear-gradient(135deg, #1b4d3e 0%, #0f3329 100%);
+      border-radius: 22px;
+      padding: 48px 40px;
+      text-align: center;
+      color: #ffffff;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 18px 44px rgba(15, 51, 41, 0.22);
+    }
+    .pdp-cta-eyebrow {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      color: #fed7aa;
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 5px 14px;
+      border-radius: 9999px;
+      margin-bottom: 14px;
+    }
+    .pdp-cta-banner h2 {
+      font-family: var(--font-heading, 'Playfair Display', Georgia, serif);
+      font-size: clamp(26px, 3.4vw, 36px);
+      font-weight: 700;
+      color: #ffffff !important;
+      margin: 0 0 12px 0;
+      line-height: 1.25;
+    }
+    .pdp-cta-banner p {
+      max-width: 640px;
+      margin: 0 auto 26px auto;
+      font-size: 15.5px;
+      color: #e2e8f0;
+      line-height: 1.65;
+    }
+    .pdp-cta-actions {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-bottom: 22px;
+    }
+    .btn-pdp-cta-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 13px 28px;
+      border-radius: 9999px;
+      background: var(--brand-terracotta, #c06c52);
+      color: #ffffff;
+      font-size: 14.5px;
+      font-weight: 700;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      box-shadow: 0 6px 20px rgba(192, 108, 82, 0.35);
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+    .btn-pdp-cta-primary:hover {
+      background: #a8563d;
+      transform: translateY(-2px);
+      color: #ffffff;
+    }
+    .btn-pdp-cta-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 26px;
+      border-radius: 9999px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1.5px solid rgba(255, 255, 255, 0.4);
+      color: #ffffff;
+      font-size: 14.5px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: background 0.2s ease, transform 0.2s ease;
+    }
+    .btn-pdp-cta-secondary:hover {
+      background: rgba(255, 255, 255, 0.2);
+      transform: translateY(-2px);
+      color: #ffffff;
+    }
+    .pdp-cta-trust-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: #cbd5e1;
+    }
+    @media (max-width: 640px) {
+      .pdp-cta-banner {
+        padding: 34px 20px;
+      }
+      .pdp-faq-question {
+        padding: 15px 16px;
+        font-size: 14.5px;
+      }
+      .pdp-faq-item.open .pdp-faq-answer {
+        padding: 0 16px 16px 16px;
+      }
+    }
+
+  </style>
 <style id="unified-navbar-styles">
 
     /* ==========================================================
@@ -4351,6 +4572,97 @@
     </div>
   </section>
 
+  
+  <!-- Dedicated Product FAQ Section -->
+  <section class="pdp-faq-section" id="pdp-faqs">
+    <div class="hh-container">
+      <div class="pdp-faq-header">
+        <span class="pdp-faq-eyebrow">Common Customer Queries</span>
+        <h2>Frequently Asked Questions</h2>
+        <p>Everything you need to know about usage, purity, batch authenticity, and Ayurvedic consultation for this formulation.</p>
+      </div>
+
+      <div class="pdp-faq-list">
+        <div class="pdp-faq-item open">
+          <button type="button" class="pdp-faq-question" onclick="togglePdpFaq(this)">
+            <span>1. Are Healing Hastha formulations 100% natural and free from harsh chemicals?</span>
+            <span class="pdp-faq-icon">+</span>
+          </button>
+          <div class="pdp-faq-answer">
+            <p>Yes. Every formulation is crafted by Dr. B. Masthan Yadav using 100% natural botanicals and classical Ayurvedic herbs at our AYUSH-licensed facility, without mineral oil, liquid paraffin, or synthetic fillers.</p>
+          </div>
+        </div>
+
+        <div class="pdp-faq-item">
+          <button type="button" class="pdp-faq-question" onclick="togglePdpFaq(this)">
+            <span>2. How long does it take to notice results with regular use?</span>
+            <span class="pdp-faq-icon">+</span>
+          </button>
+          <div class="pdp-faq-answer">
+            <p>While fast-acting topical formulations provide soothing comfort quickly, consistent daily application or usage as directed in the "How to Use" tab for 3–4 weeks supports deeper, long-lasting Ayurvedic balance.</p>
+          </div>
+        </div>
+
+        <div class="pdp-faq-item">
+          <button type="button" class="pdp-faq-question" onclick="togglePdpFaq(this)">
+            <span>3. How can I verify that my product is an authentic Healing Hastha batch?</span>
+            <span class="pdp-faq-icon">+</span>
+          </button>
+          <div class="pdp-faq-answer">
+            <p>Every unit dispatched from our official website, Amazon Brand Store, Apollo Pharmacy, or MedPlus carries a tamper-evident seal and our official Healing Hastha batch authentication hologram.</p>
+          </div>
+        </div>
+
+        <div class="pdp-faq-item">
+          <button type="button" class="pdp-faq-question" onclick="togglePdpFaq(this)">
+            <span>4. What are the delivery charges and dispatch timelines?</span>
+            <span class="pdp-faq-icon">+</span>
+          </button>
+          <div class="pdp-faq-answer">
+            <p>We offer Free Delivery on all prepaid orders above ₹500 directly from our facility. Orders are typically dispatched within 24–48 business hours with live tracking updates.</p>
+          </div>
+        </div>
+
+        <div class="pdp-faq-item">
+          <button type="button" class="pdp-faq-question" onclick="togglePdpFaq(this)">
+            <span>5. Can I speak with an Ayurvedic physician before ordering?</span>
+            <span class="pdp-faq-icon">+</span>
+          </button>
+          <div class="pdp-faq-answer">
+            <p>Yes! You can reach our in-house Ayurvedic clinical team for complimentary guidance on product suitability and personalized dosage routines via our Contact page or +91 94943 00800.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Strategic High-Converting CTA Section -->
+  <section class="pdp-cta-section">
+    <div class="hh-container">
+      <div class="pdp-cta-banner">
+        <span class="pdp-cta-eyebrow">🌿 30+ Years Clinical Heritage • AYUSH Certified</span>
+        <h2>Ready to Begin Your Natural Healing Routine?</h2>
+        <p>Order fresh batches directly from Dr. B. Masthan Yadav's AYUSH-licensed facility with complimentary Ayurvedic guidance and free delivery on orders above ₹500.</p>
+        <div class="pdp-cta-actions">
+          <a href="#top" onclick="window.scrollTo({top: 0, behavior: 'smooth'}); return false;" class="btn-pdp-cta-primary">
+            <span>Order This Formulation Now</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+          </a>
+          <a href="contact-us.php" class="btn-pdp-cta-secondary">
+            <span>Consult Ayurvedic Doctor</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </a>
+        </div>
+        <div class="pdp-cta-trust-row">
+          <span>✓ 100% Natural Herbs</span>
+          <span>✓ Fresh Clinic Batch</span>
+          <span>✓ Free Delivery ₹500+</span>
+          <span>✓ Zero Mineral Oil</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <footer class="site-footer">
     <div class="hh-container">
       <div class="footer-grid-exact">
@@ -4881,5 +5193,17 @@
     });
   </script>
 
+  <script>
+
+    function togglePdpFaq(btn) {
+      const item = btn.closest('.pdp-faq-item');
+      if (!item) return;
+      const wasOpen = item.classList.contains('open');
+      document.querySelectorAll('.pdp-faq-item').forEach(el => el.classList.remove('open'));
+      if (!wasOpen) item.classList.add('open');
+    }
+    window.togglePdpFaq = togglePdpFaq;
+
+  </script>
 </body>
 </html>

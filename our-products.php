@@ -1011,6 +1011,458 @@
         grid-template-columns: 1fr;
       }
     }
+
+    /* Catalog Section Custom Controls & Card Styles */
+    .catalog-controls-section {
+      background: #faf8f5;
+      padding: 36px 0 20px 0;
+      border-top: 1px solid #ede8e1;
+    }
+    .catalog-filter-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    .filter-pills-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .filter-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 16px;
+      border-radius: 9999px;
+      border: 1px solid #dcd7cf;
+      background: #ffffff;
+      color: #334155;
+      font-size: 13.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .filter-pill:hover:not(.active) {
+      border-color: var(--brand-forest, #1b4d3e);
+      color: var(--brand-forest, #1b4d3e);
+      background: #f8faf8;
+      transform: translateY(-1px);
+    }
+    .filter-pill.active {
+      background: var(--brand-forest, #1b4d3e) !important;
+      border-color: var(--brand-forest, #1b4d3e) !important;
+      color: #ffffff !important;
+      box-shadow: 0 4px 14px rgba(27, 77, 62, 0.25) !important;
+      transform: translateY(-1px);
+    }
+    .filter-pill .pill-count {
+      font-size: 11px;
+      padding: 1px 6px;
+      border-radius: 10px;
+      background: rgba(0, 0, 0, 0.08);
+      transition: all 0.2s ease;
+    }
+    .filter-pill.active .pill-count {
+      background: rgba(255, 255, 255, 0.25);
+      color: #ffffff;
+    }
+    .condition-quick-pill {
+      cursor: pointer;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 12px;
+      border-radius: 20px;
+      transition: all 0.2s ease;
+    }
+    .condition-quick-pill:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    }
+    .condition-quick-pill.active {
+      background: var(--brand-forest, #1b4d3e) !important;
+      color: #ffffff !important;
+      border-color: var(--brand-forest, #1b4d3e) !important;
+      box-shadow: 0 2px 10px rgba(27, 77, 62, 0.25) !important;
+      transform: translateY(-1px);
+    }
+    .search-input-wrap {
+      position: relative;
+      min-width: 280px;
+    }
+    .search-input-wrap .search-icon {
+      position: absolute;
+      left: 14px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: #94a3b8;
+    }
+    .search-input {
+      width: 100%;
+      padding: 9px 16px 9px 40px;
+      border-radius: 9999px;
+      border: 1px solid #dcd7cf;
+      background: #ffffff;
+      font-size: 13.5px;
+      outline: none;
+      transition: border-color 0.2s ease;
+    }
+    .search-input:focus {
+      border-color: var(--brand-forest, #1b4d3e);
+      box-shadow: 0 0 0 3px rgba(27, 77, 62, 0.1);
+    }
+
+    /* Products Grid Section - Compact & Unified Product Cards */
+    .products-grid-section {
+      background: #faf8f5;
+      padding: 10px 0 36px 0;
+    }
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+    @media (max-width: 992px) {
+      .products-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 14px;
+      }
+    }
+    @media (max-width: 580px) {
+      .products-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+    }
+    .product-card {
+      background: #ffffff;
+      border-radius: 16px;
+      border: 1px solid #ede8e1;
+      padding: 13px 13px 11px 13px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.03);
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+      box-sizing: border-box;
+      height: 100%;
+    }
+    .product-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 14px 30px rgba(27, 77, 62, 0.1);
+      border-color: var(--brand-forest, #1b4d3e);
+    }
+    .card-media-box {
+      display: block !important;
+      margin-bottom: 8px;
+    }
+    .card-media-link {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #fbf9f6;
+      border-radius: 12px;
+      overflow: hidden;
+      aspect-ratio: 1 / 1;
+      padding: 8px;
+      text-decoration: none;
+      border: 1px solid #f1ede7;
+      transition: all 0.28s ease;
+      position: relative;
+    }
+    .card-media-link img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .product-card:hover .card-media-link img {
+      transform: scale(1.06);
+    }
+    .card-mini-gallery-strip {
+      display: flex !important;
+      align-items: center;
+      justify-content: space-between;
+      padding: 4px 2px 0 2px;
+    }
+    .card-mini-thumb {
+      cursor: pointer;
+      border-radius: 6px;
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+    .card-mini-thumb:hover {
+      transform: scale(1.1);
+    }
+    .product-tagline {
+      display: -webkit-box !important;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      font-size: 12px;
+      color: #64748b;
+      line-height: 1.4;
+      margin-bottom: 6px;
+      min-height: 34px;
+    }
+    .card-body {
+      padding: 0 !important;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+      justify-content: space-between;
+    }
+    .product-title {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--brand-forest, #1b4d3e);
+      margin: 4px 0 6px 0;
+      line-height: 1.3;
+      font-family: var(--font-display, serif);
+      min-height: 42px;
+      display: flex;
+      align-items: center;
+    }
+    .product-title a {
+      color: inherit;
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+    .product-title a:hover {
+      color: var(--brand-terracotta, #c86d51);
+    }
+    .price-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 6px;
+      margin-top: auto;
+      margin-bottom: 8px;
+      padding-top: 8px;
+      border-top: 1px dashed #e8e3dc;
+    }
+    .current-price {
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--brand-forest, #1b4d3e);
+    }
+    .taxes-note {
+      font-size: 11px;
+      color: #78716c;
+      white-space: nowrap;
+    }
+    .card-actions-hub {
+      margin-top: auto;
+    }
+    .card-action-buttons {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
+      margin-bottom: 0;
+    }
+    .btn-view-product {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      padding: 0 8px;
+      height: 36px;
+      border-radius: 9px;
+      background: #ffffff;
+      border: 1.5px solid #cbd5e1;
+      color: #334155;
+      font-size: 11.5px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: all 0.2s ease;
+      white-space: nowrap;
+      box-sizing: border-box;
+    }
+    .btn-view-product:hover {
+      border-color: var(--brand-forest, #1b4d3e);
+      color: var(--brand-forest, #1b4d3e);
+      background: #f8fafc;
+    }
+    .btn-add-cart-primary,
+    .btn-card-add-cart {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      padding: 0 8px;
+      height: 36px;
+      border-radius: 9px;
+      background: var(--brand-terracotta, #c06c52);
+      border: none;
+      color: #ffffff;
+      font-size: 11.5px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      box-shadow: 0 3px 10px rgba(192, 108, 82, 0.25);
+      white-space: nowrap;
+      text-decoration: none;
+      box-sizing: border-box;
+    }
+    .btn-add-cart-primary:hover,
+    .btn-card-add-cart:hover {
+      background: var(--brand-terracotta-dark, #a8543b);
+      transform: translateY(-1px);
+      box-shadow: 0 5px 14px rgba(192, 108, 82, 0.35);
+    }
+    .btn-add-cart-primary.in-cart {
+      background: var(--brand-forest, #1b4d3e);
+      color: #ffffff;
+    }
+    
+    /* Retailer Channel Strip */
+    .retail-channels-box {
+      background: #fafaf9;
+      border: 1px solid #e7e5e4;
+      border-radius: 9px;
+      padding: 5px 8px;
+      margin-top: 6px;
+      min-height: 46px;
+      box-sizing: border-box;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .retail-channels-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 3px;
+      gap: 4px;
+    }
+    .retail-channels-title {
+      font-size: 10px;
+      font-weight: 700;
+      color: #57534e;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      white-space: nowrap;
+    }
+    .btn-where-to-buy-link {
+      font-size: 10px;
+      color: var(--brand-terracotta, #c06c52);
+      font-weight: 700;
+      text-decoration: underline;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 0;
+      white-space: nowrap;
+    }
+    .retail-buttons-group {
+      display: flex;
+      flex-wrap: nowrap;
+      gap: 4px;
+      width: 100%;
+    }
+    .btn-retailer-chip {
+      flex: 1 1 0;
+      min-width: 0;
+      padding: 3px 6px;
+      border-radius: 6px;
+      font-size: 10px;
+      font-weight: 700;
+      text-decoration: none;
+      text-align: center;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 3px;
+      border: 1px solid transparent;
+      transition: all 0.2s ease;
+      white-space: nowrap;
+      height: 24px;
+      box-sizing: border-box;
+      overflow: hidden;
+    }
+    .btn-retailer-chip.apollo span.chip-brand-name,
+    .btn-retailer-chip.medplus span.chip-brand-name,
+    .btn-retailer-chip.amazon span.chip-brand-name {
+      display: none;
+    }
+    .btn-retailer-chip img.chip-logo {
+      height: 14px;
+      width: auto;
+      max-width: 58px;
+      object-fit: contain;
+      display: block;
+      margin: 0 auto;
+      flex-shrink: 0;
+    }
+    .btn-retailer-chip.apollo {
+      background: #e6f6f4;
+      color: #0f3a30;
+      border-color: #99f6e4;
+    }
+    .btn-retailer-chip.apollo:hover {
+      background: #027668;
+      color: #ffffff;
+      border-color: #027668;
+    }
+    .btn-retailer-chip.medplus {
+      background: #fde8e8;
+      color: #881337;
+      border-color: #fecaca;
+    }
+    .btn-retailer-chip.medplus:hover {
+      background: #e53935;
+      color: #ffffff;
+      border-color: #e53935;
+    }
+    .btn-retailer-chip.amazon {
+      background: #fffbeb;
+      color: #78350f;
+      border-color: #fde68a;
+    }
+    .btn-retailer-chip.amazon:hover {
+      background: #111827;
+      color: #fbbf24;
+      border-color: #111827;
+    }
+    .btn-retailer-chip.direct-only {
+      background: #f0fdf4;
+      color: #166534;
+      border-color: #bbf7d0;
+      width: 100%;
+    }
+    .delivery-options-trigger {
+      font-size: 11.5px;
+      color: #64748b;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 8px;
+      border-top: 1px dashed #e2e8f0;
+    }
+
+    
+
+    /* Products Grid: 3 Equal Columns on Desktop */
+    .products-grid {
+      display: grid !important;
+      grid-template-columns: repeat(3, 1fr) !important;
+      gap: 18px !important;
+      width: 100% !important;
+      margin-bottom: 40px;
+    }
+    @media (max-width: 992px) {
+      .products-grid {
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 14px !important;
+      }
+    }
+    @media (max-width: 580px) {
+      .products-grid {
+        grid-template-columns: 1fr !important;
+        gap: 12px !important;
+      }
+    }
+
   </style>
 </head>
 <body>
@@ -1113,375 +1565,530 @@
 
       </div>
 
-      <!-- Category Filter Pills Bar -->
-      <div class="products-page__filters" id="categoryFilters">
-        <button type="button" class="filter-btn-pill active" data-filter="all">
-          <span>All Formulations</span>
-          <span class="pill-badge">8</span>
-        </button>
-        <button type="button" class="filter-btn-pill" data-filter="pain-relief">
-          <span>Pain & Joint Relief</span>
-          <span class="pill-badge">3</span>
-        </button>
-        <button type="button" class="filter-btn-pill" data-filter="vitality">
-          <span>Vitality & Wellness</span>
-          <span class="pill-badge">2</span>
-        </button>
-        <button type="button" class="filter-btn-pill" data-filter="hair-skin">
-          <span>Hair & Skincare</span>
-          <span class="pill-badge">2</span>
-        </button>
-        <button type="button" class="filter-btn-pill" data-filter="hygiene">
-          <span>Hygiene</span>
-          <span class="pill-badge">1</span>
-        </button>
+      <!-- Category Filter Pills Bar (Matched to Home Page) -->
+      <div style="margin-bottom: 22px;">
+        <div class="catalog-filter-bar">
+        <div class="filter-pills-group" id="filterPills">
+          <button type="button" class="filter-pill active" data-filter="all">
+            All Products <span class="pill-count">8</span>
+          </button>
+          <button type="button" class="filter-pill apollo-filter" data-filter="apollo">
+            <img src="apollo_pharmacy_logo.png" alt="Apollo" class="filter-pill-icon">
+            <span>Apollo Pharmacy</span>
+            <span class="pill-count">2</span>
+          </button>
+          <button type="button" class="filter-pill medplus-filter" data-filter="medplus">
+            <img src="medplus_logo.jpg" alt="MedPlus" class="filter-pill-icon">
+            <span>MedPlus</span>
+            <span class="pill-count">2</span>
+          </button>
+          <button type="button" class="filter-pill amazon-filter" data-filter="amazon">
+            <img src="Amazon_logo.svg" alt="Amazon" class="filter-pill-icon">
+            <span>Amazon</span>
+            <span class="pill-count">2</span>
+          </button>
+          <button type="button" class="filter-pill" data-filter="pain">
+            Pain Care
+          </button>
+          <button type="button" class="filter-pill" data-filter="sleep">
+            Sleep &amp; Stress
+          </button>
+          <button type="button" class="filter-pill" data-filter="skin">
+            Skin &amp; Hair
+          </button>
+        </div>
+
+        <div class="search-input-wrap">
+          <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input type="text" class="search-input" id="catalogSearch" placeholder="Search remedy, oil, or condition...">
+        </div>
+        <!-- Quick Problem-Solving Condition Filter Strip -->
+        <div class="symptom-quick-strip" style="display:flex; align-items:center; flex-wrap:wrap; gap:8px; margin-top:14px; padding-top:14px; border-top:1px dashed #e2e8f0;">
+          <span style="font-size:12px; font-weight:800; color:#1c1917; text-transform:uppercase; letter-spacing:0.04em;">What does your body need?</span>
+          <button type="button" class="condition-quick-pill" onclick="filterByCondition('pain', 'Joint & Knee Pain', this)" style="background:#f0fdf4; color:#1b4d3e; border:1px solid #bbf7d0;">🦵 Joint &amp; Knee Pain</button>
+          <button type="button" class="condition-quick-pill" onclick="filterByCondition('sleep', 'Headache & Snoring', this)" style="background:#eff6ff; color:#1e40af; border:1px solid #bfdbfe;">⚡ Headache &amp; Snoring</button>
+          <button type="button" class="condition-quick-pill" onclick="filterByCondition('sleep', 'Neck & Shoulder Discomfort', this)" style="background:#fef3c7; color:#92400e; border:1px solid #fde68a;">💆 Neck &amp; Shoulder Discomfort</button>
+          <button type="button" class="condition-quick-pill" onclick="filterByCondition('skin', 'Hair Fall & Dandruff', this)" style="background:#f0fdf4; color:#1b4d3e; border:1px solid #bbf7d0;">🌱 Hair Fall &amp; Dandruff</button>
+          <button type="button" class="condition-quick-pill" onclick="filterByCondition('wellness', 'Fatigue & Low Stamina', this)" style="background:#eff6ff; color:#1e40af; border:1px solid #bfdbfe;">⚡ Fatigue &amp; Low Stamina</button>
+          <button type="button" class="condition-quick-pill" onclick="filterByCondition('wellness', 'Metabolism & Bloating', this)" style="background:#fef3c7; color:#92400e; border:1px solid #fde68a;">🔥 Metabolism &amp; Bloating</button>
+          <button type="button" class="condition-quick-pill" onclick="filterByCondition('skin', 'Sun Tanning & Dullness', this)" style="background:#fdf2f8; color:#9d174d; border:1px solid #fbcfe8;">✨ Sun Tanning &amp; Facial Glow</button>
+          <button type="button" class="condition-quick-pill" onclick="filterByCondition('wellness', 'Hand Sanitizing', this)" style="background:#f0fdf4; color:#1b4d3e; border:1px solid #bbf7d0;">🦠 99.9% Antiseptic Defense</button>
+        </div>
+      </div>
       </div>
 
-      <!-- Products Grid -->
-      <div class="products-grid-catalog" id="productsCatalogGrid">
-        
-        <!-- Product 1: Dr. MAYA Pain Relief Oil -->
-        <article class="catalog-product-card" data-category="pain-relief" data-id="2305">
-          <div class="card-top-badges">
-            <span class="badge-category">Herbal Products</span>
-          </div>
-          <a href="product-dr-maya-pain-relief-oil.php" class="card-media" aria-label="View Dr. MAYA Pain Relief Oil">
-            <img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-1-1024x1024.webp" alt="Dr. MAYA Pain Relief Oil" loading="lazy">
-          </a>
-          <div class="card-info">
-            <div class="card-rating-row">
-              <div class="card-stars">
-                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+      <!-- Products Grid (Matched to Home Page) -->
+      <div class="products-grid" id="productsGrid">
+
+        <!-- ================= PRODUCT 1: Dr. MAYA Pain Relief Oil ================= -->
+        <div class="product-card" data-id="2305" data-category="pain" data-retailers="amazon" data-name="dr maya pain relief oil">
+          <div class="card-media-box">
+            <a href="product-dr-maya.php" class="card-media-link" aria-label="View Dr. MAYA Pain Relief Oil">
+              <img id="card-img-2305" src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-1-1024x1024.webp" alt="Dr. MAYA Pain Relief Oil" loading="lazy">
+            </a>
+            <div class="card-mini-gallery-strip" style="display:flex; align-items:center; justify-content:space-between; padding:6px 10px 0 10px; margin-top:4px;">
+              <div style="display:flex; gap:6px;">
+                <button type="button" class="card-mini-thumb" onclick="switchCardImage(2305, 'https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-1.webp', this)" onmouseenter="switchCardImage(2305, 'https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-1.webp', this)" title="Bottle & Box" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid var(--brand-terracotta, #c86d51); background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-1.webp" alt="Bottle & Box" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
+                <button type="button" class="card-mini-thumb" onclick="switchCardImage(2305, 'https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-2.webp', this)" onmouseenter="switchCardImage(2305, 'https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-2.webp', this)" title="Herbs & Purity" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-2.webp" alt="Herbs & Purity" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
+                <button type="button" class="card-mini-thumb" onclick="switchCardImage(2305, 'https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-3.webp', this)" onmouseenter="switchCardImage(2305, 'https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-3.webp', this)" title="Deep Joint Action" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-3.webp" alt="Deep Joint Action" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
+                <button type="button" class="card-mini-thumb" onclick="switchCardImage(2305, 'https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-5.webp', this)" onmouseenter="switchCardImage(2305, 'https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-5.webp', this)" title="Massage Method" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-5.webp" alt="Massage Method" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
               </div>
-              <span class="card-reviews-count">(5 Reviews)</span>
+              <a href="product-dr-maya.php#tab-gallery" style="font-size:11px; font-weight:800; color:var(--brand-forest); text-decoration:none; background:#f1f5f9; padding:2px 8px; border-radius:12px; white-space:nowrap;" title="View all 14 authentic photos">📷 14 Photos</a>
             </div>
-            <h3 class="card-title">
-              <a href="product-dr-maya-pain-relief-oil.php">Dr. MAYA Pain Relief Oil</a>
+          </div>
+          <div class="card-body">
+            <div class="rating-row"><div class="rating-stars" style="color: #e27d60; letter-spacing: 2px;">★★★★★</div></div>
+            <div style="display:flex; flex-wrap:wrap; gap:4px; margin: 4px 0 6px 0;">
+              <span style="font-size:10.5px; font-weight:700; color:#1b4d3e; background:#f0fdf4; border:1px solid #bbf7d0; padding:1px 6px; border-radius:4px;">Joint &amp; Knee Pain</span>
+              <span style="font-size:10.5px; font-weight:700; color:#1e40af; background:#eff6ff; border:1px solid #bfdbfe; padding:1px 6px; border-radius:4px;">Arthritis Stiffness</span>
+              <span style="font-size:10.5px; font-weight:700; color:#92400e; background:#fef3c7; border:1px solid #fde68a; padding:1px 6px; border-radius:4px;">Backache &amp; Sciatica</span>
+            </div>
+            <h3 class="product-title">
+              <a href="product-dr-maya.php">Dr. MAYA Pain Relief Oil</a>
             </h3>
-            <p class="card-desc">
+            <p class="product-tagline">
               An Ayurvedic herbal massage oil formulated to provide soothing relief from everyday back, neck, shoulder, knee and muscle aches. Its non-sticky, non-greasy formula makes application easy.
             </p>
-            <div class="card-pricing-row">
-              <span class="card-price-current">₹599</span>
-              <span class="card-delivery-note">✓ Free Delivery</span>
+            <div class="price-row">
+              <span class="current-price">₹599</span>
+              <span class="taxes-note">100ml • <strong>Free Delivery Included</strong></span>
             </div>
-            <div class="card-buttons-row">
-              <a href="product-dr-maya-pain-relief-oil.php" class="btn-card-view">
-                <span>View Details</span>
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-              </a>
-              <button type="button" class="btn-card-add" onclick="addToCart(2305, 'Dr. MAYA Pain Relief Oil', 599, 'https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-1-1024x1024.webp')">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
-                <span>Add to Cart</span>
-              </button>
-            </div>
-          </div>
-        </article>
-
-        <!-- Product 2: Relx Oil -->
-        <article class="catalog-product-card" data-category="pain-relief" data-id="736">
-          <div class="card-top-badges">
-            <span class="badge-category">Herbal Products</span>
-          </div>
-          <a href="product-relx-oil.php" class="card-media" aria-label="View Relx Oil">
-            <img src="https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-12-1024x1024.webp" alt="Relx Oil" loading="lazy">
-          </a>
-          <div class="card-info">
-            <div class="card-rating-row">
-              <div class="card-stars">
-                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <div class="card-actions-hub">
+              <div class="card-action-buttons">
+                <a href="product-dr-maya.php" class="btn-view-product">
+                  <span>View Product</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+                <button type="button" class="btn-add-cart-primary" onclick="addToCart(2305, 'Dr. MAYA Pain Relief Oil', 599, 'https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-1-1024x1024.webp')">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+                  <span>Add to Cart</span>
+                </button>
               </div>
-              <span class="card-reviews-count">(5 Reviews)</span>
+              <div class="retail-channels-box">
+                <div class="retail-channels-header">
+                  <span class="retail-channels-title">Available At:</span>
+                  <button type="button" class="btn-where-to-buy-link" onclick="openWhereToBuy(2305)">Delivery ▾</button>
+                </div>
+                <div class="retail-buttons-group">
+                  <a href="https://www.amazon.in/dp/B0HMWXMLBF" target="_blank" rel="noopener noreferrer" class="btn-retailer-chip amazon" title="Buy on Amazon" aria-label="Buy on Amazon">
+                    <img src="Amazon_logo.svg" alt="Amazon" class="chip-logo amazon-chip-logo">
+                    <span class="chip-brand-name">Amazon</span>
+                  </a>
+                </div>
+              </div>
             </div>
-            <h3 class="card-title">
-              <a href="product-relx-oil.php">Relx Oil Roll-On</a>
+          </div>
+        </div>
+
+        <!-- ================= PRODUCT 2: Relx Oil ================= -->
+        <div class="product-card" data-id="736" data-category="sleep pain" data-retailers="medplus apollo amazon" data-name="relx oil relix oil headache snoring nose stiffness roll on">
+          <div class="card-media-box">
+            <a href="product-relx-oil.php" class="card-media-link" aria-label="View Relx Oil">
+              <img id="card-img-736" src="https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-12-1024x1024.webp" alt="Relx Oil" loading="lazy">
+            </a>
+            <div class="card-mini-gallery-strip" style="display:flex; align-items:center; justify-content:space-between; padding:6px 10px 0 10px; margin-top:4px;">
+              <div style="display:flex; gap:6px;">
+                <button type="button" class="card-mini-thumb" onclick="switchCardImage(736, 'https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-12.webp', this)" onmouseenter="switchCardImage(736, 'https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-12.webp', this)" title="Bottle & Pack" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid var(--brand-terracotta, #c86d51); background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-12.webp" alt="Bottle & Pack" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
+                <button type="button" class="card-mini-thumb" onclick="switchCardImage(736, 'https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-2.webp', this)" onmouseenter="switchCardImage(736, 'https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-2.webp', this)" title="Headache Care" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-2.webp" alt="Headache Care" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
+                <button type="button" class="card-mini-thumb" onclick="switchCardImage(736, 'https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-3.webp', this)" onmouseenter="switchCardImage(736, 'https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-3.webp', this)" title="Nose Stiffness" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-3.webp" alt="Nose Stiffness" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
+                <button type="button" class="card-mini-thumb" onclick="switchCardImage(736, 'https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-5.webp', this)" onmouseenter="switchCardImage(736, 'https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-5.webp', this)" title="Snoring Relief" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-5.webp" alt="Snoring Relief" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
+              </div>
+              <a href="product-relx-oil.php#tab-gallery" style="font-size:11px; font-weight:800; color:var(--brand-forest); text-decoration:none; background:#f1f5f9; padding:2px 8px; border-radius:12px; white-space:nowrap;" title="View all 10 authentic photos">📷 10 Photos</a>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="rating-row"><div class="rating-stars" style="color: #e27d60; letter-spacing: 2px;">★★★★★</div></div>
+            <div style="display:flex; flex-wrap:wrap; gap:4px; margin: 4px 0 6px 0;">
+              <span style="font-size:10.5px; font-weight:700; color:#1b4d3e; background:#f0fdf4; border:1px solid #bbf7d0; padding:1px 6px; border-radius:4px;">Headache</span>
+              <span style="font-size:10.5px; font-weight:700; color:#1e40af; background:#eff6ff; border:1px solid #bfdbfe; padding:1px 6px; border-radius:4px;">Nose Stiffness</span>
+              <span style="font-size:10.5px; font-weight:700; color:#92400e; background:#fef3c7; border:1px solid #fde68a; padding:1px 6px; border-radius:4px;">Snoring</span>
+            </div>
+            <h3 class="product-title">
+              <a href="product-relx-oil.php">Relx Oil (Headache &amp; Snoring Relief)</a>
             </h3>
-            <p class="card-desc">
+            <p class="product-tagline">
               A convenient Ayurvedic roll-on featuring aromatic botanical oils. Designed for easy external application to support comfort during headaches and nasal congestion.
             </p>
-            <div class="card-pricing-row">
-              <span class="card-price-current">₹99</span>
-              <span class="card-delivery-note">Roll-On • 8ml</span>
+            <div class="price-row">
+              <span class="current-price">₹99</span>
+              <span class="taxes-note">8ml Roll-on • Free Delivery on ₹500+</span>
             </div>
-            <div class="card-buttons-row">
-              <a href="product-relx-oil.php" class="btn-card-view">
-                <span>View Details</span>
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-              </a>
-              <button type="button" class="btn-card-add" onclick="addToCart(736, 'Relx Oil', 99, 'https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-12-1024x1024.webp')">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
-                <span>Add to Cart</span>
-              </button>
-            </div>
-          </div>
-        </article>
-
-        <!-- Product 3: Sleep 8 Pain Relief Balm -->
-        <article class="catalog-product-card" data-category="pain-relief" data-id="2267">
-          <div class="card-top-badges">
-            <span class="badge-category">Herbal Products</span>
-          </div>
-          <a href="product-sleep-8.php" class="card-media" aria-label="View Sleep 8">
-            <img src="https://healinghastha.com/wp-content/uploads/2026/09/Sleep-8-2-1024x1024.webp" alt="Sleep 8" loading="lazy">
-          </a>
-          <div class="card-info">
-            <div class="card-rating-row">
-              <div class="card-stars">
-                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <div class="card-actions-hub">
+              <div class="card-action-buttons">
+                <a href="product-relx-oil.php" class="btn-view-product">
+                  <span>View Product</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+                <button type="button" class="btn-add-cart-primary" onclick="addToCart(736, 'Relx Oil', 99, 'https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-12-1024x1024.webp')">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+                  <span>Add to Cart</span>
+                </button>
               </div>
-              <span class="card-reviews-count">(5 Reviews)</span>
+              <div class="retail-channels-box">
+                <div class="retail-channels-header">
+                  <span class="retail-channels-title">Available At:</span>
+                  <button type="button" class="btn-where-to-buy-link" onclick="openWhereToBuy(736)">Delivery ▾</button>
+                </div>
+                <div class="retail-buttons-group">
+                  <a href="https://www.medplusmart.com/product/relx-oil-roll-on-8ml_relx0001" target="_blank" rel="noopener noreferrer" class="btn-retailer-chip medplus" title="Buy on MedPlus Mart" aria-label="Buy on MedPlus Mart">
+                    <img src="medplus_logo.jpg" alt="MedPlus Mart" class="chip-logo medplus-chip-logo">
+                    <span class="chip-brand-name">MedPlus</span>
+                  </a>
+                  <a href="https://www.apollopharmacy.in/otc/relx-oil-rollon-8ml" target="_blank" rel="noopener noreferrer" class="btn-retailer-chip apollo" title="Buy on Apollo Pharmacy" aria-label="Buy on Apollo Pharmacy">
+                    <img src="apollo_pharmacy_logo.png" alt="Apollo Pharmacy" class="chip-logo apollo-chip-logo">
+                    <span class="chip-brand-name">Apollo</span>
+                  </a>
+                  <a href="https://www.amazon.in/dp/B0HL592Z79" target="_blank" rel="noopener noreferrer" class="btn-retailer-chip amazon" title="Buy on Amazon" aria-label="Buy on Amazon">
+                    <img src="Amazon_logo.svg" alt="Amazon" class="chip-logo amazon-chip-logo">
+                    <span class="chip-brand-name">Amazon</span>
+                  </a>
+                </div>
+              </div>
             </div>
-            <h3 class="card-title">
-              <a href="product-sleep-8.php">Sleep 8 Pain Relief Balm</a>
+          </div>
+        </div>
+
+        <!-- ================= PRODUCT 3: Sleep 8 ================= -->
+        <div class="product-card" data-id="2267" data-category="sleep" data-retailers="apollo medplus" data-name="sleep 8 insomnia deep sleep drops">
+          <div class="card-media-box">
+            <a href="product-sleep-8.php" class="card-media-link" aria-label="View Sleep 8">
+              <img id="card-img-2267" src="https://healinghastha.com/wp-content/uploads/2026/09/Sleep-8-2-1024x1024.webp" alt="Sleep 8" loading="lazy">
+            </a>
+            <div class="card-mini-gallery-strip" style="display:flex; align-items:center; justify-content:space-between; padding:6px 10px 0 10px; margin-top:4px;">
+              <div style="display:flex; gap:6px;">
+                <button type="button" class="card-mini-thumb" onclick="switchCardImage(2267, 'https://healinghastha.com/wp-content/uploads/2026/09/Sleep-8-2.webp', this)" onmouseenter="switchCardImage(2267, 'https://healinghastha.com/wp-content/uploads/2026/09/Sleep-8-2.webp', this)" title="50g Glass Jar" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid var(--brand-terracotta, #c86d51); background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2026/09/Sleep-8-2.webp" alt="50g Glass Jar" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
+                <button type="button" class="card-mini-thumb" onclick="switchCardImage(2267, 'https://healinghastha.com/wp-content/uploads/2026/09/Sleep-8.webp', this)" onmouseenter="switchCardImage(2267, 'https://healinghastha.com/wp-content/uploads/2026/09/Sleep-8.webp', this)" title="Balm Texture" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2026/09/Sleep-8.webp" alt="Balm Texture" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
+                <button type="button" class="card-mini-thumb" onclick="switchCardImage(2267, 'https://healinghastha.com/wp-content/uploads/2026/09/Sleep-8-3.webp', this)" onmouseenter="switchCardImage(2267, 'https://healinghastha.com/wp-content/uploads/2026/09/Sleep-8-3.webp', this)" title="Neck & Shoulder" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2026/09/Sleep-8-3.webp" alt="Neck & Shoulder" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
+                <button type="button" class="card-mini-thumb" onclick="switchCardImage(2267, 'https://healinghastha.com/wp-content/uploads/2026/09/Sleep-8-4.webp', this)" onmouseenter="switchCardImage(2267, 'https://healinghastha.com/wp-content/uploads/2026/09/Sleep-8-4.webp', this)" title="Muscle Recovery" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2026/09/Sleep-8-4.webp" alt="Muscle Recovery" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
+              </div>
+              <a href="product-sleep-8.php#tab-gallery" style="font-size:11px; font-weight:800; color:var(--brand-forest); text-decoration:none; background:#f1f5f9; padding:2px 8px; border-radius:12px; white-space:nowrap;" title="View all 11 authentic photos">📷 11 Photos</a>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="rating-row"><div class="rating-stars" style="color: #e27d60; letter-spacing: 2px;">★★★★★</div></div>
+            <div style="display:flex; flex-wrap:wrap; gap:4px; margin: 4px 0 6px 0;">
+              <span style="font-size:10.5px; font-weight:700; color:#1b4d3e; background:#f0fdf4; border:1px solid #bbf7d0; padding:1px 6px; border-radius:4px;">Neck &amp; Shoulder Discomfort</span>
+              <span style="font-size:10.5px; font-weight:700; color:#1e40af; background:#eff6ff; border:1px solid #bfdbfe; padding:1px 6px; border-radius:4px;">Post-Workout Muscle Discomfort</span>
+              <span style="font-size:10.5px; font-weight:700; color:#92400e; background:#fef3c7; border:1px solid #fde68a; padding:1px 6px; border-radius:4px;">Everyday Aches</span>
+            </div>
+            <h3 class="product-title">
+              <a href="product-sleep-8.php">Sleep 8</a>
             </h3>
-            <p class="card-desc">
+            <p class="product-tagline">
               A classical Ayurvedic balm formulated with aromatic oils for gentle massage on the temples and forehead. A soothing addition to your relaxation and bedtime routine.
             </p>
-            <div class="card-pricing-row">
-              <span class="card-price-current">₹199</span>
-              <span class="card-delivery-note">Topical Balm • 50g</span>
+            <div class="price-row">
+              <span class="current-price">₹199</span>
+              <span class="taxes-note">50g Balm • Free Delivery on ₹500+</span>
             </div>
-            <div class="card-buttons-row">
-              <a href="product-sleep-8.php" class="btn-card-view">
-                <span>View Details</span>
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-              </a>
-              <button type="button" class="btn-card-add" onclick="addToCart(2267, 'Sleep 8', 199, 'https://healinghastha.com/wp-content/uploads/2026/09/Sleep-8-2-1024x1024.webp')">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
-                <span>Add to Cart</span>
-              </button>
-            </div>
-          </div>
-        </article>
-
-        <!-- Product 4: Tytus Slim Powder -->
-        <article class="catalog-product-card" data-category="vitality" data-id="738">
-          <div class="card-top-badges">
-            <span class="badge-category">Herbal Products</span>
-            <span class="badge-save">Save 36%</span>
-          </div>
-          <a href="product-tytus-slim-powder.php" class="card-media" aria-label="View Tytus Slim Powder">
-            <img src="https://healinghastha.com/wp-content/uploads/2021/03/Slim_Powder_Img-1024x1024.jpg" alt="Tytus Slim Powder" loading="lazy">
-          </a>
-          <div class="card-info">
-            <div class="card-rating-row">
-              <div class="card-stars">
-                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <div class="card-actions-hub">
+              <div class="card-action-buttons">
+                <a href="product-sleep-8.php" class="btn-view-product">
+                  <span>View Product</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+                <button type="button" class="btn-add-cart-primary" onclick="addToCart(2267, 'Sleep 8', 199, 'https://healinghastha.com/wp-content/uploads/2026/09/Sleep-8-2-1024x1024.webp')">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+                  <span>Add to Cart</span>
+                </button>
               </div>
-              <span class="card-reviews-count">(5 Reviews)</span>
+              <div class="retail-channels-box">
+                <div class="retail-channels-header">
+                  <span class="retail-channels-title">Available At:</span>
+                  <button type="button" class="btn-where-to-buy-link" onclick="openWhereToBuy(2267)">Delivery ▾</button>
+                </div>
+                <div class="retail-buttons-group">
+                  <a href="https://www.apollopharmacy.in/otc/sleep-8-pain-relief-balm-50g" target="_blank" rel="noopener noreferrer" class="btn-retailer-chip apollo" title="Buy on Apollo Pharmacy" aria-label="Buy on Apollo Pharmacy">
+                    <img src="apollo_pharmacy_logo.png" alt="Apollo Pharmacy" class="chip-logo apollo-chip-logo">
+                    <span class="chip-brand-name">Apollo</span>
+                  </a>
+                  <a href="https://www.medplusmart.com/product/sleep-8-pain-relief-balm-50gm_slee0027" target="_blank" rel="noopener noreferrer" class="btn-retailer-chip medplus" title="Buy on MedPlus Mart" aria-label="Buy on MedPlus Mart">
+                    <img src="medplus_logo.jpg" alt="MedPlus Mart" class="chip-logo medplus-chip-logo">
+                    <span class="chip-brand-name">MedPlus</span>
+                  </a>
+                </div>
+              </div>
             </div>
-            <h3 class="card-title">
+          </div>
+        </div>
+
+        <!-- ================= PRODUCT 4: Tytus Slim Powder ================= -->
+        <div class="product-card" data-id="738" data-category="wellness" data-retailers="" data-name="tytus slim powder metabolism detox">
+          <div class="card-media-box">
+            <a href="product-tytus-slim-powder.php" class="card-media-link" aria-label="View Tytus Slim Powder">
+              <img id="card-img-738" src="https://healinghastha.com/wp-content/uploads/2021/03/Slim_Powder_Img-1024x1024.jpg" alt="Tytus Slim Powder" loading="lazy">
+            </a>
+            <div class="card-mini-gallery-strip" style="display:flex; align-items:center; justify-content:space-between; padding:6px 10px 0 10px; margin-top:4px;">
+              <div style="display:flex; gap:6px;">
+                <button type="button" class="card-mini-thumb" onclick="switchCardImage(738, 'https://healinghastha.com/wp-content/uploads/2021/03/Slim_Powder_Img-1024x1024.jpg', this)" onmouseenter="switchCardImage(738, 'https://healinghastha.com/wp-content/uploads/2021/03/Slim_Powder_Img-1024x1024.jpg', this)" title="Jar Pack" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid var(--brand-terracotta, #c86d51); background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/Slim_Powder_Img-1024x1024.jpg" alt="Jar Pack" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
+                <button type="button" class="card-mini-thumb" onclick="switchCardImage(738, 'https://healinghastha.com/wp-content/uploads/2021/03/Slim_Powder_Front_Img.jpg', this)" onmouseenter="switchCardImage(738, 'https://healinghastha.com/wp-content/uploads/2021/03/Slim_Powder_Front_Img.jpg', this)" title="Front View" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/Slim_Powder_Front_Img.jpg" alt="Front View" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
+                <button type="button" class="card-mini-thumb" onclick="switchCardImage(738, 'https://healinghastha.com/wp-content/uploads/2021/03/Slim_Powder_Back_Img.jpg', this)" onmouseenter="switchCardImage(738, 'https://healinghastha.com/wp-content/uploads/2021/03/Slim_Powder_Back_Img.jpg', this)" title="Back Facts" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/Slim_Powder_Back_Img.jpg" alt="Back Facts" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
+              </div>
+              <a href="product-tytus-slim-powder.php#tab-gallery" style="font-size:11px; font-weight:800; color:var(--brand-forest); text-decoration:none; background:#f1f5f9; padding:2px 8px; border-radius:12px; white-space:nowrap;" title="View all 3 authentic photos">📷 3 Photos</a>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="rating-row"><div class="rating-stars" style="color: #e27d60; letter-spacing: 2px;">★★★★★</div></div>
+            <div style="display:flex; flex-wrap:wrap; gap:4px; margin: 4px 0 6px 0;">
+              <span style="font-size:10.5px; font-weight:700; color:#1b4d3e; background:#f0fdf4; border:1px solid #bbf7d0; padding:1px 6px; border-radius:4px;">Sluggish Metabolism</span>
+              <span style="font-size:10.5px; font-weight:700; color:#1e40af; background:#eff6ff; border:1px solid #bfdbfe; padding:1px 6px; border-radius:4px;">Digestive Bloating</span>
+              <span style="font-size:10.5px; font-weight:700; color:#92400e; background:#fef3c7; border:1px solid #fde68a; padding:1px 6px; border-radius:4px;">Sugar &amp; Snack Cravings</span>
+            </div>
+            <h3 class="product-title">
               <a href="product-tytus-slim-powder.php">Tytus Slim Powder</a>
             </h3>
-            <p class="card-desc">
+            <p class="product-tagline">
               An herbal green tea blend featuring Yashthimadhu, Shunthi, Dalchini, Vrukshamla, Amlaki and Haridra. A refreshing beverage to complement your weight management and wellness routine.
             </p>
-            <div class="card-pricing-row">
-              <span class="card-price-current">₹750</span>
-              <span class="card-price-original">₹1,179</span>
-              <span class="card-delivery-note">✓ Free Delivery</span>
+            <div class="price-row">
+              <span class="current-price">₹750</span>
+              <span class="taxes-note">200g • <strong>Free Delivery Included</strong></span>
             </div>
-            <div class="card-buttons-row">
-              <a href="product-tytus-slim-powder.php" class="btn-card-view">
-                <span>View Details</span>
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-              </a>
-              <button type="button" class="btn-card-add" onclick="addToCart(738, 'Tytus Slim Powder', 750, 'https://healinghastha.com/wp-content/uploads/2021/03/Slim_Powder_Img-1024x1024.jpg')">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
-                <span>Add to Cart</span>
-              </button>
-            </div>
-          </div>
-        </article>
-
-        <!-- Product 5: U-Clean Herbal Hand Sanitizer -->
-        <article class="catalog-product-card" data-category="hygiene" data-id="1107">
-          <div class="card-top-badges">
-            <span class="badge-category">Herbal Products</span>
-            <span class="badge-save">Save 38%</span>
-          </div>
-          <a href="product-u-clean.php" class="card-media" aria-label="View U-Clean Hand Sanitizer">
-            <img src="https://healinghastha.com/wp-content/uploads/2021/04/WhatsApp-Image-2025-06-06-at-17.17.23_171c8683-1024x1024.jpg" alt="U Clean - Herbal Hand Sanitizer" loading="lazy">
-          </a>
-          <div class="card-info">
-            <div class="card-rating-row">
-              <div class="card-stars">
-                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <div class="card-actions-hub">
+              <div class="card-action-buttons">
+                <a href="product-tytus-slim-powder.php" class="btn-view-product">
+                  <span>View Product</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+                <button type="button" class="btn-add-cart-primary" onclick="addToCart(738, 'Tytus Slim Powder', 750, 'https://healinghastha.com/wp-content/uploads/2021/03/Slim_Powder_Img-1024x1024.jpg')">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+                  <span>Add to Cart</span>
+                </button>
               </div>
-              <span class="card-reviews-count">(5 Reviews)</span>
-            </div>
-            <h3 class="card-title">
-              <a href="product-u-clean.php">U-Clean Herbal Hand Sanitizer</a>
-            </h3>
-            <p class="card-desc">
-              A 70% isopropyl alcohol-based hand sanitizer enriched with Aloe Vera, Tulasi, Neem and Turmeric extracts, along with Glycerine and Vitamin E for everyday hand hygiene.
-            </p>
-            <div class="card-pricing-row">
-              <span class="card-price-current">₹50</span>
-              <span class="card-price-original">₹80</span>
-              <span class="card-delivery-note">100ml Bottle</span>
-            </div>
-            <div class="card-buttons-row">
-              <a href="product-u-clean.php" class="btn-card-view">
-                <span>View Details</span>
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-              </a>
-              <button type="button" class="btn-card-add" onclick="addToCart(1107, 'U Clean – Herbal Sanitizer', 50, 'https://healinghastha.com/wp-content/uploads/2021/04/WhatsApp-Image-2025-06-06-at-17.17.23_171c8683-1024x1024.jpg')">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
-                <span>Add to Cart</span>
-              </button>
-            </div>
-          </div>
-        </article>
-
-        <!-- Product 6: SIX E -->
-        <article class="catalog-product-card" data-category="vitality" data-id="1009">
-          <div class="card-top-badges">
-            <span class="badge-category">Herbal Products</span>
-          </div>
-          <a href="product-six-e.php" class="card-media" aria-label="View SIX E">
-            <img src="https://healinghastha.com/wp-content/uploads/2021/03/Six_E_Img-2-1024x1024.jpg" alt="SIX E" loading="lazy">
-          </a>
-          <div class="card-info">
-            <div class="card-rating-row">
-              <div class="card-stars">
-                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <div class="retail-channels-box">
+                <div class="retail-channels-header">
+                  <span class="retail-channels-title">Available At:</span>
+                  <span style="font-size:10px; font-weight:700; color:var(--brand-forest, #1b4d3e); white-space:nowrap;">Direct Dispatch</span>
+                </div>
+                <div class="retail-buttons-group">
+                  <span class="btn-retailer-chip direct-only">🚚 100% Authentic • Direct Delivery</span>
+                </div>
               </div>
-              <span class="card-reviews-count">(5 Reviews)</span>
-            </div>
-            <h3 class="card-title">
-              <a href="product-six-e.php">SIX E Vitality Capsules</a>
-            </h3>
-            <p class="card-desc">
-              An Ayurvedic men's vitality formulation featuring Ashwagandha, Gokhru, Safed Musli, Vidarikhand, Shatavari, Kapikachhu, Shilajit and Akkarkarabha. Designed to complement men's wellness routines.
-            </p>
-            <div class="card-pricing-row">
-              <span class="card-price-current">₹499</span>
-              <span class="card-delivery-note">60 Veg Capsules</span>
-            </div>
-            <div class="card-buttons-row">
-              <a href="product-six-e.php" class="btn-card-view">
-                <span>View Details</span>
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-              </a>
-              <button type="button" class="btn-card-add" onclick="addToCart(1009, 'SIX E', 499, 'https://healinghastha.com/wp-content/uploads/2021/03/Six_E_Img-2-1024x1024.jpg')">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
-                <span>Add to Cart</span>
-              </button>
             </div>
           </div>
-        </article>
+        </div>
 
-        <!-- Product 7: Kaidarya Herbal Hair Oil -->
-        <article class="catalog-product-card" data-category="hair-skin" data-id="1144">
-          <div class="card-top-badges">
-            <span class="badge-category">Herbal Products</span>
-          </div>
-          <a href="product-kaidarya-hair-oil.php" class="card-media" aria-label="View Kaidarya Herbal Hair Oil">
-            <img src="https://healinghastha.com/wp-content/uploads/2021/03/Kaidarya-Hair-Oil-Cover-image-1024x1024.webp" alt="Kaidarya Herbal Hair Oil" loading="lazy">
-          </a>
-          <div class="card-info">
-            <div class="card-rating-row">
-              <div class="card-stars">
-                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        <!-- ================= PRODUCT 5: Kaidarya Herbal Hair Oil ================= -->
+        <div class="product-card" data-id="1144" data-category="hair skin" data-retailers="" data-name="kaidarya herbal hair oil hairfall dandruff hair growth">
+          <div class="card-media-box">
+            <a href="product-kaidarya-hair-oil.php" class="card-media-link" aria-label="View Kaidarya Herbal Hair Oil">
+              <img id="card-img-1144" src="https://healinghastha.com/wp-content/uploads/2021/03/Kaidarya-Hair-Oil-Cover-image-1024x1024.webp" alt="Kaidarya Herbal Hair Oil" loading="lazy">
+            </a>
+            <div class="card-mini-gallery-strip" style="display:flex; align-items:center; justify-content:space-between; padding:6px 10px 0 10px; margin-top:4px;">
+              <div style="display:flex; gap:6px;">
+                <button type="button" class="card-mini-thumb" onclick="switchCardImage(1144, 'https://healinghastha.com/wp-content/uploads/2021/03/Kaidarya-Hair-Oil-Cover-image-1024x1024.webp', this)" onmouseenter="switchCardImage(1144, 'https://healinghastha.com/wp-content/uploads/2021/03/Kaidarya-Hair-Oil-Cover-image-1024x1024.webp', this)" title="Cover Pack" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid var(--brand-terracotta, #c86d51); background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/Kaidarya-Hair-Oil-Cover-image-1024x1024.webp" alt="Cover Pack" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
+                <button type="button" class="card-mini-thumb" onclick="switchCardImage(1144, 'https://healinghastha.com/wp-content/uploads/2021/03/Kaidarya-Hair-Oil-1.webp', this)" onmouseenter="switchCardImage(1144, 'https://healinghastha.com/wp-content/uploads/2021/03/Kaidarya-Hair-Oil-1.webp', this)" title="Curry Leaf Actives" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/Kaidarya-Hair-Oil-1.webp" alt="Curry Leaf Actives" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
+                <button type="button" class="card-mini-thumb" onclick="switchCardImage(1144, 'https://healinghastha.com/wp-content/uploads/2021/03/Kaidarya-Hair-Oil-2.webp', this)" onmouseenter="switchCardImage(1144, 'https://healinghastha.com/wp-content/uploads/2021/03/Kaidarya-Hair-Oil-2.webp', this)" title="Hair Root Nourish" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/Kaidarya-Hair-Oil-2.webp" alt="Hair Root Nourish" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
+                <button type="button" class="card-mini-thumb" onclick="switchCardImage(1144, 'https://healinghastha.com/wp-content/uploads/2021/03/Kaidarya-Hair-Oil-3.webp', this)" onmouseenter="switchCardImage(1144, 'https://healinghastha.com/wp-content/uploads/2021/03/Kaidarya-Hair-Oil-3.webp', this)" title="Dandruff Defense" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/Kaidarya-Hair-Oil-3.webp" alt="Dandruff Defense" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
               </div>
-              <span class="card-reviews-count">(5 Reviews)</span>
+              <a href="product-kaidarya-hair-oil.php#tab-gallery" style="font-size:11px; font-weight:800; color:var(--brand-forest); text-decoration:none; background:#f1f5f9; padding:2px 8px; border-radius:12px; white-space:nowrap;" title="View all 13 authentic photos">📷 13 Photos</a>
             </div>
-            <h3 class="card-title">
+          </div>
+          <div class="card-body">
+            <div class="rating-row"><div class="rating-stars" style="color: #e27d60; letter-spacing: 2px;">★★★★★</div></div>
+            <div style="display:flex; flex-wrap:wrap; gap:4px; margin: 4px 0 6px 0;">
+              <span style="font-size:10.5px; font-weight:700; color:#1b4d3e; background:#f0fdf4; border:1px solid #bbf7d0; padding:1px 6px; border-radius:4px;">Severe Hair Fall</span>
+              <span style="font-size:10.5px; font-weight:700; color:#1e40af; background:#eff6ff; border:1px solid #bfdbfe; padding:1px 6px; border-radius:4px;">Dandruff &amp; Itch</span>
+              <span style="font-size:10.5px; font-weight:700; color:#92400e; background:#fef3c7; border:1px solid #fde68a; padding:1px 6px; border-radius:4px;">Premature Greying</span>
+            </div>
+            <h3 class="product-title">
               <a href="product-kaidarya-hair-oil.php">Kaidarya Herbal Hair Oil</a>
             </h3>
-            <p class="card-desc">
+            <p class="product-tagline">
               A traditional Ayurvedic herbal hair oil formulated to nourish the scalp and hair, support hair care and maintain healthy-looking, naturally shiny hair.
             </p>
-            <div class="card-pricing-row">
-              <span class="card-price-current">₹199</span>
-              <span class="card-delivery-note">100ml Bottle</span>
+            <div class="price-row">
+              <span class="current-price">₹199</span>
+              <span class="taxes-note">100ml • Free Delivery on ₹500+</span>
             </div>
-            <div class="card-buttons-row">
-              <a href="product-kaidarya-hair-oil.php" class="btn-card-view">
-                <span>View Details</span>
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-              </a>
-              <button type="button" class="btn-card-add" onclick="addToCart(1144, 'Kaidarya Herbal Hair Oil', 199, 'https://healinghastha.com/wp-content/uploads/2021/03/Kaidarya-Hair-Oil-Cover-image-1024x1024.webp')">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
-                <span>Add to Cart</span>
-              </button>
-            </div>
-          </div>
-        </article>
-
-        <!-- Product 8: Ekhamukhi 24K Gold Serum Oil -->
-        <article class="catalog-product-card" data-category="hair-skin" data-id="737">
-          <div class="card-top-badges">
-            <span class="badge-category">Herbal Products</span>
-            <span class="badge-save">Save 38%</span>
-          </div>
-          <a href="product-ekhamukhi-oil.php" class="card-media" aria-label="View Ekhamukhi Oil">
-            <img src="https://healinghastha.com/wp-content/uploads/2021/03/WhatsApp-Image-2025-06-06-at-17.06.56_4d0cbf66-1024x1024.jpg" alt="Ekhamukhi 24K Gold Serum Oil" loading="lazy">
-          </a>
-          <div class="card-info">
-            <div class="card-rating-row">
-              <div class="card-stars">
-                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <div class="card-actions-hub">
+              <div class="card-action-buttons">
+                <a href="product-kaidarya-hair-oil.php" class="btn-view-product">
+                  <span>View Product</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+                <button type="button" class="btn-add-cart-primary" onclick="addToCart(1144, 'Kaidarya Herbal Hair Oil', 199, 'https://healinghastha.com/wp-content/uploads/2021/03/Kaidarya-Hair-Oil-Cover-image-1024x1024.webp')">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+                  <span>Add to Cart</span>
+                </button>
               </div>
-              <span class="card-reviews-count">(5 Reviews)</span>
+              <div class="retail-channels-box">
+                <div class="retail-channels-header">
+                  <span class="retail-channels-title">Available At:</span>
+                  <span style="font-size:10px; font-weight:700; color:var(--brand-forest, #1b4d3e); white-space:nowrap;">Direct Dispatch</span>
+                </div>
+                <div class="retail-buttons-group">
+                  <span class="btn-retailer-chip direct-only">🚚 100% Authentic • Direct Delivery</span>
+                </div>
+              </div>
             </div>
-            <h3 class="card-title">
-              <a href="product-ekhamukhi-oil.php">Ekhamukhi 24K Gold Serum Oil</a>
+          </div>
+        </div>
+
+        <!-- ================= PRODUCT 6: SIX E ================= -->
+        <div class="product-card" data-id="1009" data-category="wellness" data-retailers="" data-name="six e herbal immunity energy vitality">
+          <div class="card-media-box">
+            <a href="product-six-e.php" class="card-media-link" aria-label="View SIX E">
+              <img id="card-img-1009" src="https://healinghastha.com/wp-content/uploads/2021/03/Six_E_Img-2-1024x1024.jpg" alt="SIX E" loading="lazy">
+            </a>
+            <div class="card-mini-gallery-strip" style="display:flex; align-items:center; justify-content:space-between; padding:6px 10px 0 10px; margin-top:4px;">
+              <div style="display:flex; gap:6px;">
+                <button type="button" class="card-mini-thumb" onclick="switchCardImage(1009, 'https://healinghastha.com/wp-content/uploads/2021/03/Six_E_Img-2-1024x1024.jpg', this)" onmouseenter="switchCardImage(1009, 'https://healinghastha.com/wp-content/uploads/2021/03/Six_E_Img-2-1024x1024.jpg', this)" title="Bottle & Box" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid var(--brand-terracotta, #c86d51); background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/Six_E_Img-2-1024x1024.jpg" alt="Bottle & Box" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
+                <button type="button" class="card-mini-thumb" onclick="switchCardImage(1009, 'https://healinghastha.com/wp-content/uploads/2021/03/Six_E_Img-1.jpg', this)" onmouseenter="switchCardImage(1009, 'https://healinghastha.com/wp-content/uploads/2021/03/Six_E_Img-1.jpg', this)" title="Energy & Stamina" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/Six_E_Img-1.jpg" alt="Energy & Stamina" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
+                <button type="button" class="card-mini-thumb" onclick="switchCardImage(1009, 'https://healinghastha.com/wp-content/uploads/2021/03/Six_E_Img-3.jpg', this)" onmouseenter="switchCardImage(1009, 'https://healinghastha.com/wp-content/uploads/2021/03/Six_E_Img-3.jpg', this)" title="Herbal Facts" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/Six_E_Img-3.jpg" alt="Herbal Facts" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
+              </div>
+              <a href="product-six-e.php#tab-gallery" style="font-size:11px; font-weight:800; color:var(--brand-forest); text-decoration:none; background:#f1f5f9; padding:2px 8px; border-radius:12px; white-space:nowrap;" title="View all 3 authentic photos">📷 3 Photos</a>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="rating-row"><div class="rating-stars" style="color: #e27d60; letter-spacing: 2px;">★★★★★</div></div>
+            <div style="display:flex; flex-wrap:wrap; gap:4px; margin: 4px 0 6px 0;">
+              <span style="font-size:10.5px; font-weight:700; color:#1b4d3e; background:#f0fdf4; border:1px solid #bbf7d0; padding:1px 6px; border-radius:4px;">Chronic Fatigue</span>
+              <span style="font-size:10.5px; font-weight:700; color:#1e40af; background:#eff6ff; border:1px solid #bfdbfe; padding:1px 6px; border-radius:4px;">Low Stamina</span>
+              <span style="font-size:10.5px; font-weight:700; color:#92400e; background:#fef3c7; border:1px solid #fde68a; padding:1px 6px; border-radius:4px;">Stress &amp; Burnout</span>
+            </div>
+            <h3 class="product-title">
+              <a href="product-six-e.php">SIX E</a>
             </h3>
-            <p class="card-desc">
+            <p class="product-tagline">
+              An Ayurvedic men's vitality formulation featuring Ashwagandha, Gokhru, Safed Musli, Vidarikhand, Shatavari, Kapikachhu, Shilajit and Akkarkarabha. Designed to complement men's wellness routines.
+            </p>
+            <div class="price-row">
+              <span class="current-price">₹499</span>
+              <span class="taxes-note">60 Caps • Free Delivery on ₹500+</span>
+            </div>
+            <div class="card-actions-hub">
+              <div class="card-action-buttons">
+                <a href="product-six-e.php" class="btn-view-product">
+                  <span>View Product</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+                <button type="button" class="btn-add-cart-primary" onclick="addToCart(1009, 'SIX E', 499, 'https://healinghastha.com/wp-content/uploads/2021/03/Six_E_Img-2-1024x1024.jpg')">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+                  <span>Add to Cart</span>
+                </button>
+              </div>
+              <div class="retail-channels-box">
+                <div class="retail-channels-header">
+                  <span class="retail-channels-title">Available At:</span>
+                  <span style="font-size:10px; font-weight:700; color:var(--brand-forest, #1b4d3e); white-space:nowrap;">Direct Dispatch</span>
+                </div>
+                <div class="retail-buttons-group">
+                  <span class="btn-retailer-chip direct-only">🚚 100% Authentic • Direct Delivery</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ================= PRODUCT 7: Ekhamukhi Oil ================= -->
+        <div class="product-card" data-id="737" data-category="skin" data-retailers="" data-name="ekhamukhi oil facial serum radiant glow skin care 24k gold almond coconut">
+          <div class="card-media-box">
+            <a href="product-ekhamukhi-oil.php" class="card-media-link" aria-label="View Ekhamukhi Oil">
+              <img id="card-img-737" src="https://healinghastha.com/wp-content/uploads/2021/03/WhatsApp-Image-2025-06-06-at-17.06.56_4d0cbf66-1024x1024.jpg" alt="Ekhamukhi Oil – 24K Gold Radiant Facial Serum" loading="lazy">
+            </a>
+            <div class="card-mini-gallery-strip" style="display:flex; align-items:center; justify-content:space-between; padding:6px 10px 0 10px; margin-top:4px;">
+              <div style="display:flex; gap:6px;">
+                <button type="button" class="card-mini-thumb" onclick="switchCardImage(737, 'https://healinghastha.com/wp-content/uploads/2021/03/WhatsApp-Image-2025-06-06-at-17.06.56_4d0cbf66-1024x1024.jpg', this)" onmouseenter="switchCardImage(737, 'https://healinghastha.com/wp-content/uploads/2021/03/WhatsApp-Image-2025-06-06-at-17.06.56_4d0cbf66-1024x1024.jpg', this)" title="Gold Dropper" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid var(--brand-terracotta, #c86d51); background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/WhatsApp-Image-2025-06-06-at-17.06.56_4d0cbf66-1024x1024.jpg" alt="Gold Dropper" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
+                <button type="button" class="card-mini-thumb" onclick="switchCardImage(737, 'https://healinghastha.com/wp-content/uploads/2021/03/WhatsApp-Image-2025-06-06-at-17.06.56_2b195840.jpg', this)" onmouseenter="switchCardImage(737, 'https://healinghastha.com/wp-content/uploads/2021/03/WhatsApp-Image-2025-06-06-at-17.06.56_2b195840.jpg', this)" title="Packaging Box" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/WhatsApp-Image-2025-06-06-at-17.06.56_2b195840.jpg" alt="Packaging Box" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
+              </div>
+              <a href="product-ekhamukhi-oil.php#tab-gallery" style="font-size:11px; font-weight:800; color:var(--brand-forest); text-decoration:none; background:#f1f5f9; padding:2px 8px; border-radius:12px; white-space:nowrap;" title="View all 2 authentic photos">📷 2 Photos</a>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="rating-row"><div class="rating-stars" style="color: #e27d60; letter-spacing: 2px;">★★★★★</div></div>
+            <div style="display:flex; flex-wrap:wrap; gap:4px; margin: 4px 0 6px 0;">
+              <span style="font-size:10.5px; font-weight:700; color:#1b4d3e; background:#f0fdf4; border:1px solid #bbf7d0; padding:1px 6px; border-radius:4px;">Sun Tanning &amp; Dullness</span>
+              <span style="font-size:10.5px; font-weight:700; color:#1e40af; background:#eff6ff; border:1px solid #bfdbfe; padding:1px 6px; border-radius:4px;">Dark Spots &amp; Blemishes</span>
+              <span style="font-size:10.5px; font-weight:700; color:#92400e; background:#fef3c7; border:1px solid #fde68a; padding:1px 6px; border-radius:4px;">Loss of Facial Glow</span>
+            </div>
+            <h3 class="product-title">
+              <a href="product-ekhamukhi-oil.php">Ekhamukhi Oil</a>
+            </h3>
+            <p class="product-tagline">
               Experience luxurious skincare with 24K gold flakes, almond milk, coconut milk and germ seed oil. This premium serum oil helps nourish the skin and enhance its natural-looking radiance and glow.
             </p>
-            <div class="card-pricing-row">
-              <span class="card-price-current">₹4,999</span>
-              <span class="card-price-original">₹8,000</span>
-              <span class="card-delivery-note">✓ Free Delivery</span>
+            <div class="price-row">
+              <span class="current-price">₹4999</span>
+              <span class="taxes-note">30ml Dropper • Free Delivery</span>
             </div>
-            <div class="card-buttons-row">
-              <a href="product-ekhamukhi-oil.php" class="btn-card-view">
-                <span>View Details</span>
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-              </a>
-              <button type="button" class="btn-card-add" onclick="addToCart(737, 'Ekhamukhi Oil', 4999, 'https://healinghastha.com/wp-content/uploads/2021/03/WhatsApp-Image-2025-06-06-at-17.06.56_4d0cbf66-1024x1024.jpg')">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
-                <span>Add to Cart</span>
-              </button>
+            <div class="card-actions-hub">
+              <div class="card-action-buttons">
+                <a href="product-ekhamukhi-oil.php" class="btn-view-product">
+                  <span>View Product</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+                <button type="button" class="btn-add-cart-primary" onclick="addToCart(737, 'Ekhamukhi Oil', 4999, 'https://healinghastha.com/wp-content/uploads/2021/03/WhatsApp-Image-2025-06-06-at-17.06.56_4d0cbf66-1024x1024.jpg')">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+                  <span>Add to Cart</span>
+                </button>
+              </div>
+              <div class="retail-channels-box">
+                <div class="retail-channels-header">
+                  <span class="retail-channels-title">Available At:</span>
+                  <span style="font-size:10px; font-weight:700; color:var(--brand-forest, #1b4d3e); white-space:nowrap;">Direct Dispatch</span>
+                </div>
+                <div class="retail-buttons-group">
+                  <span class="btn-retailer-chip direct-only">🚚 100% Authentic • Direct Delivery</span>
+                </div>
+              </div>
             </div>
           </div>
-        </article>
+        </div>
 
+        <!-- ================= PRODUCT 8: U Clean – Herbal Sanitizer ================= -->
+        <div class="product-card" data-id="1107" data-category="wellness" data-retailers="" data-name="u clean herbal hand sanitizer neem tulsi">
+          <div class="card-media-box">
+            <a href="product-u-clean.php" class="card-media-link" aria-label="View U Clean – Herbal Sanitizer">
+              <img id="card-img-1107" src="https://healinghastha.com/wp-content/uploads/2021/04/WhatsApp-Image-2025-06-06-at-17.17.23_171c8683-1024x1024.jpg" alt="U Clean – Herbal Sanitizer" loading="lazy">
+            </a>
+            <div class="card-mini-gallery-strip" style="display:flex; align-items:center; justify-content:space-between; padding:6px 10px 0 10px; margin-top:4px;">
+              <div style="display:flex; gap:6px;">
+                <button type="button" class="card-mini-thumb" onclick="switchCardImage(1107, 'https://healinghastha.com/wp-content/uploads/2021/04/WhatsApp-Image-2025-06-06-at-17.17.23_171c8683-1024x1024.jpg', this)" onmouseenter="switchCardImage(1107, 'https://healinghastha.com/wp-content/uploads/2021/04/WhatsApp-Image-2025-06-06-at-17.17.23_171c8683-1024x1024.jpg', this)" title="Neem & Tulsi" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid var(--brand-terracotta, #c86d51); background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2021/04/WhatsApp-Image-2025-06-06-at-17.17.23_171c8683-1024x1024.jpg" alt="Neem & Tulsi" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
+              </div>
+              <a href="product-u-clean.php#tab-gallery" style="font-size:11px; font-weight:800; color:var(--brand-forest); text-decoration:none; background:#f1f5f9; padding:2px 8px; border-radius:12px; white-space:nowrap;" title="View authentic photo">📷 1 Photo</a>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="rating-row"><div class="rating-stars" style="color: #e27d60; letter-spacing: 2px;">★★★★★</div></div>
+            <div style="display:flex; flex-wrap:wrap; gap:4px; margin: 4px 0 6px 0;">
+              <span style="font-size:10.5px; font-weight:700; color:#1b4d3e; background:#f0fdf4; border:1px solid #bbf7d0; padding:1px 6px; border-radius:4px;">99.9% Defense</span>
+              <span style="font-size:10.5px; font-weight:700; color:#1e40af; background:#eff6ff; border:1px solid #bfdbfe; padding:1px 6px; border-radius:4px;">Dryness &amp; Peeling</span>
+              <span style="font-size:10.5px; font-weight:700; color:#92400e; background:#fef3c7; border:1px solid #fde68a; padding:1px 6px; border-radius:4px;">Cracked Skin Barrier</span>
+            </div>
+            <h3 class="product-title">
+              <a href="product-u-clean.php">U Clean – Herbal Sanitizer</a>
+            </h3>
+            <p class="product-tagline">
+              A 70% isopropyl alcohol-based hand sanitizer enriched with Aloe Vera, Tulasi, Neem and Turmeric extracts, along with Glycerine and Vitamin E for everyday hand hygiene.
+            </p>
+            <div class="price-row">
+              <span class="current-price">₹50</span>
+              <span class="taxes-note">100ml • Free Delivery on ₹500+</span>
+            </div>
+            <div class="card-actions-hub">
+              <div class="card-action-buttons">
+                <a href="product-u-clean.php" class="btn-view-product">
+                  <span>View Product</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+                <button type="button" class="btn-add-cart-primary" onclick="addToCart(1107, 'U Clean – Herbal Sanitizer', 50, 'https://healinghastha.com/wp-content/uploads/2021/04/WhatsApp-Image-2025-06-06-at-17.17.23_171c8683-1024x1024.jpg')">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+                  <span>Add to Cart</span>
+                </button>
+              </div>
+              <div class="retail-channels-box">
+                <div class="retail-channels-header">
+                  <span class="retail-channels-title">Available At:</span>
+                  <span style="font-size:10px; font-weight:700; color:var(--brand-forest, #1b4d3e); white-space:nowrap;">Direct Dispatch</span>
+                </div>
+                <div class="retail-buttons-group">
+                  <span class="btn-retailer-chip direct-only">🚚 100% Authentic • Direct Delivery</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
 
       <!-- Help Selection CTA Box -->
@@ -1525,6 +2132,40 @@
 
     </div>
   </main>
+
+  
+  <!-- Where to Buy / Delivery Modal -->
+  <div class="where-to-buy-modal" id="whereToBuyModal" style="display:none; position:fixed; inset:0; background:rgba(0,0,0,0.55); backdrop-filter:blur(3px); z-index:9999; align-items:center; justify-content:center; padding:16px;" onclick="if(event.target===this) closeWhereToBuy()">
+    <div style="background:#fff; border-radius:20px; max-width:520px; width:100%; overflow:hidden; box-shadow:0 20px 50px rgba(0,0,0,0.25);">
+      <div style="background:#1b4d3e; color:#fff; padding:18px 22px; display:flex; align-items:center; justify-content:space-between;">
+        <h3 id="modalProductName" style="margin:0; font-size:17px; font-weight:700; color:#fff;">Where to Buy</h3>
+        <button type="button" onclick="closeWhereToBuy()" style="background:none; border:none; color:#fff; font-size:24px; cursor:pointer; line-height:1;">&times;</button>
+      </div>
+      <div style="padding:20px 22px;">
+        <div style="display:flex; align-items:center; gap:14px; padding-bottom:16px; border-bottom:1px solid #e2e8f0; margin-bottom:16px;">
+          <img id="modalProductImg" src="" alt="" style="width:64px; height:64px; object-fit:contain; border-radius:10px; border:1px solid #e2e8f0; padding:4px;">
+          <div>
+            <div id="modalProductHeading" style="font-weight:700; font-size:16px; color:#1b4d3e;"></div>
+            <div id="modalProductPrice" style="font-weight:800; font-size:18px; color:#c06c52;"></div>
+          </div>
+        </div>
+        <div id="modalChannelsContainer" style="display:flex; flex-direction:column; gap:10px;"></div>
+      </div>
+    </div>
+  </div>
+  <style>
+    .where-to-buy-modal.active { display: flex !important; }
+    .modal-channel-card { display:flex; align-items:center; justify-content:space-between; gap:12px; padding:12px 14px; border:1px solid #e2e8f0; border-radius:12px; background:#fafaf9; }
+    .modal-channel-card.highlight { border-color:#1b4d3e; background:#f0fdf4; }
+    .modal-channel-name { font-weight:700; font-size:13.5px; color:#1e293b; }
+    .modal-channel-desc { font-size:11.5px; color:#64748b; margin-top:2px; }
+    .modal-channel-badge { font-size:10px; font-weight:700; padding:2px 7px; border-radius:10px; background:#e2e8f0; color:#334155; }
+    .modal-channel-badge.best-deal { background:#1b4d3e; color:#fff; }
+    .btn-channel-go { display:inline-block; padding:7px 12px; border-radius:8px; font-size:12px; font-weight:700; text-decoration:none; white-space:nowrap; background:#1b4d3e; color:#fff; }
+    .btn-channel-go.amazon { background:#111827; color:#fbbf24; }
+    .btn-channel-go.apollo { background:#027668; color:#fff; }
+    .btn-channel-go.medplus { background:#b91c1c; color:#fff; }
+  </style>
 
   <!-- Cart Drawer Overlay & Sidebar -->
   <div class="cart-drawer-overlay" id="cartDrawerOverlay" onclick="closeCart()"></div>
@@ -1636,13 +2277,13 @@
       countBadges.forEach(b => { b.textContent = totalCount; });
 
       // Update card button states
-      const cards = document.querySelectorAll('.catalog-product-card');
+      const cards = document.querySelectorAll('.product-card');
       cards.forEach(card => {
         const idAttr = card.getAttribute('data-id');
         if (!idAttr) return;
         const cardId = parseInt(idAttr, 10);
         const inCart = cart.some(item => item.id === cardId);
-        const btn = card.querySelector('.btn-card-add');
+        const btn = card.querySelector('.btn-add-cart-primary');
         if (!btn) return;
         if (inCart) {
           btn.classList.add('in-cart');
@@ -1771,32 +2412,382 @@
       }
     }
 
-    // Category Filtering
     document.addEventListener('DOMContentLoaded', function() {
       updateCartUI();
+    });
 
-      const filterBtns = document.querySelectorAll('.filter-btn-pill');
-      const cards = document.querySelectorAll('.catalog-product-card');
 
-      filterBtns.forEach(btn => {
-        btn.addEventListener('click', function() {
-          filterBtns.forEach(b => b.classList.remove('active'));
-          this.classList.add('active');
+    function switchCardImage(productId, imgUrl, btnEl) {
+      const img = document.getElementById('card-img-' + productId);
+      if (img) {
+        img.src = imgUrl;
+      }
+      if (btnEl && btnEl.parentElement) {
+        const siblings = btnEl.parentElement.querySelectorAll('.card-mini-thumb');
+        siblings.forEach(s => { s.style.borderColor = '#cbd5e1'; });
+        btnEl.style.borderColor = 'var(--brand-terracotta, #c86d51)';
+      }
+    }
+    window.switchCardImage = switchCardImage;
 
-          const filterVal = this.getAttribute('data-filter');
-          cards.forEach(card => {
-            if (filterVal === 'all') {
-              card.style.display = 'flex';
-            } else {
-              if (card.getAttribute('data-category') === filterVal) {
-                card.style.display = 'flex';
-              } else {
-                card.style.display = 'none';
-              }
-            }
-          });
-        });
+// Product Database for Multi-Channel Routing
+    const productCatalog = {
+      2305: {
+        name: "Dr. MAYA Pain Relief Oil",
+        price: 599,
+        img: "https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-1-1024x1024.webp",
+        channels: [
+          {
+            name: "Healing Hastha Official",
+            badge: "Best Deal",
+            badgeClass: "best-deal",
+            desc: "Guaranteed freshest manufacturing batch straight from clinic • Free delivery on orders above ₹500",
+            btnText: "Buy Direct (₹599)",
+            btnClass: "direct",
+            url: "/our-products/?add-to-cart=2305"
+          },
+          {
+            name: "Amazon India", logo: "Amazon_logo.svg",
+            badge: "Official Store",
+            badgeClass: "prime",
+            desc: "Official brand store & fast doorstep delivery",
+            btnText: "Buy on Amazon →",
+            btnClass: "partner",
+            url: "https://www.amazon.in/dp/B0HMWXMLBF"
+          }
+        ]
+      },
+      736: {
+        name: "Relx Oil (Headache, Nose Stiffness & Snoring Roll-on)",
+        price: 99,
+        img: "https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-12-1024x1024.webp",
+        channels: [
+          {
+            name: "Healing Hastha Official",
+            badge: "Direct Value",
+            badgeClass: "best-deal",
+            desc: "Direct batch assurance & WhatsApp doctor guidance",
+            btnText: "Buy Direct (₹99)",
+            btnClass: "direct",
+            url: "/our-products/?add-to-cart=736"
+          },
+          {
+            name: "MedPlus Mart", logo: "medplus_logo.jpg",
+            badge: "Stores & Online",
+            badgeClass: "express",
+            desc: "Available at neighborhood MedPlus pharmacies across Telangana & AP",
+            btnText: "Buy on MedPlus →",
+            btnClass: "partner",
+            url: "https://www.medplusmart.com/product/relx-oil-roll-on-8ml_relx0001"
+          },
+          {
+            name: "Apollo Pharmacy", logo: "apollo_pharmacy_logo.png",
+            badge: "In-Store & Online",
+            badgeClass: "express",
+            desc: "Available via Apollo 24/7 or in-store across Hyderabad",
+            btnText: "Buy on Apollo →",
+            btnClass: "partner",
+            url: "https://www.apollopharmacy.in/otc/relx-oil-rollon-8ml"
+          },
+          {
+            name: "Amazon India", logo: "Amazon_logo.svg",
+            badge: "Doorstep Delivery",
+            badgeClass: "prime",
+            desc: "Official brand store & fast doorstep delivery",
+            btnText: "Buy on Amazon →",
+            btnClass: "partner",
+            url: "https://www.amazon.in/dp/B0HL592Z79"
+          }
+        ]
+      },
+      2267: {
+        name: "Sleep 8 Pain Relief Balm (50g)",
+        price: 199,
+        img: "https://healinghastha.com/wp-content/uploads/2026/09/Sleep-8-2-1024x1024.webp",
+        channels: [
+          {
+            name: "Healing Hastha Official",
+            badge: "Direct Value",
+            badgeClass: "best-deal",
+            desc: "Includes free physician consultation for chronic sleep guidance",
+            btnText: "Buy Direct (₹199)",
+            btnClass: "direct",
+            url: "/our-products/?add-to-cart=2267"
+          },
+          {
+            name: "Apollo Pharmacy", logo: "apollo_pharmacy_logo.png",
+            badge: "In-Store & Online",
+            badgeClass: "express",
+            desc: "Order on Apollo 24/7 app or pickup at nearest Apollo chemist",
+            btnText: "Buy on Apollo →",
+            btnClass: "partner",
+            url: "https://www.apollopharmacy.in/otc/sleep-8-pain-relief-balm-50g"
+          },
+          {
+            name: "MedPlus Mart", logo: "medplus_logo.jpg",
+            badge: "Pharmacy Pickup",
+            badgeClass: "express",
+            desc: "Same-day delivery and reward points on MedPlus",
+            btnText: "Buy on MedPlus →",
+            btnClass: "partner",
+            url: "https://www.medplusmart.com/product/sleep-8-pain-relief-balm-50gm_slee0027"
+          }
+        ]
+      }
+    };
+
+    // Cart Management
+    let cart = [];
+
+    // Load cart from localStorage if available
+    try {
+      const savedCart = localStorage.getItem('hh_cart');
+      if (savedCart) {
+        cart = JSON.parse(savedCart);
+      }
+    } catch(e) {
+      console.log('localStorage unavailable', e);
+    }
+    updateCartUI();
+
+    function saveCart() {
+      try {
+        localStorage.setItem('hh_cart', JSON.stringify(cart));
+      } catch(e) {}
+    }
+
+    function addToCart(id, name, price, img) {
+      const existing = cart.find(item => item.id === id);
+      if (existing) {
+        openCart();
+        return;
+      }
+      cart.push({ id, name, price, img, qty: 1 });
+      saveCart();
+      updateCartUI();
+      openCart();
+    }
+
+    function updateCatalogCardButtons() {
+      const cards = document.querySelectorAll('.product-card');
+      cards.forEach(card => {
+        const idAttr = card.getAttribute('data-id');
+        if (!idAttr) return;
+        const cardId = parseInt(idAttr, 10);
+        const cartItem = cart.find(item => item.id === cardId);
+        const btn = card.querySelector('.btn-add-cart-primary');
+        if (!btn) return;
+
+        if (cartItem && cartItem.qty > 0) {
+          btn.classList.add('in-cart');
+          btn.innerHTML = `
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+            <span>View Basket</span>
+          `;
+          btn.setAttribute('aria-label', `View ${cartItem.name} in basket`);
+          btn.title = `In your basket (${cartItem.qty}). Click to view basket.`;
+        } else {
+          btn.classList.remove('in-cart');
+          btn.innerHTML = `
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+            <span>Add to Cart</span>
+          `;
+          btn.setAttribute('aria-label', 'Add to Cart');
+          btn.title = 'Add to Cart';
+        }
       });
+    }
+
+        function updateCartUI() {
+      const totalCount = cart.reduce((sum, item) => sum + (item.qty || item.quantity || 1), 0);
+      const countBadges = document.querySelectorAll('#cartCountBadge, #cartBadge, [data-cart-badge]');
+      countBadges.forEach(b => { b.textContent = totalCount; });
+
+      updateCatalogCardButtons();
+
+      const itemsContainer = document.getElementById('cartDrawerItems');
+      const subtotalEl = document.getElementById('cartSubtotal');
+      if (!itemsContainer || !subtotalEl) return;
+
+      if (cart.length === 0) {
+        itemsContainer.innerHTML = `
+          <div style="text-align: center; color: var(--text-muted); padding: 40px 0;">
+            <p>Your basket is currently empty.</p>
+          </div>
+        `;
+        subtotalEl.textContent = "₹0";
+        return;
+      }
+
+      let subtotal = 0;
+      let html = '<div style="display:flex; flex-direction:column; gap:16px;">';
+      cart.forEach(item => {
+        const itemTotal = item.price * (item.qty || item.quantity || 1);
+        subtotal += itemTotal;
+        html += `
+          <div style="display:flex; align-items:center; gap:12px; padding-bottom:14px; border-bottom:1px solid #e2e8f0;">
+            <img src="${item.img}" style="width:52px; height:52px; object-fit:contain; background:#ffffff; border:1px solid #e2e8f0; border-radius:8px; padding:4px;">
+            <div style="flex-grow:1;">
+              <h5 style="font-size:14px; font-weight:700; color:var(--text-main); line-height:1.2;">${item.name}</h5>
+              <div style="font-size:13px; color:var(--brand-forest); font-weight:800; margin-top:2px;">₹${item.price} &times; ${item.qty || item.quantity || 1} = ₹${itemTotal}</div>
+            </div>
+            <button onclick="removeFromCart(${item.id})" style="background:none; border:none; color:#ef4444; font-size:18px; cursor:pointer; padding:4px;">&times;</button>
+          </div>
+        `;
+      });
+      html += '</div>';
+      itemsContainer.innerHTML = html;
+      subtotalEl.textContent = '₹' + subtotal.toLocaleString('en-IN');
+    }
+
+    function removeFromCart(id) {
+      cart = cart.filter(item => item.id !== id);
+      saveCart();
+      updateCartUI();
+    }
+
+    
+      // Check if opened from PDP with #cart
+      if (window.location.hash === '#cart') {
+        setTimeout(() => {
+          openCart();
+        }, 150);
+      }
+
+    function openCart() {
+      document.getElementById('cartDrawerOverlay').classList.add('active');
+      document.getElementById('cartDrawer').classList.add('active');
+    }
+
+    function closeCart() {
+      document.getElementById('cartDrawerOverlay').classList.remove('active');
+      document.getElementById('cartDrawer').classList.remove('active');
+    }
+
+    var openCartBtnEl = document.getElementById('openCartBtn'); if (openCartBtnEl) openCartBtnEl.addEventListener('click', openCart);
+
+    // "Where to Buy" Modal Handlers
+    function openWhereToBuy(productId) {
+      const data = productCatalog[productId];
+      if (!data) return;
+
+      document.getElementById('modalProductName').textContent = "Where to Buy: " + data.name;
+      document.getElementById('modalProductHeading').textContent = data.name;
+      document.getElementById('modalProductPrice').textContent = "₹" + data.price;
+      document.getElementById('modalProductImg').src = data.img;
+
+      let channelsHtml = '';
+      data.channels.forEach(ch => {
+        channelsHtml += `
+          <div class="modal-channel-card ${ch.btnClass === 'direct' ? 'highlight' : ''}">
+            <div class="modal-channel-info">
+              <div class="modal-channel-name" style="display:flex; align-items:center; gap:8px;">
+                ${ch.logo ? `<img src="${ch.logo}" alt="${ch.name}" style="height:20px; width:auto; max-width:32px; object-fit:contain; border-radius:3px;">` : ''}
+                <span>${ch.name}</span>
+                <span class="modal-channel-badge ${ch.badgeClass}">${ch.badge}</span>
+              </div>
+              <div class="modal-channel-desc">${ch.desc}</div>
+            </div>
+            <div class="modal-channel-action">
+              <a href="${ch.url}" target="_blank" rel="noopener noreferrer" class="btn-channel-go ${ch.btnClass}">
+                ${ch.btnText}
+              </a>
+            </div>
+          </div>
+        `;
+      });
+
+      document.getElementById('modalChannelsContainer').innerHTML = channelsHtml;
+      document.getElementById('whereToBuyModal').classList.add('active');
+    }
+
+    function closeWhereToBuy() {
+      document.getElementById('whereToBuyModal').classList.remove('active');
+    }
+
+    // Category & Retailer Filters
+    const filterButtons = document.querySelectorAll('.filter-pill');
+    const conditionPills = document.querySelectorAll('.condition-quick-pill');
+    const productCards = document.querySelectorAll('.product-card');
+
+    function setFilter(filterVal) {
+      filterButtons.forEach(btn => {
+        if (btn.getAttribute('data-filter') === filterVal) {
+          btn.classList.add('active');
+        } else {
+          btn.classList.remove('active');
+        }
+      });
+
+      productCards.forEach(card => {
+        const cat = card.getAttribute('data-category') || '';
+        const retailers = card.getAttribute('data-retailers') || '';
+
+        if (filterVal === 'all') {
+          card.style.display = 'flex';
+        } else if (filterVal === 'apollo' || filterVal === 'medplus' || filterVal === 'amazon') {
+          if (retailers.includes(filterVal)) {
+            card.style.display = 'flex';
+          } else {
+            card.style.display = 'none';
+          }
+        } else {
+          const categories = cat.split(/\s+/);
+          if (categories.includes(filterVal)) {
+            card.style.display = 'flex';
+          } else {
+            card.style.display = 'none';
+          }
+        }
+      });
+    }
+
+    function switchCardImage(productId, imgUrl, btnEl) {
+      const img = document.getElementById('card-img-' + productId);
+      if (img) {
+        img.src = imgUrl;
+      }
+      if (btnEl && btnEl.parentElement) {
+        const siblings = btnEl.parentElement.querySelectorAll('.card-mini-thumb');
+        siblings.forEach(s => { s.style.borderColor = '#cbd5e1'; });
+        btnEl.style.borderColor = 'var(--brand-terracotta, #c86d51)';
+      }
+    }
+    window.switchCardImage = switchCardImage;
+
+    window.filterByCondition = function(cat, label, btnElement) {
+      conditionPills.forEach(p => p.classList.remove('active'));
+      if (btnElement) {
+        btnElement.classList.add('active');
+      }
+      setFilter(cat);
+      const searchInput = document.getElementById('catalogSearch');
+      if (searchInput) searchInput.value = '';
+    };
+
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        conditionPills.forEach(p => p.classList.remove('active'));
+        const f = btn.getAttribute('data-filter');
+        setFilter(f);
+      });
+    });
+
+    // Real-time Search
+    const searchInput = document.getElementById('catalogSearch');
+    if (searchInput) searchInput.addEventListener('input', (e) => {
+      const term = e.target.value.toLowerCase().trim();
+      productCards.forEach(card => {
+        const name = card.getAttribute('data-name') || '';
+        if (name.includes(term) || term === '') {
+          card.style.display = 'flex';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    });
+  
+    
     });
 
     window.openCart = openCart;
@@ -1805,6 +2796,9 @@
     window.removeFromCart = removeFromCart;
     window.openMobileNav = openMobileNav;
     window.closeMobileNav = closeMobileNav;
+    window.openWhereToBuy = openWhereToBuy;
+    window.closeWhereToBuy = closeWhereToBuy;
+    window.setFilter = setFilter;
   </script>
 </body>
 </html>
