@@ -170,19 +170,26 @@
       padding-bottom: 72px;
     }
 
-    /* Breadcrumb */
+    /* Breadcrumb (Centered Inside Header Banner) */
     .story-breadcrumb {
+      position: relative;
       display: flex;
       align-items: center;
+      justify-content: center;
       gap: 8px;
       font-size: 13px;
-      color: var(--text-muted);
-      margin-bottom: 24px;
+      color: rgba(255, 255, 255, 0.75);
+      margin-bottom: 18px;
     }
     .story-breadcrumb a {
-      color: var(--brand-forest);
+      color: #fed7aa;
       text-decoration: none;
       font-weight: 600;
+      transition: color 0.2s ease;
+    }
+    .story-breadcrumb a:hover {
+      color: #ffffff;
+      text-decoration: underline;
     }
 
     /* 1. Page Header Block (Premium Editorial Banner) */
@@ -1831,15 +1838,14 @@
   <main class="our-story-page">
     <div class="hh-container">
 
-      <!-- Breadcrumb -->
-      <div class="story-breadcrumb">
-        <a href="index.php">Home</a>
-        <span>›</span>
-        <span>Our Story</span>
-      </div>
-
       <!-- 1. Page Header Block -->
       <div class="our-story-page__header">
+        <!-- Breadcrumb (Centered Inside Header Banner) -->
+        <nav class="story-breadcrumb" aria-label="Breadcrumb">
+          <a href="index.php">Home</a>
+          <span>›</span>
+          <span style="color: #ffffff; font-weight: 600;">Our Story</span>
+        </nav>
         <span class="our-story-page__eyebrow">🌿 23+ Years of Clinical Ayurveda</span>
         <h1 class="our-story-page__title">Our Story</h1>
         <p class="our-story-page__description">

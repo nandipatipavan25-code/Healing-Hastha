@@ -268,26 +268,29 @@
       color: var(--brand-forest);
     }
 
-    /* Breadcrumbs */
+    /* Breadcrumbs (Centered Inside Header Banner) */
     .kh-breadcrumbs {
-      max-width: 1280px;
-      margin: 18px auto 0;
-      padding: 0 24px;
-      font-size: 13px;
-      color: #94a3b8;
+      position: relative;
       display: flex;
       align-items: center;
+      justify-content: center;
       gap: 8px;
+      margin: 0 0 18px 0;
+      padding: 0;
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.75);
     }
 
     .kh-breadcrumbs a {
-      color: #64748b;
+      color: #fed7aa;
       text-decoration: none;
+      font-weight: 600;
       transition: color 0.2s;
     }
 
     .kh-breadcrumbs a:hover {
-      color: var(--brand-forest);
+      color: #ffffff;
+      text-decoration: underline;
     }
 
     /* =========================================================
@@ -1285,13 +1288,6 @@
     </div>
   </div>
 
-  <!-- Breadcrumbs -->
-  <nav class="kh-breadcrumbs">
-    <a href="index.php">Home</a>
-    <span>/</span>
-    <span style="color: var(--brand-forest); font-weight: 600;">Knowledge Hub</span>
-  </nav>
-
   <!-- =========================================================
        AUTHENTIC LIVE KNOWLEDGE HUB CONTAINER & SECTIONS
        ========================================================= -->
@@ -1299,6 +1295,12 @@
 
     <!-- 1. Page Header -->
     <div class="knowledge-hub-page__header reveal active">
+      <!-- Breadcrumbs (Centered Inside Header Banner) -->
+      <nav class="kh-breadcrumbs" aria-label="Breadcrumb">
+        <a href="index.html">Home</a>
+        <span>›</span>
+        <span style="color: #ffffff; font-weight: 600;">Knowledge Hub</span>
+      </nav>
       <span class="knowledge-hub-page__eyebrow">📖 20+ Years of Clinical Ayurveda</span>
       <h1 class="knowledge-hub-page__title">Knowledge Hub</h1>
       <p class="knowledge-hub-page__description">
