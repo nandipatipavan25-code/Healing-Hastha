@@ -3520,7 +3520,7 @@
       width: 130% !important;
       height: 210% !important;
       border-radius: 42% 45% 0 0 !important;
-      z-index: 1 !important;
+      z-index: -1 !important;
       pointer-events: none !important;
       transition: bottom 0.52s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s ease !important;
       transform: rotate(-4deg);
