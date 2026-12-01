@@ -1213,13 +1213,13 @@
       justify-content: space-between;
     }
     .product-title {
-      font-size: 16px;
+      font-size: 20px !important;
       font-weight: 700;
       color: var(--brand-forest, #1b4d3e);
-      margin: 4px 0 6px 0;
-      line-height: 1.3;
+      margin: 6px 0 8px 0;
+      line-height: 1.28;
       font-family: var(--font-display, serif);
-      min-height: 42px;
+      min-height: 52px;
       display: flex;
       align-items: center;
     }
