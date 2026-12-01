@@ -178,72 +178,65 @@
       justify-content: center;
       gap: 8px;
       font-size: 13px;
-      color: rgba(255, 255, 255, 0.75);
-      margin-bottom: 18px;
+      color: #64748b;
+      margin-bottom: 16px;
     }
     .story-breadcrumb a {
-      color: #fed7aa;
+      color: var(--brand-forest, #1b4d3e);
       text-decoration: none;
       font-weight: 600;
       transition: color 0.2s ease;
     }
     .story-breadcrumb a:hover {
-      color: #ffffff;
+      color: var(--brand-terracotta, #c06c52);
       text-decoration: underline;
     }
 
-    /* 1. Page Header Block (Premium Editorial Banner) */
+    /* 1. Page Header Block (Light Soft-Mint Card Banner matching Orders) */
     .our-story-page__header {
-      background: linear-gradient(135deg, #1b4d3e 0%, #0f3329 100%);
-      border-radius: 24px;
-      padding: 52px 36px 46px 36px;
+      background: linear-gradient(135deg, #ffffff 0%, #f4f8f5 100%);
+      border: 1px solid #e2e8f0;
+      border-radius: 20px;
+      padding: 38px 36px 36px 36px;
       text-align: center;
       margin-bottom: 44px;
       position: relative;
       overflow: hidden;
-      box-shadow: 0 18px 42px rgba(15, 51, 41, 0.16);
-    }
-    .our-story-page__header::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background: radial-gradient(circle at top right, rgba(226, 125, 96, 0.22), transparent 55%),
-                  radial-gradient(circle at bottom left, rgba(212, 241, 232, 0.12), transparent 50%);
-      pointer-events: none;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
     }
     .our-story-page__eyebrow {
       position: relative;
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      background: rgba(255, 255, 255, 0.12);
-      border: 1px solid rgba(255, 255, 255, 0.24);
-      color: #fed7aa;
+      background: rgba(27, 77, 62, 0.09);
+      border: 1px solid rgba(27, 77, 62, 0.14);
+      color: var(--brand-forest, #1b4d3e);
       font-size: 11.5px;
       font-weight: 800;
-      letter-spacing: 0.1em;
+      letter-spacing: 0.08em;
       text-transform: uppercase;
-      padding: 6px 15px;
+      padding: 5px 14px;
       border-radius: 9999px;
-      margin-bottom: 16px;
+      margin-bottom: 14px;
     }
     .our-story-page__title {
       position: relative;
       font-family: var(--font-heading);
-      font-size: clamp(36px, 4.8vw, 52px);
-      line-height: 1.15;
+      font-size: clamp(34px, 4.4vw, 44px);
+      line-height: 1.2;
       font-weight: 700;
-      color: #ffffff;
-      margin-bottom: 14px;
+      color: var(--brand-forest, #1b4d3e);
+      margin-bottom: 12px;
       letter-spacing: -0.02em;
     }
     .our-story-page__description {
       position: relative;
-      font-size: 16.5px;
+      font-size: 16px;
       line-height: 1.65;
-      color: #e2e8f0;
+      color: #475569;
       max-width: 660px;
-      margin: 0 auto 24px auto;
+      margin: 0 auto 22px auto;
     }
     .our-story-page__meta-pills {
       position: relative;
@@ -257,13 +250,14 @@
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      padding: 6px 14px;
-      border-radius: 9999px;
-      background: rgba(255, 255, 255, 0.09);
-      border: 1px solid rgba(255, 255, 255, 0.16);
-      color: #f8fafc;
+      padding: 8px 16px;
+      border-radius: 12px;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      color: #334155;
       font-size: 12.5px;
       font-weight: 600;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
     }
     @media (max-width: 640px) {
       .our-story-page__header {
@@ -1844,7 +1838,7 @@
         <nav class="story-breadcrumb" aria-label="Breadcrumb">
           <a href="index.php">Home</a>
           <span>›</span>
-          <span style="color: #ffffff; font-weight: 600;">Our Story</span>
+          <span style="color: var(--brand-forest, #1b4d3e); font-weight: 700;">Our Story</span>
         </nav>
         <span class="our-story-page__eyebrow">🌿 23+ Years of Clinical Ayurveda</span>
         <h1 class="our-story-page__title">Our Story</h1>

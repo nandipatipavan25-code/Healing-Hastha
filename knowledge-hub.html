@@ -275,21 +275,21 @@
       align-items: center;
       justify-content: center;
       gap: 8px;
-      margin: 0 0 18px 0;
+      margin: 0 0 16px 0;
       padding: 0;
       font-size: 13px;
-      color: rgba(255, 255, 255, 0.75);
+      color: #64748b;
     }
 
     .kh-breadcrumbs a {
-      color: #fed7aa;
+      color: var(--brand-forest, #1b4d3e);
       text-decoration: none;
       font-weight: 600;
       transition: color 0.2s;
     }
 
     .kh-breadcrumbs a:hover {
-      color: #ffffff;
+      color: var(--brand-terracotta, #c06c52);
       text-decoration: underline;
     }
 
@@ -303,60 +303,53 @@
     }
 
     .knowledge-hub-page__header {
-      background: linear-gradient(135deg, #1b4d3e 0%, #0f3329 100%);
-      border-radius: 24px;
-      padding: 52px 36px 46px 36px;
+      background: linear-gradient(135deg, #ffffff 0%, #f4f8f5 100%);
+      border: 1px solid #e2e8f0;
+      border-radius: 20px;
+      padding: 38px 36px 36px 36px;
       text-align: center;
       margin-bottom: 44px;
       position: relative;
       overflow: hidden;
-      box-shadow: 0 18px 42px rgba(15, 51, 41, 0.16);
-    }
-    .knowledge-hub-page__header::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background: radial-gradient(circle at top right, rgba(226, 125, 96, 0.22), transparent 55%),
-                  radial-gradient(circle at bottom left, rgba(212, 241, 232, 0.12), transparent 50%);
-      pointer-events: none;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
     }
     .knowledge-hub-page__eyebrow {
       position: relative;
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      background: rgba(255, 255, 255, 0.12);
-      border: 1px solid rgba(255, 255, 255, 0.24);
-      color: #fed7aa;
+      background: rgba(27, 77, 62, 0.09);
+      border: 1px solid rgba(27, 77, 62, 0.14);
+      color: var(--brand-forest, #1b4d3e);
       font-size: 11.5px;
       font-weight: 800;
-      letter-spacing: 0.1em;
+      letter-spacing: 0.08em;
       text-transform: uppercase;
-      padding: 6px 15px;
+      padding: 5px 14px;
       border-radius: 9999px;
-      margin-bottom: 16px;
+      margin-bottom: 14px;
     }
 
-    /* Page Title Fine-Tuning: 48px */
+    /* Page Title Fine-Tuning */
     .knowledge-hub-page__title {
       position: relative;
       font-family: var(--font-heading, 'Playfair Display', serif) !important;
-      font-size: clamp(36px, 4.8vw, 52px) !important;
+      font-size: clamp(34px, 4.4vw, 44px) !important;
       font-weight: 700 !important;
-      line-height: 1.15 !important;
+      line-height: 1.2 !important;
       letter-spacing: -0.5px !important;
-      color: #ffffff !important;
-      margin-bottom: 14px !important;
+      color: var(--brand-forest, #1b4d3e) !important;
+      margin-bottom: 12px !important;
     }
 
     .knowledge-hub-page__description {
       position: relative;
       font-family: var(--font-body, 'Manrope', sans-serif) !important;
-      font-size: 16.5px !important;
+      font-size: 16px !important;
       line-height: 1.65 !important;
-      color: #e2e8f0 !important;
+      color: #475569 !important;
       max-width: 680px !important;
-      margin: 0 auto 24px auto !important;
+      margin: 0 auto 22px auto !important;
     }
     .knowledge-hub-page__meta-pills {
       position: relative;
@@ -370,13 +363,14 @@
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      padding: 6px 14px;
-      border-radius: 9999px;
-      background: rgba(255, 255, 255, 0.09);
-      border: 1px solid rgba(255, 255, 255, 0.16);
-      color: #f8fafc;
+      padding: 8px 16px;
+      border-radius: 12px;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      color: #334155;
       font-size: 12.5px;
       font-weight: 600;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
     }
     @media (max-width: 640px) {
       .knowledge-hub-page__header {
@@ -1299,7 +1293,7 @@
       <nav class="kh-breadcrumbs" aria-label="Breadcrumb">
         <a href="index.html">Home</a>
         <span>›</span>
-        <span style="color: #ffffff; font-weight: 600;">Knowledge Hub</span>
+        <span style="color: var(--brand-forest, #1b4d3e); font-weight: 700;">Knowledge Hub</span>
       </nav>
       <span class="knowledge-hub-page__eyebrow">📖 20+ Years of Clinical Ayurveda</span>
       <h1 class="knowledge-hub-page__title">Knowledge Hub</h1>
