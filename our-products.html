@@ -1865,15 +1865,6 @@
                   <span>Add to Cart</span>
                 </button>
               </div>
-              <div class="retail-channels-box">
-                <div class="retail-channels-header">
-                  <span class="retail-channels-title">Available At:</span>
-                  <span style="font-size:10px; font-weight:700; color:var(--brand-forest, #1b4d3e); white-space:nowrap;">Direct Dispatch</span>
-                </div>
-                <div class="retail-buttons-group">
-                  <span class="btn-retailer-chip direct-only">🚚 100% Authentic • Direct Delivery</span>
-                </div>
-              </div>
             </div>
           </div>
         </div>
@@ -1922,15 +1913,6 @@
                   <span>Add to Cart</span>
                 </button>
               </div>
-              <div class="retail-channels-box">
-                <div class="retail-channels-header">
-                  <span class="retail-channels-title">Available At:</span>
-                  <span style="font-size:10px; font-weight:700; color:var(--brand-forest, #1b4d3e); white-space:nowrap;">Direct Dispatch</span>
-                </div>
-                <div class="retail-buttons-group">
-                  <span class="btn-retailer-chip direct-only">🚚 100% Authentic • Direct Delivery</span>
-                </div>
-              </div>
             </div>
           </div>
         </div>
@@ -1978,15 +1960,6 @@
                   <span>Add to Cart</span>
                 </button>
               </div>
-              <div class="retail-channels-box">
-                <div class="retail-channels-header">
-                  <span class="retail-channels-title">Available At:</span>
-                  <span style="font-size:10px; font-weight:700; color:var(--brand-forest, #1b4d3e); white-space:nowrap;">Direct Dispatch</span>
-                </div>
-                <div class="retail-buttons-group">
-                  <span class="btn-retailer-chip direct-only">🚚 100% Authentic • Direct Delivery</span>
-                </div>
-              </div>
             </div>
           </div>
         </div>
@@ -2033,15 +2006,6 @@
                   <span>Add to Cart</span>
                 </button>
               </div>
-              <div class="retail-channels-box">
-                <div class="retail-channels-header">
-                  <span class="retail-channels-title">Available At:</span>
-                  <span style="font-size:10px; font-weight:700; color:var(--brand-forest, #1b4d3e); white-space:nowrap;">Direct Dispatch</span>
-                </div>
-                <div class="retail-buttons-group">
-                  <span class="btn-retailer-chip direct-only">🚚 100% Authentic • Direct Delivery</span>
-                </div>
-              </div>
             </div>
           </div>
         </div>
@@ -2086,15 +2050,6 @@
                   <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
                   <span>Add to Cart</span>
                 </button>
-              </div>
-              <div class="retail-channels-box">
-                <div class="retail-channels-header">
-                  <span class="retail-channels-title">Available At:</span>
-                  <span style="font-size:10px; font-weight:700; color:var(--brand-forest, #1b4d3e); white-space:nowrap;">Direct Dispatch</span>
-                </div>
-                <div class="retail-buttons-group">
-                  <span class="btn-retailer-chip direct-only">🚚 100% Authentic • Direct Delivery</span>
-                </div>
               </div>
             </div>
           </div>
