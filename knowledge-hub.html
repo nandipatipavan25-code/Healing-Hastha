@@ -300,28 +300,86 @@
     }
 
     .knowledge-hub-page__header {
+      background: linear-gradient(135deg, #1b4d3e 0%, #0f3329 100%);
+      border-radius: 24px;
+      padding: 52px 36px 46px 36px;
       text-align: center;
-      padding: 24px 0 36px;
+      margin-bottom: 44px;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 18px 42px rgba(15, 51, 41, 0.16);
+    }
+    .knowledge-hub-page__header::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at top right, rgba(226, 125, 96, 0.22), transparent 55%),
+                  radial-gradient(circle at bottom left, rgba(212, 241, 232, 0.12), transparent 50%);
+      pointer-events: none;
+    }
+    .knowledge-hub-page__eyebrow {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      color: #fed7aa;
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 6px 15px;
+      border-radius: 9999px;
+      margin-bottom: 16px;
     }
 
     /* Page Title Fine-Tuning: 48px */
     .knowledge-hub-page__title {
+      position: relative;
       font-family: var(--font-heading, 'Playfair Display', serif) !important;
-      font-size: 48px !important;
+      font-size: clamp(36px, 4.8vw, 52px) !important;
       font-weight: 700 !important;
-      line-height: 1.2 !important;
+      line-height: 1.15 !important;
       letter-spacing: -0.5px !important;
-      color: var(--brand-forest, #1b4d3e) !important;
+      color: #ffffff !important;
       margin-bottom: 14px !important;
     }
 
     .knowledge-hub-page__description {
+      position: relative;
       font-family: var(--font-body, 'Manrope', sans-serif) !important;
-      font-size: 16px !important;
+      font-size: 16.5px !important;
       line-height: 1.65 !important;
-      color: #64748b !important;
+      color: #e2e8f0 !important;
       max-width: 680px !important;
-      margin: 0 auto !important;
+      margin: 0 auto 24px auto !important;
+    }
+    .knowledge-hub-page__meta-pills {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .knowledge-hub-page__meta-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 14px;
+      border-radius: 9999px;
+      background: rgba(255, 255, 255, 0.09);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      color: #f8fafc;
+      font-size: 12.5px;
+      font-weight: 600;
+    }
+    @media (max-width: 640px) {
+      .knowledge-hub-page__header {
+        padding: 36px 20px 32px 20px;
+        border-radius: 18px;
+      }
     }
 
     
@@ -1241,10 +1299,16 @@
 
     <!-- 1. Page Header -->
     <div class="knowledge-hub-page__header reveal active">
+      <span class="knowledge-hub-page__eyebrow">📖 20+ Years of Clinical Ayurveda</span>
       <h1 class="knowledge-hub-page__title">Knowledge Hub</h1>
       <p class="knowledge-hub-page__description">
         Explore our library of articles on Ayurveda, herbal remedies, and natural wellness. Learn from 20+ years of clinical experience.
       </p>
+      <div class="knowledge-hub-page__meta-pills">
+        <span class="knowledge-hub-page__meta-pill">🩺 Curated by Dr. B. Masthan Yadav</span>
+        <span class="knowledge-hub-page__meta-pill">📚 Classical &amp; Evidence-Based</span>
+        <span class="knowledge-hub-page__meta-pill">🎥 Video Guides &amp; Articles</span>
+      </div>
     </div>
 
     <!-- 2. Watch & Learn (YouTube Section) -->
