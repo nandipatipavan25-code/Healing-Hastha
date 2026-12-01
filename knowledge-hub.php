@@ -528,12 +528,68 @@
     /* Clickable Card Enhancements */
     .knowledge-hub-page__featured-card {
       cursor: pointer;
+      background: #ffffff;
+      border: 1px solid #eef2f0;
+      border-radius: 20px;
+      overflow: hidden;
       transition: transform 0.25s ease, box-shadow 0.25s ease;
     }
 
     .knowledge-hub-page__featured-card:hover {
       transform: translateY(-3px);
       box-shadow: 0 16px 36px rgba(0, 0, 0, 0.08);
+    }
+
+    .knowledge-hub-page__featured-inner {
+      display: grid !important;
+      grid-template-columns: 1.05fr 1fr !important;
+      align-items: stretch !important;
+      width: 100% !important;
+      gap: 0 !important;
+    }
+
+    .knowledge-hub-page__featured-image-col {
+      position: relative !important;
+      width: 100% !important;
+      max-width: none !important;
+      min-width: 0 !important;
+      height: auto !important;
+      min-height: 360px !important;
+      overflow: hidden !important;
+    }
+
+    .knowledge-hub-page__featured-image {
+      width: 100% !important;
+      max-width: none !important;
+      height: 100% !important;
+      max-height: none !important;
+      object-fit: cover !important;
+      display: block !important;
+    }
+
+    .knowledge-hub-page__featured-content {
+      width: 100% !important;
+      max-width: none !important;
+      min-width: 0 !important;
+      padding: 40px 44px !important;
+      display: flex !important;
+      flex-direction: column !important;
+      justify-content: center !important;
+      align-items: flex-start !important;
+      box-sizing: border-box !important;
+    }
+
+    @media (max-width: 768px) {
+      .knowledge-hub-page__featured-inner {
+        grid-template-columns: 1fr !important;
+      }
+      .knowledge-hub-page__featured-image-col {
+        min-height: 220px !important;
+        height: 220px !important;
+      }
+      .knowledge-hub-page__featured-content {
+        padding: 24px 20px !important;
+      }
     }
 
     .knowledge-hub-page__article-card {
