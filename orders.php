@@ -237,16 +237,16 @@
 
     /* Main Container */
     .orders-page {
-      max-width: 1100px;
+      max-width: 1280px;
       margin: 0 auto;
-      padding: 40px 24px 80px 24px;
+      padding: 36px 24px 72px 24px;
     }
 
     /* Breadcrumbs */
     .breadcrumbs {
       font-size: 13px;
       color: var(--text-muted);
-      margin-bottom: 24px;
+      margin-bottom: 20px;
       display: flex;
       gap: 8px;
       align-items: center;
@@ -262,7 +262,8 @@
       border: 1px solid var(--border-color);
       border-radius: 20px;
       padding: 32px 36px;
-      margin-bottom: 32px;
+      min-height: 196px;
+      margin-bottom: 36px;
       box-shadow: 0 4px 20px rgba(0,0,0,0.03);
       display: flex;
       flex-wrap: wrap;

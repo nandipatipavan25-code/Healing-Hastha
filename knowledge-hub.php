@@ -304,19 +304,32 @@
     .knowledge-hub-page__container {
       max-width: 1280px;
       margin: 0 auto;
-      padding: 24px 24px 60px;
+      padding: 36px 24px 72px;
     }
 
     .knowledge-hub-page__header {
-      background: linear-gradient(135deg, #ffffff 0%, #f4f8f5 100%);
-      border: 1px solid #e2e8f0;
-      border-radius: 20px;
-      padding: 32px 36px;
-      text-align: left;
-      margin-bottom: 44px;
+      background: linear-gradient(135deg, #ffffff 0%, #f4f8f5 100%) !important;
+      border: 1px solid #e2e8f0 !important;
+      border-radius: 20px !important;
+      padding: 32px 36px !important;
+      min-height: 196px !important;
+      text-align: left !important;
+      margin-bottom: 36px !important;
+      position: relative !important;
+      overflow: hidden !important;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03) !important;
+      display: flex !important;
+      flex-wrap: wrap !important;
+      justify-content: space-between !important;
+      align-items: center !important;
+      gap: 24px !important;
+      box-sizing: border-box !important;
+    }
+    .knowledge-hub-page__header-content {
       position: relative;
-      overflow: hidden;
-      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+      z-index: 1;
+      max-width: 600px !important;
+      flex: 1 1 320px !important;
     }
     .knowledge-hub-page__eyebrow {
       position: relative;
@@ -343,7 +356,7 @@
       line-height: 1.25 !important;
       letter-spacing: -0.5px !important;
       color: var(--brand-forest, #1b4d3e) !important;
-      margin-bottom: 8px !important;
+      margin: 0 0 8px 0 !important;
     }
     .header-leaf-decor {
       position: absolute;
@@ -370,15 +383,17 @@
       line-height: 1.6 !important;
       color: #475569 !important;
       max-width: 600px !important;
-      margin: 0 0 22px 0 !important;
+      margin: 0 !important;
     }
     .knowledge-hub-page__meta-pills {
       position: relative;
-      display: flex;
-      align-items: stretch;
-      justify-content: flex-start;
-      gap: 12px;
-      flex-wrap: wrap;
+      z-index: 1;
+      flex: 0 0 auto !important;
+      display: flex !important;
+      align-items: stretch !important;
+      justify-content: flex-start !important;
+      gap: 12px !important;
+      flex-wrap: wrap !important;
     }
     .knowledge-hub-page__meta-pill {
       background: #ffffff;
@@ -387,13 +402,13 @@
       padding: 12px 18px;
       text-align: center;
       min-width: 120px;
-      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.02);
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);
       display: flex;
       flex-direction: column;
       justify-content: center;
     }
     .kh-stat-num {
-      font-size: 20px;
+      font-size: 24px;
       font-weight: 800;
       color: var(--brand-forest, #1b4d3e);
       line-height: 1.2;
@@ -408,7 +423,8 @@
     }
     @media (max-width: 640px) {
       .knowledge-hub-page__header {
-        padding: 36px 20px 32px 20px;
+        padding: 24px 20px;
+        min-height: auto;
         border-radius: 18px;
       }
     }
@@ -1539,11 +1555,13 @@
         <path d="M18 102C45 75 72 48 102 18" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
         <path d="M46 74L38 56M64 56L56 38M46 74L64 82M64 56L82 64" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round"/>
       </svg>
-      <span class="knowledge-hub-page__eyebrow">📖 Ayurvedic Research &amp; Guides</span>
-      <h1 class="knowledge-hub-page__title">Knowledge Hub</h1>
-      <p class="knowledge-hub-page__description">
-        Explore our library of articles on Ayurveda, herbal remedies, and natural wellness. Learn from 20+ years of clinical experience.
-      </p>
+      <div class="knowledge-hub-page__header-content">
+        <span class="knowledge-hub-page__eyebrow">📖 Ayurvedic Research &amp; Guides</span>
+        <h1 class="knowledge-hub-page__title">Knowledge Hub</h1>
+        <p class="knowledge-hub-page__description">
+          Explore our library of articles on Ayurveda, herbal remedies, and natural wellness. Learn from 20+ years of clinical experience.
+        </p>
+      </div>
       <div class="knowledge-hub-page__meta-pills">
         <div class="knowledge-hub-page__meta-pill">
           <div class="kh-stat-num">20+</div>

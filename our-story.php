@@ -166,8 +166,13 @@
 
     /* ================= OUR STORY PAGE MAIN ================= */
     .our-story-page {
-      padding-top: 48px;
+      padding-top: 36px;
       padding-bottom: 72px;
+    }
+    .our-story-page .hh-container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 24px;
     }
 
     /* Breadcrumb (Left-aligned above card matching Orders) */
@@ -196,11 +201,22 @@
       border: 1px solid #e2e8f0;
       border-radius: 20px;
       padding: 32px 36px;
+      min-height: 196px;
       text-align: left;
-      margin-bottom: 44px;
+      margin-bottom: 36px;
       position: relative;
       overflow: hidden;
       box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 24px;
+    }
+    .our-story-page__header-content {
+      position: relative;
+      z-index: 1;
+      max-width: 600px;
     }
     .our-story-page__eyebrow {
       position: relative;
@@ -233,10 +249,11 @@
       line-height: 1.6;
       color: #475569;
       max-width: 600px;
-      margin: 0 0 22px 0;
+      margin: 0;
     }
     .our-story-page__meta-pills {
       position: relative;
+      z-index: 1;
       display: flex;
       align-items: stretch;
       justify-content: flex-start;
@@ -250,13 +267,13 @@
       padding: 12px 18px;
       text-align: center;
       min-width: 120px;
-      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.02);
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);
       display: flex;
       flex-direction: column;
       justify-content: center;
     }
     .story-stat-num {
-      font-size: 20px;
+      font-size: 24px;
       font-weight: 800;
       color: var(--brand-forest, #1b4d3e);
       line-height: 1.2;
@@ -288,7 +305,8 @@
     }
     @media (max-width: 640px) {
       .our-story-page__header {
-        padding: 36px 20px 32px 20px;
+        padding: 24px 20px;
+        min-height: auto;
         border-radius: 18px;
       }
       .our-story-page__description {
@@ -2021,11 +2039,13 @@
           <path d="M18 102C45 75 72 48 102 18" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
           <path d="M46 74L38 56M64 56L56 38M46 74L64 82M64 56L82 64" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round"/>
         </svg>
-        <span class="our-story-page__eyebrow">🌿 Clinical Ayurveda Heritage</span>
-        <h1 class="our-story-page__title">Our Story</h1>
-        <p class="our-story-page__description">
-          20 Years of Nature. Now in Your Hands. Discover the journey of Healing Hastha and our commitment to pure, classical Ayurveda.
-        </p>
+        <div class="our-story-page__header-content">
+          <span class="our-story-page__eyebrow">🌿 Clinical Ayurveda Heritage</span>
+          <h1 class="our-story-page__title">Our Story</h1>
+          <p class="our-story-page__description">
+            20 Years of Nature. Now in Your Hands. Discover the journey of Healing Hastha and our commitment to pure, classical Ayurveda.
+          </p>
+        </div>
         <div class="our-story-page__meta-pills">
           <div class="our-story-page__meta-pill">
             <div class="story-stat-num">23+</div>
