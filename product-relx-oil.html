@@ -3393,6 +3393,113 @@
       }
     }
 
+  
+    /* ================= BUTTON LIQUID FILLING HOVER EFFECT ================= */
+    .btn-view-product,
+    .btn-add-cart-primary,
+    .btn-card-add-cart,
+    .btn-brand-terracotta,
+    .btn-outline-brand-forest,
+    .btn-pdp-cta-primary,
+    .btn-pdp-cta-secondary,
+    .btn-browse-all-remedies,
+    .btn-help-contact,
+    .founder__cta-btn {
+      position: relative !important;
+      overflow: hidden !important;
+      z-index: 1 !important;
+      isolation: isolate;
+    }
+    .btn-view-product > *,
+    .btn-add-cart-primary > *,
+    .btn-card-add-cart > *,
+    .btn-brand-terracotta > *,
+    .btn-outline-brand-forest > *,
+    .btn-pdp-cta-primary > *,
+    .btn-pdp-cta-secondary > *,
+    .btn-browse-all-remedies > *,
+    .btn-help-contact > *,
+    .founder__cta-btn > * {
+      position: relative;
+      z-index: 2;
+    }
+    .btn-view-product::before,
+    .btn-add-cart-primary::before,
+    .btn-card-add-cart::before,
+    .btn-brand-terracotta::before,
+    .btn-outline-brand-forest::before,
+    .btn-pdp-cta-primary::before,
+    .btn-pdp-cta-secondary::before,
+    .btn-browse-all-remedies::before,
+    .btn-help-contact::before,
+    .founder__cta-btn::before {
+      content: "" !important;
+      position: absolute !important;
+      left: -15% !important;
+      top: auto !important;
+      bottom: -175% !important;
+      width: 130% !important;
+      height: 210% !important;
+      border-radius: 42% 45% 0 0 !important;
+      z-index: 1 !important;
+      pointer-events: none !important;
+      transition: bottom 0.52s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s ease !important;
+      transform: rotate(-4deg);
+    }
+    .btn-view-product:hover::before,
+    .btn-add-cart-primary:hover::before,
+    .btn-card-add-cart:hover::before,
+    .btn-brand-terracotta:hover::before,
+    .btn-outline-brand-forest:hover::before,
+    .btn-pdp-cta-primary:hover::before,
+    .btn-pdp-cta-secondary:hover::before,
+    .btn-browse-all-remedies:hover::before,
+    .btn-help-contact:hover::before,
+    .founder__cta-btn:hover::before {
+      bottom: -22% !important;
+      transform: rotate(3deg);
+    }
+    /* Liquid Colors per Button Variant */
+    .btn-view-product::before,
+    .btn-outline-brand-forest::before,
+    .btn-browse-all-remedies::before {
+      background: var(--brand-forest, #1b4d3e) !important;
+    }
+    .btn-view-product:hover,
+    .btn-outline-brand-forest:hover,
+    .btn-browse-all-remedies:hover {
+      color: #ffffff !important;
+      border-color: var(--brand-forest, #1b4d3e) !important;
+    }
+    .btn-add-cart-primary::before,
+    .btn-card-add-cart::before,
+    .btn-brand-terracotta::before,
+    .btn-pdp-cta-primary::before,
+    .btn-help-contact::before,
+    .founder__cta-btn::before {
+      background: var(--brand-forest, #1b4d3e) !important;
+    }
+    .btn-add-cart-primary.in-cart::before {
+      background: #0f3329 !important;
+    }
+    .btn-pdp-cta-secondary::before {
+      background: rgba(255, 255, 255, 0.22) !important;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .btn-view-product::before,
+      .btn-add-cart-primary::before,
+      .btn-card-add-cart::before,
+      .btn-brand-terracotta::before,
+      .btn-outline-brand-forest::before,
+      .btn-pdp-cta-primary::before,
+      .btn-pdp-cta-secondary::before,
+      .btn-browse-all-remedies::before,
+      .btn-help-contact::before,
+      .founder__cta-btn::before {
+        transition: none !important;
+      }
+    }
+
   </style>
 <style id="unified-navbar-styles">
 
