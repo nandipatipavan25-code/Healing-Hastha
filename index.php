@@ -307,7 +307,7 @@
       background: var(--brand-forest, #1b4d3e) !important;
       border-color: var(--brand-forest, #1b4d3e) !important;
       color: #ffffff !important;
-      box-shadow: 0 0 0 2px #ffffff, 0 0 0 4px var(--brand-forest, #1b4d3e), 0 6px 16px rgba(27, 77, 62, 0.28) !important;
+      box-shadow: 0 6px 16px rgba(27, 77, 62, 0.22) !important;
       transform: translateY(-1px);
     }
     .filter-pill.active::before {
