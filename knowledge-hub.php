@@ -964,6 +964,26 @@
         font-size: 22px !important;
       }
     }
+  
+    /* Smooth Section Scroll Reveal Effect */
+    .hh-reveal-ready .hh-scroll-reveal {
+      opacity: 0;
+      transform: translateY(26px);
+      transition: opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1), transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+      will-change: opacity, transform;
+    }
+    .hh-reveal-ready .hh-scroll-reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .hh-reveal-ready .hh-scroll-reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+    }
+
   </style>
 <style id="unified-navbar-styles">
 
@@ -2141,6 +2161,70 @@
         } catch(e) {}
       }
     });
+  </script>
+
+
+  <script>
+    /* Smooth Section Scroll Reveal */
+    (function() {
+      function initSectionScrollReveal() {
+        const sections = Array.from(document.querySelectorAll('main section, body > section, .knowledge-hub-page__container section'));
+        if (!sections.length) return;
+
+        // Keep top hero sections immediately visible without waiting for scroll
+        const skipClasses = ['hero', 'pdp-hero-section', 'orders-hero', 'our-story-page__header', 'knowledge-hub-page__header'];
+        const targets = sections.filter((sec, idx) => {
+          if (idx === 0 && sec.getBoundingClientRect().top < window.innerHeight * 0.6) return false;
+          return !skipClasses.some(cls => sec.classList.contains(cls));
+        });
+
+        targets.forEach(sec => sec.classList.add('hh-scroll-reveal'));
+        document.documentElement.classList.add('hh-reveal-ready');
+
+        const revealIfVisible = (el) => {
+          const rect = el.getBoundingClientRect();
+          if (rect.top < window.innerHeight * 0.94) {
+            el.classList.add('is-visible');
+            return true;
+          }
+          return false;
+        };
+
+        const checkAllVisible = () => {
+          targets.forEach(sec => {
+            if (!sec.classList.contains('is-visible')) {
+              revealIfVisible(sec);
+            }
+          });
+        };
+
+        if ('IntersectionObserver' in window) {
+          const observer = new IntersectionObserver((entries, obs) => {
+            entries.forEach(entry => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+                obs.unobserve(entry.target);
+              }
+            });
+          }, { threshold: 0.05, rootMargin: '0px 0px -20px 0px' });
+
+          targets.forEach(sec => {
+            if (!revealIfVisible(sec)) {
+              observer.observe(sec);
+            }
+          });
+          window.addEventListener('scroll', checkAllVisible, { passive: true });
+        } else {
+          targets.forEach(sec => sec.classList.add('is-visible'));
+        }
+      }
+
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initSectionScrollReveal);
+      } else {
+        initSectionScrollReveal();
+      }
+    })();
   </script>
 
 </body>
