@@ -170,16 +170,14 @@
       padding-bottom: 72px;
     }
 
-    /* Breadcrumb (Centered Inside Header Banner) */
+    /* Breadcrumb (Left-aligned above card matching Orders) */
     .story-breadcrumb {
-      position: relative;
       display: flex;
       align-items: center;
-      justify-content: center;
       gap: 8px;
       font-size: 13px;
       color: #64748b;
-      margin-bottom: 16px;
+      margin-bottom: 20px;
     }
     .story-breadcrumb a {
       color: var(--brand-forest, #1b4d3e);
@@ -192,13 +190,13 @@
       text-decoration: underline;
     }
 
-    /* 1. Page Header Block (Light Soft-Mint Card Banner matching Orders) */
+    /* 1. Page Header Block (Exact Orders Card Style) */
     .our-story-page__header {
       background: linear-gradient(135deg, #ffffff 0%, #f4f8f5 100%);
       border: 1px solid #e2e8f0;
       border-radius: 20px;
-      padding: 38px 36px 36px 36px;
-      text-align: center;
+      padding: 32px 36px;
+      text-align: left;
       margin-bottom: 44px;
       position: relative;
       overflow: hidden;
@@ -209,26 +207,67 @@
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      background: rgba(27, 77, 62, 0.09);
-      border: 1px solid rgba(27, 77, 62, 0.14);
+      background: rgba(27, 77, 62, 0.1);
       color: var(--brand-forest, #1b4d3e);
-      font-size: 11.5px;
-      font-weight: 800;
-      letter-spacing: 0.08em;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
       text-transform: uppercase;
-      padding: 5px 14px;
+      padding: 4px 12px;
       border-radius: 9999px;
-      margin-bottom: 14px;
+      margin-bottom: 12px;
     }
     .our-story-page__title {
       position: relative;
       font-family: var(--font-heading);
       font-size: 32px !important;
-      line-height: 1.2;
+      line-height: 1.25;
       font-weight: 700;
       color: var(--brand-forest, #1b4d3e);
-      margin-bottom: 12px;
+      margin-bottom: 8px;
       letter-spacing: -0.02em;
+    }
+    .our-story-page__description {
+      position: relative;
+      font-size: 15px;
+      line-height: 1.6;
+      color: #475569;
+      max-width: 600px;
+      margin: 0 0 22px 0;
+    }
+    .our-story-page__meta-pills {
+      position: relative;
+      display: flex;
+      align-items: stretch;
+      justify-content: flex-start;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .our-story-page__meta-pill {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 14px;
+      padding: 12px 18px;
+      text-align: center;
+      min-width: 120px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.02);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .story-stat-num {
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--brand-forest, #1b4d3e);
+      line-height: 1.2;
+    }
+    .story-stat-label {
+      font-size: 11px;
+      color: #64748b;
+      font-weight: 600;
+      text-transform: uppercase;
+      margin-top: 3px;
+      letter-spacing: 0.4px;
     }
     .header-leaf-decor {
       position: absolute;
@@ -237,44 +276,15 @@
       opacity: 0.12;
       z-index: 0;
     }
-    .header-leaf-decor--tl {
-      top: -12px;
-      left: -10px;
-      transform: rotate(-18deg);
+    .header-leaf-decor--tr {
+      top: -14px;
+      right: 18px;
+      transform: rotate(22deg);
     }
     .header-leaf-decor--br {
-      bottom: -14px;
-      right: -8px;
+      bottom: -18px;
+      right: -12px;
       transform: rotate(155deg);
-    }
-    .our-story-page__description {
-      position: relative;
-      font-size: 16px;
-      line-height: 1.65;
-      color: #475569;
-      max-width: 660px;
-      margin: 0 auto 22px auto;
-    }
-    .our-story-page__meta-pills {
-      position: relative;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 12px;
-      flex-wrap: wrap;
-    }
-    .our-story-page__meta-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 8px 16px;
-      border-radius: 12px;
-      background: #ffffff;
-      border: 1px solid #e2e8f0;
-      color: #334155;
-      font-size: 12.5px;
-      font-weight: 600;
-      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
     }
     @media (max-width: 640px) {
       .our-story-page__header {
@@ -1849,9 +1859,16 @@
   <main class="our-story-page">
     <div class="hh-container">
 
+      <!-- Breadcrumb -->
+      <nav class="story-breadcrumb" aria-label="Breadcrumb">
+        <a href="index.php">Home</a>
+        <span>/</span>
+        <span>Our Story</span>
+      </nav>
+
       <!-- 1. Page Header Block -->
       <div class="our-story-page__header">
-        <svg class="header-leaf-decor header-leaf-decor--tl" width="150" height="150" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+        <svg class="header-leaf-decor header-leaf-decor--tr" width="140" height="140" viewBox="0 0 120 120" fill="none" aria-hidden="true">
           <path d="M18 102C18 52 52 18 102 18C102 68 68 102 18 102Z" fill="currentColor"/>
           <path d="M18 102C45 75 72 48 102 18" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
           <path d="M46 74L38 56M64 56L56 38M46 74L64 82M64 56L82 64" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round"/>
@@ -1861,21 +1878,24 @@
           <path d="M18 102C45 75 72 48 102 18" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
           <path d="M46 74L38 56M64 56L56 38M46 74L64 82M64 56L82 64" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round"/>
         </svg>
-        <!-- Breadcrumb (Centered Inside Header Banner) -->
-        <nav class="story-breadcrumb" aria-label="Breadcrumb">
-          <a href="index.php">Home</a>
-          <span>›</span>
-          <span style="color: var(--brand-forest, #1b4d3e); font-weight: 700;">Our Story</span>
-        </nav>
-        <span class="our-story-page__eyebrow">🌿 23+ Years of Clinical Ayurveda</span>
+        <span class="our-story-page__eyebrow">🌿 Clinical Ayurveda Heritage</span>
         <h1 class="our-story-page__title">Our Story</h1>
         <p class="our-story-page__description">
           20 Years of Nature. Now in Your Hands. Discover the journey of Healing Hastha and our commitment to pure, classical Ayurveda.
         </p>
         <div class="our-story-page__meta-pills">
-          <span class="our-story-page__meta-pill">🩺 Founded by Dr. B. Masthan Yadav</span>
-          <span class="our-story-page__meta-pill">🏭 AYUSH Licensed Facility</span>
-          <span class="our-story-page__meta-pill">🌱 100% Pure Herbal Formulations</span>
+          <div class="our-story-page__meta-pill">
+            <div class="story-stat-num">23+</div>
+            <div class="story-stat-label">Years Heritage</div>
+          </div>
+          <div class="our-story-page__meta-pill">
+            <div class="story-stat-num" style="color: #0369a1;">AYUSH</div>
+            <div class="story-stat-label">Certified Facility</div>
+          </div>
+          <div class="our-story-page__meta-pill">
+            <div class="story-stat-num" style="color: #15803d;">100%</div>
+            <div class="story-stat-label">Pure Herbs</div>
+          </div>
         </div>
       </div>
 

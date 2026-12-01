@@ -268,14 +268,12 @@
       color: var(--brand-forest);
     }
 
-    /* Breadcrumbs (Centered Inside Header Banner) */
+    /* Breadcrumbs (Left-aligned above card matching Orders) */
     .kh-breadcrumbs {
-      position: relative;
       display: flex;
       align-items: center;
-      justify-content: center;
       gap: 8px;
-      margin: 0 0 16px 0;
+      margin: 0 0 20px 0;
       padding: 0;
       font-size: 13px;
       color: #64748b;
@@ -306,8 +304,8 @@
       background: linear-gradient(135deg, #ffffff 0%, #f4f8f5 100%);
       border: 1px solid #e2e8f0;
       border-radius: 20px;
-      padding: 38px 36px 36px 36px;
-      text-align: center;
+      padding: 32px 36px;
+      text-align: left;
       margin-bottom: 44px;
       position: relative;
       overflow: hidden;
@@ -318,16 +316,15 @@
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      background: rgba(27, 77, 62, 0.09);
-      border: 1px solid rgba(27, 77, 62, 0.14);
+      background: rgba(27, 77, 62, 0.1);
       color: var(--brand-forest, #1b4d3e);
-      font-size: 11.5px;
-      font-weight: 800;
-      letter-spacing: 0.08em;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
       text-transform: uppercase;
-      padding: 5px 14px;
+      padding: 4px 12px;
       border-radius: 9999px;
-      margin-bottom: 14px;
+      margin-bottom: 12px;
     }
 
     /* Page Title Fine-Tuning */
@@ -336,10 +333,10 @@
       font-family: var(--font-heading, 'Playfair Display', serif) !important;
       font-size: 32px !important;
       font-weight: 700 !important;
-      line-height: 1.2 !important;
+      line-height: 1.25 !important;
       letter-spacing: -0.5px !important;
       color: var(--brand-forest, #1b4d3e) !important;
-      margin-bottom: 12px !important;
+      margin-bottom: 8px !important;
     }
     .header-leaf-decor {
       position: absolute;
@@ -348,46 +345,59 @@
       opacity: 0.12;
       z-index: 0;
     }
-    .header-leaf-decor--tl {
-      top: -12px;
-      left: -10px;
-      transform: rotate(-18deg);
+    .header-leaf-decor--tr {
+      top: -14px;
+      right: 18px;
+      transform: rotate(22deg);
     }
     .header-leaf-decor--br {
-      bottom: -14px;
-      right: -8px;
+      bottom: -18px;
+      right: -12px;
       transform: rotate(155deg);
     }
 
     .knowledge-hub-page__description {
       position: relative;
       font-family: var(--font-body, 'Manrope', sans-serif) !important;
-      font-size: 16px !important;
-      line-height: 1.65 !important;
+      font-size: 15px !important;
+      line-height: 1.6 !important;
       color: #475569 !important;
-      max-width: 680px !important;
-      margin: 0 auto 22px auto !important;
+      max-width: 600px !important;
+      margin: 0 0 22px 0 !important;
     }
     .knowledge-hub-page__meta-pills {
       position: relative;
       display: flex;
-      align-items: center;
-      justify-content: center;
+      align-items: stretch;
+      justify-content: flex-start;
       gap: 12px;
       flex-wrap: wrap;
     }
     .knowledge-hub-page__meta-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 8px 16px;
-      border-radius: 12px;
       background: #ffffff;
       border: 1px solid #e2e8f0;
-      color: #334155;
-      font-size: 12.5px;
+      border-radius: 14px;
+      padding: 12px 18px;
+      text-align: center;
+      min-width: 120px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.02);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .kh-stat-num {
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--brand-forest, #1b4d3e);
+      line-height: 1.2;
+    }
+    .kh-stat-label {
+      font-size: 11px;
+      color: #64748b;
       font-weight: 600;
-      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+      text-transform: uppercase;
+      margin-top: 3px;
+      letter-spacing: 0.4px;
     }
     @media (max-width: 640px) {
       .knowledge-hub-page__header {
@@ -1304,9 +1314,16 @@
        ========================================================= -->
   <div class="knowledge-hub-page__container">
 
+    <!-- Breadcrumbs -->
+    <nav class="kh-breadcrumbs" aria-label="Breadcrumb">
+      <a href="index.html">Home</a>
+      <span>/</span>
+      <span>Knowledge Hub</span>
+    </nav>
+
     <!-- 1. Page Header -->
     <div class="knowledge-hub-page__header reveal active">
-      <svg class="header-leaf-decor header-leaf-decor--tl" width="150" height="150" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+      <svg class="header-leaf-decor header-leaf-decor--tr" width="140" height="140" viewBox="0 0 120 120" fill="none" aria-hidden="true">
         <path d="M18 102C18 52 52 18 102 18C102 68 68 102 18 102Z" fill="currentColor"/>
         <path d="M18 102C45 75 72 48 102 18" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
         <path d="M46 74L38 56M64 56L56 38M46 74L64 82M64 56L82 64" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round"/>
@@ -1316,21 +1333,24 @@
         <path d="M18 102C45 75 72 48 102 18" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
         <path d="M46 74L38 56M64 56L56 38M46 74L64 82M64 56L82 64" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round"/>
       </svg>
-      <!-- Breadcrumbs (Centered Inside Header Banner) -->
-      <nav class="kh-breadcrumbs" aria-label="Breadcrumb">
-        <a href="index.html">Home</a>
-        <span>›</span>
-        <span style="color: var(--brand-forest, #1b4d3e); font-weight: 700;">Knowledge Hub</span>
-      </nav>
-      <span class="knowledge-hub-page__eyebrow">📖 20+ Years of Clinical Ayurveda</span>
+      <span class="knowledge-hub-page__eyebrow">📖 Ayurvedic Research &amp; Guides</span>
       <h1 class="knowledge-hub-page__title">Knowledge Hub</h1>
       <p class="knowledge-hub-page__description">
         Explore our library of articles on Ayurveda, herbal remedies, and natural wellness. Learn from 20+ years of clinical experience.
       </p>
       <div class="knowledge-hub-page__meta-pills">
-        <span class="knowledge-hub-page__meta-pill">🩺 Curated by Dr. B. Masthan Yadav</span>
-        <span class="knowledge-hub-page__meta-pill">📚 Classical &amp; Evidence-Based</span>
-        <span class="knowledge-hub-page__meta-pill">🎥 Video Guides &amp; Articles</span>
+        <div class="knowledge-hub-page__meta-pill">
+          <div class="kh-stat-num">20+</div>
+          <div class="kh-stat-label">Years Clinical</div>
+        </div>
+        <div class="knowledge-hub-page__meta-pill">
+          <div class="kh-stat-num" style="color: #0369a1;">Dr.</div>
+          <div class="kh-stat-label">Masthan Yadav</div>
+        </div>
+        <div class="knowledge-hub-page__meta-pill">
+          <div class="kh-stat-num" style="color: #15803d;">100%</div>
+          <div class="kh-stat-label">Evidence-Based</div>
+        </div>
       </div>
     </div>
 
