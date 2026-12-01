@@ -1404,9 +1404,11 @@
       border-color: #99f6e4;
     }
     .btn-retailer-chip.apollo:hover {
-      background: #027668;
-      color: #ffffff;
+      background: #d1fae5;
+      color: #0f3a30;
       border-color: #027668;
+      transform: translateY(-1px);
+      box-shadow: 0 2px 8px rgba(2, 118, 104, 0.16);
     }
     .btn-retailer-chip.medplus {
       background: #fde8e8;
@@ -1414,9 +1416,11 @@
       border-color: #fecaca;
     }
     .btn-retailer-chip.medplus:hover {
-      background: #e53935;
-      color: #ffffff;
+      background: #fee2e2;
+      color: #881337;
       border-color: #e53935;
+      transform: translateY(-1px);
+      box-shadow: 0 2px 8px rgba(229, 57, 53, 0.16);
     }
     .btn-retailer-chip.amazon {
       background: #fffbeb;
@@ -1424,9 +1428,11 @@
       border-color: #fde68a;
     }
     .btn-retailer-chip.amazon:hover {
-      background: #111827;
-      color: #fbbf24;
-      border-color: #111827;
+      background: #fef3c7;
+      color: #78350f;
+      border-color: #d97706;
+      transform: translateY(-1px);
+      box-shadow: 0 2px 8px rgba(217, 119, 6, 0.16);
     }
     .btn-retailer-chip.direct-only {
       background: #f0fdf4;
