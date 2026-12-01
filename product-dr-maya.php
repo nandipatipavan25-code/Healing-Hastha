@@ -25,7 +25,7 @@
 
   <style>
     :root {
-      --brand-terracotta: #c06c52;
+      --brand-terracotta: #E27D60;
       --brand-terracotta-dark: #a8543b;
       --brand-terracotta-light: #f7ede8;
       --brand-forest: #1b4d3e;
@@ -490,12 +490,12 @@
     }
 
     .bundle-option:hover {
-      border-color: #c06c52;
+      border-color: #E27D60;
       transform: translateY(-1px);
     }
 
     .bundle-option.active {
-      border-color: #c06c52;
+      border-color: #E27D60;
       background: #fdf6f0;
       box-shadow: 0 2px 8px rgba(192, 108, 82, 0.12);
     }
@@ -942,7 +942,7 @@
     }
 
     .anim-truck .anim-speedline {
-      stroke: #c06c52;
+      stroke: #E27D60;
       stroke-dasharray: 4 2;
       animation: speedLineMove 0.8s infinite linear;
     }
@@ -987,7 +987,7 @@
     }
 
     .anim-fresh .anim-fresh-check {
-      stroke: #c06c52;
+      stroke: #E27D60;
       animation: freshCheckTwinkle 2.4s infinite ease-in-out;
     }
 
@@ -1961,7 +1961,7 @@
       font-weight: 800;
       text-transform: uppercase;
       letter-spacing: 0.8px;
-      color: #c06c52;
+      color: #E27D60;
       background: #fdf2e9;
       padding: 4px 12px;
       border-radius: 20px;
@@ -2241,7 +2241,7 @@
     .rev-dot.active {
       width: 22px;
       border-radius: 6px;
-      background: #c06c52;
+      background: #E27D60;
     }
 
     .pdp-reviews-grid {
@@ -2559,7 +2559,7 @@
       }
 
       .btn-sticky-cart {
-        background: var(--brand-terracotta, #c06c52);
+        background: var(--brand-terracotta, #E27D60);
         color: #ffffff;
         border: none;
         padding: 10px 14px;
@@ -2817,7 +2817,7 @@
       font-weight: 800;
       text-transform: uppercase;
       letter-spacing: 0.8px;
-      color: #c06c52;
+      color: #E27D60;
       background: #fdf2e9;
       padding: 4px 12px;
       border-radius: 20px;
@@ -2935,7 +2935,7 @@
     .related-card-category {
       font-size: 11px;
       font-weight: 700;
-      color: #c06c52;
+      color: #E27D60;
       text-transform: uppercase;
       letter-spacing: 0.5px;
       margin-bottom: 4px;
@@ -2957,7 +2957,7 @@
     }
 
     .related-card-title a:hover {
-      color: #c06c52;
+      color: #E27D60;
     }
 
     .related-card-tagline {
@@ -3203,7 +3203,7 @@
       font-weight: 800;
       text-transform: uppercase;
       letter-spacing: 1px;
-      color: var(--brand-terracotta, #c06c52);
+      color: var(--brand-terracotta, #E27D60);
       background: #fdf2ee;
       padding: 4px 12px;
       border-radius: 20px;
@@ -3349,7 +3349,7 @@
       gap: 8px;
       padding: 13px 28px;
       border-radius: 9999px;
-      background: var(--brand-terracotta, #c06c52);
+      background: var(--brand-terracotta, #E27D60);
       color: #ffffff;
       font-size: 14.5px;
       font-weight: 700;
@@ -4076,7 +4076,7 @@
               </div>
               <div style="flex:1;">
                 <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:4px; margin-bottom:3px;">
-                  <span style="font-size:10.5px; font-weight:800; text-transform:uppercase; letter-spacing:0.7px; color:#c06c52;">The Clinical Mind Behind The Formula</span>
+                  <span style="font-size:10.5px; font-weight:800; text-transform:uppercase; letter-spacing:0.7px; color:#E27D60;">The Clinical Mind Behind The Formula</span>
                   <span style="font-size:11px; font-weight:700; color:#1b4d3e; background:#f0fdf4; padding:1px 7px; border-radius:10px; border:1px solid #bbf7d0;">23+ Yrs Practice</span>
                 </div>
                 <h4 style="font-size:14.5px; font-weight:700; color:#1b4d3e; margin:0 0 4px 0; font-family:var(--font-heading);">
@@ -4087,7 +4087,7 @@
                 </p>
                 <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:6px; border-top:1px dashed #e2e8f0; padding-top:6px; margin-top:4px;">
                   <span style="font-size:11.5px; color:#1b4d3e; font-weight:600;">🌿 100% Active Botanicals • 0% Liquid Paraffin</span>
-                  <a href="our-story.php" target="_blank" rel="noopener" style="font-size:12px; color:#c06c52; font-weight:700; text-decoration:none; display:inline-flex; align-items:center; gap:3px;">
+                  <a href="our-story.php" target="_blank" rel="noopener" style="font-size:12px; color:#E27D60; font-weight:700; text-decoration:none; display:inline-flex; align-items:center; gap:3px;">
                     <span>Read Our Story</span>
                     <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
                   </a>

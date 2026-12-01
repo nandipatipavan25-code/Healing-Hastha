@@ -23,7 +23,7 @@
 
   <style>
     :root {
-      --brand-terracotta: #c06c52;
+      --brand-terracotta: #E27D60;
       --brand-terracotta-dark: #a8543b;
       --brand-terracotta-light: #f7ede8;
       --brand-forest: #1b4d3e;
@@ -37,7 +37,7 @@
       --text-body: #4a453e;
       --text-muted: #736c64;
       --border-subtle: #ebdcd0;
-      --border-focus: #c06c52;
+      --border-focus: #E27D60;
       
       --radius-sm: 6px;
       --radius-md: 12px;
@@ -118,7 +118,7 @@
     }
 
     .bar-badge {
-      background: #c06c52;
+      background: #E27D60;
       color: #ffffff;
       font-size: 10px;
       font-weight: 800;
@@ -623,7 +623,7 @@
       align-items: center;
       gap: 6px;
       background: #fdf2e9;
-      color: #c06c52;
+      color: #E27D60;
       border: 1px solid #ebdcd0;
       padding: 10px 18px;
       border-radius: var(--radius-md);
@@ -633,7 +633,7 @@
     }
 
     .btn-directions:hover {
-      background: #c06c52;
+      background: #E27D60;
       color: #ffffff;
     }
 
@@ -1822,7 +1822,7 @@
             <span>Clinic Helpline<span class="sub">Mon–Sat, 9:30 AM – 7:30 PM</span></span>
           </a>
           <a href="mailto:products@healinghastha.com" class="contact-quick-pill">
-            <span style="color:#c06c52;">✉️</span>
+            <span style="color:#E27D60;">✉️</span>
             <span>Email Desk<span class="sub">products@healinghastha.com</span></span>
           </a>
         </div>
@@ -1919,7 +1919,7 @@
               <strong>Clinic Hours</strong>
               <div>Mon – Sat: 9:30 AM – 7:30 PM</div>
               <div>Sun: 10:00 AM – 2:00 PM (By Appointment)</div>
-              <div style="margin-top:6px; color:#c06c52; font-weight:700;">Dr. B. Masthan Yadav • Senior Ayurvedic Physician</div>
+              <div style="margin-top:6px; color:#E27D60; font-weight:700;">Dr. B. Masthan Yadav • Senior Ayurvedic Physician</div>
             </div>
 
             <a href="https://maps.google.com/?q=Healing+Hastha+Nizampet+Kukatpally+Hyderabad" target="_blank" rel="noopener" class="btn-directions">

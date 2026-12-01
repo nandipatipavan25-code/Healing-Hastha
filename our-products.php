@@ -29,7 +29,7 @@
       --brand-forest: #1b4d3e;
       --brand-forest-dark: #0f3329;
       --brand-forest-light: #e8f0ec;
-      --brand-terracotta: #c06c52;
+      --brand-terracotta: #E27D60;
       --brand-terracotta-dark: #a8563d;
       --brand-cream: #fdfaf6;
       --brand-cream-card: #f9f5ef;
@@ -1313,7 +1313,7 @@
       padding: 0 8px;
       height: 38px;
       border-radius: 9px;
-      background: var(--brand-terracotta, #c06c52);
+      background: var(--brand-terracotta, #E27D60);
       border: none;
       color: #ffffff;
       font-size: 13px !important;
@@ -1366,7 +1366,7 @@
     }
     .btn-where-to-buy-link {
       font-size: 10px;
-      color: var(--brand-terracotta, #c06c52);
+      color: var(--brand-terracotta, #E27D60);
       font-weight: 700;
       text-decoration: underline;
       background: none;
@@ -2271,7 +2271,7 @@
           <img id="modalProductImg" src="" alt="" style="width:64px; height:64px; object-fit:contain; border-radius:10px; border:1px solid #e2e8f0; padding:4px;">
           <div>
             <div id="modalProductHeading" style="font-weight:700; font-size:16px; color:#1b4d3e;"></div>
-            <div id="modalProductPrice" style="font-weight:800; font-size:18px; color:#c06c52;"></div>
+            <div id="modalProductPrice" style="font-weight:800; font-size:18px; color:#E27D60;"></div>
           </div>
         </div>
         <div id="modalChannelsContainer" style="display:flex; flex-direction:column; gap:10px;"></div>

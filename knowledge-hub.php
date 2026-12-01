@@ -30,7 +30,7 @@
       --brand-forest: #1b4d3e;
       --brand-forest-dark: #0f3329;
       --brand-forest-light: #e8f0ec;
-      --brand-terracotta: #c06c52;
+      --brand-terracotta: #E27D60;
       --brand-terracotta-dark: #a8563d;
       --brand-cream: #fdfaf6;
       --brand-cream-card: #f9f5ef;
@@ -294,7 +294,7 @@
     }
 
     .kh-breadcrumbs a:hover {
-      color: var(--brand-terracotta, #c06c52);
+      color: var(--brand-terracotta, #E27D60);
       text-decoration: underline;
     }
 
@@ -465,7 +465,7 @@
     }
 
     .knowledge-hub-page__featured-title:hover {
-      color: var(--brand-terracotta, #c06c52) !important;
+      color: var(--brand-terracotta, #E27D60) !important;
     }
 
     .knowledge-hub-page__featured-desc {
@@ -488,7 +488,7 @@
     }
 
     .knowledge-hub-page__article-card:hover .knowledge-hub-page__article-title {
-      color: var(--brand-terracotta, #c06c52) !important;
+      color: var(--brand-terracotta, #E27D60) !important;
     }
 
     .knowledge-hub-page__article-desc {

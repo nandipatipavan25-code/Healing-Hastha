@@ -575,7 +575,7 @@
       padding: 0 8px;
       height: 38px;
       border-radius: 9px;
-      background: var(--brand-terracotta, #c06c52);
+      background: var(--brand-terracotta, #E27D60);
       border: none;
       color: #ffffff;
       font-size: 13px !important;
@@ -628,7 +628,7 @@
     }
     .btn-where-to-buy-link {
       font-size: 10px;
-      color: var(--brand-terracotta, #c06c52);
+      color: var(--brand-terracotta, #E27D60);
       font-weight: 700;
       text-decoration: underline;
       background: none;
@@ -1091,7 +1091,7 @@
       font-weight: 800;
       text-transform: uppercase;
       letter-spacing: 1px;
-      color: var(--brand-terracotta, #c06c52);
+      color: var(--brand-terracotta, #E27D60);
       margin-bottom: 8px;
     }
 
@@ -1118,7 +1118,7 @@
       gap: 8px;
       font-size: 14.5px;
       font-weight: 700;
-      color: var(--brand-terracotta, #c06c52);
+      color: var(--brand-terracotta, #E27D60);
       text-decoration: none;
       transition: all 0.2s ease;
       margin-top: 4px;
@@ -1271,7 +1271,7 @@
     }
     .faq-card:hover {
       box-shadow: none;
-      border-color: var(--brand-terracotta, #c06c52);
+      border-color: var(--brand-terracotta, #E27D60);
       transform: none;
     }
     .faq-card h4 {
@@ -2566,7 +2566,7 @@
         <div class="trust-ribbon-text">
           <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin-bottom:8px;">
             <h3 style="margin:0; font-family:var(--font-display, 'Playfair Display', serif); font-size:18px; font-weight:700; color:var(--brand-forest, #1b4d3e); display:flex; align-items:center; gap:8px;">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--brand-terracotta, #c06c52)" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--brand-terracotta, #E27D60)" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
               Available at Leading Pharmacy &amp; Online Platforms
             </h3>
             <span style="background:#e8f5e9; color:#1b4d3e; border:1px solid #bbf7d0; font-size:11.5px; font-weight:700; padding:3px 10px; border-radius:12px; display:inline-flex; align-items:center; gap:4px;">📍 Currently available in Hyderabad</span>
@@ -4056,7 +4056,7 @@
   <section class="catalog-faq-section" id="faqs">
     <div class="hh-container">
       <div class="faq-header">
-        <span style="font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: 1px; color: var(--brand-terracotta, #c06c52); background: #fdf2ee; padding: 4px 12px; border-radius: 20px; display: inline-block; margin-bottom: 10px;">Got Questions?</span>
+        <span style="font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: 1px; color: var(--brand-terracotta, #E27D60); background: #fdf2ee; padding: 4px 12px; border-radius: 20px; display: inline-block; margin-bottom: 10px;">Got Questions?</span>
         <h2>Frequently Asked Questions</h2>
         <p>Everything you need to know about Healing Hastha products, authenticity, authorized pharmacies, and Ayurvedic consultations.</p>
       </div>

@@ -57,7 +57,7 @@ $base_href = str_starts_with($req_uri_path, '/healing-hastha/') ? '/healing-hast
     :root {
       --brand-forest: #1b4d3e;
       --brand-forest-dark: #0f3329;
-      --brand-terracotta: #c06c52;
+      --brand-terracotta: #E27D60;
       --brand-cream: #fdfaf6;
       --brand-mint: #e8f5f0;
       --text-main: #1f2937;

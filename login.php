@@ -24,7 +24,7 @@
       --brand-forest: #1b4d3e;
       --brand-forest-dark: #0f3329;
       --brand-forest-light: #e8f0ec;
-      --brand-terracotta: #c06c52;
+      --brand-terracotta: #E27D60;
       --brand-cream: #fdfaf6;
       --text-main: #1f2937;
       --text-muted: #64748b;

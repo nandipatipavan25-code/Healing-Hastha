@@ -26,7 +26,7 @@
       --brand-forest: #1b4d3e;
       --brand-forest-dark: #0f3329;
       --brand-forest-light: #e8f0ec;
-      --brand-terracotta: #c06c52;
+      --brand-terracotta: #E27D60;
       --brand-terracotta-dark: #a8563d;
       --brand-cream: #fdfaf6;
       --brand-cream-card: #f9f5ef;
@@ -191,7 +191,7 @@
       transition: color 0.2s ease;
     }
     .story-breadcrumb a:hover {
-      color: var(--brand-terracotta, #c06c52);
+      color: var(--brand-terracotta, #E27D60);
       text-decoration: underline;
     }
 
@@ -570,7 +570,7 @@
       margin-bottom: 14px;
     }
     .bg-brand-mint { background: var(--brand-mint); color: #166534; }
-    .bg-brand-peach { background: var(--brand-peach); color: #c06c52; }
+    .bg-brand-peach { background: var(--brand-peach); color: #E27D60; }
     .bg-brand-lavender { background: var(--brand-lavender); color: #6b21a8; }
 
     .our-story-page__glance-name {
