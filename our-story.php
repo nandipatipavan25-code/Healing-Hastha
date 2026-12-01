@@ -1625,6 +1625,9 @@
       }
     }
 
+  
+
+
   </style>
 <style id="unified-navbar-styles">
 
@@ -1889,6 +1892,19 @@
       }
     }
 
+  </style>
+  <style>
+    /* Sticky Top Announcement Bar + Dynamic Header Offset */
+    .announcement-bar {
+      position: sticky !important;
+      top: 0 !important;
+      z-index: 1001 !important;
+    }
+    .header {
+      position: sticky !important;
+      top: var(--hh-ann-h, 34px) !important;
+      z-index: 1000 !important;
+    }
   </style>
 </head>
 <body>
@@ -2847,6 +2863,24 @@
       } else {
         initSectionScrollReveal();
       }
+    })();
+  </script>
+
+
+  <script>
+    (function() {
+      function syncAnnouncementHeight() {
+        var bar = document.querySelector('.announcement-bar');
+        if (bar) {
+          document.documentElement.style.setProperty('--hh-ann-h', bar.offsetHeight + 'px');
+        }
+      }
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', syncAnnouncementHeight);
+      } else {
+        syncAnnouncementHeight();
+      }
+      window.addEventListener('resize', syncAnnouncementHeight, { passive: true });
     })();
   </script>
 
