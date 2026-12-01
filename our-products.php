@@ -2282,7 +2282,7 @@
     }
 
     function updateCartUI() {
-      const totalCount = cart.reduce((sum, item) => sum + item.qty, 0);
+      const totalCount = cart.reduce((sum, item) => sum + (item.qty || item.quantity || 1), 0);
       const countBadges = document.querySelectorAll('[data-cart-badge]');
       countBadges.forEach(b => { b.textContent = totalCount; });
 
@@ -2333,14 +2333,15 @@
       let subtotal = 0;
       let html = '';
       cart.forEach(item => {
-        const itemTotal = item.price * item.qty;
+        const q = item.qty || item.quantity || 1;
+        const itemTotal = item.price * q;
         subtotal += itemTotal;
         html += `
           <div class="cart-item-row">
             <img src="${item.img}" alt="${item.name}" class="cart-item-img">
             <div class="cart-item-info">
               <div class="cart-item-title">${item.name}</div>
-              <div class="cart-item-price">₹${item.price} × ${item.qty}</div>
+              <div class="cart-item-price">₹${item.price} × ${q}</div>
             </div>
             <button type="button" class="cart-item-remove" onclick="removeFromCart(${item.id})" aria-label="Remove item">&times;</button>
           </div>
@@ -2546,136 +2547,6 @@
       }
     };
 
-    // Cart Management
-    let cart = [];
-
-    // Load cart from localStorage if available
-    try {
-      const savedCart = localStorage.getItem('hh_cart');
-      if (savedCart) {
-        cart = JSON.parse(savedCart);
-      }
-    } catch(e) {
-      console.log('localStorage unavailable', e);
-    }
-    updateCartUI();
-
-    function saveCart() {
-      try {
-        localStorage.setItem('hh_cart', JSON.stringify(cart));
-      } catch(e) {}
-    }
-
-    function addToCart(id, name, price, img) {
-      const existing = cart.find(item => item.id === id);
-      if (existing) {
-        openCart();
-        return;
-      }
-      cart.push({ id, name, price, img, qty: 1 });
-      saveCart();
-      updateCartUI();
-      openCart();
-    }
-
-    function updateCatalogCardButtons() {
-      const cards = document.querySelectorAll('.product-card');
-      cards.forEach(card => {
-        const idAttr = card.getAttribute('data-id');
-        if (!idAttr) return;
-        const cardId = parseInt(idAttr, 10);
-        const cartItem = cart.find(item => item.id === cardId);
-        const btn = card.querySelector('.btn-add-cart-primary');
-        if (!btn) return;
-
-        if (cartItem && cartItem.qty > 0) {
-          btn.classList.add('in-cart');
-          btn.innerHTML = `
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
-            <span>View Basket</span>
-          `;
-          btn.setAttribute('aria-label', `View ${cartItem.name} in basket`);
-          btn.title = `In your basket (${cartItem.qty}). Click to view basket.`;
-        } else {
-          btn.classList.remove('in-cart');
-          btn.innerHTML = `
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
-            <span>Add to Cart</span>
-          `;
-          btn.setAttribute('aria-label', 'Add to Cart');
-          btn.title = 'Add to Cart';
-        }
-      });
-    }
-
-        function updateCartUI() {
-      const totalCount = cart.reduce((sum, item) => sum + (item.qty || item.quantity || 1), 0);
-      const countBadges = document.querySelectorAll('#cartCountBadge, #cartBadge, [data-cart-badge]');
-      countBadges.forEach(b => { b.textContent = totalCount; });
-
-      updateCatalogCardButtons();
-
-      const itemsContainer = document.getElementById('cartDrawerItems');
-      const subtotalEl = document.getElementById('cartSubtotal');
-      if (!itemsContainer || !subtotalEl) return;
-
-      if (cart.length === 0) {
-        itemsContainer.innerHTML = `
-          <div style="text-align: center; color: var(--text-muted); padding: 40px 0;">
-            <p>Your basket is currently empty.</p>
-          </div>
-        `;
-        subtotalEl.textContent = "₹0";
-        return;
-      }
-
-      let subtotal = 0;
-      let html = '<div style="display:flex; flex-direction:column; gap:16px;">';
-      cart.forEach(item => {
-        const itemTotal = item.price * (item.qty || item.quantity || 1);
-        subtotal += itemTotal;
-        html += `
-          <div style="display:flex; align-items:center; gap:12px; padding-bottom:14px; border-bottom:1px solid #e2e8f0;">
-            <img src="${item.img}" style="width:52px; height:52px; object-fit:contain; background:#ffffff; border:1px solid #e2e8f0; border-radius:8px; padding:4px;">
-            <div style="flex-grow:1;">
-              <h5 style="font-size:14px; font-weight:700; color:var(--text-main); line-height:1.2;">${item.name}</h5>
-              <div style="font-size:13px; color:var(--brand-forest); font-weight:800; margin-top:2px;">₹${item.price} &times; ${item.qty || item.quantity || 1} = ₹${itemTotal}</div>
-            </div>
-            <button onclick="removeFromCart(${item.id})" style="background:none; border:none; color:#ef4444; font-size:18px; cursor:pointer; padding:4px;">&times;</button>
-          </div>
-        `;
-      });
-      html += '</div>';
-      itemsContainer.innerHTML = html;
-      subtotalEl.textContent = '₹' + subtotal.toLocaleString('en-IN');
-    }
-
-    function removeFromCart(id) {
-      cart = cart.filter(item => item.id !== id);
-      saveCart();
-      updateCartUI();
-    }
-
-    
-      // Check if opened from PDP with #cart
-      if (window.location.hash === '#cart') {
-        setTimeout(() => {
-          openCart();
-        }, 150);
-      }
-
-    function openCart() {
-      document.getElementById('cartDrawerOverlay').classList.add('active');
-      document.getElementById('cartDrawer').classList.add('active');
-    }
-
-    function closeCart() {
-      document.getElementById('cartDrawerOverlay').classList.remove('active');
-      document.getElementById('cartDrawer').classList.remove('active');
-    }
-
-    var openCartBtnEl = document.getElementById('openCartBtn'); if (openCartBtnEl) openCartBtnEl.addEventListener('click', openCart);
-
     // "Where to Buy" Modal Handlers
     function openWhereToBuy(productId) {
       const data = productCatalog[productId];
@@ -2798,8 +2669,6 @@
     });
   
     
-    });
-
     window.openCart = openCart;
     window.closeCart = closeCart;
     window.addToCart = addToCart;
