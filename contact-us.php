@@ -224,41 +224,105 @@
 
     /* Hero Banner */
     .contact-hero {
-      text-align: center;
-      padding: 36px 0 44px 0;
-      max-width: 780px;
-      margin: 0 auto;
+      background: linear-gradient(135deg, #ffffff 0%, #f4f8f5 100%);
+      border: 1px solid #e2e8f0;
+      border-radius: 20px;
+      padding: 32px 36px;
+      text-align: left;
+      margin: 0 0 32px 0;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
     }
 
     .contact-eyebrow {
+      position: relative;
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      background: #fdf2e9;
-      color: #c06c52;
-      font-size: 11.5px;
-      font-weight: 800;
+      background: rgba(27, 77, 62, 0.1);
+      color: var(--brand-forest);
+      font-size: 12px;
+      font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 0.8px;
-      padding: 4px 14px;
-      border-radius: 20px;
-      margin-bottom: 14px;
+      letter-spacing: 0.5px;
+      padding: 4px 12px;
+      border-radius: 9999px;
+      margin-bottom: 12px;
     }
 
     .contact-hero h1 {
+      position: relative;
       font-family: var(--font-heading);
-      font-size: clamp(30px, 4vw, 40px);
+      font-size: 32px;
       font-weight: 700;
       color: var(--brand-forest);
       line-height: 1.25;
-      margin-bottom: 14px;
+      margin-bottom: 8px;
       letter-spacing: -0.02em;
     }
 
     .contact-hero p {
-      font-size: 16px;
+      position: relative;
+      font-size: 15px;
       color: var(--text-body);
       line-height: 1.6;
+      max-width: 580px;
+      margin: 0 0 20px 0;
+    }
+
+    .contact-quick-pills {
+      position: relative;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .contact-quick-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 16px;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 14px;
+      text-decoration: none;
+      color: #1e293b;
+      font-size: 13.5px;
+      font-weight: 700;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.02);
+      transition: all 0.2s ease;
+    }
+
+    .contact-quick-pill:hover {
+      border-color: var(--brand-forest);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 14px rgba(27, 77, 62, 0.08);
+    }
+
+    .contact-quick-pill span.sub {
+      font-size: 11.5px;
+      font-weight: 600;
+      color: #64748b;
+      display: block;
+    }
+
+    .contact-leaf-decor {
+      position: absolute;
+      pointer-events: none;
+      color: var(--brand-forest, #1b4d3e);
+      opacity: 0.12;
+      z-index: 0;
+    }
+    .contact-leaf-decor--tr {
+      top: -14px;
+      right: 18px;
+      transform: rotate(22deg);
+    }
+    .contact-leaf-decor--br {
+      bottom: -18px;
+      right: -12px;
+      transform: rotate(155deg);
     }
 
     /* 3 Channel Quick Cards */
@@ -620,14 +684,16 @@
       gap: 6px;
     }
 
-    /* Doctor Assurance Banner */
+    /* Doctor Assurance Banner (Clean Editorial Quote) */
     .doctor-assurance-banner {
-      background: #ffffff;
-      border: 1px solid var(--border-subtle);
-      border-radius: var(--radius-lg);
-      padding: 32px 36px;
-      margin-bottom: 56px;
-      box-shadow: var(--shadow-sm);
+      background: transparent;
+      border: none;
+      border-top: 1px solid #e2e8f0;
+      border-bottom: 1px solid #e2e8f0;
+      border-radius: 0;
+      padding: 28px 12px;
+      margin-bottom: 44px;
+      box-shadow: none;
       display: flex;
       align-items: center;
       gap: 24px;
@@ -1729,68 +1795,54 @@
   <main>
     <div class="hh-container">
       
-      <!-- Hero Section -->
+      <!-- Hero Section (Natural Soft-Mint Card + Quick Channels) -->
       <section class="contact-hero">
-        <span class="contact-eyebrow">🌿 Direct Ayurvedic Consultation &amp; Care</span>
-        <h1>We're Here For Your Healing Journey</h1>
-        <p>Have questions about dosage, active botanical formulations, or clinic appointments? Connect directly with Dr. B. Masthan Yadav's clinical care team in Hyderabad.</p>
+        <svg class="contact-leaf-decor contact-leaf-decor--tr" width="140" height="140" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+          <path d="M18 102C18 52 52 18 102 18C102 68 68 102 18 102Z" fill="currentColor"/>
+          <path d="M18 102C45 75 72 48 102 18" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M46 74L38 56M64 56L56 38M46 74L64 82M64 56L82 64" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+        <svg class="contact-leaf-decor contact-leaf-decor--br" width="150" height="150" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+          <path d="M18 102C18 52 52 18 102 18C102 68 68 102 18 102Z" fill="currentColor"/>
+          <path d="M18 102C45 75 72 48 102 18" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M46 74L38 56M64 56L56 38M46 74L64 82M64 56L82 64" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+        <span class="contact-eyebrow">🌿 Ayurvedic Care &amp; Support</span>
+        <h1>Contact Our Clinic</h1>
+        <p>Reach Dr. B. Masthan Yadav's team in Hyderabad for dosage guidance, orders, or clinic visits.</p>
+
+        <div class="contact-quick-pills">
+          <a href="https://wa.me/919000990005?text=Hello%20Healing%20Hastha%20Team,%20I%20would%20like%20guidance%20on%20products" target="_blank" rel="noopener" class="contact-quick-pill">
+            <span style="color:#16a34a;">💬</span>
+            <span>WhatsApp Support<span class="sub">+91 9000990005</span></span>
+          </a>
+          <a href="tel:+919000990005" class="contact-quick-pill">
+            <span style="color:#1b4d3e;">📞</span>
+            <span>Clinic Helpline<span class="sub">Mon–Sat, 9:30 AM – 7:30 PM</span></span>
+          </a>
+          <a href="mailto:products@healinghastha.com" class="contact-quick-pill">
+            <span style="color:#c06c52;">✉️</span>
+            <span>Email Desk<span class="sub">products@healinghastha.com</span></span>
+          </a>
+        </div>
       </section>
-
-      <!-- 3 Quick Channels Grid -->
-      <div class="quick-channels-grid">
-        <div class="channel-card">
-          <div class="channel-icon-wrap wa">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2M12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19L7.55 18.83L4.43 19.65L5.26 16.61L5.06 16.29C4.24 14.99 3.81 13.47 3.81 11.91C3.81 7.37 7.5 3.67 12.05 3.67Z"/></svg>
-          </div>
-          <h3>Direct WhatsApp Support</h3>
-          <div class="channel-card-value">+91 9000990005</div>
-          <p>Instant guidance on product selection, dosage, order dispatch, and prescription review.</p>
-          <a href="https://wa.me/919000990005?text=Hello%20Healing%20Hastha%20Team,%20I%20would%20like%20guidance%20on%20products" target="_blank" rel="noopener" class="channel-card-action">
-            <span>Message on WhatsApp</span> &rarr;
-          </a>
-        </div>
-
-        <div class="channel-card">
-          <div class="channel-icon-wrap phone">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-          </div>
-          <h3>Helpline &amp; Appointments</h3>
-          <div class="channel-card-value">+91 9000990005</div>
-          <p>Mon &ndash; Sat: 9:30 AM &ndash; 7:30 PM IST. Direct phone assistance for clinic appointments.</p>
-          <a href="tel:+919000990005" class="channel-card-action">
-            <span>Call Clinic Desk</span> &rarr;
-          </a>
-        </div>
-
-        <div class="channel-card">
-          <div class="channel-icon-wrap email">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-          </div>
-          <h3>Official Email Desk</h3>
-          <div class="channel-card-value">products@healinghastha.com</div>
-          <p>For patient case histories, wholesale distribution, or pharmacy partner inquiries.</p>
-          <a href="mailto:products@healinghastha.com" class="channel-card-action">
-            <span>Send Email</span> &rarr;
-          </a>
-        </div>
-      </div>
 
       <!-- Main 2-Column Section -->
       <div class="contact-main-grid">
         
         <!-- Left: Form -->
         <div class="contact-form-card">
-          <h2>Send a Message to Vaidya Team</h2>
-          <p class="form-subtitle">Fill out the form below and Dr. Masthan's clinical team will get back to you within 24 hours.</p>
+          <h2>Send Us a Message</h2>
+          <p class="form-subtitle">Our clinical team typically responds within 24 hours.</p>
 
           <form id="contactForm" onsubmit="handleContactSubmit(event)">
             <div class="form-row-2">
               <div class="form-group">
                 <label class="form-label">Full Name <span class="req-star">*</span></label>
-                <input type="text" class="form-input" required placeholder="e.g. Ramesh Kumar">
+                <input type="text" class="form-input" required placeholder="Your name">
               </div>
               <div class="form-group">
-                <label class="form-label">Phone / WhatsApp Number <span class="req-star">*</span></label>
+                <label class="form-label">Phone / WhatsApp <span class="req-star">*</span></label>
                 <input type="tel" class="form-input" required placeholder="e.g. 9876543210">
               </div>
             </div>
@@ -1798,55 +1850,55 @@
             <div class="form-row-2">
               <div class="form-group">
                 <label class="form-label">Email Address</label>
-                <input type="email" class="form-input" placeholder="e.g. ramesh@gmail.com">
+                <input type="email" class="form-input" placeholder="you@example.com">
               </div>
               <div class="form-group">
-                <label class="form-label">Purpose of Inquiry</label>
+                <label class="form-label">Topic</label>
                 <select class="form-select">
-                  <option value="guidance">Product Usage &amp; Dosage Guidance</option>
-                  <option value="tracking">Order Tracking &amp; Delivery Status</option>
-                  <option value="appointment">Clinic Consultation Appointment</option>
-                  <option value="pharmacy">Apollo &amp; MedPlus Hyderabad Inquiries</option>
-                  <option value="bulk">Retail &amp; Bulk Distribution</option>
+                  <option value="guidance">Usage &amp; Dosage Guidance</option>
+                  <option value="tracking">Order &amp; Delivery Status</option>
+                  <option value="appointment">Clinic Appointment</option>
+                  <option value="pharmacy">Pharmacy Inquiries</option>
+                  <option value="bulk">Wholesale &amp; Bulk</option>
                 </select>
               </div>
             </div>
 
             <div class="form-group">
-              <label class="form-label">Specific Product of Interest</label>
+              <label class="form-label">Product</label>
               <select class="form-select">
-                <option value="relx">Relx Oil (Tension &amp; Stress Roll-On)</option>
-                <option value="drmaya">Dr. MAYA Pain Relief Oil (Joint &amp; Arthritis)</option>
-                <option value="sleep8">Sleep 8 Pain Relief Balm (50g)</option>
-                <option value="kaidarya">Kaidarya Herbal Hair Oil</option>
-                <option value="sixe">Six-E Herbal Vitality Capsules</option>
-                <option value="tytus">Tytus Slim Metabolism Powder</option>
-                <option value="uclean">U-Clean Herbal Cleanser</option>
-                <option value="ekhamukhi">Ekhamukhi Classical Remedy</option>
                 <option value="general">General Ayurvedic Consultation</option>
+                <option value="drmaya">Dr. MAYA Pain Relief Oil</option>
+                <option value="relx">Relx Oil Roll-On</option>
+                <option value="sleep8">Sleep 8 Pain Relief Balm</option>
+                <option value="kaidarya">Kaidarya Herbal Hair Oil</option>
+                <option value="sixe">Six-E Vitality Capsules</option>
+                <option value="tytus">Tytus Slim Powder</option>
+                <option value="ekhamukhi">Ekhamukhi Oil</option>
+                <option value="uclean">U-Clean Hand Sanitizer</option>
               </select>
             </div>
 
             <div class="form-group">
-              <label class="form-label">Your Message or Health Condition</label>
-              <textarea class="form-textarea" placeholder="Describe symptoms, duration of problem, or questions about authentic Taila Pakavidhi formulations..."></textarea>
+              <label class="form-label">Message</label>
+              <textarea class="form-textarea" placeholder="Share your question or health concern..."></textarea>
             </div>
 
             <div class="form-privacy-note">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2.5"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-              <span>100% Medical Privacy Guaranteed. Your details are never shared with third parties.</span>
+              <span>Your details remain private and confidential.</span>
             </div>
 
-            <button type="submit" class="btn-submit-inquiry" id="submitBtn">
-              <span>Send Inquiry to Vaidya Team</span>
+            <button type="submit" class="btn-submit-inquiry btn-brand-terracotta" id="submitBtn" style="width:100%; justify-content:center;">
+              <span>Send Message</span>
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
             </button>
           </form>
 
           <div id="formSuccessMessage" style="display:none; background:#ecfdf5; border:1.5px solid #a7f3d0; border-radius:12px; padding:20px; text-align:center; margin-top:20px;">
             <div style="font-size:24px; margin-bottom:6px;">🌿</div>
-            <h4 style="color:#065f46; font-size:17px; font-weight:800; margin-bottom:4px;">Inquiry Received Successfully!</h4>
-            <p style="color:#047857; font-size:13.5px; margin:0;">Our Vaidya team will review your message and contact you via WhatsApp / phone shortly.</p>
+            <h4 style="color:#065f46; font-size:17px; font-weight:800; margin-bottom:4px;">Message Received</h4>
+            <p style="color:#047857; font-size:13.5px; margin:0;">Our clinical team will reach out via WhatsApp or phone shortly.</p>
           </div>
         </div>
 
@@ -1854,51 +1906,46 @@
         <div class="contact-details-col">
           
           <div class="clinic-info-card">
-            <span class="clinic-badge">📍 Main Clinic &amp; Consultation Center</span>
+            <span class="clinic-badge">📍 Hyderabad Clinic</span>
             <h3>Healing Hastha Health Clinic</h3>
             <p class="clinic-address-text">
               <strong>Healing Hastha Health Private Limited</strong><br>
               10/C/1, 1st Floor, Plot No.17, Movva Nest,<br>
-              Nizampet X-Road, Kukatpally,<br>
-              Hyderabad &ndash; 500090, Telangana, India
+              Nizampet X-Road, Kukatpally, Hyderabad – 500090
             </p>
 
             <div class="clinic-timings-box">
-              <strong>Consultation Hours:</strong>
-              <div>&bull; Monday &ndash; Saturday: 9:30 AM &ndash; 7:30 PM</div>
-              <div>&bull; Sunday: 10:00 AM &ndash; 2:00 PM (Prior Appointment)</div>
-              <div style="margin-top:6px; color:#c06c52; font-weight:700;">Chief Physician: Dr. B. Masthan Yadav (Senior Ayurvedic Physician)</div>
+              <strong>Clinic Hours</strong>
+              <div>Mon – Sat: 9:30 AM – 7:30 PM</div>
+              <div>Sun: 10:00 AM – 2:00 PM (By Appointment)</div>
+              <div style="margin-top:6px; color:#c06c52; font-weight:700;">Dr. B. Masthan Yadav • Senior Ayurvedic Physician</div>
             </div>
 
             <a href="https://maps.google.com/?q=Healing+Hastha+Nizampet+Kukatpally+Hyderabad" target="_blank" rel="noopener" class="btn-directions">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-              <span>Get Directions on Google Maps</span>
+              <span>Get Directions</span>
             </a>
           </div>
 
           <div class="hyd-stores-card">
             <h3>
-              <span>🏥 Pharmacy Availability in Hyderabad</span>
+              <span>🌿 Pharmacy &amp; Store Partners</span>
             </h3>
             <p>
-              Looking to pick up genuine Healing Hastha formulations today? Select products (including Relx Oil &amp; Sleep 8 Balm) are currently available in leading pharmacy stores across Hyderabad:
+              Also available at trusted pharmacies in Hyderabad and nationwide on Amazon:
             </p>
 
             <div class="hyd-partner-badges">
               <div class="partner-pill">
-                <span style="color:#027668;">●</span> Apollo Pharmacy (Hyderabad)
+                <span style="color:#027668;">●</span> Apollo Pharmacy
               </div>
               <div class="partner-pill">
-                <span style="color:#e53935;">●</span> MedPlus Mart (Hyderabad)
+                <span style="color:#e53935;">●</span> MedPlus Mart
               </div>
               <div class="partner-pill">
-                <span style="color:#f59e0b;">●</span> Amazon India (Pan-India Delivery)
+                <span style="color:#f59e0b;">●</span> Amazon India
               </div>
             </div>
-
-            <p style="font-size:12.5px; color:#166534; margin-top:14px; margin-bottom:0;">
-              ⚡ <strong>Need it in 2 hours?</strong> Order directly on Apollo 24/7 or MedPlus Mart app in Hyderabad!
-            </p>
           </div>
 
         </div>
@@ -1910,42 +1957,34 @@
         <img src="doctor-headshot.png" alt="Dr. B. Masthan Yadav" class="doctor-assurance-avatar">
         <div>
           <div class="doctor-assurance-quote">
-            &ldquo;Ayurveda is not merely a treatment; it is the restoration of biological harmony. Every formulation crafted in our clinic follows authentic Taila Pakavidhi with zero mineral oils, ensuring direct therapeutic relief.&rdquo;
+            &ldquo;Pure classical herbs, prepared without mineral oils, for safe everyday relief.&rdquo;
           </div>
           <div class="doctor-assurance-author">
-            &mdash; Dr. B. Masthan Yadav, Senior Ayurvedic Physician &amp; Founder (23+ Yrs Clinical Practice)
+            &mdash; Dr. B. Masthan Yadav, Founder &amp; Ayurvedic Physician (23+ Yrs Clinical Practice)
           </div>
         </div>
       </div>
 
-            <!-- FAQ Section -->
+      <!-- Concise FAQ Section (Clean Divider Layout) -->
       <section class="contact-faq-section" id="faqs">
-        <h2 style="font-family: var(--font-heading); color: var(--brand-forest); text-align: center; margin-bottom: 8px;">Frequently Asked Questions</h2>
-        <p style="text-align: center; color: var(--text-muted); max-width: 650px; margin: 0 auto 36px auto; font-size: 15px;">Everything you need to know about Healing Hastha products, authenticity, pharmacy pickup, and physician guidance.</p>
-        <div class="faq-grid" style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px;">
-          <div class="faq-item" style="background: #faf8f5; border: 1px solid #e8e2d9; border-radius: 14px; padding: 22px 24px;">
-            <h4 style="color: var(--brand-forest); margin-bottom: 8px; font-size: 16px;">Q1. Are Healing Hastha products available on Amazon, Apollo Pharmacy and MedPlus?</h4>
-            <p style="font-size: 14px; color: var(--text-body); line-height: 1.6; margin: 0;">Yes. Healing Hastha products are available through our official Amazon Brand Store and authorised pharmacy partners, including Apollo Pharmacy and MedPlus. Our pharmacy availability currently covers Hyderabad, while Amazon provides nationwide access.</p>
+        <h2 style="font-family: var(--font-heading); color: var(--brand-forest); text-align: center; margin-bottom: 8px;">Common Questions</h2>
+        <p style="text-align: center; color: var(--text-muted); max-width: 560px; margin: 0 auto 30px auto; font-size: 14.5px;">Quick answers on orders, authenticity, and physician support.</p>
+        <div class="faq-grid" style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px 32px;">
+          <div class="faq-item" style="border-bottom: 1px solid #e8e2d9; padding: 14px 4px;">
+            <h4 style="color: var(--brand-forest); margin-bottom: 6px; font-size: 16px;">Are products available at Apollo &amp; MedPlus?</h4>
+            <p style="font-size: 13.5px; color: var(--text-body); line-height: 1.55; margin: 0;">Yes, select formulations are stocked at Apollo Pharmacy and MedPlus in Hyderabad, and nationwide on Amazon.</p>
           </div>
-          <div class="faq-item" style="background: #faf8f5; border: 1px solid #e8e2d9; border-radius: 14px; padding: 22px 24px;">
-            <h4 style="color: var(--brand-forest); margin-bottom: 8px; font-size: 16px;">Q2. Are Healing Hastha products authentic when purchased online?</h4>
-            <p style="font-size: 14px; color: var(--text-body); line-height: 1.6; margin: 0;">Absolutely. We supply products through authorised sales channels. Each product unit is tamper-evident sealed and carries the official Healing Hastha batch authentication hologram to help customers identify genuine products.</p>
+          <div class="faq-item" style="border-bottom: 1px solid #e8e2d9; padding: 14px 4px;">
+            <h4 style="color: var(--brand-forest); margin-bottom: 6px; font-size: 16px;">How do I verify batch authenticity?</h4>
+            <p style="font-size: 13.5px; color: var(--text-body); line-height: 1.55; margin: 0;">Every unit includes a tamper-evident seal and our official Healing Hastha batch authentication hologram.</p>
           </div>
-          <div class="faq-item" style="background: #faf8f5; border: 1px solid #e8e2d9; border-radius: 14px; padding: 22px 24px;">
-            <h4 style="color: var(--brand-forest); margin-bottom: 8px; font-size: 16px;">Q3. What are the benefits of ordering directly from Healing Hastha?</h4>
-            <p style="font-size: 14px; color: var(--text-body); line-height: 1.6; margin: 0;">Ordering directly from Healing Hastha gives you access to fresh manufacturing batches straight from our AYUSH facility, complimentary telephonic consultation with our in-house Ayurvedic physicians and free delivery on eligible orders above ₹500.</p>
+          <div class="faq-item" style="border-bottom: 1px solid #e8e2d9; padding: 14px 4px;">
+            <h4 style="color: var(--brand-forest); margin-bottom: 6px; font-size: 16px;">Is doctor guidance free before ordering?</h4>
+            <p style="font-size: 13.5px; color: var(--text-body); line-height: 1.55; margin: 0;">Yes, message us on WhatsApp or call our clinic helpline for complimentary guidance on product suitability.</p>
           </div>
-          <div class="faq-item" style="background: #faf8f5; border: 1px solid #e8e2d9; border-radius: 14px; padding: 22px 24px;">
-            <h4 style="color: var(--brand-forest); margin-bottom: 8px; font-size: 16px;">Q4. How long does delivery take?</h4>
-            <p style="font-size: 14px; color: var(--text-body); line-height: 1.6; margin: 0;">Delivery timelines depend on your location and chosen ordering platform. Customers in Hyderabad and supported metro locations can check Apollo 24/7 and MedPlus Mart for faster local delivery options. Nationwide delivery is available through Amazon.</p>
-          </div>
-          <div class="faq-item" style="background: #faf8f5; border: 1px solid #e8e2d9; border-radius: 14px; padding: 22px 24px;">
-            <h4 style="color: var(--brand-forest); margin-bottom: 8px; font-size: 16px;">Q5. Can I get medical guidance before purchasing a product?</h4>
-            <p style="font-size: 14px; color: var(--text-body); line-height: 1.6; margin: 0;">Yes. You can use the 'Consult Ayurvedic Doctor' option on our website to connect with our certified Ayurvedic physicians. They can help you understand product suitability and provide guidance on the recommended application or usage routine.</p>
-          </div>
-          <div class="faq-item" style="background: #faf8f5; border: 1px solid #e8e2d9; border-radius: 14px; padding: 22px 24px;">
-            <h4 style="color: var(--brand-forest); margin-bottom: 8px; font-size: 16px;">Q6. Can I purchase Healing Hastha products in bulk?</h4>
-            <p style="font-size: 14px; color: var(--text-body); line-height: 1.6; margin: 0;">For bulk orders, product availability and commercial enquiries, please contact our customer support team through the website's contact section.</p>
+          <div class="faq-item" style="border-bottom: 1px solid #e8e2d9; padding: 14px 4px;">
+            <h4 style="color: var(--brand-forest); margin-bottom: 6px; font-size: 16px;">Do you offer free delivery?</h4>
+            <p style="font-size: 13.5px; color: var(--text-body); line-height: 1.55; margin: 0;">Yes, all prepaid orders above ₹500 qualify for free delivery directly from our AYUSH facility.</p>
           </div>
         </div>
       </section>
