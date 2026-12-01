@@ -185,28 +185,87 @@
       font-weight: 600;
     }
 
-    /* 1. Page Header Block */
+    /* 1. Page Header Block (Premium Editorial Banner) */
     .our-story-page__header {
+      background: linear-gradient(135deg, #1b4d3e 0%, #0f3329 100%);
+      border-radius: 24px;
+      padding: 52px 36px 46px 36px;
       text-align: center;
-      margin-bottom: 48px;
+      margin-bottom: 44px;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 18px 42px rgba(15, 51, 41, 0.16);
     }
-
+    .our-story-page__header::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at top right, rgba(226, 125, 96, 0.22), transparent 55%),
+                  radial-gradient(circle at bottom left, rgba(212, 241, 232, 0.12), transparent 50%);
+      pointer-events: none;
+    }
+    .our-story-page__eyebrow {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      color: #fed7aa;
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 6px 15px;
+      border-radius: 9999px;
+      margin-bottom: 16px;
+    }
     .our-story-page__title {
+      position: relative;
       font-family: var(--font-heading);
-      font-size: clamp(34px, 4.5vw, 44px);
-      line-height: 1.2;
+      font-size: clamp(36px, 4.8vw, 52px);
+      line-height: 1.15;
       font-weight: 700;
-      color: var(--brand-forest);
+      color: #ffffff;
       margin-bottom: 14px;
       letter-spacing: -0.02em;
     }
-
     .our-story-page__description {
-      font-size: 16px;
+      position: relative;
+      font-size: 16.5px;
       line-height: 1.65;
-      color: var(--text-muted);
+      color: #e2e8f0;
       max-width: 660px;
-      margin: 0 auto;
+      margin: 0 auto 24px auto;
+    }
+    .our-story-page__meta-pills {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .our-story-page__meta-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 14px;
+      border-radius: 9999px;
+      background: rgba(255, 255, 255, 0.09);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      color: #f8fafc;
+      font-size: 12.5px;
+      font-weight: 600;
+    }
+    @media (max-width: 640px) {
+      .our-story-page__header {
+        padding: 36px 20px 32px 20px;
+        border-radius: 18px;
+      }
+      .our-story-page__description {
+        font-size: 15px;
+      }
     }
 
     /* 2. Welcome Section */
@@ -1781,10 +1840,16 @@
 
       <!-- 1. Page Header Block -->
       <div class="our-story-page__header">
+        <span class="our-story-page__eyebrow">🌿 23+ Years of Clinical Ayurveda</span>
         <h1 class="our-story-page__title">Our Story</h1>
         <p class="our-story-page__description">
-          20 Years of Nature. Now in Your Hands. Discover the journey of Healing Hastha and our commitment to pure Ayurveda.
+          20 Years of Nature. Now in Your Hands. Discover the journey of Healing Hastha and our commitment to pure, classical Ayurveda.
         </p>
+        <div class="our-story-page__meta-pills">
+          <span class="our-story-page__meta-pill">🩺 Founded by Dr. B. Masthan Yadav</span>
+          <span class="our-story-page__meta-pill">🏭 AYUSH Licensed Facility</span>
+          <span class="our-story-page__meta-pill">🌱 100% Pure Herbal Formulations</span>
+        </div>
       </div>
 
       <!-- 2. Welcome Block - The Invitation -->
