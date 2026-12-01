@@ -403,8 +403,8 @@
     }
     .product-card:hover {
       transform: translateY(-4px);
-      box-shadow: 0 14px 30px rgba(27, 77, 62, 0.1);
-      border-color: var(--brand-forest, #1b4d3e);
+      box-shadow: 0 14px 30px rgba(27, 77, 62, 0.08);
+      border-color: #dcd3c6;
     }
     .card-media-box {
       display: block !important;
