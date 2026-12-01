@@ -2575,14 +2575,14 @@
         <!-- Quick Problem-Solving Condition Filter Strip -->
         <div class="symptom-quick-strip" style="display:flex; align-items:center; flex-wrap:wrap; gap:8px; margin-top:14px; padding-top:14px; border-top:1px dashed #e2e8f0;">
           <span style="font-size:12px; font-weight:800; color:#1c1917; text-transform:uppercase; letter-spacing:0.04em;">What does your body need?</span>
-          <button type="button" class="condition-quick-pill" onclick="filterByCondition('pain', 'Joint & Knee Pain', this)" style="background:#f0fdf4; color:#1b4d3e; border:1px solid #bbf7d0;">🦵 Joint &amp; Knee Pain</button>
-          <button type="button" class="condition-quick-pill" onclick="filterByCondition('sleep', 'Headache & Snoring', this)" style="background:#eff6ff; color:#1e40af; border:1px solid #bfdbfe;">⚡ Headache &amp; Snoring</button>
-          <button type="button" class="condition-quick-pill" onclick="filterByCondition('sleep', 'Neck & Shoulder Discomfort', this)" style="background:#fef3c7; color:#92400e; border:1px solid #fde68a;">💆 Neck &amp; Shoulder Discomfort</button>
-          <button type="button" class="condition-quick-pill" onclick="filterByCondition('skin', 'Hair Fall & Dandruff', this)" style="background:#f0fdf4; color:#1b4d3e; border:1px solid #bbf7d0;">🌱 Hair Fall &amp; Dandruff</button>
-          <button type="button" class="condition-quick-pill" onclick="filterByCondition('wellness', 'Fatigue & Low Stamina', this)" style="background:#eff6ff; color:#1e40af; border:1px solid #bfdbfe;">⚡ Fatigue &amp; Low Stamina</button>
-          <button type="button" class="condition-quick-pill" onclick="filterByCondition('wellness', 'Metabolism & Bloating', this)" style="background:#fef3c7; color:#92400e; border:1px solid #fde68a;">🔥 Metabolism &amp; Bloating</button>
-          <button type="button" class="condition-quick-pill" onclick="filterByCondition('skin', 'Sun Tanning & Dullness', this)" style="background:#fdf2f8; color:#9d174d; border:1px solid #fbcfe8;">✨ Sun Tanning &amp; Facial Glow</button>
-          <button type="button" class="condition-quick-pill" onclick="filterByCondition('wellness', 'Hand Sanitizing', this)" style="background:#f0fdf4; color:#1b4d3e; border:1px solid #bbf7d0;">🦠 99.9% Antiseptic Defense</button>
+          <button type="button" class="condition-quick-pill" onclick="filterByCondition('2305', 'Joint & Knee Pain', this)" style="background:#f0fdf4; color:#1b4d3e; border:1px solid #bbf7d0;">🦵 Joint &amp; Knee Pain</button>
+          <button type="button" class="condition-quick-pill" onclick="filterByCondition('736', 'Headache & Snoring', this)" style="background:#eff6ff; color:#1e40af; border:1px solid #bfdbfe;">⚡ Headache &amp; Snoring</button>
+          <button type="button" class="condition-quick-pill" onclick="filterByCondition('2267', 'Neck & Shoulder Discomfort', this)" style="background:#fef3c7; color:#92400e; border:1px solid #fde68a;">💆 Neck &amp; Shoulder Discomfort</button>
+          <button type="button" class="condition-quick-pill" onclick="filterByCondition('1144', 'Hair Fall & Dandruff', this)" style="background:#f0fdf4; color:#1b4d3e; border:1px solid #bbf7d0;">🌱 Hair Fall &amp; Dandruff</button>
+          <button type="button" class="condition-quick-pill" onclick="filterByCondition('1009', 'Fatigue & Low Stamina', this)" style="background:#eff6ff; color:#1e40af; border:1px solid #bfdbfe;">⚡ Fatigue &amp; Low Stamina</button>
+          <button type="button" class="condition-quick-pill" onclick="filterByCondition('738', 'Metabolism & Bloating', this)" style="background:#fef3c7; color:#92400e; border:1px solid #fde68a;">🔥 Metabolism &amp; Bloating</button>
+          <button type="button" class="condition-quick-pill" onclick="filterByCondition('737', 'Sun Tanning & Dullness', this)" style="background:#fdf2f8; color:#9d174d; border:1px solid #fbcfe8;">✨ Sun Tanning &amp; Facial Glow</button>
+          <button type="button" class="condition-quick-pill" onclick="filterByCondition('1107', 'Hand Sanitizing', this)" style="background:#f0fdf4; color:#1b4d3e; border:1px solid #bbf7d0;">🦠 99.9% Antiseptic Defense</button>
         </div>
       </div>
     </div>
@@ -4956,12 +4956,22 @@
     }
     window.switchCardImage = switchCardImage;
 
-    window.filterByCondition = function(cat, label, btnElement) {
+    window.filterByCondition = function(targetIds, label, btnElement) {
+      const wasActive = btnElement && btnElement.classList.contains('active');
       conditionPills.forEach(p => p.classList.remove('active'));
+      if (wasActive) {
+        setFilter('all');
+        return;
+      }
       if (btnElement) {
         btnElement.classList.add('active');
       }
-      setFilter(cat);
+      filterButtons.forEach(btn => btn.classList.remove('active'));
+      const allowedIds = String(targetIds).split(',').map(s => s.trim());
+      productCards.forEach(card => {
+        const cardId = (card.getAttribute('data-id') || '').trim();
+        card.style.display = allowedIds.includes(cardId) ? 'flex' : 'none';
+      });
       const searchInput = document.getElementById('catalogSearch');
       if (searchInput) searchInput.value = '';
     };
