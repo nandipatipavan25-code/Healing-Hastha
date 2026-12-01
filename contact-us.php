@@ -727,7 +727,8 @@
 
     /* FAQ Section */
     .contact-faq-section {
-      margin-bottom: 64px;
+      margin: 56px 0 72px;
+      padding: 0 8px;
     }
 
     .contact-faq-section h2 {
@@ -736,20 +737,20 @@
       font-size: clamp(24px, 3.5vw, 30px);
       font-weight: 700;
       color: var(--brand-forest);
-      margin-bottom: 32px;
+      margin-bottom: 10px;
     }
 
     .faq-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 18px;
+      gap: 24px 28px;
     }
 
     .faq-item {
       background: #ffffff;
       border: 1px solid var(--border-subtle);
       border-radius: var(--radius-md);
-      padding: 22px 24px;
+      padding: 26px 28px;
       box-shadow: var(--shadow-sm);
     }
 
@@ -1965,26 +1966,26 @@
         </div>
       </div>
 
-      <!-- Concise FAQ Section (Clean Divider Layout) -->
+      <!-- Concise FAQ Section -->
       <section class="contact-faq-section" id="faqs">
-        <h2 style="font-family: var(--font-heading); color: var(--brand-forest); text-align: center; margin-bottom: 8px;">Common Questions</h2>
-        <p style="text-align: center; color: var(--text-muted); max-width: 560px; margin: 0 auto 30px auto; font-size: 14.5px;">Quick answers on orders, authenticity, and physician support.</p>
-        <div class="faq-grid" style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px 32px;">
-          <div class="faq-item" style="border-bottom: 1px solid #e8e2d9; padding: 14px 4px;">
-            <h4 style="color: var(--brand-forest); margin-bottom: 6px; font-size: 16px;">Are products available at Apollo &amp; MedPlus?</h4>
-            <p style="font-size: 13.5px; color: var(--text-body); line-height: 1.55; margin: 0;">Yes, select formulations are stocked at Apollo Pharmacy and MedPlus in Hyderabad, and nationwide on Amazon.</p>
+        <h2>Common Questions</h2>
+        <p style="text-align: center; color: var(--text-muted); max-width: 560px; margin: 0 auto 36px auto; font-size: 14.5px;">Quick answers on orders, authenticity, and physician support.</p>
+        <div class="faq-grid">
+          <div class="faq-item">
+            <h4>Are products available at Apollo &amp; MedPlus?</h4>
+            <p>Yes, select formulations are stocked at Apollo Pharmacy and MedPlus in Hyderabad, and nationwide on Amazon.</p>
           </div>
-          <div class="faq-item" style="border-bottom: 1px solid #e8e2d9; padding: 14px 4px;">
-            <h4 style="color: var(--brand-forest); margin-bottom: 6px; font-size: 16px;">How do I verify batch authenticity?</h4>
-            <p style="font-size: 13.5px; color: var(--text-body); line-height: 1.55; margin: 0;">Every unit includes a tamper-evident seal and our official Healing Hastha batch authentication hologram.</p>
+          <div class="faq-item">
+            <h4>How do I verify batch authenticity?</h4>
+            <p>Every unit includes a tamper-evident seal and our official Healing Hastha batch authentication hologram.</p>
           </div>
-          <div class="faq-item" style="border-bottom: 1px solid #e8e2d9; padding: 14px 4px;">
-            <h4 style="color: var(--brand-forest); margin-bottom: 6px; font-size: 16px;">Is doctor guidance free before ordering?</h4>
-            <p style="font-size: 13.5px; color: var(--text-body); line-height: 1.55; margin: 0;">Yes, message us on WhatsApp or call our clinic helpline for complimentary guidance on product suitability.</p>
+          <div class="faq-item">
+            <h4>Is doctor guidance free before ordering?</h4>
+            <p>Yes, message us on WhatsApp or call our clinic helpline for complimentary guidance on product suitability.</p>
           </div>
-          <div class="faq-item" style="border-bottom: 1px solid #e8e2d9; padding: 14px 4px;">
-            <h4 style="color: var(--brand-forest); margin-bottom: 6px; font-size: 16px;">Do you offer free delivery?</h4>
-            <p style="font-size: 13.5px; color: var(--text-body); line-height: 1.55; margin: 0;">Yes, all prepaid orders above ₹500 qualify for free delivery directly from our AYUSH facility.</p>
+          <div class="faq-item">
+            <h4>Do you offer free delivery?</h4>
+            <p>Yes, all prepaid orders above ₹500 qualify for free delivery directly from our AYUSH facility.</p>
           </div>
         </div>
       </section>
