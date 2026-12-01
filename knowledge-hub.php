@@ -1668,7 +1668,7 @@
 
     <!-- 3. Featured Article Section -->
     <section class="knowledge-hub-page__featured reveal active">
-      <div class="knowledge-hub-page__featured-card" onclick="openArticleModal(1)">
+      <div class="knowledge-hub-page__featured-card" onclick="window.location.href='sleep-8-pain-relief-balm-muscle-care.php'">
         <div class="knowledge-hub-page__featured-inner">
           <!-- IMAGE -->
           <div class="knowledge-hub-page__featured-image-col">
@@ -1685,9 +1685,9 @@
               <span><i data-lucide="calendar"></i> November 13, 2026</span>
               <span><i data-lucide="clock"></i> 10 min read</span>
             </div>
-            <button type="button" class="knowledge-hub-page__btn-link" onclick="event.stopPropagation(); openArticleModal(1);">
+            <a href="sleep-8-pain-relief-balm-muscle-care.php" class="knowledge-hub-page__btn-link" onclick="event.stopPropagation();">
               Read More <i data-lucide="arrow-right"></i>
-            </button>
+            </a>
           </div>
         </div>
       </div>
@@ -1703,7 +1703,7 @@
 
         <!-- Card 1 (ID 2): Blocked Nose at Night -->
         <div class="knowledge-hub-page__article-col">
-          <article class="knowledge-hub-page__article-card" onclick="openArticleModal(2)">
+          <article class="knowledge-hub-page__article-card" onclick="window.location.href='blocked-nose-at-night-causes-natural-relief-tips-for-better-sleep.php'">
             <div class="knowledge-hub-page__article-image-wrap">
               <img src="https://healinghastha.com/wp-content/uploads/2026/10/Healing-Hastha-RELX-Oil-Nightstand-Scene-1024x469.png" alt="Blocked Nose at Night? Causes, Natural Relief &amp; Tips for Better Sleep" class="knowledge-hub-page__article-image" loading="lazy">
               <span class="knowledge-hub-page__article-badge">Herbal Products</span>
@@ -1717,16 +1717,16 @@
                 <span><i data-lucide="calendar"></i> October 16, 2026</span>
                 <span><i data-lucide="clock"></i> 6 min read</span>
               </div>
-              <button type="button" class="knowledge-hub-page__btn-link" onclick="event.stopPropagation(); openArticleModal(2);">
+              <a href="blocked-nose-at-night-causes-natural-relief-tips-for-better-sleep.php" class="knowledge-hub-page__btn-link" onclick="event.stopPropagation();">
                 Read More <i data-lucide="arrow-right"></i>
-              </button>
+              </a>
             </div>
           </article>
         </div>
 
         <!-- Card 2 (ID 3): Benefits of Aloe Vera for Hair -->
         <div class="knowledge-hub-page__article-col">
-          <article class="knowledge-hub-page__article-card" onclick="openArticleModal(3)">
+          <article class="knowledge-hub-page__article-card" onclick="window.location.href='benefits-of-aloe-vera-for-hair.php'">
             <div class="knowledge-hub-page__article-image-wrap">
               <img src="https://healinghastha.com/wp-content/uploads/2022/05/Benefits-of-Aloe-Vera-for-Hair.jpg" alt="Benefits of Aloe Vera for Hair" class="knowledge-hub-page__article-image" loading="lazy">
               <span class="knowledge-hub-page__article-badge">Herbal Products</span>
@@ -1740,16 +1740,16 @@
                 <span><i data-lucide="calendar"></i> May 5, 2022</span>
                 <span><i data-lucide="clock"></i> 4 min read</span>
               </div>
-              <button type="button" class="knowledge-hub-page__btn-link" onclick="event.stopPropagation(); openArticleModal(3);">
+              <a href="benefits-of-aloe-vera-for-hair.php" class="knowledge-hub-page__btn-link" onclick="event.stopPropagation();">
                 Read More <i data-lucide="arrow-right"></i>
-              </button>
+              </a>
             </div>
           </article>
         </div>
 
         <!-- Card 3 (ID 4): Curry Leaves For Hair Growth -->
         <div class="knowledge-hub-page__article-col">
-          <article class="knowledge-hub-page__article-card" onclick="openArticleModal(4)">
+          <article class="knowledge-hub-page__article-card" onclick="window.location.href='curry-leaves-for-hair-growth-6-surprising-benefits-you-must-know.php'">
             <div class="knowledge-hub-page__article-image-wrap">
               <img src="https://healinghastha.com/wp-content/uploads/2022/04/Curry-leaves.jpg" alt="Curry Leaves For Hair Growth: 6 Surprising Benefits You Must Know" class="knowledge-hub-page__article-image" loading="lazy">
               <span class="knowledge-hub-page__article-badge">Herbal Products</span>
@@ -1763,16 +1763,16 @@
                 <span><i data-lucide="calendar"></i> April 5, 2022</span>
                 <span><i data-lucide="clock"></i> 3 min read</span>
               </div>
-              <button type="button" class="knowledge-hub-page__btn-link" onclick="event.stopPropagation(); openArticleModal(4);">
+              <a href="curry-leaves-for-hair-growth-6-surprising-benefits-you-must-know.php" class="knowledge-hub-page__btn-link" onclick="event.stopPropagation();">
                 Read More <i data-lucide="arrow-right"></i>
-              </button>
+              </a>
             </div>
           </article>
         </div>
 
         <!-- Card 4 (ID 5): Bhringraj – The Ayurvedic Wonder Herb -->
         <div class="knowledge-hub-page__article-col">
-          <article class="knowledge-hub-page__article-card" onclick="openArticleModal(5)">
+          <article class="knowledge-hub-page__article-card" onclick="window.location.href='bhringraj-the-ayurvedic-wonder-herb-for-hair.php'">
             <div class="knowledge-hub-page__article-image-wrap">
               <img src="https://healinghastha.com/wp-content/uploads/2022/04/Bhringraj-Blog-4.jpg" alt="Bhringraj – The Ayurvedic wonder herb for hair" class="knowledge-hub-page__article-image" loading="lazy">
               <span class="knowledge-hub-page__article-badge">Herbal Products</span>
@@ -1786,16 +1786,16 @@
                 <span><i data-lucide="calendar"></i> April 5, 2022</span>
                 <span><i data-lucide="clock"></i> 3 min read</span>
               </div>
-              <button type="button" class="knowledge-hub-page__btn-link" onclick="event.stopPropagation(); openArticleModal(5);">
+              <a href="bhringraj-the-ayurvedic-wonder-herb-for-hair.php" class="knowledge-hub-page__btn-link" onclick="event.stopPropagation();">
                 Read More <i data-lucide="arrow-right"></i>
-              </button>
+              </a>
             </div>
           </article>
         </div>
 
         <!-- Card 5 (ID 6): Choose the best Ayurvedic herbs -->
         <div class="knowledge-hub-page__article-col">
-          <article class="knowledge-hub-page__article-card" onclick="openArticleModal(6)">
+          <article class="knowledge-hub-page__article-card" onclick="window.location.href='how-to-choose-the-best-ayurvedic-herbs.php'">
             <div class="knowledge-hub-page__article-image-wrap">
               <img src="https://healinghastha.com/wp-content/uploads/2021/03/blog-image-1-1024x294.jpg" alt="Choose the best Ayurvedic herbs" class="knowledge-hub-page__article-image" loading="lazy">
               <span class="knowledge-hub-page__article-badge">Herbal Products</span>
@@ -1809,16 +1809,16 @@
                 <span><i data-lucide="calendar"></i> March 18, 2021</span>
                 <span><i data-lucide="clock"></i> 2 min read</span>
               </div>
-              <button type="button" class="knowledge-hub-page__btn-link" onclick="event.stopPropagation(); openArticleModal(6);">
+              <a href="how-to-choose-the-best-ayurvedic-herbs.php" class="knowledge-hub-page__btn-link" onclick="event.stopPropagation();">
                 Read More <i data-lucide="arrow-right"></i>
-              </button>
+              </a>
             </div>
           </article>
         </div>
 
         <!-- Card 6 (ID 7): Why is Ayurveda relevant even today? -->
         <div class="knowledge-hub-page__article-col">
-          <article class="knowledge-hub-page__article-card" onclick="openArticleModal(7)">
+          <article class="knowledge-hub-page__article-card" onclick="window.location.href='why-is-ayurveda-relevant-even-today.php'">
             <div class="knowledge-hub-page__article-image-wrap">
               <img src="https://healinghastha.com/wp-content/uploads/2021/03/blog-image1-1024x294.jpg" alt="Why is Ayurveda relevant even today?" class="knowledge-hub-page__article-image" loading="lazy">
               <span class="knowledge-hub-page__article-badge">Herbal Products</span>
@@ -1832,16 +1832,16 @@
                 <span><i data-lucide="calendar"></i> March 18, 2021</span>
                 <span><i data-lucide="clock"></i> 2 min read</span>
               </div>
-              <button type="button" class="knowledge-hub-page__btn-link" onclick="event.stopPropagation(); openArticleModal(7);">
+              <a href="why-is-ayurveda-relevant-even-today.php" class="knowledge-hub-page__btn-link" onclick="event.stopPropagation();">
                 Read More <i data-lucide="arrow-right"></i>
-              </button>
+              </a>
             </div>
           </article>
         </div>
 
         <!-- Card 7 (ID 8): Is Ayurveda better than Allopathy & Homeopathy ? -->
         <div class="knowledge-hub-page__article-col">
-          <article class="knowledge-hub-page__article-card" onclick="openArticleModal(8)">
+          <article class="knowledge-hub-page__article-card" onclick="window.location.href='is-ayurveda-better-than-homeopathy.php'">
             <div class="knowledge-hub-page__article-image-wrap">
               <img src="https://healinghastha.com/wp-content/uploads/2021/03/blog-image2-1-1024x294.jpg" alt="Is Ayurveda better than Allopathy &amp; Homeopathy ?" class="knowledge-hub-page__article-image" loading="lazy">
               <span class="knowledge-hub-page__article-badge">Herbal Products</span>
@@ -1855,9 +1855,9 @@
                 <span><i data-lucide="calendar"></i> March 18, 2021</span>
                 <span><i data-lucide="clock"></i> 2 min read</span>
               </div>
-              <button type="button" class="knowledge-hub-page__btn-link" onclick="event.stopPropagation(); openArticleModal(8);">
+              <a href="is-ayurveda-better-than-homeopathy.php" class="knowledge-hub-page__btn-link" onclick="event.stopPropagation();">
                 Read More <i data-lucide="arrow-right"></i>
-              </button>
+              </a>
             </div>
           </article>
         </div>

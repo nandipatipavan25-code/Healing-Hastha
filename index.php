@@ -3241,7 +3241,7 @@
 
             <a
 
-              href="product-sleep-8.php"
+              href="sleep-8-pain-relief-balm-muscle-care.php"
 
               class="home-knowledge__card-link"
 
@@ -3465,7 +3465,7 @@
 
             <a
 
-              href="product-relx-oil.php"
+              href="blocked-nose-at-night-causes-natural-relief-tips-for-better-sleep.php"
 
               class="home-knowledge__card-link"
 
@@ -3689,7 +3689,7 @@
 
             <a
 
-              href="product-kaidarya-hair-oil.php"
+              href="benefits-of-aloe-vera-for-hair.php"
 
               class="home-knowledge__card-link"
 
