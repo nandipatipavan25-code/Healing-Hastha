@@ -223,12 +223,29 @@
     .our-story-page__title {
       position: relative;
       font-family: var(--font-heading);
-      font-size: clamp(34px, 4.4vw, 44px);
+      font-size: 32px !important;
       line-height: 1.2;
       font-weight: 700;
       color: var(--brand-forest, #1b4d3e);
       margin-bottom: 12px;
       letter-spacing: -0.02em;
+    }
+    .header-leaf-decor {
+      position: absolute;
+      pointer-events: none;
+      color: var(--brand-forest, #1b4d3e);
+      opacity: 0.12;
+      z-index: 0;
+    }
+    .header-leaf-decor--tl {
+      top: -12px;
+      left: -10px;
+      transform: rotate(-18deg);
+    }
+    .header-leaf-decor--br {
+      bottom: -14px;
+      right: -8px;
+      transform: rotate(155deg);
     }
     .our-story-page__description {
       position: relative;
@@ -1834,6 +1851,16 @@
 
       <!-- 1. Page Header Block -->
       <div class="our-story-page__header">
+        <svg class="header-leaf-decor header-leaf-decor--tl" width="150" height="150" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+          <path d="M18 102C18 52 52 18 102 18C102 68 68 102 18 102Z" fill="currentColor"/>
+          <path d="M18 102C45 75 72 48 102 18" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M46 74L38 56M64 56L56 38M46 74L64 82M64 56L82 64" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+        <svg class="header-leaf-decor header-leaf-decor--br" width="150" height="150" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+          <path d="M18 102C18 52 52 18 102 18C102 68 68 102 18 102Z" fill="currentColor"/>
+          <path d="M18 102C45 75 72 48 102 18" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M46 74L38 56M64 56L56 38M46 74L64 82M64 56L82 64" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
         <!-- Breadcrumb (Centered Inside Header Banner) -->
         <nav class="story-breadcrumb" aria-label="Breadcrumb">
           <a href="index.php">Home</a>
