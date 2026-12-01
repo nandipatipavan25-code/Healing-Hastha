@@ -873,11 +873,65 @@
       object-fit: contain !important;
     }
 
-    /* Force Home Testimonials Visible */
+    /* Force Home Testimonials Visible & Horizontal Auto-Scroll Marquee */
     .home-testimonials {
       display: block !important;
       visibility: visible !important;
       opacity: 1 !important;
+      overflow: hidden !important;
+    }
+    .home-testimonials__marquee {
+      position: relative;
+      width: 100%;
+      overflow: hidden;
+      padding: 8px 0 12px;
+      -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 4%, #000 96%, transparent 100%);
+      mask-image: linear-gradient(to right, transparent 0%, #000 4%, #000 96%, transparent 100%);
+    }
+    .home-testimonials__track {
+      display: flex !important;
+      flex-wrap: nowrap !important;
+      align-items: stretch !important;
+      gap: 24px !important;
+      width: max-content !important;
+      animation: homeTestimonialsScroll 42s linear infinite;
+      will-change: transform;
+    }
+    .home-testimonials__marquee:hover .home-testimonials__track {
+      animation-play-state: paused;
+    }
+    .home-testimonials__slide {
+      flex: 0 0 360px !important;
+      width: 360px !important;
+      display: flex !important;
+    }
+    .home-testimonials__slide .home-testimonials__card {
+      width: 100% !important;
+      height: 100% !important;
+      display: flex !important;
+      flex-direction: column !important;
+      justify-content: space-between !important;
+    }
+    @keyframes homeTestimonialsScroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    @media (max-width: 640px) {
+      .home-testimonials__slide {
+        flex: 0 0 300px !important;
+        width: 300px !important;
+      }
+      .home-testimonials__track {
+        gap: 16px !important;
+      }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .home-testimonials__track {
+        animation: none !important;
+      }
+      .home-testimonials__marquee {
+        overflow-x: auto !important;
+      }
     }
     /* Omnichannel Pharmacy & Online Platforms Trust Ribbon */
     .omnichannel-trust-ribbon {
@@ -3870,152 +3924,78 @@
 
 
 
-      <!-- Grid Cards -->
-
-      <div class="home-testimonials__grid">
-
-        <!-- Review 1 -->
-
-        <div class="reveal active">
-
-          <div class="home-testimonials__card">
-
-            <div class="home-testimonials__quote-icon">
-
-              <i data-lucide="quote"></i>
-
-            </div>
-
-            <div class="home-testimonials__stars">
-
-              <i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i>
-
-            </div>
-
-            <p class="home-testimonials__text">
-
-              "After trying countless products, Healing Hastha's pain relief oil finally stopped my joint stiffness. Within days, I could walk without discomfort and the effect lasts so long!"
-
-            </p>
-
-            <div class="home-testimonials__author-info">
-
-              <div class="home-testimonials__avatar">
-
-                <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Priya" alt="Priya Sharma" />
-
+      <!-- Horizontal Auto-Scrolling Reviews Marquee -->
+      <?php
+        $home_reviews = [
+          [
+            'name' => 'Priya Sharma',
+            'location' => 'Mumbai',
+            'seed' => 'Priya',
+            'text' => '"After trying countless products, Healing Hastha\'s pain relief oil finally stopped my joint stiffness. Within days, I could walk without discomfort and the effect lasts so long!"'
+          ],
+          [
+            'name' => 'Rajesh Kumar',
+            'location' => 'Bangalore',
+            'seed' => 'Rajesh',
+            'text' => '"As someone who values natural products, I\'m impressed by the authentic Ayurvedic formula. No side effects, just pure goodness. My skin has never felt healthier."'
+          ],
+          [
+            'name' => 'Ananya Patel',
+            'location' => 'Delhi',
+            'seed' => 'Ananya',
+            'text' => '"The weight management powder is a game-changer! Combining it with lifestyle suggestions from Dr. Yadav, my digestion is better, and I feel so energetic and light."'
+          ],
+          [
+            'name' => 'Suresh Reddy',
+            'location' => 'Hyderabad',
+            'seed' => 'Suresh',
+            'text' => '"My parents have been using Dr. Maya Pain Relief Oil for knee discomfort for months now. The warming herbal relief is gentle, fast, and genuinely soothing."'
+          ],
+          [
+            'name' => 'Meera Krishnan',
+            'location' => 'Chennai',
+            'seed' => 'Meera',
+            'text' => '"Kaya Kalp Hair Oil noticeably reduced my hair fall within three weeks. It feels light, smells purely herbal, and leaves my scalp calm and nourished."'
+          ],
+          [
+            'name' => 'Vikram Joshi',
+            'location' => 'Pune',
+            'seed' => 'Vikram',
+            'text' => '"Relx Oil has been a lifesaver for my evening headaches and sinus congestion. Just a small drop gives calm, cooling relief without any harsh chemical smell."'
+          ],
+        ];
+      ?>
+      <div class="home-testimonials__marquee">
+        <div class="home-testimonials__track">
+          <?php for ($loop = 0; $loop < 2; $loop++): ?>
+            <?php foreach ($home_reviews as $rev): ?>
+              <div class="home-testimonials__slide"<?php echo $loop === 1 ? ' aria-hidden="true"' : ''; ?>>
+                <div class="home-testimonials__card">
+                  <div>
+                    <div class="home-testimonials__quote-icon">
+                      <i data-lucide="quote"></i>
+                    </div>
+                    <div class="home-testimonials__stars">
+                      <i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i>
+                    </div>
+                    <p class="home-testimonials__text">
+                      <?php echo htmlspecialchars($rev['text'], ENT_QUOTES, 'UTF-8'); ?>
+                    </p>
+                  </div>
+                  <div class="home-testimonials__author-info">
+                    <div class="home-testimonials__avatar">
+                      <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=<?php echo urlencode($rev['seed']); ?>" alt="<?php echo htmlspecialchars($rev['name'], ENT_QUOTES, 'UTF-8'); ?>" />
+                    </div>
+                    <div>
+                      <h5 class="home-testimonials__author-name"><?php echo htmlspecialchars($rev['name'], ENT_QUOTES, 'UTF-8'); ?></h5>
+                      <span class="home-testimonials__author-location"><?php echo htmlspecialchars($rev['location'], ENT_QUOTES, 'UTF-8'); ?></span>
+                    </div>
+                  </div>
+                </div>
               </div>
-
-              <div>
-
-                <h5 class="home-testimonials__author-name">Priya Sharma</h5>
-
-                <span class="home-testimonials__author-location">Mumbai</span>
-
-              </div>
-
-            </div>
-
-          </div>
-
+            <?php endforeach; ?>
+          <?php endfor; ?>
         </div>
-
-
-
-        <!-- Review 2 -->
-
-        <div class="reveal active">
-
-          <div class="home-testimonials__card">
-
-            <div class="home-testimonials__quote-icon">
-
-              <i data-lucide="quote"></i>
-
-            </div>
-
-            <div class="home-testimonials__stars">
-
-              <i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i>
-
-            </div>
-
-            <p class="home-testimonials__text">
-
-              "As someone who values natural products, I'm impressed by the authentic Ayurvedic formula. No side effects, just pure goodness. My skin has never felt healthier."
-
-            </p>
-
-            <div class="home-testimonials__author-info">
-
-              <div class="home-testimonials__avatar">
-
-                <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Rajesh" alt="Rajesh Kumar" />
-
-              </div>
-
-              <div>
-
-                <h5 class="home-testimonials__author-name">Rajesh Kumar</h5>
-
-                <span class="home-testimonials__author-location">Bangalore</span>
-
-              </div>
-
-            </div>
-
-          </div>
-
-        </div>
-
-
-
-        <!-- Review 3 -->
-
-        <div class="reveal active">
-
-          <div class="home-testimonials__card">
-
-            <div class="home-testimonials__quote-icon">
-
-              <i data-lucide="quote"></i>
-
-            </div>
-
-            <div class="home-testimonials__stars">
-
-              <i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i>
-
-            </div>
-
-            <p class="home-testimonials__text">
-
-              "The weight management powder is a game-changer! Combining it with lifestyle suggestions from Dr. Yadav, my digestion is better, and I feel so energetic and light."
-
-            </p>
-
-            <div class="home-testimonials__author-info">
-
-              <div class="home-testimonials__avatar">
-
-                <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Ananya" alt="Ananya Patel" />
-
-              </div>
-
-              <div>
-
-                <h5 class="home-testimonials__author-name">Ananya Patel</h5>
-
-                <span class="home-testimonials__author-location">Delhi</span>
-
-              </div>
-
-            </div>
-
-          </div>
-
-        </div>
-
       </div>
 
 
