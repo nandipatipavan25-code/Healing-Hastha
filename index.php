@@ -44,8 +44,8 @@
       display: none !important;
     }
     .hero__carousel-stage {
-      height: clamp(290px, 36vh, 370px) !important;
-      min-height: clamp(290px, 36vh, 370px) !important;
+      height: clamp(340px, 44vh, 440px) !important;
+      min-height: clamp(340px, 44vh, 440px) !important;
       margin-bottom: 0.75rem !important;
       position: relative !important;
       width: 100% !important;
@@ -57,8 +57,8 @@
     
     /* Lock hero product card scale, proportions, and clarity */
     .carousel-3d-card {
-      width: clamp(230px, 28vh, 285px) !important;
-      height: clamp(290px, 36vh, 370px) !important;
+      width: clamp(262px, 34vh, 339px) !important;
+      height: clamp(340px, 44vh, 440px) !important;
       aspect-ratio: 285 / 370 !important;
     }
     .carousel-3d-card img {
@@ -69,9 +69,9 @@
     }
 
     .carousel-3d-card {
-      width: clamp(230px, 28vh, 285px) !important;
-      height: clamp(290px, 36vh, 370px) !important;
-      margin-left: calc(-1 * clamp(230px, 28vh, 285px) / 2) !important;
+      width: clamp(262px, 34vh, 339px) !important;
+      height: clamp(340px, 44vh, 440px) !important;
+      margin-left: calc(-1 * clamp(262px, 34vh, 339px) / 2) !important;
       border-radius: 20px !important;
       position: absolute !important;
       left: 50% !important;
