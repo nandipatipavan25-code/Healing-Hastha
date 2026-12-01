@@ -1213,17 +1213,21 @@
       justify-content: space-between;
     }
     .product-title {
-      font-size: 20px !important;
+      font-size: 21px !important;
       font-weight: 700;
       color: var(--brand-forest, #1b4d3e);
       margin: 6px 0 8px 0;
       line-height: 1.28;
       font-family: var(--font-display, serif);
-      min-height: 52px;
+      min-height: 54px;
       display: flex;
       align-items: center;
     }
     .product-title a {
+      font-size: inherit !important;
+      line-height: inherit !important;
+      font-family: inherit !important;
+      font-weight: inherit !important;
       color: inherit;
       text-decoration: none;
       transition: color 0.2s ease;
