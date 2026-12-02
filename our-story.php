@@ -2057,7 +2057,7 @@
               "Our factory received GMP accreditation with its very first batch—a testament to our commitment to quality from day one."
             </p>
           </div>
-          <i data-lucide="microscope" class="our-story-page__quote-icon"></i>
+          <i data-lucide="award" class="our-story-page__quote-icon"></i>
         </div>
       </section>
 
