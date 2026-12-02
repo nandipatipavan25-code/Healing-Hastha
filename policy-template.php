@@ -437,6 +437,21 @@ $base_href = str_starts_with($req_uri_path, '/healing-hastha/') ? '/healing-hast
         height: 36px !important;
         justify-content: center !important;
       }
+      .header__container {
+        padding: 0 14px !important;
+        gap: 8px !important;
+      }
+      .header__logo-img {
+        max-height: 40px !important;
+        width: auto !important;
+      }
+      .header__actions {
+        gap: 8px !important;
+      }
+      .header__cart-btn {
+        width: 40px !important;
+        height: 40px !important;
+      }
     }
 
     @media (max-width: 640px) {
