@@ -4858,7 +4858,7 @@
             <span class="pdp-faq-icon">+</span>
           </button>
           <div class="pdp-faq-answer">
-            <p>Yes! You can reach our in-house Ayurvedic clinical team for complimentary guidance on product suitability and personalized dosage routines via our Contact page or +91 94943 00800.</p>
+            <p>Yes! You can reach our in-house Ayurvedic clinical team for complimentary guidance on product suitability and personalized dosage routines via our Contact page or +91 9000990005.</p>
           </div>
         </div>
       </div>

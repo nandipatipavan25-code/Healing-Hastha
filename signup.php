@@ -484,7 +484,7 @@
       const user = {
         name: 'Suresh Kumar',
         email: 'suresh.kumar@gmail.com',
-        phone: '+91 94943 00800',
+        phone: '+91 9000990005',
         loggedIn: true,
         provider: 'google',
         registeredAt: new Date().toISOString()

@@ -1973,15 +1973,15 @@
           <h4 class="footer-heading">Get in Touch</h4>
           <div class="footer-contact-item">
             <i data-lucide="phone"></i>
-            <span>+91 91000 47744</span>
+            <span>+91 9000990005</span>
           </div>
           <div class="footer-contact-item">
             <i data-lucide="mail"></i>
-            <span>care@healinghastha.com</span>
+            <span>products@healinghastha.com</span>
           </div>
           <div class="footer-contact-item">
             <i data-lucide="map-pin"></i>
-            <span>Plot 42, Road 3, Banjara Hills, Hyderabad - 500 034, TS</span>
+            <span>10/C/1, 1st Floor, Plot No.17, Movva Nest, Nizampet X-Road, Kukatpally, Hyderabad – 500090, TS</span>
           </div>
         </div>
       </div>

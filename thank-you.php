@@ -970,7 +970,7 @@
             Plot 108, Botanical Garden Road, Kondapur<br>
             Near Heritage Fresh<br>
             Hyderabad, Telangana - 500084<br>
-            📞 +91 94943 00800
+            📞 +91 9000990005
           </p>
         </div>
 
@@ -1036,9 +1036,9 @@
         <div class="footer-col-exact">
           <h4>Helpline & Pharmacy</h4>
           <ul class="footer-links-list">
-            <li style="color: #cbd5e1; font-size: 13.5px;">📞 +91 94943 00800</li>
+            <li style="color: #cbd5e1; font-size: 13.5px;">📞 +91 9000990005</li>
             <li style="color: #cbd5e1; font-size: 13.5px;">💬 WhatsApp: +91 9000990005</li>
-            <li style="color: #cbd5e1; font-size: 13.5px;">📍 Kukatpally, Hyderabad, India</li>
+            <li style="color: #cbd5e1; font-size: 13.5px;">📍 10/C/1, 1st Floor, Plot No.17, Movva Nest, Nizampet X-Road, Kukatpally, Hyderabad – 500090, TS</li>
           </ul>
         </div>
       </div>
@@ -1076,7 +1076,7 @@
           paymentMethod: 'UPI',
           customer: {
             name: "Suresh Kumar",
-            phone: "+91 94943 00800",
+            phone: "+91 9000990005",
             address: "Plot 108, Botanical Garden Road, Kondapur",
             city: "Hyderabad",
             state: "Telangana",
@@ -1128,7 +1128,7 @@
           <strong>${order.customer.name || 'Valued Customer'}</strong><br>
           ${order.customer.address || 'Direct Delivery Address'}<br>
           ${order.customer.city || 'Hyderabad'}, ${order.customer.state || 'Telangana'} - ${order.customer.pinCode || '500084'}<br>
-          📞 ${order.customer.phone || '+91 94943 00800'}
+          📞 ${order.customer.phone || '+91 9000990005'}
         `;
       }
     });

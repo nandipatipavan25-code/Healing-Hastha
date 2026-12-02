@@ -1576,9 +1576,9 @@
         <div class="footer-col-exact">
           <h4>Helpline & Pharmacy</h4>
           <ul class="footer-links-list">
-            <li style="color: #cbd5e1; font-size: 13.5px;">📞 +91 94943 00800</li>
+            <li style="color: #cbd5e1; font-size: 13.5px;">📞 +91 9000990005</li>
             <li style="color: #cbd5e1; font-size: 13.5px;">💬 WhatsApp: +91 9000990005</li>
-            <li style="color: #cbd5e1; font-size: 13.5px;">📍 Kukatpally, Hyderabad, India</li>
+            <li style="color: #cbd5e1; font-size: 13.5px;">📍 10/C/1, 1st Floor, Plot No.17, Movva Nest, Nizampet X-Road, Kukatpally, Hyderabad – 500090, TS</li>
           </ul>
         </div>
       </div>
@@ -1691,7 +1691,7 @@
             ],
             customer: {
               name: 'Suresh Kumar',
-              phone: '+91 94943 00800',
+              phone: '+91 9000990005',
               address: 'Plot 108, Botanical Garden Road, Kondapur',
               city: 'Hyderabad',
               state: 'Telangana',
@@ -1719,7 +1719,7 @@
             ],
             customer: {
               name: 'Suresh Kumar',
-              phone: '+91 94943 00800',
+              phone: '+91 9000990005',
               address: 'Plot 108, Botanical Garden Road, Kondapur',
               city: 'Hyderabad',
               state: 'Telangana',
@@ -1983,7 +1983,7 @@
         <strong>${cust.name || 'Valued Customer'}</strong><br>
         ${cust.address || 'Direct Shipping Address'}<br>
         ${cust.city || 'Hyderabad'}, ${cust.state || 'Telangana'} - ${cust.pinCode || '500084'}<br>
-        📞 ${cust.phone || '+91 94943 00800'}
+        📞 ${cust.phone || '+91 9000990005'}
       `;
 
       document.getElementById('modalPaymentDetails').innerHTML = `

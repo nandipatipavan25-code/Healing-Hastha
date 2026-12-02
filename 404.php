@@ -1031,9 +1031,9 @@
         <div class="footer-col-exact">
           <h4>Helpline & Pharmacy</h4>
           <ul class="footer-links-list">
-            <li style="color: #cbd5e1; font-size: 13.5px;">📞 +91 94943 00800</li>
+            <li style="color: #cbd5e1; font-size: 13.5px;">📞 +91 9000990005</li>
             <li style="color: #cbd5e1; font-size: 13.5px;">💬 WhatsApp: +91 9000990005</li>
-            <li style="color: #cbd5e1; font-size: 13.5px;">📍 Hyderabad, Telangana, India</li>
+            <li style="color: #cbd5e1; font-size: 13.5px;">📍 10/C/1, 1st Floor, Plot No.17, Movva Nest, Nizampet X-Road, Kukatpally, Hyderabad – 500090, TS</li>
           </ul>
         </div>
       </div>

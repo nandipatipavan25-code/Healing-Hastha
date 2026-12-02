@@ -634,7 +634,7 @@ $base_href = str_starts_with($req_uri_path, '/healing-hastha/') ? '/healing-hast
             <strong>Email:</strong> <a href="mailto:products@healinghastha.com" style="color: var(--brand-terracotta);">products@healinghastha.com</a>
           </p>
           <p style="font-size: 13.5px; margin: 0;">
-            <strong>Phone:</strong> <a href="tel:+919000990005" style="color: var(--brand-forest); text-decoration:none; font-weight:600;">+91 90009 90005</a>
+            <strong>Phone:</strong> <a href="tel:+919000990005" style="color: var(--brand-forest); text-decoration:none; font-weight:600;">+91 9000990005</a>
           </p>
         </div>
       </aside>
@@ -689,7 +689,7 @@ $base_href = str_starts_with($req_uri_path, '/healing-hastha/') ? '/healing-hast
           <h4 class="footer-heading">Get in Touch</h4>
           <div class="footer-contact-item">
             <i data-lucide="phone"></i>
-            <span>+91 90009 90005</span>
+            <span>+91 9000990005</span>
           </div>
           <div class="footer-contact-item">
             <i data-lucide="mail"></i>
@@ -697,7 +697,7 @@ $base_href = str_starts_with($req_uri_path, '/healing-hastha/') ? '/healing-hast
           </div>
           <div class="footer-contact-item">
             <i data-lucide="map-pin"></i>
-            <span>Plot 42, Road 3, Banjara Hills, Hyderabad - 500 034, TS</span>
+            <span>10/C/1, 1st Floor, Plot No.17, Movva Nest, Nizampet X-Road, Kukatpally, Hyderabad – 500090, TS</span>
           </div>
         </div>
       </div>

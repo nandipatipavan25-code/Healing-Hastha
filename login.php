@@ -499,7 +499,7 @@
       const user = {
         name: displayName,
         email: contact.includes('@') ? contact : (displayName.toLowerCase().replace(/\s+/g, '') + '@example.com'),
-        phone: !contact.includes('@') ? contact : '+91 94943 00800',
+        phone: !contact.includes('@') ? contact : '+91 9000990005',
         loggedIn: true,
         loginDate: new Date().toISOString()
       };
@@ -522,7 +522,7 @@
       const user = {
         name: 'Suresh Kumar',
         email: 'suresh.kumar@gmail.com',
-        phone: '+91 94943 00800',
+        phone: '+91 9000990005',
         loggedIn: true,
         provider: 'google',
         loginDate: new Date().toISOString()
