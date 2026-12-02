@@ -559,70 +559,9 @@ $base_href = str_starts_with($req_uri_path, '/healing-hastha/') ? '/healing-hast
 </head>
 <body>
 
-  <!-- Top Announcement Bar -->
-  <div class="announcement-bar">
-    🌿 Free Delivery on all prepaid orders above ₹500 • <span>Authentic Classical Ayurveda direct from Valaja</span> • Certified AYUSH Facility
-  </div>
+    <?php $active_nav = 'knowledge'; include __DIR__ . '/partial-header.php'; ?>
 
-  <header class="header">
-    <div class="header__container">
-      <button class="header__mobile-toggle" id="mobile-menu-open-btn" onclick="openMobileNav()" aria-label="Toggle Navigation Menu">
-        <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
-          <line x1="3" y1="12" x2="21" y2="12"></line>
-          <line x1="3" y1="6" x2="21" y2="6"></line>
-          <line x1="3" y1="18" x2="21" y2="18"></line>
-        </svg>
-      </button>
-
-      <a href="index.php" class="header__logo-link">
-        <img src="https://healinghastha.com/wp-content/uploads/2025/06/Healing-Hastha-logo.png" alt="Healing Hastha" class="header__logo-img" width="180" height="50" fetchpriority="high" decoding="async">
-      </a>
-
-      <nav class="header__nav-desktop">
-        <a href="index.php" class="nav-link-custom">Home</a>
-        <a href="our-products.php" class="nav-link-custom">Products</a>
-        <a href="our-story.php" class="nav-link-custom">Our Story</a>
-        <a href="knowledge-hub.php" class="nav-link-custom active">Knowledge Hub</a>
-        <a href="orders.php" class="nav-link-custom">Orders</a>
-        <a href="contact-us.php" class="nav-link-custom">Contact</a>
-      </nav>
-
-      <div class="header__actions">
-        <a href="login.php" class="header__account-btn" id="headerUserBtn" title="Account / Sign In">
-          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
-            <circle cx="12" cy="7" r="4"></circle>
-          </svg>
-          <span class="header__account-text" id="headerUserName">Sign In</span>
-        </a>
-        <a href="checkout.php" class="header__cart-btn" aria-label="Shopping cart" style="text-decoration:none;">
-          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="9" cy="21" r="1"></circle>
-            <circle cx="20" cy="21" r="1"></circle>
-            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
-          </svg>
-          <span data-cart-badge class="header__cart-badge">0</span>
-        </a>
-      </div>
-    </div>
-  </header>
-
-  <div class="mobile-nav-overlay" id="mobileNavOverlay" onclick="closeMobileNav()"></div>
-  <aside class="mobile-nav-drawer" id="mobileNavDrawer" aria-label="Mobile Navigation Drawer">
-    <div class="mobile-nav-header">
-      <img src="https://healinghastha.com/wp-content/uploads/2025/06/Healing-Hastha-logo.png" alt="Healing Hastha" style="height: 38px;">
-      <button type="button" class="mobile-nav-close" onclick="closeMobileNav()" aria-label="Close Navigation" style="background:none; border:none; font-size:28px; cursor:pointer;">&times;</button>
-    </div>
-    <nav class="mobile-nav-links">
-      <a href="index.php" class="mobile-nav-item">🏠 Home</a>
-      <a href="our-products.php" class="mobile-nav-item">🌿 Our Herbal Products</a>
-      <a href="our-story.php" class="mobile-nav-item">🩺 Our Story (Dr. Masthan)</a>
-      <a href="knowledge-hub.php" class="mobile-nav-item active">📖 Knowledge Hub</a>
-      <a href="orders.php" class="mobile-nav-item">📦 My Orders</a>
-      <a href="contact-us.php" class="mobile-nav-item">📞 Contact Us</a>
-      <a href="login.php" class="mobile-nav-item" id="mobileAccountLink">👤 Sign In / Register</a>
-    </nav>
-  </aside>
+  
 
   <main class="blog-detail-container">
     <nav class="blog-breadcrumbs" aria-label="Breadcrumb">
@@ -709,80 +648,7 @@ $base_href = str_starts_with($req_uri_path, '/healing-hastha/') ? '/healing-hast
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="footer-container">
-      <div class="footer-grid-exact">
-        <div class="footer-col-exact">
-          <a href="index.php">
-            <img src="https://healinghastha.com/wp-content/themes/flash-child/assets/Healing-Hastha-logo-White.png" alt="Healing Hastha" class="footer-logo-img">
-          </a>
-          <p class="footer-tagline">
-            We are dedicated to revitalise the traditional system of Ayurvedic medicine, with a view to establish it as a viable system of medicine.
-          </p>
-          <div class="footer-social-exact">
-            <a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a>
-            <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
-            <a href="#" aria-label="YouTube"><i data-lucide="youtube"></i></a>
-            <a href="#" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
-          </div>
-        </div>
-
-        <div class="footer-col-exact">
-          <h4 class="footer-heading">Quick Links</h4>
-          <ul class="footer-nav-exact">
-            <li><a href="our-products.php">Products</a></li>
-            <li><a href="our-story.php">Our Story</a></li>
-            <li><a href="knowledge-hub.php">Blog</a></li>
-            <li><a href="contact-us.php">Contact</a></li>
-            <li><a href="checkout.php">FAQ</a></li>
-            <li><a href="privacy-policy.php">Privacy Policy</a></li>
-          </ul>
-        </div>
-
-        <div class="footer-col-exact">
-          <h4 class="footer-heading">Our Products</h4>
-          <ul class="footer-nav-exact">
-            <li><a href="product-dr-maya.php">Dr. Maya Pain Relief Oil (Joints &amp; Knees)</a></li>
-            <li><a href="product-sleep-8.php">Sleep 8 Pain Relief Balm (Back &amp; Neck)</a></li>
-            <li><a href="product-relx-oil.php">Relx Roll-On (Headache &amp; Snoring)</a></li>
-            <li><a href="product-kaidarya-hair-oil.php">Kaidarya Herbal Hair Oil (Hair Fall &amp; Dandruff)</a></li>
-            <li><a href="product-ekhamukhi-oil.php">Ekhamukhi 24K Gold Facial Glow Oil</a></li>
-            <li><a href="product-six-e.php">SIX E Vitality Formula</a></li>
-            <li><a href="product-tytus-slim-powder.php">Tytus Slim Herbal Powder</a></li>
-            <li><a href="product-u-clean.php">U-Clean Hand Sanitizer</a></li>
-          </ul>
-        </div>
-
-        <div class="footer-col-exact">
-          <h4 class="footer-heading">Get in Touch</h4>
-          <div class="footer-contact-item">
-            <i data-lucide="phone"></i>
-            <span>+91 9000990005</span>
-          </div>
-          <div class="footer-contact-item">
-            <i data-lucide="mail"></i>
-            <span>products@healinghastha.com</span>
-          </div>
-          <div class="footer-contact-item">
-            <i data-lucide="map-pin"></i>
-            <span>10/C/1, 1st Floor, Plot No.17, Movva Nest, Nizampet X-Road, Kukatpally, Hyderabad – 500090, TS</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="footer-bottom-exact">
-        <p>&copy; 2026 Healing Hastha Herbals Pvt Ltd. All rights reserved. AYUSH Certified Facility.</p>
-        <div class="footer-legal-links">
-          <a href="privacy-policy.php">Privacy Policy</a>
-          <a href="terms-and-conditions.php">Terms &amp; Conditions</a>
-          <a href="refund-policy.php">Refund Policy</a>
-          <a href="shipping-policy.php">Shipping Policy</a>
-          <a href="#">Clinical Trials</a>
-          <a href="#">AYUSH License</a>
-        </div>
-      </div>
-    </div>
-  </footer>
+    <?php include __DIR__ . '/partial-footer.php'; ?>
 
   <script>
     function openMobileNav() {
