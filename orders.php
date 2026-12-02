@@ -1717,7 +1717,7 @@
                 name: 'Kaidarya Ayurvedic Herbal Hair Oil (200ml)',
                 price: 439,
                 quantity: 1,
-                img: 'https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Kaidarya-Hair-Oil.webp'
+                img: 'https://healinghastha.com/wp-content/uploads/2021/03/Kaidarya-Hair-Oil-Cover-image-1024x1024.webp'
               }
             ],
             customer: {
@@ -1866,12 +1866,15 @@
           const qty = item.quantity || item.qty || 1;
           const itemPrice = item.price || 0;
           const itemTotal = itemPrice * qty;
-          const imgSrc = item.img || 'https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-1.webp';
+          let imgSrc = item.img || 'https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-1.webp';
+          if (imgSrc.includes('Healing-Hastha-Kaidarya-Hair-Oil.webp')) {
+            imgSrc = 'https://healinghastha.com/wp-content/uploads/2021/03/Kaidarya-Hair-Oil-Cover-image-1024x1024.webp';
+          }
 
           itemsHtml += `
             <div class="order-item-row">
               <div class="item-left">
-                <img src="${imgSrc}" alt="${item.name}" class="item-img">
+                <img src="${imgSrc}" alt="${item.name}" class="item-img" onerror="this.onerror=null;this.src='https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-1.webp';">
                 <div>
                   <div class="item-info-title">${item.name}</div>
                   <div class="item-info-meta">Qty: ${qty} • ₹${itemPrice} each</div>
