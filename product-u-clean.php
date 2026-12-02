@@ -3974,7 +3974,7 @@
                   <span class="buy-on-label">Buy on</span>
                   <img src="medplus_logo.jpg" alt="MedPlus Mart" class="partner-buy-logo medplus-logo">
                 </div>
-                <div class="partner-delivery-note">Hyderabad Outlets &amp; Online</div>
+                <div class="partner-delivery-note">Available in Hyderabad Only</div>
               </a>
 
               <!-- Buy on Apollo -->
@@ -3984,7 +3984,7 @@
                   <img src="apollo_pharmacy_logo.png" alt="Apollo Pharmacy" class="partner-buy-logo apollo-logo">
                   <span class="apollo-name-tag">Apollo</span>
                 </div>
-                <div class="partner-delivery-note">2-Hr Express / Stores</div>
+                <div class="partner-delivery-note">Available in Hyderabad Only</div>
               </a>
             </div>
           </div>
