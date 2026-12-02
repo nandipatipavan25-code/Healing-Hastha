@@ -4065,6 +4065,7 @@
             <p style="font-size:13px; color:#4a453e; margin:0; line-height:1.4;">Keeps nocturnal airways clear when applied before bedtime, reducing turbulent mouth breathing and snoring vibrations for sound sleep.</p>
           </div>
         </div>
+      </div>
 
       <!-- Tab: Uses -->
       <div class="tab-content-panel" id="tab-uses">
