@@ -115,9 +115,40 @@ $base_href = str_starts_with($req_uri_path, '/healing-hastha/') ? '/healing-hast
       width: 44px !important;
       height: 44px !important;
       border-radius: 50% !important;
-      background: #f1f5f3 !important;
-      border: 1px solid rgba(27, 77, 62, 0.15) !important;
+      background: #f4efe9 !important;
+      border: none !important;
       color: var(--brand-forest) !important;
+      text-decoration: none !important;
+    }
+    .header__cart-btn:hover {
+      background: var(--brand-forest) !important;
+      color: #ffffff !important;
+    }
+    .header__cart-badge {
+      position: absolute !important;
+      top: -2px !important;
+      right: -2px !important;
+      background: #E27D60 !important;
+      color: #ffffff !important;
+      font-size: 11px !important;
+      font-weight: 800 !important;
+      height: 20px !important;
+      min-width: 20px !important;
+      border-radius: 10px !important;
+      display: flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+      padding: 0 5px !important;
+      border: 2px solid #ffffff !important;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15) !important;
+    }
+    .header__mobile-toggle {
+      display: none !important;
+      background: none !important;
+      border: none !important;
+      color: var(--brand-forest) !important;
+      cursor: pointer !important;
+      padding: 8px !important;
     }
 
     .mobile-nav-overlay {
@@ -387,6 +418,27 @@ $base_href = str_starts_with($req_uri_path, '/healing-hastha/') ? '/healing-hast
       }
     }
 
+    @media (max-width: 1024px) {
+      .header__nav-desktop {
+        display: none !important;
+      }
+      .header__mobile-toggle {
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+      }
+      .header__account-text {
+        display: none !important;
+      }
+      .header__account-btn {
+        padding: 7px !important;
+        border-radius: 50% !important;
+        width: 36px !important;
+        height: 36px !important;
+        justify-content: center !important;
+      }
+    }
+
     @media (max-width: 640px) {
       .policy-page {
         padding: 24px 16px 56px;
@@ -400,128 +452,13 @@ $base_href = str_starts_with($req_uri_path, '/healing-hastha/') ? '/healing-hast
         padding: 24px 20px;
         border-radius: 18px;
       }
-      .header__account-btn {
-        padding: 7px !important;
-        width: 36px !important;
-        height: 36px !important;
-        justify-content: center !important;
-      }
-      .header__account-text {
-        display: none !important;
-      }
     }
 
-    /* Footer Exact Styling */
-    .site-footer {
-      background: #0f3329 !important;
-      color: #ffffff !important;
-      padding: 60px 0 24px !important;
-      margin-top: 40px !important;
-    }
-    .footer-container {
-      max-width: 1280px !important;
-      margin: 0 auto !important;
-      padding: 0 24px !important;
-      box-sizing: border-box !important;
-    }
-    .footer-grid-exact {
-      display: grid !important;
-      grid-template-columns: 2fr 1fr 1fr 1fr !important;
-      gap: 36px !important;
-      margin-bottom: 40px !important;
-    }
-    .footer-logo-img {
-      max-width: 180px !important;
+    /* Ensure main-site footer logo size never overflows */
+    .site-footer .header__logo-img {
+      max-width: 220px !important;
       width: 180px !important;
       height: auto !important;
-      object-fit: contain !important;
-      display: block !important;
-    }
-    .footer-tagline {
-      margin-top: 14px !important;
-      font-size: 13.5px !important;
-      color: #cbd5e1 !important;
-      line-height: 1.6 !important;
-    }
-    .footer-heading {
-      font-size: 15px !important;
-      font-weight: 700 !important;
-      color: #ffffff !important;
-      margin-bottom: 18px !important;
-      letter-spacing: 0.5px !important;
-    }
-    .footer-nav-exact {
-      list-style: none !important;
-      padding: 0 !important;
-      margin: 0 !important;
-      display: flex !important;
-      flex-direction: column !important;
-      gap: 10px !important;
-    }
-    .footer-nav-exact a {
-      color: #cbd5e1 !important;
-      text-decoration: none !important;
-      font-size: 13.5px !important;
-      transition: color 0.2s !important;
-    }
-    .footer-nav-exact a:hover {
-      color: #ffffff !important;
-    }
-    .footer-social-exact {
-      display: flex !important;
-      gap: 12px !important;
-      margin-top: 16px !important;
-    }
-    .footer-social-exact a {
-      color: #cbd5e1 !important;
-      background: rgba(255, 255, 255, 0.08) !important;
-      width: 34px !important;
-      height: 34px !important;
-      border-radius: 50% !important;
-      display: flex !important;
-      align-items: center !important;
-      justify-content: center !important;
-      text-decoration: none !important;
-    }
-    .footer-contact-item {
-      display: flex !important;
-      align-items: center !important;
-      gap: 10px !important;
-      color: #cbd5e1 !important;
-      font-size: 13.5px !important;
-      margin-bottom: 12px !important;
-    }
-    .footer-bottom-exact {
-      border-top: 1px solid rgba(255, 255, 255, 0.1) !important;
-      padding-top: 24px !important;
-      display: flex !important;
-      justify-content: space-between !important;
-      font-size: 12.5px !important;
-      color: #94a3b8 !important;
-      flex-wrap: wrap !important;
-      gap: 12px !important;
-    }
-    .footer-legal-links {
-      display: flex !important;
-      flex-wrap: wrap !important;
-      gap: 16px !important;
-    }
-    .footer-legal-links a {
-      color: #94a3b8 !important;
-      text-decoration: none !important;
-    }
-    .footer-legal-links a:hover {
-      color: #ffffff !important;
-    }
-    @media (max-width: 992px) {
-      .footer-grid-exact {
-        grid-template-columns: 1fr 1fr !important;
-      }
-    }
-    @media (max-width: 640px) {
-      .footer-grid-exact {
-        grid-template-columns: 1fr !important;
-      }
     }
   </style>
 </head>
@@ -642,74 +579,164 @@ $base_href = str_starts_with($req_uri_path, '/healing-hastha/') ? '/healing-hast
   </main>
 
   <footer class="site-footer">
-    <div class="footer-container">
-      <div class="footer-grid-exact">
-        <div class="footer-col-exact">
-          <a href="index.php">
-            <img src="https://healinghastha.com/wp-content/themes/flash-child/assets/Healing-Hastha-logo-White.png" alt="Healing Hastha" class="footer-logo-img">
-          </a>
-          <p class="footer-tagline">
-            We are dedicated to revitalise the traditional system of Ayurvedic medicine, with a view to establish it as a viable system of medicine.
+    <div class="site-footer__container">
+      <div class="site-footer__grid">
+        <!-- Brand column -->
+        <div>
+          <img src="https://healinghastha.com/wp-content/themes/flash-child/assets/Healing-Hastha-logo-White.png" alt="Healing Hastha Footer logo" class="header__logo-img" width="180" height="50" loading="lazy" decoding="async" style="max-width: 220px; margin-bottom: 1rem;">
+          <p class="site-footer__brand-desc">
+            Bringing you 20 years of Ayurvedic wisdom in every bottle.
+            Natural, effective, and trusted by thousands.
           </p>
-          <div class="footer-social-exact">
-            <a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a>
-            <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
-            <a href="#" aria-label="YouTube"><i data-lucide="youtube"></i></a>
-            <a href="#" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+          <div class="site-footer__socials">
+            <a href="https://www.facebook.com/profile.php?id=61581195128184" class="site-footer__social-link" target="_blank" rel="noopener noreferrer" title="Facebook" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+              </svg>
+            </a>
+
+            <a href="https://www.instagram.com/healing_hastha_health_private_/" class="site-footer__social-link" target="_blank" rel="noopener noreferrer" title="Instagram" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </a>
+
+            <a href="https://www.youtube.com/@HEALINGHASTAHEALTHPRIVATELIMIT" class="site-footer__social-link" target="_blank" rel="noopener noreferrer" title="YouTube" aria-label="YouTube">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+              </svg>
+            </a>
+
+            <a href="https://x.com/healinghasthapl" class="site-footer__social-link" target="_blank" rel="noopener noreferrer" title="X (Twitter)" aria-label="X (Twitter)">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+              </svg>
+            </a>
           </div>
         </div>
 
-        <div class="footer-col-exact">
-          <h4 class="footer-heading">Quick Links</h4>
-          <ul class="footer-nav-exact">
-            <li><a href="our-products.php">Products</a></li>
-            <li><a href="our-story.php">Our Story</a></li>
-            <li><a href="knowledge-hub.php">Blog</a></li>
-            <li><a href="contact-us.php">Contact</a></li>
-            <li><a href="shipping-policy.php">Shipping Policy</a></li>
-            <li><a href="privacy-policy.php">Privacy Policy</a></li>
+        <!-- Quick Links -->
+        <div>
+          <h4 class="site-footer__heading">Quick Links</h4>
+          <ul class="site-footer__list">
+            <li><a href="our-products.php" class="site-footer__link">Products</a></li>
+            <li><a href="our-story.php" class="site-footer__link">Our Story</a></li>
+            <li><a href="knowledge-hub.php" class="site-footer__link">Knowledge Hub</a></li>
+            <li><a href="contact-us.php" class="site-footer__link">Contact</a></li>
+            <li><a href="contact-us.php#faqs" class="site-footer__link">FAQs</a></li>
           </ul>
         </div>
 
-        <div class="footer-col-exact">
-          <h4 class="footer-heading">Our Products</h4>
-          <ul class="footer-nav-exact">
-            <li><a href="product-dr-maya.php">Dr. Maya Pain Relief Oil (Joints &amp; Knees)</a></li>
-            <li><a href="product-sleep-8.php">Sleep 8 Pain Relief Balm (Back &amp; Neck)</a></li>
-            <li><a href="product-relx-oil.php">Relx Roll-On (Headache &amp; Snoring)</a></li>
-            <li><a href="product-kaidarya-hair-oil.php">Kaidarya Herbal Hair Oil (Hair Fall &amp; Dandruff)</a></li>
-            <li><a href="product-ekhamukhi-oil.php">Ekhamukhi 24K Gold Facial Glow Oil</a></li>
-            <li><a href="product-six-e.php">SIX E Vitality Formula</a></li>
-            <li><a href="product-tytus-slim-powder.php">Tytus Slim Herbal Powder</a></li>
-            <li><a href="product-u-clean.php">U-Clean Hand Sanitizer</a></li>
+        <!-- Footer Products -->
+        <div class="footer-products">
+          <h4 class="site-footer__heading">Our Products</h4>
+          <ul class="footer-product-list">
+            <li class="footer-product-item">
+              <a href="product-dr-maya.php" class="footer-product-link" style="color: #fff !important; font-size:14px; text-decoration:none;">
+                <span class="footer-product-name">Dr. MAYA Pain Relief Oil</span>
+                <span class="footer-product-category">(Herbal Products)</span>
+              </a>
+            </li>
+            <li class="footer-product-item">
+              <a href="product-relx-oil.php" class="footer-product-link" style="color: #fff !important; font-size:14px; text-decoration:none;">
+                <span class="footer-product-name">Relx Oil</span>
+                <span class="footer-product-category">(Herbal Products)</span>
+              </a>
+            </li>
+            <li class="footer-product-item">
+              <a href="product-sleep-8.php" class="footer-product-link" style="color: #fff !important; font-size:14px; text-decoration:none;">
+                <span class="footer-product-name">Sleep 8</span>
+                <span class="footer-product-category">(Herbal Products)</span>
+              </a>
+            </li>
+            <li class="footer-product-item">
+              <a href="product-tytus-slim-powder.php" class="footer-product-link" style="color: #fff !important; font-size:14px; text-decoration:none;">
+                <span class="footer-product-name">Tytus Slim Powder</span>
+                <span class="footer-product-category">(Herbal Products)</span>
+              </a>
+            </li>
+            <li class="footer-product-item">
+              <a href="product-u-clean.php" class="footer-product-link" style="color: #fff !important; font-size:14px; text-decoration:none;">
+                <span class="footer-product-name">U Clean &#8211; Herbal Hand Sanitizer</span>
+                <span class="footer-product-category">(Herbal Products)</span>
+              </a>
+            </li>
+            <li class="footer-product-item">
+              <a href="product-six-e.php" class="footer-product-link" style="color: #fff !important; font-size:14px; text-decoration:none;">
+                <span class="footer-product-name">SIX E</span>
+                <span class="footer-product-category">(Herbal Products)</span>
+              </a>
+            </li>
+            <li class="footer-product-item">
+              <a href="product-kaidarya-hair-oil.php" class="footer-product-link" style="color: #fff !important; font-size:14px; text-decoration:none;">
+                <span class="footer-product-name">Kaidarya Herbal Hair Oil</span>
+                <span class="footer-product-category">(Herbal Products)</span>
+              </a>
+            </li>
+            <li class="footer-product-item">
+              <a href="product-ekhamukhi-oil.php" class="footer-product-link" style="color: #fff !important; font-size:14px; text-decoration:none;">
+                <span class="footer-product-name">Ekhamukhi Oil</span>
+                <span class="footer-product-category">(Herbal Products)</span>
+              </a>
+            </li>
           </ul>
         </div>
 
-        <div class="footer-col-exact">
-          <h4 class="footer-heading">Get in Touch</h4>
-          <div class="footer-contact-item">
-            <i data-lucide="phone"></i>
-            <span>+91 9000990005</span>
-          </div>
-          <div class="footer-contact-item">
-            <i data-lucide="mail"></i>
-            <span>products@healinghastha.com</span>
-          </div>
-          <div class="footer-contact-item">
-            <i data-lucide="map-pin"></i>
-            <span>10/C/1, 1st Floor, Plot No.17, Movva Nest, Nizampet X-Road, Kukatpally, Hyderabad – 500090, TS</span>
-          </div>
+        <!-- Get In Touch info -->
+        <div>
+          <h4 class="site-footer__heading">Get in Touch</h4>
+          <ul class="site-footer__list">
+            <li>
+              <a href="tel:+919000990005" class="site-footer__contact-item">
+                <i data-lucide="phone" style="width: 14px; height: 14px; margin-top: 5px;"></i>
+                <span>+91 9000990005</span>
+              </a>
+            </li>
+            <li>
+              <a href="mailto:products@healinghastha.com" class="site-footer__contact-item">
+                <i data-lucide="mail" style="width: 14px; height: 14px; margin-top: 5px;"></i>
+                <span>products@healinghastha.com</span>
+              </a>
+            </li>
+            <li>
+              <div class="site-footer__contact-item">
+                <i data-lucide="map-pin" style="width: 14px; height: 14px; margin-top: 5px;"></i>
+                <span>
+                  10/C/1, 1st Floor, Plot No.17,<br />
+                  Movva Nest, Nizampet X-Road,<br />
+                  Kukatpally, Hyderabad – 500090, TS
+                </span>
+              </div>
+            </li>
+          </ul>
         </div>
       </div>
 
-      <div class="footer-bottom-exact">
-        <p>&copy; <?php echo date("Y"); ?> Healing Hastha Herbals Pvt Ltd. All rights reserved. AYUSH Certified Facility.</p>
-        <div class="footer-legal-links">
-          <a href="privacy-policy.php">Privacy Policy</a>
-          <a href="terms-and-conditions.php">Terms &amp; Conditions</a>
-          <a href="refund-policy.php">Refund Policy</a>
-          <a href="shipping-policy.php">Shipping Policy</a>
+      <!-- Bottom Bar -->
+      <div class="site-footer__bottom">
+        <p class="mb-0">
+          © <?php echo date("Y"); ?> Healing Hastha Health Private Limited. All rights reserved.<br>
+          Designed &amp; developed by <a href="https://gadigitalsolutions.com" style="color: #e27d60;">GA Digital Solutions</a>
+        </p>
+        <div class="site-footer__bottom-links">
+          <a href="privacy-policy.php" class="site-footer__bottom-link">Privacy Policy</a>
+          <a href="terms-and-conditions.php" class="site-footer__bottom-link">Terms &amp; Conditions</a>
+          <a href="refund-policy.php" class="site-footer__bottom-link">Refund Policy</a>
+          <a href="shipping-policy.php" class="site-footer__bottom-link">Shipping Policy</a>
         </div>
+      </div>
+
+      <!-- SEO Badges -->
+      <div class="site-footer__badges">
+        <span>🌿 100% Natural</span>
+        <span>•</span>
+        <span>🇮🇳 Made in India</span>
+        <span>•</span>
+        <span>✨ Chemical Free</span>
+        <span>•</span>
+        <span>⭐ Trusted by 50,000+</span>
       </div>
     </div>
   </footer>
