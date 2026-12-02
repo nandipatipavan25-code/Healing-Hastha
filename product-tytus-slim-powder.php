@@ -578,23 +578,26 @@
 
     .btn-pdp-buynow {
       width: 100%;
-      background: var(--brand-forest);
-      color: #ffffff;
+      background: transparent;
+      color: #334155;
       border: none;
-      padding: 14px;
-      border-radius: var(--radius-md);
-      font-size: 15px;
-      font-weight: 800;
+      padding: 11px 16px;
+      border-radius: 8px;
+      font-size: 13.5px;
+      font-weight: 700;
       cursor: pointer;
-      margin-bottom: 24px;
+      margin-bottom: 18px;
       display: block;
       text-align: center;
       text-decoration: none;
-      box-shadow: 0 4px 14px rgba(27, 77, 62, 0.25);
+      box-shadow: none;
+      transition: all 0.2s ease;
     }
 
     .btn-pdp-buynow:hover {
-      background: var(--brand-forest-dark);
+      background: transparent;
+      color: #1b4d3e;
+      text-decoration: underline;
     }
 
     /* Omnichannel Partner Buy Box on PDP */
