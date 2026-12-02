@@ -3829,7 +3829,6 @@
             <button type="button" class="thumb-btn " onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-14.webp', this)" title="Relx Oil - Fast Acting Aroma Massage" style="width:72px; height:72px; min-width:72px; padding:3px; border-radius:8px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.2s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-14.webp" alt="Relx Oil - Fast Acting Aroma Massage" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
             <button type="button" class="thumb-btn " onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-13.webp', this)" title="Relx Oil - Stress & Mental Fatigue Relief" style="width:72px; height:72px; min-width:72px; padding:3px; border-radius:8px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.2s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-13.webp" alt="Relx Oil - Stress & Mental Fatigue Relief" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
             <button type="button" class="thumb-btn " onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-1.webp', this)" title="Relx Oil - Authentic Packaging & Seal" style="width:72px; height:72px; min-width:72px; padding:3px; border-radius:8px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.2s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-1.webp" alt="Relx Oil - Authentic Packaging & Seal" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
-            <button type="button" class="thumb-btn " onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/10/Healing-Hastha-RELX-Oil-Nightstand-Scene-1024x469.png', this)" title="Relx Oil - Bedtime Sleep & Snoring Scene" style="width:72px; height:72px; min-width:72px; padding:3px; border-radius:8px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.2s;"><img src="https://healinghastha.com/wp-content/uploads/2026/10/Healing-Hastha-RELX-Oil-Nightstand-Scene-1024x469.png" alt="Relx Oil - Bedtime Sleep & Snoring Scene" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
           </div>
         </div>
 
@@ -4148,7 +4147,7 @@
             </div>
             <div style="padding:14px; display:flex; flex-direction:column; justify-content:space-between; flex-grow:1;">
               <div>
-                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 1 of 10</span>
+                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 1 of 9</span>
                 <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">Relx Oil 8ml Roll-On - Bottle & Pack</h5>
               </div>
               <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-12.webp', document.querySelectorAll('.thumb-btn')[0]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
@@ -4160,7 +4159,7 @@
             </div>
             <div style="padding:14px; display:flex; flex-direction:column; justify-content:space-between; flex-grow:1;">
               <div>
-                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 2 of 10</span>
+                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 2 of 9</span>
                 <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">Relx Oil - Instant Headache & Temple Relief</h5>
               </div>
               <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-2.webp', document.querySelectorAll('.thumb-btn')[1]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
@@ -4172,7 +4171,7 @@
             </div>
             <div style="padding:14px; display:flex; flex-direction:column; justify-content:space-between; flex-grow:1;">
               <div>
-                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 3 of 10</span>
+                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 3 of 9</span>
                 <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">Relx Oil - Nose Stiffness & Sinus Decongestion</h5>
               </div>
               <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-3.webp', document.querySelectorAll('.thumb-btn')[2]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
@@ -4184,7 +4183,7 @@
             </div>
             <div style="padding:14px; display:flex; flex-direction:column; justify-content:space-between; flex-grow:1;">
               <div>
-                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 4 of 10</span>
+                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 4 of 9</span>
                 <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">Relx Oil - Snoring Reduction & Clear Breathing</h5>
               </div>
               <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-5.webp', document.querySelectorAll('.thumb-btn')[3]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
@@ -4196,7 +4195,7 @@
             </div>
             <div style="padding:14px; display:flex; flex-direction:column; justify-content:space-between; flex-grow:1;">
               <div>
-                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 5 of 10</span>
+                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 5 of 9</span>
                 <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">Relx Oil - Camphor, Menthol & Eucalyptus Bioactives</h5>
               </div>
               <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-7.webp', document.querySelectorAll('.thumb-btn')[4]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
@@ -4208,7 +4207,7 @@
             </div>
             <div style="padding:14px; display:flex; flex-direction:column; justify-content:space-between; flex-grow:1;">
               <div>
-                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 6 of 10</span>
+                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 6 of 9</span>
                 <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">Relx Oil - Compact Travel Friendly Pocket Roll-On</h5>
               </div>
               <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-10.webp', document.querySelectorAll('.thumb-btn')[5]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
@@ -4220,7 +4219,7 @@
             </div>
             <div style="padding:14px; display:flex; flex-direction:column; justify-content:space-between; flex-grow:1;">
               <div>
-                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 7 of 10</span>
+                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 7 of 9</span>
                 <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">Relx Oil - Fast Acting Aroma Massage</h5>
               </div>
               <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-14.webp', document.querySelectorAll('.thumb-btn')[6]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
@@ -4232,7 +4231,7 @@
             </div>
             <div style="padding:14px; display:flex; flex-direction:column; justify-content:space-between; flex-grow:1;">
               <div>
-                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 8 of 10</span>
+                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 8 of 9</span>
                 <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">Relx Oil - Stress & Mental Fatigue Relief</h5>
               </div>
               <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-13.webp', document.querySelectorAll('.thumb-btn')[7]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
@@ -4244,22 +4243,10 @@
             </div>
             <div style="padding:14px; display:flex; flex-direction:column; justify-content:space-between; flex-grow:1;">
               <div>
-                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 9 of 10</span>
+                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 9 of 9</span>
                 <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">Relx Oil - Authentic Packaging & Seal</h5>
               </div>
               <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-1.webp', document.querySelectorAll('.thumb-btn')[8]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
-            </div>
-          </div>
-          <div class="gallery-photo-card" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.04); display:flex; flex-direction:column; transition:transform 0.2s ease, box-shadow 0.2s ease;">
-            <div style="background:#f8fafc; height:220px; display:flex; align-items:center; justify-content:center; padding:12px; cursor:pointer;" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/10/Healing-Hastha-RELX-Oil-Nightstand-Scene-1024x469.png', document.querySelectorAll('.thumb-btn')[9]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});">
-              <img src="https://healinghastha.com/wp-content/uploads/2026/10/Healing-Hastha-RELX-Oil-Nightstand-Scene-1024x469.png" alt="Relx Oil - Bedtime Sleep & Snoring Scene" style="max-height:100%; max-width:100%; object-fit:contain;" loading="lazy">
-            </div>
-            <div style="padding:14px; display:flex; flex-direction:column; justify-content:space-between; flex-grow:1;">
-              <div>
-                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 10 of 10</span>
-                <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">Relx Oil - Bedtime Sleep & Snoring Scene</h5>
-              </div>
-              <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/10/Healing-Hastha-RELX-Oil-Nightstand-Scene-1024x469.png', document.querySelectorAll('.thumb-btn')[9]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
             </div>
           </div>
         </div>
