@@ -243,12 +243,12 @@
 
     .main-stage-img-wrap {
       width: 100%;
-      height: 480px;
+      height: auto;
       border-radius: 16px;
-      overflow: hidden;
-      background: #ffffff;
-      border: 1px solid #e2e8f0;
-      box-shadow: 0 4px 20px rgba(0,0,0,0.04);
+      overflow: visible;
+      background: transparent;
+      border: none;
+      box-shadow: none;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -256,11 +256,12 @@
     }
 
     .main-stage-img-wrap img {
-      width: 100%;
+      width: auto;
+      max-width: 100%;
       height: auto;
-      max-height: 520px;
+      max-height: 480px;
       object-fit: contain;
-      border-radius: var(--radius-lg, 14px);
+      border-radius: 16px;
       transition: transform 0.3s ease;
       display: block;
     }
