@@ -70,6 +70,14 @@ $base_href = str_starts_with($req_uri_path, '/healing-hastha/') ? '/healing-hast
     }
 
     .announcement-bar {
+      background: #0d2820 !important;
+      color: #e2e8f0 !important;
+      font-family: 'Manrope', sans-serif !important;
+      font-size: 12px !important;
+      font-weight: 500 !important;
+      letter-spacing: 0.3px !important;
+      text-align: center !important;
+      padding: 8px 16px !important;
       position: sticky !important;
       top: 0 !important;
       z-index: 1001 !important;
@@ -79,6 +87,37 @@ $base_href = str_starts_with($req_uri_path, '/healing-hastha/') ? '/healing-hast
       position: sticky !important;
       top: var(--hh-ann-h, 34px) !important;
       z-index: 1000 !important;
+    }
+
+    .header__account-btn {
+      display: flex !important;
+      align-items: center !important;
+      gap: 6px !important;
+      font-size: 13px !important;
+      font-weight: 600 !important;
+      color: #374151 !important;
+      text-decoration: none !important;
+      padding: 6px 12px !important;
+      border-radius: 9999px !important;
+      border: 1px solid var(--border-subtle) !important;
+      background: #ffffff !important;
+    }
+    .header__account-btn:hover {
+      background: #f3f4f6 !important;
+      color: var(--brand-forest) !important;
+      border-color: var(--brand-forest) !important;
+    }
+    .header__cart-btn {
+      position: relative !important;
+      display: flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+      width: 44px !important;
+      height: 44px !important;
+      border-radius: 50% !important;
+      background: #f1f5f3 !important;
+      border: 1px solid rgba(27, 77, 62, 0.15) !important;
+      color: var(--brand-forest) !important;
     }
 
     .mobile-nav-overlay {
@@ -360,6 +399,128 @@ $base_href = str_starts_with($req_uri_path, '/healing-hastha/') ? '/healing-hast
       .policy-card {
         padding: 24px 20px;
         border-radius: 18px;
+      }
+      .header__account-btn {
+        padding: 7px !important;
+        width: 36px !important;
+        height: 36px !important;
+        justify-content: center !important;
+      }
+      .header__account-text {
+        display: none !important;
+      }
+    }
+
+    /* Footer Exact Styling */
+    .site-footer {
+      background: #0f3329 !important;
+      color: #ffffff !important;
+      padding: 60px 0 24px !important;
+      margin-top: 40px !important;
+    }
+    .footer-container {
+      max-width: 1280px !important;
+      margin: 0 auto !important;
+      padding: 0 24px !important;
+      box-sizing: border-box !important;
+    }
+    .footer-grid-exact {
+      display: grid !important;
+      grid-template-columns: 2fr 1fr 1fr 1fr !important;
+      gap: 36px !important;
+      margin-bottom: 40px !important;
+    }
+    .footer-logo-img {
+      max-width: 180px !important;
+      width: 180px !important;
+      height: auto !important;
+      object-fit: contain !important;
+      display: block !important;
+    }
+    .footer-tagline {
+      margin-top: 14px !important;
+      font-size: 13.5px !important;
+      color: #cbd5e1 !important;
+      line-height: 1.6 !important;
+    }
+    .footer-heading {
+      font-size: 15px !important;
+      font-weight: 700 !important;
+      color: #ffffff !important;
+      margin-bottom: 18px !important;
+      letter-spacing: 0.5px !important;
+    }
+    .footer-nav-exact {
+      list-style: none !important;
+      padding: 0 !important;
+      margin: 0 !important;
+      display: flex !important;
+      flex-direction: column !important;
+      gap: 10px !important;
+    }
+    .footer-nav-exact a {
+      color: #cbd5e1 !important;
+      text-decoration: none !important;
+      font-size: 13.5px !important;
+      transition: color 0.2s !important;
+    }
+    .footer-nav-exact a:hover {
+      color: #ffffff !important;
+    }
+    .footer-social-exact {
+      display: flex !important;
+      gap: 12px !important;
+      margin-top: 16px !important;
+    }
+    .footer-social-exact a {
+      color: #cbd5e1 !important;
+      background: rgba(255, 255, 255, 0.08) !important;
+      width: 34px !important;
+      height: 34px !important;
+      border-radius: 50% !important;
+      display: flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+      text-decoration: none !important;
+    }
+    .footer-contact-item {
+      display: flex !important;
+      align-items: center !important;
+      gap: 10px !important;
+      color: #cbd5e1 !important;
+      font-size: 13.5px !important;
+      margin-bottom: 12px !important;
+    }
+    .footer-bottom-exact {
+      border-top: 1px solid rgba(255, 255, 255, 0.1) !important;
+      padding-top: 24px !important;
+      display: flex !important;
+      justify-content: space-between !important;
+      font-size: 12.5px !important;
+      color: #94a3b8 !important;
+      flex-wrap: wrap !important;
+      gap: 12px !important;
+    }
+    .footer-legal-links {
+      display: flex !important;
+      flex-wrap: wrap !important;
+      gap: 16px !important;
+    }
+    .footer-legal-links a {
+      color: #94a3b8 !important;
+      text-decoration: none !important;
+    }
+    .footer-legal-links a:hover {
+      color: #ffffff !important;
+    }
+    @media (max-width: 992px) {
+      .footer-grid-exact {
+        grid-template-columns: 1fr 1fr !important;
+      }
+    }
+    @media (max-width: 640px) {
+      .footer-grid-exact {
+        grid-template-columns: 1fr !important;
       }
     }
   </style>
