@@ -3921,7 +3921,6 @@
         <button type="button" class="tab-nav-btn" onclick="switchPdpTab('uses', this)">Uses</button>
         <button type="button" class="tab-nav-btn" onclick="switchPdpTab('ingredients', this)">Ingredients &amp; Science</button>
         <button type="button" class="tab-nav-btn" onclick="switchPdpTab('howtouse', this)">How to Use</button>
-        <button type="button" class="tab-nav-btn" onclick="switchPdpTab('gallery', this)">📸 Authentic Gallery (2)</button>
         <button type="button" class="tab-nav-btn" onclick="switchPdpTab('faqs', this)">Doctor FAQs</button>
       </div>
 
@@ -4015,44 +4014,6 @@
       </div>
 
       <!-- Tab 4: FAQs -->
-            <!-- Tab: Authentic Gallery Photos -->
-      <div class="tab-content-panel" id="tab-gallery">
-        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:20px; flex-wrap:wrap; gap:10px;">
-          <div>
-            <h3 style="margin:0; font-family:var(--font-heading); color:var(--brand-forest);">Authentic Product Gallery (2 Original Photos)</h3>
-            <p style="margin:4px 0 0 0; font-size:14px; color:var(--text-muted);">High-resolution photographs of authentic packaging, formulation labels, ingredient certificates, and application steps directly from Healing Hastha.</p>
-          </div>
-          <span style="background:#eff6ff; color:#1e40af; border:1px solid #bfdbfe; font-size:12px; font-weight:700; padding:4px 12px; border-radius:20px;">✓ 100% Genuine Ayurvedic Stock</span>
-        </div>
-
-        <div class="pdp-gallery-grid" style="display:grid; grid-template-columns:repeat(auto-fill, minmax(220px, 1fr)); gap:18px;">
-          <div class="gallery-photo-card" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.04); display:flex; flex-direction:column; transition:transform 0.2s ease, box-shadow 0.2s ease;">
-            <div style="background:#f8fafc; height:220px; display:flex; align-items:center; justify-content:center; padding:12px; cursor:pointer;" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2021/03/WhatsApp-Image-2025-06-06-at-17.06.56_4d0cbf66.jpg', document.querySelectorAll('.thumb-btn')[0]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});">
-              <img src="https://healinghastha.com/wp-content/uploads/2021/03/WhatsApp-Image-2025-06-06-at-17.06.56_4d0cbf66.jpg" alt="Ekhamukhi Oil - 24K Gold Dropper Bottle 30ml" style="max-height:100%; max-width:100%; object-fit:contain;" loading="lazy">
-            </div>
-            <div style="padding:14px; display:flex; flex-direction:column; justify-content:space-between; flex-grow:1;">
-              <div>
-                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 1 of 2</span>
-                <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">Ekhamukhi Oil - 24K Gold Dropper Bottle 30ml</h5>
-              </div>
-              <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2021/03/WhatsApp-Image-2025-06-06-at-17.06.56_4d0cbf66.jpg', document.querySelectorAll('.thumb-btn')[0]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
-            </div>
-          </div>
-          <div class="gallery-photo-card" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.04); display:flex; flex-direction:column; transition:transform 0.2s ease, box-shadow 0.2s ease;">
-            <div style="background:#f8fafc; height:220px; display:flex; align-items:center; justify-content:center; padding:12px; cursor:pointer;" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2021/03/WhatsApp-Image-2025-06-06-at-17.06.56_2b195840.jpg', document.querySelectorAll('.thumb-btn')[1]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});">
-              <img src="https://healinghastha.com/wp-content/uploads/2021/03/WhatsApp-Image-2025-06-06-at-17.06.56_2b195840.jpg" alt="Ekhamukhi Oil - Artisanal Facial Serum Packaging & Box" style="max-height:100%; max-width:100%; object-fit:contain;" loading="lazy">
-            </div>
-            <div style="padding:14px; display:flex; flex-direction:column; justify-content:space-between; flex-grow:1;">
-              <div>
-                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 2 of 2</span>
-                <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">Ekhamukhi Oil - Artisanal Facial Serum Packaging & Box</h5>
-              </div>
-              <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2021/03/WhatsApp-Image-2025-06-06-at-17.06.56_2b195840.jpg', document.querySelectorAll('.thumb-btn')[1]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
-            </div>
-          </div>
-        </div>
-      </div>
-
       <div class="tab-content-panel" id="tab-faqs">
         <h3>Frequently Asked Questions from Customers</h3>
 
@@ -4789,10 +4750,6 @@
       updatePdpBadge();
       updatePriceDisplay();
       initReviewsSlider();
-      if (window.location.hash === '#tab-gallery') {
-        const gBtn = document.querySelector('.tab-nav-btn[onclick*="gallery"]');
-        if (gBtn) switchPdpTab('gallery', gBtn);
-      }
     }
     );
     if (document.readyState !== 'loading') {

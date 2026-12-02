@@ -4056,7 +4056,6 @@
         <button type="button" class="tab-nav-btn" onclick="switchPdpTab('uses', this)">Uses</button>
         <button type="button" class="tab-nav-btn" onclick="switchPdpTab('ingredients', this)">Ingredients &amp; Science</button>
         <button type="button" class="tab-nav-btn" onclick="switchPdpTab('howtouse', this)">How to Use</button>
-        <button type="button" class="tab-nav-btn" onclick="switchPdpTab('gallery', this)">📸 Authentic Gallery (14)</button>
         <button type="button" class="tab-nav-btn" onclick="switchPdpTab('faqs', this)">Doctor FAQs</button>
       </div>
 
@@ -4129,188 +4128,6 @@
       </div>
 
       <!-- Tab 4: FAQs -->
-            <!-- Tab: Authentic Gallery Photos -->
-      <div class="tab-content-panel" id="tab-gallery">
-        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:20px; flex-wrap:wrap; gap:10px;">
-          <div>
-            <h3 style="margin:0; font-family:var(--font-heading); color:var(--brand-forest);">Authentic Product Gallery (14 Original Photos)</h3>
-            <p style="margin:4px 0 0 0; font-size:14px; color:var(--text-muted);">High-resolution photographs of authentic packaging, formulation labels, ingredient certificates, and application steps directly from Healing Hastha.</p>
-          </div>
-          <span style="background:#eff6ff; color:#1e40af; border:1px solid #bfdbfe; font-size:12px; font-weight:700; padding:4px 12px; border-radius:20px;">✓ 100% Genuine Ayurvedic Stock</span>
-        </div>
-
-        <div class="pdp-gallery-grid" style="display:grid; grid-template-columns:repeat(auto-fill, minmax(220px, 1fr)); gap:18px;">
-          <div class="gallery-photo-card" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.04); display:flex; flex-direction:column; transition:transform 0.2s ease, box-shadow 0.2s ease;">
-            <div style="background:#f8fafc; height:220px; display:flex; align-items:center; justify-content:center; padding:12px; cursor:pointer;" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-1.webp', document.querySelectorAll('.thumb-btn')[0]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});">
-              <img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-1.webp" alt="Dr. MAYA Pain Relief Oil - Bottle & Carton Packaging" style="max-height:100%; max-width:100%; object-fit:contain;" loading="lazy">
-            </div>
-            <div style="padding:14px; display:flex; flex-direction:column; justify-content:space-between; flex-grow:1;">
-              <div>
-                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 1 of 14</span>
-                <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">Dr. MAYA Pain Relief Oil - Bottle & Carton Packaging</h5>
-              </div>
-              <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-1.webp', document.querySelectorAll('.thumb-btn')[0]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
-            </div>
-          </div>
-          <div class="gallery-photo-card" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.04); display:flex; flex-direction:column; transition:transform 0.2s ease, box-shadow 0.2s ease;">
-            <div style="background:#f8fafc; height:220px; display:flex; align-items:center; justify-content:center; padding:12px; cursor:pointer;" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-2.webp', document.querySelectorAll('.thumb-btn')[1]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});">
-              <img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-2.webp" alt="Dr. MAYA - 100% Herbal Purity & Cold Pressed Extracts" style="max-height:100%; max-width:100%; object-fit:contain;" loading="lazy">
-            </div>
-            <div style="padding:14px; display:flex; flex-direction:column; justify-content:space-between; flex-grow:1;">
-              <div>
-                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 2 of 14</span>
-                <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">Dr. MAYA - 100% Herbal Purity & Cold Pressed Extracts</h5>
-              </div>
-              <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-2.webp', document.querySelectorAll('.thumb-btn')[1]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
-            </div>
-          </div>
-          <div class="gallery-photo-card" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.04); display:flex; flex-direction:column; transition:transform 0.2s ease, box-shadow 0.2s ease;">
-            <div style="background:#f8fafc; height:220px; display:flex; align-items:center; justify-content:center; padding:12px; cursor:pointer;" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-3.webp', document.querySelectorAll('.thumb-btn')[2]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});">
-              <img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-3.webp" alt="Dr. MAYA - Fast Deep Penetration Formula" style="max-height:100%; max-width:100%; object-fit:contain;" loading="lazy">
-            </div>
-            <div style="padding:14px; display:flex; flex-direction:column; justify-content:space-between; flex-grow:1;">
-              <div>
-                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 3 of 14</span>
-                <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">Dr. MAYA - Fast Deep Penetration Formula</h5>
-              </div>
-              <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-3.webp', document.querySelectorAll('.thumb-btn')[2]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
-            </div>
-          </div>
-          <div class="gallery-photo-card" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.04); display:flex; flex-direction:column; transition:transform 0.2s ease, box-shadow 0.2s ease;">
-            <div style="background:#f8fafc; height:220px; display:flex; align-items:center; justify-content:center; padding:12px; cursor:pointer;" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-4.webp', document.querySelectorAll('.thumb-btn')[3]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});">
-              <img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-4.webp" alt="Dr. MAYA - Chronic Arthritis Knee & Joint Care" style="max-height:100%; max-width:100%; object-fit:contain;" loading="lazy">
-            </div>
-            <div style="padding:14px; display:flex; flex-direction:column; justify-content:space-between; flex-grow:1;">
-              <div>
-                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 4 of 14</span>
-                <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">Dr. MAYA - Chronic Arthritis Knee & Joint Care</h5>
-              </div>
-              <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-4.webp', document.querySelectorAll('.thumb-btn')[3]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
-            </div>
-          </div>
-          <div class="gallery-photo-card" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.04); display:flex; flex-direction:column; transition:transform 0.2s ease, box-shadow 0.2s ease;">
-            <div style="background:#f8fafc; height:220px; display:flex; align-items:center; justify-content:center; padding:12px; cursor:pointer;" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-5.webp', document.querySelectorAll('.thumb-btn')[4]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});">
-              <img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-5.webp" alt="Dr. MAYA - 2 to 3 Minute Gentle Massage Technique" style="max-height:100%; max-width:100%; object-fit:contain;" loading="lazy">
-            </div>
-            <div style="padding:14px; display:flex; flex-direction:column; justify-content:space-between; flex-grow:1;">
-              <div>
-                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 5 of 14</span>
-                <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">Dr. MAYA - 2 to 3 Minute Gentle Massage Technique</h5>
-              </div>
-              <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-5.webp', document.querySelectorAll('.thumb-btn')[4]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
-            </div>
-          </div>
-          <div class="gallery-photo-card" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.04); display:flex; flex-direction:column; transition:transform 0.2s ease, box-shadow 0.2s ease;">
-            <div style="background:#f8fafc; height:220px; display:flex; align-items:center; justify-content:center; padding:12px; cursor:pointer;" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-6.webp', document.querySelectorAll('.thumb-btn')[5]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});">
-              <img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-6.webp" alt="Dr. MAYA - Classical Ayurvedic Pharmacopeia Standard" style="max-height:100%; max-width:100%; object-fit:contain;" loading="lazy">
-            </div>
-            <div style="padding:14px; display:flex; flex-direction:column; justify-content:space-between; flex-grow:1;">
-              <div>
-                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 6 of 14</span>
-                <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">Dr. MAYA - Classical Ayurvedic Pharmacopeia Standard</h5>
-              </div>
-              <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-6.webp', document.querySelectorAll('.thumb-btn')[5]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
-            </div>
-          </div>
-          <div class="gallery-photo-card" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.04); display:flex; flex-direction:column; transition:transform 0.2s ease, box-shadow 0.2s ease;">
-            <div style="background:#f8fafc; height:220px; display:flex; align-items:center; justify-content:center; padding:12px; cursor:pointer;" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-7.webp', document.querySelectorAll('.thumb-btn')[6]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});">
-              <img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-7.webp" alt="Dr. MAYA - Directions for Daily Usage & Application" style="max-height:100%; max-width:100%; object-fit:contain;" loading="lazy">
-            </div>
-            <div style="padding:14px; display:flex; flex-direction:column; justify-content:space-between; flex-grow:1;">
-              <div>
-                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 7 of 14</span>
-                <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">Dr. MAYA - Directions for Daily Usage & Application</h5>
-              </div>
-              <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-7.webp', document.querySelectorAll('.thumb-btn')[6]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
-            </div>
-          </div>
-          <div class="gallery-photo-card" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.04); display:flex; flex-direction:column; transition:transform 0.2s ease, box-shadow 0.2s ease;">
-            <div style="background:#f8fafc; height:220px; display:flex; align-items:center; justify-content:center; padding:12px; cursor:pointer;" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-8.webp', document.querySelectorAll('.thumb-btn')[7]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});">
-              <img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-8.webp" alt="Dr. MAYA - Pure Sesame Taila Decoction Base" style="max-height:100%; max-width:100%; object-fit:contain;" loading="lazy">
-            </div>
-            <div style="padding:14px; display:flex; flex-direction:column; justify-content:space-between; flex-grow:1;">
-              <div>
-                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 8 of 14</span>
-                <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">Dr. MAYA - Pure Sesame Taila Decoction Base</h5>
-              </div>
-              <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-8.webp', document.querySelectorAll('.thumb-btn')[7]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
-            </div>
-          </div>
-          <div class="gallery-photo-card" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.04); display:flex; flex-direction:column; transition:transform 0.2s ease, box-shadow 0.2s ease;">
-            <div style="background:#f8fafc; height:220px; display:flex; align-items:center; justify-content:center; padding:12px; cursor:pointer;" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-9.webp', document.querySelectorAll('.thumb-btn')[8]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});">
-              <img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-9.webp" alt="Dr. MAYA - Laboratory Batch Tested Quality" style="max-height:100%; max-width:100%; object-fit:contain;" loading="lazy">
-            </div>
-            <div style="padding:14px; display:flex; flex-direction:column; justify-content:space-between; flex-grow:1;">
-              <div>
-                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 9 of 14</span>
-                <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">Dr. MAYA - Laboratory Batch Tested Quality</h5>
-              </div>
-              <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-9.webp', document.querySelectorAll('.thumb-btn')[8]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
-            </div>
-          </div>
-          <div class="gallery-photo-card" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.04); display:flex; flex-direction:column; transition:transform 0.2s ease, box-shadow 0.2s ease;">
-            <div style="background:#f8fafc; height:220px; display:flex; align-items:center; justify-content:center; padding:12px; cursor:pointer;" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-10.webp', document.querySelectorAll('.thumb-btn')[9]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});">
-              <img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-10.webp" alt="Dr. MAYA - Legacy Herbal Heritage by Dr. Masthan" style="max-height:100%; max-width:100%; object-fit:contain;" loading="lazy">
-            </div>
-            <div style="padding:14px; display:flex; flex-direction:column; justify-content:space-between; flex-grow:1;">
-              <div>
-                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 10 of 14</span>
-                <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">Dr. MAYA - Legacy Herbal Heritage by Dr. Masthan</h5>
-              </div>
-              <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-10.webp', document.querySelectorAll('.thumb-btn')[9]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
-            </div>
-          </div>
-          <div class="gallery-photo-card" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.04); display:flex; flex-direction:column; transition:transform 0.2s ease, box-shadow 0.2s ease;">
-            <div style="background:#f8fafc; height:220px; display:flex; align-items:center; justify-content:center; padding:12px; cursor:pointer;" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-11.webp', document.querySelectorAll('.thumb-btn')[10]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});">
-              <img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-11.webp" alt="Dr. MAYA - Non-Sticky Warm Soothing Sensation" style="max-height:100%; max-width:100%; object-fit:contain;" loading="lazy">
-            </div>
-            <div style="padding:14px; display:flex; flex-direction:column; justify-content:space-between; flex-grow:1;">
-              <div>
-                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 11 of 14</span>
-                <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">Dr. MAYA - Non-Sticky Warm Soothing Sensation</h5>
-              </div>
-              <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-11.webp', document.querySelectorAll('.thumb-btn')[10]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
-            </div>
-          </div>
-          <div class="gallery-photo-card" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.04); display:flex; flex-direction:column; transition:transform 0.2s ease, box-shadow 0.2s ease;">
-            <div style="background:#f8fafc; height:220px; display:flex; align-items:center; justify-content:center; padding:12px; cursor:pointer;" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-12.webp', document.querySelectorAll('.thumb-btn')[11]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});">
-              <img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-12.webp" alt="Dr. MAYA - Backache, Shoulder Stiffness & Sciatica Relief" style="max-height:100%; max-width:100%; object-fit:contain;" loading="lazy">
-            </div>
-            <div style="padding:14px; display:flex; flex-direction:column; justify-content:space-between; flex-grow:1;">
-              <div>
-                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 12 of 14</span>
-                <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">Dr. MAYA - Backache, Shoulder Stiffness & Sciatica Relief</h5>
-              </div>
-              <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-12.webp', document.querySelectorAll('.thumb-btn')[11]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
-            </div>
-          </div>
-          <div class="gallery-photo-card" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.04); display:flex; flex-direction:column; transition:transform 0.2s ease, box-shadow 0.2s ease;">
-            <div style="background:#f8fafc; height:220px; display:flex; align-items:center; justify-content:center; padding:12px; cursor:pointer;" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-13.webp', document.querySelectorAll('.thumb-btn')[12]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});">
-              <img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-13.webp" alt="Dr. MAYA - GMP Certified Manufacturing Standard" style="max-height:100%; max-width:100%; object-fit:contain;" loading="lazy">
-            </div>
-            <div style="padding:14px; display:flex; flex-direction:column; justify-content:space-between; flex-grow:1;">
-              <div>
-                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 13 of 14</span>
-                <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">Dr. MAYA - GMP Certified Manufacturing Standard</h5>
-              </div>
-              <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-13.webp', document.querySelectorAll('.thumb-btn')[12]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
-            </div>
-          </div>
-          <div class="gallery-photo-card" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.04); display:flex; flex-direction:column; transition:transform 0.2s ease, box-shadow 0.2s ease;">
-            <div style="background:#f8fafc; height:220px; display:flex; align-items:center; justify-content:center; padding:12px; cursor:pointer;" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-14.webp', document.querySelectorAll('.thumb-btn')[13]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});">
-              <img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-14.webp" alt="Dr. MAYA - Complete Joint Care Solution" style="max-height:100%; max-width:100%; object-fit:contain;" loading="lazy">
-            </div>
-            <div style="padding:14px; display:flex; flex-direction:column; justify-content:space-between; flex-grow:1;">
-              <div>
-                <span style="font-size:11px; font-weight:800; color:var(--brand-terracotta, #c86d51); text-transform:uppercase; letter-spacing:0.04em;">Photo 14 of 14</span>
-                <h5 style="margin:4px 0 0 0; font-size:13.5px; font-weight:700; color:var(--brand-forest, #1b4d3e); line-height:1.4;">Dr. MAYA - Complete Joint Care Solution</h5>
-              </div>
-              <button type="button" onclick="switchPdpImage('https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-14.webp', document.querySelectorAll('.thumb-btn')[13]); window.scrollTo({top: document.querySelector('.pdp-hero-grid').offsetTop - 80, behavior:'smooth'});" style="margin-top:10px; width:100%; background:#f0fdf4; border:1px solid #bbf7d0; color:#166534; font-size:12px; font-weight:700; padding:6px 10px; border-radius:6px; cursor:pointer; text-align:center;">🔍 View in Main Display</button>
-            </div>
-          </div>
-        </div>
-      </div>
-
       <div class="tab-content-panel" id="tab-faqs">
         <h3>Frequently Asked Questions from Patients</h3>
         
@@ -5091,10 +4908,6 @@
       updatePdpBadge();
       updatePriceDisplay();
       initReviewsSlider();
-      if (window.location.hash === '#tab-gallery') {
-        const gBtn = document.querySelector('.tab-nav-btn[onclick*="gallery"]');
-        if (gBtn) switchPdpTab('gallery', gBtn);
-      }
     }
     );
     if (document.readyState !== 'loading') {
