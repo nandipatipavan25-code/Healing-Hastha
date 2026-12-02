@@ -99,9 +99,14 @@
     .hero__product-desc {
       font-size: 13px !important;
       line-height: 1.45 !important;
-      max-width: 360px !important;
+      max-width: 420px !important;
       margin: 0 auto 0.6rem auto !important;
       opacity: 0.85 !important;
+      display: -webkit-box !important;
+      -webkit-line-clamp: 3 !important;
+      -webkit-box-orient: vertical !important;
+      overflow: hidden !important;
+      min-height: calc(13px * 1.45 * 3) !important;
     }
     .hero__carousel-info-container a {
       padding: 7px 22px !important;
