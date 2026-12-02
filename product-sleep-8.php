@@ -3918,7 +3918,6 @@
                 <div class="partner-buy-top">
                   <span class="buy-on-label">Buy on</span>
                   <img src="apollo_pharmacy_logo.png" alt="Apollo Pharmacy" class="partner-buy-logo apollo-logo">
-                  <span class="apollo-name-tag">Apollo</span>
                 </div>
                 <div class="partner-delivery-note">Available in Hyderabad Only</div>
               </a>
