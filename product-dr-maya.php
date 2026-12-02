@@ -14,14 +14,14 @@
   <meta name="description" content="Fast-penetrating Ayurvedic oil for chronic arthritis knee aches, joint stiffness, backache, neck rigidity & athletic muscle soreness. Order direct online or purchase via authorized pharmacy partners.">
   <link rel="canonical" href="https://healinghastha.com/product/dr-maya-pain-relief-oil/">
 
-  <!-- Fonts: Manrope (modern UI) & Playfair Display (classical Ayurvedic heritage) -->
+  <!-- Fonts: Montserrat (modern UI) & Playfair Display (classical Ayurvedic heritage) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,400;1,600;1,700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,400;1,600;1,700&display=swap" rel="stylesheet">
 
   <style>
     :root {
@@ -59,8 +59,8 @@
       --font-display: 'Playfair Display', Georgia, serif;
       --font-serif: 'Playfair Display', Georgia, serif;
       --font-heading: 'Playfair Display', Georgia, serif;
-      --font-body: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-      --font-sans: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --font-body: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --font-sans: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -3251,7 +3251,7 @@
       gap: 16px;
       text-align: left;
       cursor: pointer;
-      font-family: var(--font-body, 'Manrope', sans-serif);
+      font-family: var(--font-body, 'Montserrat', sans-serif);
       font-size: 15.5px;
       font-weight: 700;
       color: var(--brand-forest, #1b4d3e);

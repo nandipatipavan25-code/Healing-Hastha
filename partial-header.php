@@ -9,7 +9,7 @@ $active_nav = $active_nav ?? '';
   .announcement-bar {
     background: #0d2820 !important;
     color: #e2e8f0 !important;
-    font-family: 'Manrope', sans-serif !important;
+    font-family: 'Montserrat', sans-serif !important;
     font-size: 12px !important;
     font-weight: 500 !important;
     letter-spacing: 0.3px !important;
@@ -72,7 +72,7 @@ $active_nav = $active_nav ?? '';
   }
 
   .nav-link-custom {
-    font-family: 'Manrope', sans-serif !important;
+    font-family: 'Montserrat', sans-serif !important;
     font-size: 14px !important;
     font-weight: 600 !important;
     color: #334155 !important;
@@ -105,7 +105,7 @@ $active_nav = $active_nav ?? '';
     display: flex !important;
     align-items: center !important;
     gap: 6px !important;
-    font-family: 'Manrope', sans-serif !important;
+    font-family: 'Montserrat', sans-serif !important;
     font-size: 13px !important;
     font-weight: 600 !important;
     color: #374151 !important;

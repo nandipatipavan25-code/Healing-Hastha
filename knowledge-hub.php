@@ -14,10 +14,10 @@
   <meta name="description" content="Explore Ayurvedic clinical wisdom, herbal formulation science, dosha balance, and natural healing routines curated by Dr. B. Masthan Yadav with 30+ years of clinical expertise.">
   <link rel="icon" href="https://healinghastha.com/wp-content/uploads/2025/06/Healing-Hastha-logo.png" type="image/png">
 
-  <!-- Google Fonts: Manrope (Body) & Playfair Display (Headings) -->
+  <!-- Google Fonts: Montserrat (Body) & Playfair Display (Headings) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
 
   <!-- Lucide Icons -->
   <script src="https://unpkg.com/lucide@latest"></script>
@@ -43,7 +43,7 @@
       --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.04);
       --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.06);
       --shadow-lg: 0 16px 36px rgba(0, 0, 0, 0.1);
-      --font-body: 'Manrope', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --font-body: 'Montserrat', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       --font-heading: 'Playfair Display', Georgia, serif;
     }
 
@@ -60,7 +60,7 @@
     .announcement-bar {
       background: #1b4d3e !important;
       color: #ffffff !important;
-      font-family: 'Manrope', sans-serif !important;
+      font-family: 'Montserrat', sans-serif !important;
       font-size: 13px !important;
       font-weight: 500 !important;
       letter-spacing: 0.3px !important;
@@ -378,7 +378,7 @@
 
     .knowledge-hub-page__description {
       position: relative;
-      font-family: var(--font-body, 'Manrope', sans-serif) !important;
+      font-family: var(--font-body, 'Montserrat', sans-serif) !important;
       font-size: 15px !important;
       line-height: 1.6 !important;
       color: #475569 !important;
@@ -447,7 +447,7 @@
     }
 
     .knowledge-hub-page__section-subtitle {
-      font-family: var(--font-body, 'Manrope', sans-serif) !important;
+      font-family: var(--font-body, 'Montserrat', sans-serif) !important;
       font-size: 15px !important;
       color: #64748b !important;
       margin-bottom: 0 !important;
@@ -469,7 +469,7 @@
     }
 
     .knowledge-hub-page__featured-desc {
-      font-family: var(--font-body, 'Manrope', sans-serif) !important;
+      font-family: var(--font-body, 'Montserrat', sans-serif) !important;
       font-size: 15px !important;
       line-height: 1.65 !important;
       color: #475569 !important;
@@ -492,7 +492,7 @@
     }
 
     .knowledge-hub-page__article-desc {
-      font-family: var(--font-body, 'Manrope', sans-serif) !important;
+      font-family: var(--font-body, 'Montserrat', sans-serif) !important;
       font-size: 13.5px !important;
       line-height: 1.6 !important;
       color: #64748b !important;
@@ -504,7 +504,7 @@
     }
 
     .knowledge-hub-page__article-meta {
-      font-family: var(--font-body, 'Manrope', sans-serif) !important;
+      font-family: var(--font-body, 'Montserrat', sans-serif) !important;
       font-size: 12px !important;
       color: #94a3b8 !important;
       display: flex;
@@ -533,7 +533,7 @@
     }
 
     .knowledge-hub-page__newsletter-desc {
-      font-family: var(--font-body, 'Manrope', sans-serif) !important;
+      font-family: var(--font-body, 'Montserrat', sans-serif) !important;
       font-size: 15px !important;
       line-height: 1.6 !important;
       color: rgba(255, 255, 255, 0.88) !important;

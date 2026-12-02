@@ -9,7 +9,7 @@
     background: #144333 !important;
     color: #e2e8f0 !important;
     padding: 56px 0 28px !important;
-    font-family: 'Manrope', sans-serif !important;
+    font-family: 'Montserrat', sans-serif !important;
     margin-top: 0 !important;
   }
   .site-footer__container {
@@ -74,13 +74,13 @@
     gap: 10px !important;
   }
   .site-footer__link {
-    color: rgba(255, 255, 255, 0.85) !important;
+    color: rgba(255, 255, 255, 0.82) !important;
     text-decoration: none !important;
     font-size: 14px !important;
     transition: color 0.2s ease !important;
   }
   .site-footer__link:hover {
-    color: #ffffff !important;
+    color: #FFFFFF !important;
   }
   .footer-product-list {
     list-style: disc !important;
@@ -95,25 +95,28 @@
     line-height: 1.45 !important;
   }
   .footer-product-link {
-    color: rgba(255, 255, 255, 0.9) !important;
+    color: rgba(255, 255, 255, 0.82) !important;
     font-size: 14px !important;
     text-decoration: none !important;
     transition: color 0.2s ease !important;
   }
-  .footer-product-link:hover {
-    color: #E27D60 !important;
+  .footer-product-link:hover,
+  .footer-product-link:hover .footer-product-name,
+  .footer-product-link:hover .footer-product-category {
+    color: #FFFFFF !important;
   }
   .site-footer__contact-item {
     display: flex !important;
     align-items: flex-start !important;
     gap: 10px !important;
-    color: rgba(255, 255, 255, 0.85) !important;
+    color: rgba(255, 255, 255, 0.82) !important;
     font-size: 14px !important;
     line-height: 1.55 !important;
     text-decoration: none !important;
+    transition: color 0.2s ease !important;
   }
   .site-footer__contact-item:hover {
-    color: #ffffff !important;
+    color: #FFFFFF !important;
   }
   .site-footer__bottom {
     border-top: 1px solid rgba(255, 255, 255, 0.14) !important;
@@ -132,13 +135,13 @@
     gap: 20px !important;
   }
   .site-footer__bottom-link {
-    color: rgba(255, 255, 255, 0.85) !important;
+    color: rgba(255, 255, 255, 0.82) !important;
     text-decoration: none !important;
     font-size: 13px !important;
     transition: color 0.2s ease !important;
   }
   .site-footer__bottom-link:hover {
-    color: #ffffff !important;
+    color: #FFFFFF !important;
     text-decoration: underline !important;
   }
   .site-footer__badges {
@@ -215,11 +218,13 @@
       <div>
         <h4 class="site-footer__heading">Quick Links</h4>
         <ul class="site-footer__list">
+          <li><a href="index.php" class="site-footer__link">Home</a></li>
           <li><a href="our-products.php" class="site-footer__link">Products</a></li>
           <li><a href="our-story.php" class="site-footer__link">Our Story</a></li>
           <li><a href="knowledge-hub.php" class="site-footer__link">Knowledge Hub</a></li>
+          <li><a href="orders.php" class="site-footer__link">Orders</a></li>
+          <li><a href="orders.php" class="site-footer__link">Order Tracking</a></li>
           <li><a href="contact-us.php" class="site-footer__link">Contact</a></li>
-          <li><a href="contact-us.php#faqs" class="site-footer__link">FAQs</a></li>
         </ul>
       </div>
 

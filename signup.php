@@ -14,10 +14,10 @@
   <meta name="description" content="Create your Healing Hastha account to track shipments, manage orders, and access authentic Ayurvedic consultations.">
   <link rel="icon" href="https://healinghastha.com/wp-content/uploads/2025/06/Healing-Hastha-logo.png" type="image/png">
 
-  <!-- Google Fonts: Manrope (Body) & Playfair Display (Headings) -->
+  <!-- Google Fonts: Montserrat (Body) & Playfair Display (Headings) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
 
   <style>
     :root {
@@ -30,7 +30,7 @@
       --text-muted: #64748b;
       --border-color: #e5e7eb;
       --font-heading: 'Playfair Display', Georgia, serif;
-      --font-body: 'Manrope', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --font-body: 'Montserrat', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
     }
 
     *, *::before, *::after {
@@ -53,7 +53,7 @@
     .announcement-bar {
       background: #1b4d3e !important;
       color: #ffffff !important;
-      font-family: 'Manrope', sans-serif !important;
+      font-family: 'Montserrat', sans-serif !important;
       font-size: 13px !important;
       font-weight: 500 !important;
       letter-spacing: 0.3px !important;

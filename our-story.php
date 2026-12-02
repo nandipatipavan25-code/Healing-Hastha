@@ -13,10 +13,10 @@
   <title>Our Story | Healing Hastha - 23 Years of Ayurvedic Wisdom</title>
   <meta name="description" content="Discover the journey of Healing Hastha and our commitment to pure Ayurveda. Founded by Dr. B. Masthan Yadav, bringing 23 years of clinical healing.">
 
-  <!-- Google Fonts: Playfair Display (Serif) & Manrope (Sans-Serif) -->
+  <!-- Google Fonts: Playfair Display (Serif) & Montserrat (Sans-Serif) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
 
   <!-- Lucide Icons -->
   <script src="https://unpkg.com/lucide@latest"></script>
@@ -41,7 +41,7 @@
       --border-light: #e2e8f0;
 
       --font-heading: 'Playfair Display', Georgia, serif;
-      --font-body: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --font-body: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
       
       --radius-sm: 8px;
       --radius-md: 14px;

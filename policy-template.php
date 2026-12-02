@@ -42,7 +42,7 @@ $base_href = str_starts_with($req_uri_path, '/healing-hastha/') ? '/healing-hast
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
 
   <script src="https://unpkg.com/lucide@latest"></script>
   <link rel="stylesheet" href="live-style.css">
@@ -59,7 +59,7 @@ $base_href = str_starts_with($req_uri_path, '/healing-hastha/') ? '/healing-hast
       --text-muted: #64748b;
       --border-subtle: #e2e8f0;
       --font-heading: 'Playfair Display', serif;
-      --font-body: 'Manrope', sans-serif;
+      --font-body: 'Montserrat', sans-serif;
     }
 
     body {
@@ -72,7 +72,7 @@ $base_href = str_starts_with($req_uri_path, '/healing-hastha/') ? '/healing-hast
     .announcement-bar {
       background: #0d2820 !important;
       color: #e2e8f0 !important;
-      font-family: 'Manrope', sans-serif !important;
+      font-family: 'Montserrat', sans-serif !important;
       font-size: 12px !important;
       font-weight: 500 !important;
       letter-spacing: 0.3px !important;
