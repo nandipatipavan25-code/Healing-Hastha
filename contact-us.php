@@ -2045,7 +2045,7 @@
             <li><a href="our-story.php">Our Story &amp; Dr. Masthan</a></li>
             <li><a href="orders.php">Order History</a></li>
             <li><a href="contact-us.php">Contact Us</a></li>
-            <li><a href="#shipping-policy">Shipping Policy</a></li>
+            <li><a href="shipping-policy.php">Shipping Policy</a></li>
           </ul>
         </div>
 
@@ -2092,10 +2092,10 @@
           Designed &amp; developed by <a href="https://gadigitalsolutions.com" target="_blank" rel="noopener" style="color:#cbd5e1;">GA Digital Solutions</a>
         </div>
         <div class="footer-legal-links">
-          <a href="#privacy-policy">Privacy Policy</a>
-          <a href="#terms-and-conditions">Terms &amp; Conditions</a>
-          <a href="#refund-returns">Refund Policy</a>
-          <a href="#shipping-policy">Shipping Policy</a>
+          <a href="privacy-policy.php">Privacy Policy</a>
+          <a href="terms-and-conditions.php">Terms &amp; Conditions</a>
+          <a href="refund-policy.php">Refund Policy</a>
+          <a href="shipping-policy.php">Shipping Policy</a>
         </div>
       </div>
     </div>

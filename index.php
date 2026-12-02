@@ -4251,10 +4251,10 @@
             Designed & developed by <a href="https://gadigitalsolutions.com" style="color: #e27d60;">GA Digital Solutions</a>
           </p>
           <div class="site-footer__bottom-links">
-            <a href="#privacy-policy" class="site-footer__bottom-link">Privacy Policy</a>
-            <a href="#terms-and-conditions" class="site-footer__bottom-link">Terms & Conditions</a>
-            <a href="#refund-returns" class="site-footer__bottom-link">Refund Policy</a>
-            <a href="#shipping-policy" class="site-footer__bottom-link">Shipping Policy</a>
+            <a href="privacy-policy.php" class="site-footer__bottom-link">Privacy Policy</a>
+            <a href="terms-and-conditions.php" class="site-footer__bottom-link">Terms & Conditions</a>
+            <a href="refund-policy.php" class="site-footer__bottom-link">Refund Policy</a>
+            <a href="shipping-policy.php" class="site-footer__bottom-link">Shipping Policy</a>
           </div>
         </div>
 

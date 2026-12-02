@@ -4960,7 +4960,7 @@
             <li><a href="knowledge-hub.php">Blog</a></li>
             <li><a href="contact-us.php">Contact</a></li>
             <li><a href="https://healinghastha.com/faqs">FAQs</a></li>
-            <li><a href="https://healinghastha.com/shipping-policy">Shipping Policy</a></li>
+            <li><a href="shipping-policy.php">Shipping Policy</a></li>
           </ul>
         </div>
 
@@ -5019,10 +5019,10 @@
           Designed &amp; developed by <a href="https://gadigitalsolutions.com" target="_blank" rel="noopener" class="dev-link">GA Digital Solutions</a>
         </div>
         <div class="footer-legal-links">
-          <a href="https://healinghastha.com/privacy-policy/">Privacy Policy</a>
-          <a href="https://healinghastha.com/terms-and-conditions/">Terms &amp; Conditions</a>
-          <a href="https://healinghastha.com/refund-returns/">Refund Policy</a>
-          <a href="https://healinghastha.com/shipping-policy/">Shipping Policy</a>
+          <a href="privacy-policy.php">Privacy Policy</a>
+          <a href="terms-and-conditions.php">Terms &amp; Conditions</a>
+          <a href="refund-policy.php">Refund Policy</a>
+          <a href="shipping-policy.php">Shipping Policy</a>
         </div>
       </div>
     </div>

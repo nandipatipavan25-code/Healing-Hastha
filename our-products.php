@@ -2370,9 +2370,10 @@
       <div class="footer-bottom-exact">
         <div>&copy; 2026 Healing Hastha Herbals Pvt Ltd. All rights reserved.</div>
         <div style="display:flex; gap: 16px;">
-          <a href="#" style="color:#94a3b8; text-decoration:none;">Privacy Policy</a>
-          <a href="#" style="color:#94a3b8; text-decoration:none;">Terms & Conditions</a>
-          <a href="#" style="color:#94a3b8; text-decoration:none;">Shipping & Returns</a>
+          <a href="privacy-policy.php" style="color:#94a3b8; text-decoration:none;">Privacy Policy</a>
+          <a href="terms-and-conditions.php" style="color:#94a3b8; text-decoration:none;">Terms &amp; Conditions</a>
+          <a href="refund-policy.php" style="color:#94a3b8; text-decoration:none;">Refund Policy</a>
+          <a href="shipping-policy.php" style="color:#94a3b8; text-decoration:none;">Shipping Policy</a>
         </div>
       </div>
     </div>

@@ -1951,7 +1951,7 @@
             <li><a href="knowledge-hub.php">Blog</a></li>
             <li><a href="contact-us.php">Contact</a></li>
             <li><a href="checkout.php">FAQ</a></li>
-            <li><a href="checkout.php">Privacy Policy</a></li>
+            <li><a href="privacy-policy.php">Privacy Policy</a></li>
           </ul>
         </div>
 
@@ -1989,8 +1989,10 @@
       <div class="footer-bottom-exact">
         <p>&copy; 2026 Healing Hastha Herbals Pvt Ltd. All rights reserved. AYUSH Certified Facility.</p>
         <div class="footer-legal-links">
-          <a href="#">Privacy Policy</a>
-          <a href="#">Terms of Service</a>
+          <a href="privacy-policy.php">Privacy Policy</a>
+          <a href="terms-and-conditions.php">Terms &amp; Conditions</a>
+          <a href="refund-policy.php">Refund Policy</a>
+          <a href="shipping-policy.php">Shipping Policy</a>
           <a href="#">Clinical Trials</a>
           <a href="#">AYUSH License</a>
         </div>
