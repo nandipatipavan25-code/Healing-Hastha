@@ -315,6 +315,7 @@ $active_nav = $active_nav ?? '';
       <a href="knowledge-hub.php" class="nav-link-custom<?php echo $active_nav === 'knowledge' ? ' active' : ''; ?>">Knowledge Hub</a>
       <a href="orders.php" class="nav-link-custom<?php echo $active_nav === 'orders' ? ' active' : ''; ?>">Orders</a>
       <a href="contact-us.php" class="nav-link-custom<?php echo $active_nav === 'contact' ? ' active' : ''; ?>">Contact</a>
+      <a href="signup.php" class="nav-link-custom<?php echo $active_nav === 'signup' ? ' active' : ''; ?>">Sign Up</a>
     </nav>
 
     <div class="header__actions">
@@ -351,6 +352,7 @@ $active_nav = $active_nav ?? '';
     <a href="knowledge-hub.php" class="mobile-nav-item<?php echo $active_nav === 'knowledge' ? ' active' : ''; ?>">📖 Knowledge Hub</a>
     <a href="orders.php" class="mobile-nav-item<?php echo $active_nav === 'orders' ? ' active' : ''; ?>">📦 My Orders</a>
     <a href="contact-us.php" class="mobile-nav-item<?php echo $active_nav === 'contact' ? ' active' : ''; ?>">📞 Contact Us</a>
+    <a href="signup.php" class="mobile-nav-item<?php echo $active_nav === 'signup' ? ' active' : ''; ?>">✨ Sign Up</a>
     <a href="login.php" class="mobile-nav-item" id="mobileAccountLink">👤 Sign In / Register</a>
   </nav>
 </aside>

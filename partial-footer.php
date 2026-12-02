@@ -226,6 +226,7 @@
           <li><a href="orders.php" class="site-footer__link">Orders</a></li>
           <li><a href="orders.php" class="site-footer__link">Order Tracking</a></li>
           <li><a href="contact-us.php" class="site-footer__link">Contact</a></li>
+          <li><a href="signup.php" class="site-footer__link">Sign Up</a></li>
         </ul>
       </div>
 
