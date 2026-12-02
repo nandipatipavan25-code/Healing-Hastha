@@ -1338,10 +1338,10 @@
     
     /* Retailer Channel Strip */
     .retail-channels-box {
-      background: #fafaf9;
-      border: 1px solid #e7e5e4;
-      border-radius: 9px;
-      padding: 5px 8px;
+      background: transparent;
+      border: none;
+      border-radius: 0;
+      padding: 4px 0 0 0;
       margin-top: 6px;
       min-height: 46px;
       box-sizing: border-box;
