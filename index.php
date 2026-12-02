@@ -1204,7 +1204,21 @@
       }
       .hero__right-carousel {
         width: 100% !important;
-        padding: 0 !important;
+        background: #1B4D3E !important;
+        border-radius: 24px !important;
+        padding: 28px 18px 24px !important;
+        box-shadow: 0 16px 40px rgba(27, 77, 62, 0.18) !important;
+        overflow: hidden !important;
+        box-sizing: border-box !important;
+      }
+      .hero__carousel-stage {
+        height: 300px !important;
+        min-height: 300px !important;
+        margin-bottom: 1rem !important;
+      }
+      .carousel-3d-card {
+        width: 220px !important;
+        height: 276px !important;
       }
     }
 
