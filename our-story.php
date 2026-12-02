@@ -398,7 +398,7 @@
 
     .our-story-page__section-title {
       font-family: var(--font-heading);
-      font-size: clamp(26px, 3.5vw, 34px);
+      font-size: clamp(26px, 3.5vw, 36px);
       line-height: 1.25;
       font-weight: 700;
       color: var(--brand-forest);

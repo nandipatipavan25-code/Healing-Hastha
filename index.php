@@ -192,7 +192,7 @@
       font-size: 11.5px !important;
     }
     .founder__title, .home-knowledge__title, .home-testimonials__title {
-      font-size: clamp(24px, 3.2vw, 34px) !important;
+      font-size: clamp(24px, 3.2vw, 36px) !important;
       line-height: 1.25 !important;
       font-family: var(--font-display, 'Playfair Display', serif) !important;
     }
@@ -1241,7 +1241,7 @@
     }
     .faq-header h2 {
       font-family: var(--font-heading, 'Playfair Display', serif);
-      font-size: clamp(26px, 3.2vw, 34px);
+      font-size: clamp(26px, 3.2vw, 36px);
       color: var(--brand-forest, #1b4d3e);
       margin-bottom: 10px;
       font-weight: 700;

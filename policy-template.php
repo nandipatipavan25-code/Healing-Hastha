@@ -262,7 +262,7 @@ $base_href = str_starts_with($req_uri_path, '/healing-hastha/') ? '/healing-hast
     }
     .policy-hero__title {
       font-family: var(--font-heading) !important;
-      font-size: clamp(26px, 3vw, 34px) !important;
+      font-size: clamp(26px, 3vw, 36px) !important;
       font-weight: 700 !important;
       line-height: 1.25 !important;
       color: var(--brand-forest) !important;
