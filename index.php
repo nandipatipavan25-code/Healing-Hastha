@@ -670,7 +670,8 @@
     }
     .btn-retailer-chip.apollo span.chip-brand-name,
     .btn-retailer-chip.medplus span.chip-brand-name,
-    .btn-retailer-chip.amazon span.chip-brand-name {
+    .btn-retailer-chip.amazon span.chip-brand-name,
+    .btn-retailer-chip.flipkart span.chip-brand-name {
       display: none;
     }
     .btn-retailer-chip img.chip-logo {
@@ -717,6 +718,18 @@
       border-color: #d97706;
       transform: translateY(-1px);
       box-shadow: 0 2px 8px rgba(217, 119, 6, 0.16);
+    }
+    .btn-retailer-chip.flipkart {
+      background: #eff6ff;
+      color: #1e40af;
+      border-color: #bfdbfe;
+    }
+    .btn-retailer-chip.flipkart:hover {
+      background: #dbeafe;
+      color: #1e40af;
+      border-color: #2874f0;
+      transform: translateY(-1px);
+      box-shadow: 0 2px 8px rgba(40, 116, 240, 0.16);
     }
     .btn-retailer-chip.direct-only {
       background: #f0fdf4;
@@ -886,6 +899,12 @@
       max-width: 50px !important;
       object-fit: contain !important;
     }
+    .flipkart-chip-logo, .flipkart-filter .filter-pill-icon {
+      height: 15px !important;
+      max-height: 15px !important;
+      max-width: 62px !important;
+      object-fit: contain !important;
+    }
 
     /* Force Home Testimonials Visible & Horizontal Auto-Scroll Marquee */
     .home-testimonials {
@@ -1005,6 +1024,10 @@
     .partner-logo-pill.amazon {
       border-color: #fde68a;
       background: #fffbeb;
+    }
+    .partner-logo-pill.flipkart {
+      border-color: #bfdbfe;
+      background: #eff6ff;
     }
     @media (max-width: 992px) {
       .omnichannel-trust-ribbon {
@@ -2539,6 +2562,14 @@
               <span class="partner-name" style="font-size:13.5px; font-weight:700; color:#78350f;">Amazon India</span>
             </div>
           </a>
+
+          <!-- Flipkart -->
+          <a href="javascript:void(0)" class="partner-logo-pill flipkart" onclick="setFilter('flipkart')" title="Filter Flipkart products">
+            <div style="width:34px; height:30px; display:flex; align-items:center; justify-content:center; background:#fff; border-radius:6px; padding:2px; box-shadow:0 1px 2px rgba(0,0,0,0.05);"><img src="flipkart_logo.svg" alt="Flipkart" style="max-height:100%; max-width:100%; object-fit:contain;"></div>
+            <div class="partner-text-block">
+              <span class="partner-name" style="font-size:13.5px; font-weight:700; color:#1e40af;">Flipkart</span>
+            </div>
+          </a>
         </div>
       </div>
       <div class="catalog-filter-bar">
@@ -2559,6 +2590,11 @@
           <button type="button" class="filter-pill amazon-filter" data-filter="amazon">
             <img src="Amazon_logo.svg" alt="Amazon" class="filter-pill-icon">
             <span>Amazon</span>
+            <span class="pill-count">2</span>
+          </button>
+          <button type="button" class="filter-pill flipkart-filter" data-filter="flipkart">
+            <img src="flipkart_logo.svg" alt="Flipkart" class="filter-pill-icon">
+            <span>Flipkart</span>
             <span class="pill-count">2</span>
           </button>
           <button type="button" class="filter-pill" data-filter="pain">
@@ -2658,7 +2694,7 @@
         </div>
 
         <!-- ================= PRODUCT 2: Relx Oil ================= -->
-        <div class="product-card" data-id="736" data-category="sleep pain" data-retailers="medplus apollo amazon" data-name="relx oil relix oil headache snoring nose stiffness roll on">
+        <div class="product-card" data-id="736" data-category="sleep pain" data-retailers="medplus apollo amazon flipkart" data-name="relx oil relix oil headache snoring nose stiffness roll on">
           <div class="card-media-box">
             <a href="product-relx-oil.php" class="card-media-link" aria-label="View Relx Oil">
               <img id="card-img-736" src="https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-12-1024x1024.webp" alt="Relx Oil" loading="lazy">
@@ -2719,6 +2755,10 @@
                     <img src="Amazon_logo.svg" alt="Amazon" class="chip-logo amazon-chip-logo">
                     <span class="chip-brand-name">Amazon</span>
                   </a>
+                  <a href="https://www.flipkart.com/search?q=Healing+Hastha+RELX+Oil+Roll+On" target="_blank" rel="noopener noreferrer" class="btn-retailer-chip flipkart" title="Buy on Flipkart" aria-label="Buy on Flipkart">
+                    <img src="flipkart_logo.svg" alt="Flipkart" class="chip-logo flipkart-chip-logo">
+                    <span class="chip-brand-name">Flipkart</span>
+                  </a>
                 </div>
               </div>
             </div>
@@ -2726,7 +2766,7 @@
         </div>
 
         <!-- ================= PRODUCT 3: Sleep 8 ================= -->
-        <div class="product-card" data-id="2267" data-category="sleep" data-retailers="apollo medplus" data-name="sleep 8 insomnia deep sleep drops">
+        <div class="product-card" data-id="2267" data-category="sleep" data-retailers="apollo medplus flipkart" data-name="sleep 8 insomnia deep sleep drops">
           <div class="card-media-box">
             <a href="product-sleep-8.php" class="card-media-link" aria-label="View Sleep 8">
               <img id="card-img-2267" src="https://healinghastha.com/wp-content/uploads/2026/09/Sleep-8-2-1024x1024.webp" alt="Sleep 8" loading="lazy">
@@ -2782,6 +2822,10 @@
                   <a href="https://www.medplusmart.com/product/sleep-8-pain-relief-balm-50gm_slee0027" target="_blank" rel="noopener noreferrer" class="btn-retailer-chip medplus" title="Buy on MedPlus Mart" aria-label="Buy on MedPlus Mart">
                     <img src="medplus_logo.jpg" alt="MedPlus Mart" class="chip-logo medplus-chip-logo">
                     <span class="chip-brand-name">MedPlus</span>
+                  </a>
+                  <a href="https://www.flipkart.com/search?q=Healing+Hastha+Sleep+8+Pain+Relief+Balm" target="_blank" rel="noopener noreferrer" class="btn-retailer-chip flipkart" title="Buy on Flipkart" aria-label="Buy on Flipkart">
+                    <img src="flipkart_logo.svg" alt="Flipkart" class="chip-logo flipkart-chip-logo">
+                    <span class="chip-brand-name">Flipkart</span>
                   </a>
                 </div>
               </div>
@@ -4465,6 +4509,15 @@
             btnText: "Buy on Amazon →",
             btnClass: "partner",
             url: "https://www.amazon.in/dp/B0HL592Z79"
+          },
+          {
+            name: "Flipkart", logo: "flipkart_logo.svg",
+            badge: "Pan-India Delivery",
+            badgeClass: "prime",
+            desc: "Order online with pan-India doorstep delivery",
+            btnText: "Buy on Flipkart →",
+            btnClass: "partner",
+            url: "https://www.flipkart.com/search?q=Healing+Hastha+RELX+Oil+Roll+On"
           }
         ]
       },
@@ -4499,6 +4552,15 @@
             btnText: "Buy on MedPlus →",
             btnClass: "partner",
             url: "https://www.medplusmart.com/product/sleep-8-pain-relief-balm-50gm_slee0027"
+          },
+          {
+            name: "Flipkart", logo: "flipkart_logo.svg",
+            badge: "Pan-India Delivery",
+            badgeClass: "prime",
+            desc: "Order online with pan-India doorstep delivery",
+            btnText: "Buy on Flipkart →",
+            btnClass: "partner",
+            url: "https://www.flipkart.com/search?q=Healing+Hastha+Sleep+8+Pain+Relief+Balm"
           }
         ]
       }
@@ -4693,7 +4755,7 @@
 
         if (filterVal === 'all') {
           card.style.display = 'flex';
-        } else if (filterVal === 'apollo' || filterVal === 'medplus' || filterVal === 'amazon') {
+        } else if (filterVal === 'apollo' || filterVal === 'medplus' || filterVal === 'amazon' || filterVal === 'flipkart') {
           if (retailers.includes(filterVal)) {
             card.style.display = 'flex';
           } else {
