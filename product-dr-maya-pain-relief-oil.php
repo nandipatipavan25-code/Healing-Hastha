@@ -4056,7 +4056,7 @@
         <button type="button" class="tab-nav-btn" onclick="switchPdpTab('uses', this)">Uses</button>
         <button type="button" class="tab-nav-btn" onclick="switchPdpTab('ingredients', this)">Ingredients &amp; Science</button>
         <button type="button" class="tab-nav-btn" onclick="switchPdpTab('howtouse', this)">How to Use</button>
-        <button type="button" class="tab-nav-btn" onclick="switchPdpTab('faqs', this)">Doctor FAQs</button>
+        <button type="button" class="tab-nav-btn" onclick="switchPdpTab('faqs', this)">FAQs</button>
       </div>
 
       <!-- Tab 1: Benefits -->
