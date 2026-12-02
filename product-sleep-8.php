@@ -1105,21 +1105,31 @@
       border: none;
       padding: 16px 20px;
       text-align: left;
-      font-size: 15px;
+      font-family: var(--font-sans, 'Montserrat', sans-serif);
+      font-size: 15.5px;
       font-weight: 700;
+      line-height: 1.45;
       color: var(--brand-forest);
       display: flex;
       align-items: center;
       justify-content: space-between;
+      gap: 14px;
       cursor: pointer;
     }
 
     .pdp-faq-content {
       display: none;
       padding: 0 20px 16px 20px;
-      font-size: 14px;
+      font-family: var(--font-sans, 'Montserrat', sans-serif);
+      font-size: 14.5px;
       color: var(--text-body);
-      line-height: 1.6;
+      line-height: 1.65;
+    }
+
+    .pdp-faq-content p {
+      font-size: 14.5px;
+      line-height: 1.65;
+      margin: 0;
     }
 
     .pdp-faq-item.open .pdp-faq-content {
