@@ -4424,7 +4424,7 @@
       <button type="button" class="btn-sticky-cart" onclick="addPdpToCart()">
         Add to Basket
       </button>
-      <a href='https://www.amazon.in/dp/B0HMWXMLBF' target='_blank' rel='noopener' class='btn-sticky-partner' style='display:inline-flex; align-items:center; gap:4px;'><img src="Amazon_logo.svg" alt="Amazon" style="height:12px; width:auto;"> Amazon</a>
+      <a href='https://www.amazon.in/dp/B0HMWXMLBF' target='_blank' rel='noopener' class='btn-sticky-partner' style='background:#ffffff; color:#111827; border:1px solid #e2e8f0; display:inline-flex; align-items:center; justify-content:center; padding:8px 14px;' aria-label="Buy on Amazon"><img src="Amazon_logo.svg" alt="Amazon" style="height:16px; width:auto; display:block; margin-top:2px;"></a>
     </div>
   </div>
 
