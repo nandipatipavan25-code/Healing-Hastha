@@ -11,6 +11,7 @@
     padding: 56px 0 28px !important;
     font-family: 'Montserrat', sans-serif !important;
     margin-top: 0 !important;
+    margin-bottom: 0 !important;
   }
   .site-footer__container {
     max-width: 1280px !important;
