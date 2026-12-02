@@ -4393,52 +4393,6 @@
               </div>
             </div>
           </div>
-            </div>
-          </div>
-          <div class="pdp-review-card">
-            <div class="review-card-top">
-              <div class="review-stars-gold">★★★★★</div>
-              <span class="review-product-tag">Non-Sticky & Fresh</span>
-            </div>
-            <p class="review-text-quote">"Zero sticky residue and doesn't smell like cheap chemical spirit. The Tulsi and Neem give it a wonderful clean aroma. Perfect for my office bag."</p>
-            <div class="reviewer-meta">
-              <div class="reviewer-avatar">R</div>
-              <div class="reviewer-details">
-                <span class="reviewer-name">Rajesh T.</span>
-                <span class="reviewer-status"><span class="check-icon">✓</span> Verified Purchase • Secunderabad</span>
-              </div>
-            </div>
-          </div>
-          <div class="pdp-review-card">
-            <div class="review-card-top">
-              <div class="review-stars-gold">★★★★★</div>
-              <span class="review-product-tag">Travel Staple</span>
-            </div>
-            <p class="review-text-quote">"Convenient 100ml flip bottle. Fast drying, completely non-drying on knuckles, and very reasonably priced for the exceptional quality."</p>
-            <div class="reviewer-meta">
-              <div class="reviewer-avatar">S</div>
-              <div class="reviewer-details">
-                <span class="reviewer-name">Sowmya N.</span>
-                <span class="reviewer-status"><span class="check-icon">✓</span> Verified Purchase • Cyberabad</span>
-              </div>
-            </div>
-          </div>
-          <div class="pdp-review-card">
-            <div class="review-card-top">
-              <div class="review-stars-gold">★★★★★</div>
-              <span class="review-product-tag">Exceptional Value</span>
-            </div>
-            <p class="review-text-quote">"Bought a pack of 3 for the family. Much better quality and comfort than commercial pharmacy brands. Pure Aloe and Neem really show."</p>
-            <div class="reviewer-meta">
-              <div class="reviewer-avatar">K</div>
-              <div class="reviewer-details">
-                <span class="reviewer-name">K. Venkat</span>
-                <span class="reviewer-status"><span class="check-icon">✓</span> Verified Purchase • Hyderabad</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
 
       <!-- Slider Controls -->
       <div class="reviews-slider-controls">

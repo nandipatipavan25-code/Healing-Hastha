@@ -4563,52 +4563,6 @@
               </div>
             </div>
           </div>
-            </div>
-          </div>
-          <div class="pdp-review-card">
-            <div class="review-card-top">
-              <div class="review-stars-gold">★★★★★</div>
-              <span class="review-product-tag">Dandruff & Itch Control</span>
-            </div>
-            <p class="review-text-quote">"Cleared my persistent dry dandruff within two weeks of overnight application. The natural herbal aroma is very calming and non-greasy when washed with mild shampoo."</p>
-            <div class="reviewer-meta">
-              <div class="reviewer-avatar">R</div>
-              <div class="reviewer-details">
-                <span class="reviewer-name">Ramesh Chandra K.</span>
-                <span class="reviewer-status"><span class="check-icon">✓</span> Verified Purchase • Secunderabad</span>
-              </div>
-            </div>
-          </div>
-          <div class="pdp-review-card">
-            <div class="review-card-top">
-              <div class="review-stars-gold">★★★★★</div>
-              <span class="review-product-tag">Doctor Recommended</span>
-            </div>
-            <p class="review-text-quote">"As an Ayurvedic practitioner, I routinely recommend Kaidarya Hair Oil for patients with Pitta-aggravated scalp conditions. Dr. Masthan's slow-simmered Kshirapaka formulation is genuinely superior to commercial mineral-oil cosmetics."</p>
-            <div class="reviewer-meta">
-              <div class="reviewer-avatar">D</div>
-              <div class="reviewer-details">
-                <span class="reviewer-name">Dr. S. Radhika, B.A.M.S.</span>
-                <span class="reviewer-status"><span class="check-icon">✓</span> Clinical Practitioner • Warangal</span>
-              </div>
-            </div>
-          </div>
-          <div class="pdp-review-card">
-            <div class="review-card-top">
-              <div class="review-stars-gold">★★★★★</div>
-              <span class="review-product-tag">Lustrous Texture</span>
-            </div>
-            <p class="review-text-quote">"My hair was brittle and dull from daily pollution. This curry leaf oil has given it extraordinary softness, bounce, and shine without needing chemical serums. Will definitely purchase the 3-pack!"</p>
-            <div class="reviewer-meta">
-              <div class="reviewer-avatar">A</div>
-              <div class="reviewer-details">
-                <span class="reviewer-name">Ananya G.</span>
-                <span class="reviewer-status"><span class="check-icon">✓</span> Verified Purchase • Cyberabad</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
 
       <!-- Slider Controls -->
       <div class="reviews-slider-controls">

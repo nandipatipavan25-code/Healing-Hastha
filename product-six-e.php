@@ -4425,52 +4425,6 @@
               </div>
             </div>
           </div>
-            </div>
-          </div>
-          <div class="pdp-review-card">
-            <div class="review-card-top">
-              <div class="review-stars-gold">★★★★★</div>
-              <span class="review-product-tag">Gym & Physical Recovery</span>
-            </div>
-            <p class="review-text-quote">"Great supplement for workouts and daily stamina. My muscle soreness after heavy lifting is much lower and I wake up feeling fresh instead of fatigued."</p>
-            <div class="reviewer-meta">
-              <div class="reviewer-avatar">V</div>
-              <div class="reviewer-details">
-                <span class="reviewer-name">Vikram M.</span>
-                <span class="reviewer-status"><span class="check-icon">✓</span> Verified Purchase • Bengaluru</span>
-              </div>
-            </div>
-          </div>
-          <div class="pdp-review-card">
-            <div class="review-card-top">
-              <div class="review-stars-gold">★★★★★</div>
-              <span class="review-product-tag">Clinical Evaluation</span>
-            </div>
-            <p class="review-text-quote">"As an integrative medical doctor, I appreciate the botanical purity of this formula. The combination of Shuddha Shilajit, Ashwagandha, and Gokshura adheres to authentic classical Rasayana tenets."</p>
-            <div class="reviewer-meta">
-              <div class="reviewer-avatar">D</div>
-              <div class="reviewer-details">
-                <span class="reviewer-name">Dr. P. Sharma, M.D.</span>
-                <span class="reviewer-status"><span class="check-icon">✓</span> Medical Reviewer • Secunderabad</span>
-              </div>
-            </div>
-          </div>
-          <div class="pdp-review-card">
-            <div class="review-card-top">
-              <div class="review-stars-gold">★★★★★</div>
-              <span class="review-product-tag">Post-Viral Recovery</span>
-            </div>
-            <p class="review-text-quote">"Suffered from lingering lethargy and body ache following viral fever. SIX E helped me bounce back to full vigor within two weeks. Safe, gentle on the stomach, and very effective."</p>
-            <div class="reviewer-meta">
-              <div class="reviewer-avatar">A</div>
-              <div class="reviewer-details">
-                <span class="reviewer-name">Anand K.</span>
-                <span class="reviewer-status"><span class="check-icon">✓</span> Verified Purchase • Hyderabad</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
 
       <!-- Slider Controls -->
       <div class="reviews-slider-controls">

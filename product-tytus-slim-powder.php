@@ -4419,52 +4419,6 @@
               </div>
             </div>
           </div>
-            </div>
-          </div>
-          <div class="pdp-review-card">
-            <div class="review-card-top">
-              <div class="review-stars-gold">★★★★★</div>
-              <span class="review-product-tag">Curbed Sugar Cravings</span>
-            </div>
-            <p class="review-text-quote">"Drinking this warm in the morning has killed my 4 PM sweet cravings completely. Combined with 30 minutes of daily walking, I lost 3.5 kg over 6 weeks. Very satisfied!"</p>
-            <div class="reviewer-meta">
-              <div class="reviewer-avatar">S</div>
-              <div class="reviewer-details">
-                <span class="reviewer-name">Suresh V.</span>
-                <span class="reviewer-status"><span class="check-icon">✓</span> Verified Purchase • Vijayawada</span>
-              </div>
-            </div>
-          </div>
-          <div class="pdp-review-card">
-            <div class="review-card-top">
-              <div class="review-stars-gold">★★★★★</div>
-              <span class="review-product-tag">Physician Endorsed</span>
-            </div>
-            <p class="review-text-quote">"Formulated with genuine pharmacological herbs. Vrukshamla and Shunthi rekindle Medo Dhatu Agni safely without draining electrolytes. A very trustworthy preparation."</p>
-            <div class="reviewer-meta">
-              <div class="reviewer-avatar">D</div>
-              <div class="reviewer-details">
-                <span class="reviewer-name">Dr. M. Sridhar, B.A.M.S.</span>
-                <span class="reviewer-status"><span class="check-icon">✓</span> Ayurvedic Physician • Guntur</span>
-              </div>
-            </div>
-          </div>
-          <div class="pdp-review-card">
-            <div class="review-card-top">
-              <div class="review-stars-gold">★★★★★</div>
-              <span class="review-product-tag">Delightful Herbal Taste</span>
-            </div>
-            <p class="review-text-quote">"Pleasant taste with gentle cinnamon and dry ginger warmth. Digestion is totally regular now and morning heaviness is a thing of the past."</p>
-            <div class="reviewer-meta">
-              <div class="reviewer-avatar">P</div>
-              <div class="reviewer-details">
-                <span class="reviewer-name">Pooja R.</span>
-                <span class="reviewer-status"><span class="check-icon">✓</span> Verified Purchase • Secunderabad</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
 
       <!-- Slider Controls -->
       <div class="reviews-slider-controls">
