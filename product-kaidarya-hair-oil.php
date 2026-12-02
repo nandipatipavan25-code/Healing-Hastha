@@ -4134,6 +4134,7 @@
             <p style="font-size:13px; color:#4a453e; margin:0; line-height:1.4;">Shields follicular melanocytes against oxidative free radical stress, preventing premature greying and preserving rich natural color.</p>
           </div>
         </div>
+      </div>
 
       <!-- Tab: Uses -->
       <div class="tab-content-panel" id="tab-uses">
@@ -4172,8 +4173,6 @@
             </li>
           </ul>
         </div>
-      </div>
-
 
         <div style="background: #f8fafc; border-left: 4px solid var(--brand-forest); padding: 18px 24px; border-radius: var(--radius-md); margin-top: 20px;">
           <h4 style="font-size: 16px; font-weight: 800; color: var(--brand-forest); margin-bottom: 6px;">Key Scalp &amp; Hair Indications:</h4>

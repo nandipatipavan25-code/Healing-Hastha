@@ -3934,6 +3934,7 @@
             <p style="font-size:13px; color:#4a453e; margin:0; line-height:1.4;">Forms a delicate, chemical-free lipid shield that protects delicate photosensitive facial skin from environmental oxidation and pollution.</p>
           </div>
         </div>
+      </div>
 
       <!-- Tab: Uses -->
       <div class="tab-content-panel" id="tab-uses">
@@ -3972,8 +3973,6 @@
             </li>
           </ul>
         </div>
-      </div>
-
 
         <div style="background: #f8fafc; border-left: 4px solid var(--brand-forest); padding: 18px 24px; border-radius: var(--radius-md); margin-top: 20px;">
           <h4 style="font-size: 16px; font-weight: 800; color: var(--brand-forest); margin-bottom: 6px;">Key Skin Indications:</h4>
