@@ -4124,6 +4124,7 @@
             <p style="font-size:13px; color:#4a453e; margin:0; line-height:1.4;">True Cinnamon (Dalchini) balances post-meal glucose spikes, controlling mid-day hunger pangs and sugar cravings naturally.</p>
           </div>
         </div>
+      </div>
 
       <!-- Tab: Uses -->
       <div class="tab-content-panel" id="tab-uses">
@@ -4159,8 +4160,6 @@
           </ul>
         </div>
         <div style="background: #fffbeb; border-left: 4px solid #f59e0b; padding: 14px 18px; border-radius: 8px; font-size: 13.5px; color: #92400e; font-style: italic; margin-top: 20px;">Not a standalone weight-loss solution.</div>
-      </div>
-
 
         <div style="background: #f8fafc; border-left: 4px solid var(--brand-forest); padding: 18px 24px; border-radius: var(--radius-md); margin-top: 20px;">
           <h4 style="font-size: 16px; font-weight: 800; color: var(--brand-forest); margin-bottom: 6px;">Key Digestive &amp; Metabolic Indications:</h4>
