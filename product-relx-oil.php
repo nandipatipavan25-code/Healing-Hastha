@@ -3926,7 +3926,7 @@
               </a>
 
               <!-- Buy on Flipkart -->
-              <a href="https://www.flipkart.com/search?q=Healing+Hastha+RELX+Oil+Roll+On" target="_blank" rel="noopener" class="btn-partner-buy flipkart" title="Buy on Flipkart">
+              <a href="https://www.flipkart.com/healing-hastha-health-pvt-ltd-relx-oil-roll/p/itmb4f0daa904cda?pid=AYDHTHRQKGYUCGW3" target="_blank" rel="noopener noreferrer" class="btn-partner-buy flipkart" title="Buy on Flipkart">
                 <div class="partner-buy-top">
                   <span class="buy-on-label">Buy on</span>
                   <img src="flipkart_logo.svg" alt="Flipkart" class="partner-buy-logo flipkart-logo">

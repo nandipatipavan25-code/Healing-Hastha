@@ -3919,7 +3919,7 @@
             </div>
             <div class="partner-priority-grid">
               <!-- Buy on Flipkart -->
-              <a href="https://www.flipkart.com/search?q=Healing+Hastha+Sleep+8+Pain+Relief+Balm" target="_blank" rel="noopener" class="btn-partner-buy flipkart" title="Buy on Flipkart">
+              <a href="https://www.flipkart.com/healing-hastha-health-pvt-ltd-sleep-8-pain-relief-balm/p/itm9248e71c1e609?pid=AYDHTGSE73ZDRVVK" target="_blank" rel="noopener noreferrer" class="btn-partner-buy flipkart" title="Buy on Flipkart">
                 <div class="partner-buy-top">
                   <span class="buy-on-label">Buy on</span>
                   <img src="flipkart_logo.svg" alt="Flipkart" class="partner-buy-logo flipkart-logo">

@@ -1872,7 +1872,7 @@
                     <img src="Amazon_logo.svg" alt="Amazon" class="chip-logo amazon-chip-logo">
                     <span class="chip-brand-name">Amazon</span>
                   </a>
-                  <a href="https://www.flipkart.com/search?q=Healing+Hastha+RELX+Oil+Roll+On" target="_blank" rel="noopener noreferrer" class="btn-retailer-chip flipkart" title="Buy on Flipkart" aria-label="Buy on Flipkart">
+                  <a href="https://www.flipkart.com/healing-hastha-health-pvt-ltd-relx-oil-roll/p/itmb4f0daa904cda?pid=AYDHTHRQKGYUCGW3" target="_blank" rel="noopener noreferrer" class="btn-retailer-chip flipkart" title="Buy on Flipkart" aria-label="Buy on Flipkart">
                     <img src="flipkart_logo.svg" alt="Flipkart" class="chip-logo flipkart-chip-logo">
                     <span class="chip-brand-name">Flipkart</span>
                   </a>
@@ -1940,7 +1940,7 @@
                     <img src="medplus_logo.jpg" alt="MedPlus Mart" class="chip-logo medplus-chip-logo">
                     <span class="chip-brand-name">MedPlus</span>
                   </a>
-                  <a href="https://www.flipkart.com/search?q=Healing+Hastha+Sleep+8+Pain+Relief+Balm" target="_blank" rel="noopener noreferrer" class="btn-retailer-chip flipkart" title="Buy on Flipkart" aria-label="Buy on Flipkart">
+                  <a href="https://www.flipkart.com/healing-hastha-health-pvt-ltd-sleep-8-pain-relief-balm/p/itm9248e71c1e609?pid=AYDHTGSE73ZDRVVK" target="_blank" rel="noopener noreferrer" class="btn-retailer-chip flipkart" title="Buy on Flipkart" aria-label="Buy on Flipkart">
                     <img src="flipkart_logo.svg" alt="Flipkart" class="chip-logo flipkart-chip-logo">
                     <span class="chip-brand-name">Flipkart</span>
                   </a>
@@ -2548,7 +2548,7 @@
             desc: "Order online with pan-India doorstep delivery",
             btnText: "Buy on Flipkart →",
             btnClass: "partner",
-            url: "https://www.flipkart.com/search?q=Healing+Hastha+RELX+Oil+Roll+On"
+            url: "https://www.flipkart.com/healing-hastha-health-pvt-ltd-relx-oil-roll/p/itmb4f0daa904cda?pid=AYDHTHRQKGYUCGW3"
           }
         ]
       },
@@ -2591,7 +2591,7 @@
             desc: "Order online with pan-India doorstep delivery",
             btnText: "Buy on Flipkart →",
             btnClass: "partner",
-            url: "https://www.flipkart.com/search?q=Healing+Hastha+Sleep+8+Pain+Relief+Balm"
+            url: "https://www.flipkart.com/healing-hastha-health-pvt-ltd-sleep-8-pain-relief-balm/p/itm9248e71c1e609?pid=AYDHTGSE73ZDRVVK"
           }
         ]
       }
