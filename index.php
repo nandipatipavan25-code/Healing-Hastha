@@ -4064,7 +4064,6 @@
         <span id="cartSubtotal" style="font-weight:700; color:var(--brand-forest);">₹0</span>
       </div>
       <a href="checkout.php" class="btn-checkout-direct">Proceed to Secure Checkout →</a>
-      <button type="button" class="btn-continue-shopping" onclick="closeCart()" style="background:none; border:none; cursor:pointer; width:100%; text-align:center; padding:8px 0; color:var(--text-muted); font-size:13.5px; font-weight:600;">← Continue Exploring Remedies</button>
     </div>
   </aside>
 
