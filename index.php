@@ -126,12 +126,12 @@
 
     /* Left Content Responsiveness */
     .hero__title {
-      font-size: clamp(34px, 3.8vw, 56px) !important;
+      font-size: clamp(34px, 4.1vw, 52px) !important;
       line-height: 1.15 !important;
       margin-bottom: 1rem !important;
     }
     .hero__description {
-      font-size: clamp(14px, 1.25vw, 16.5px) !important;
+      font-size: 15px !important;
       line-height: 1.55 !important;
       margin-bottom: 1.25rem !important;
     }
