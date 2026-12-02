@@ -1040,7 +1040,7 @@
       border: none;
       font-family: var(--font-sans);
       font-size: 16px;
-      font-weight: 700;
+      font-weight: 400;
       color: var(--text-muted);
       padding: 12px 18px;
       cursor: pointer;
