@@ -455,11 +455,6 @@
         <span>Continue with Google</span>
       </button>
 
-      <!-- WhatsApp OTP -->
-      <button type="button" class="btn-whatsapp-otp" onclick="handleOtpLogin()">
-        <span>💬 Log in via WhatsApp OTP</span>
-      </button>
-
       <!-- Switch to Sign Up -->
       <div class="auth-footer">
         New to Healing Hastha? <a href="signup.php">Create Account</a>
