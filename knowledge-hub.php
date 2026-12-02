@@ -1040,11 +1040,20 @@
     /* Smooth Section Scroll Reveal Effect */
     .hh-reveal-ready .hh-scroll-reveal {
       opacity: 0;
-      transform: translateY(26px);
-      transition: opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1), transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+      transform: translateY(36px) scale(0.985);
+      transition: opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1), transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
       will-change: opacity, transform;
     }
     .hh-reveal-ready .hh-scroll-reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+    .hh-reveal-ready .hh-scroll-reveal .hh-stagger-item {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .hh-reveal-ready .hh-scroll-reveal.is-visible .hh-stagger-item {
       opacity: 1;
       transform: translateY(0);
     }
@@ -2132,12 +2141,22 @@
           return !skipClasses.some(cls => sec.classList.contains(cls));
         });
 
+        // Stagger child cards inside revealed sections
+        const staggerSelectors = '.product-card, .home-knowledge__card, .home-products__trust-card, .faq-card, .faq-item, .knowledge-hub-page__article-col, .our-story-page__promise-card, .our-story-page__philosophy-item, .order-card, .contact-info-card';
+        targets.forEach(sec => {
+          const items = sec.querySelectorAll(staggerSelectors);
+          items.forEach((item, i) => {
+            item.classList.add('hh-stagger-item');
+            item.style.transitionDelay = Math.min(i * 75, 375) + 'ms';
+          });
+        });
+
         targets.forEach(sec => sec.classList.add('hh-scroll-reveal'));
         document.documentElement.classList.add('hh-reveal-ready');
 
         const revealIfVisible = (el) => {
           const rect = el.getBoundingClientRect();
-          if (rect.top < window.innerHeight * 0.94) {
+          if (rect.top < window.innerHeight * 0.90) {
             el.classList.add('is-visible');
             return true;
           }
@@ -2160,7 +2179,7 @@
                 obs.unobserve(entry.target);
               }
             });
-          }, { threshold: 0.05, rootMargin: '0px 0px -20px 0px' });
+          }, { threshold: 0.06, rootMargin: '0px 0px -60px 0px' });
 
           targets.forEach(sec => {
             if (!revealIfVisible(sec)) {
