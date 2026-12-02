@@ -3974,42 +3974,6 @@
             </div>
           </div>
 
-          <!-- Priority "Buy on" Retail Partners (Top Priority) -->
-          <div class="pdp-partner-priority-box">
-            <div class="partner-priority-header">
-              <span class="partner-priority-title">Buy on Trusted Stores &amp; Online:</span>
-              <span class="partner-priority-badge">📍 Hyderabad Stores &amp; Pan-India</span>
-            </div>
-            <div class="partner-priority-grid">
-              <!-- Buy on Amazon -->
-              <a href="https://www.amazon.in/dp/B0HMWXMLBF" target="_blank" rel="noopener" class="btn-partner-buy amazon" title="Buy on Amazon India">
-                <div class="partner-buy-top">
-                  <span class="buy-on-label">Buy on</span>
-                  <img src="Amazon_logo.svg" alt="Amazon India" class="partner-buy-logo amazon-logo">
-                </div>
-                <div class="partner-delivery-note">Pan-India Fast Delivery</div>
-              </a>
-
-              <!-- Buy on MedPlus -->
-              <a href="https://www.medplusmart.com" target="_blank" rel="noopener" class="btn-partner-buy medplus" title="Buy on MedPlus Mart">
-                <div class="partner-buy-top">
-                  <span class="buy-on-label">Buy on</span>
-                  <img src="medplus_logo.jpg" alt="MedPlus Mart" class="partner-buy-logo medplus-logo">
-                </div>
-                <div class="partner-delivery-note">Available in Hyderabad Only</div>
-              </a>
-
-              <!-- Buy on Apollo -->
-              <a href="https://www.apollopharmacy.in" target="_blank" rel="noopener" class="btn-partner-buy apollo" title="Buy on Apollo Pharmacy">
-                <div class="partner-buy-top">
-                  <span class="buy-on-label">Buy on</span>
-                  <img src="apollo_pharmacy_logo.png" alt="Apollo Pharmacy" class="partner-buy-logo apollo-logo">
-                </div>
-                <div class="partner-delivery-note">Available in Hyderabad Only</div>
-              </a>
-            </div>
-          </div>
-
           <!-- Direct Add to Cart Action -->
           <div class="pdp-direct-actions">
             <div class="qty-picker">

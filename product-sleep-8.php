@@ -619,7 +619,7 @@
 
     .partner-priority-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
       gap: 10px;
     }
 
@@ -687,6 +687,11 @@
       max-width: 42px;
     }
 
+    .partner-buy-logo.flipkart-logo {
+      height: 21px;
+      max-width: 84px;
+    }
+
     .apollo-name-tag {
       font-size: 13px;
       font-weight: 800;
@@ -724,6 +729,14 @@
     .btn-partner-buy.apollo:hover {
       border-color: #027668;
       box-shadow: 0 6px 16px rgba(2, 118, 104, 0.16);
+    }
+
+    .btn-partner-buy.flipkart {
+      border-color: #bfdbfe;
+    }
+    .btn-partner-buy.flipkart:hover {
+      border-color: #2874f0;
+      box-shadow: 0 6px 16px rgba(40, 116, 240, 0.16);
     }
 
     /* Secondary direct dispensary order wrap */
@@ -3905,11 +3918,11 @@
               <span class="partner-priority-badge">📍 Hyderabad Stores &amp; Pan-India</span>
             </div>
             <div class="partner-priority-grid">
-              <!-- Buy on Amazon -->
-              <a href="https://www.amazon.in/dp/B0HL592Z79" target="_blank" rel="noopener" class="btn-partner-buy amazon" title="Buy on Amazon India">
+              <!-- Buy on Flipkart -->
+              <a href="https://www.flipkart.com/search?q=Healing+Hastha+Sleep+8+Pain+Relief+Balm" target="_blank" rel="noopener" class="btn-partner-buy flipkart" title="Buy on Flipkart">
                 <div class="partner-buy-top">
                   <span class="buy-on-label">Buy on</span>
-                  <img src="Amazon_logo.svg" alt="Amazon India" class="partner-buy-logo amazon-logo">
+                  <img src="flipkart_logo.svg" alt="Flipkart" class="partner-buy-logo flipkart-logo">
                 </div>
                 <div class="partner-delivery-note">Pan-India Fast Delivery</div>
               </a>
