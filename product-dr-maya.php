@@ -771,9 +771,9 @@
 
     .btn-pdp-buynow-direct {
       width: 100%;
-      background: #ffffff;
-      color: #1b4d3e;
-      border: 1.5px solid #1b4d3e;
+      background: transparent;
+      color: #334155;
+      border: none;
       padding: 11px 16px;
       border-radius: 8px;
       font-size: 13.5px;
@@ -789,9 +789,9 @@
     }
 
     .btn-pdp-buynow-direct:hover {
-      background: #f0fdf4;
-      color: #153c30;
-      border-color: #153c30;
+      background: transparent;
+      color: #1b4d3e;
+      text-decoration: underline;
     }
 
     .partner-card-icon {
@@ -3026,7 +3026,7 @@
       align-items: center;
       gap: 8px;
       background: #ffffff;
-      border: 1.5px solid #1b4d3e;
+      border: 1px solid transparent;
       color: #1b4d3e;
       padding: 12px 24px;
       border-radius: 30px;

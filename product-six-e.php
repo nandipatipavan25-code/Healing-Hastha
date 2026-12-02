@@ -2921,7 +2921,7 @@
       align-items: center;
       gap: 8px;
       background: #ffffff;
-      border: 1.5px solid #1b4d3e;
+      border: 1px solid transparent;
       color: #1b4d3e;
       padding: 12px 24px;
       border-radius: 30px;
