@@ -2076,6 +2076,7 @@
             <div class="price-row">
               <span class="current-price">₹499</span>
               <span class="taxes-note">60 Caps</span>
+              <span style="margin-left:auto; font-size:11.5px; font-weight:700; color:#dc2626; background:#fee2e2; padding:2px 9px; border-radius:999px;">Out of Stock</span>
             </div>
             <div class="card-actions-hub">
               <div class="card-action-buttons">
@@ -2083,9 +2084,8 @@
                   <span>View Product</span>
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
                 </a>
-                <button type="button" class="btn-add-cart-primary" onclick="addToCart(1009, 'SIX E', 499, 'https://healinghastha.com/wp-content/uploads/2021/03/Six_E_Img-2-1024x1024.jpg')">
-                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
-                  <span>Add to Cart</span>
+                <button type="button" class="btn-add-cart-primary" disabled style="background:#94a3b8; border-color:#94a3b8; cursor:not-allowed; opacity:0.8;">
+                  <span>Out of Stock</span>
                 </button>
               </div>
             </div>
@@ -2122,6 +2122,7 @@
             <div class="price-row">
               <span class="current-price">₹4999</span>
               <span class="taxes-note">30ml Dropper</span>
+              <span style="margin-left:auto; font-size:11.5px; font-weight:700; color:#dc2626; background:#fee2e2; padding:2px 9px; border-radius:999px;">Out of Stock</span>
             </div>
             <div class="card-actions-hub">
               <div class="card-action-buttons">
@@ -2129,9 +2130,8 @@
                   <span>View Product</span>
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
                 </a>
-                <button type="button" class="btn-add-cart-primary" onclick="addToCart(737, 'Ekhamukhi Oil', 4999, 'https://healinghastha.com/wp-content/uploads/2021/03/WhatsApp-Image-2025-06-06-at-17.06.56_4d0cbf66-1024x1024.jpg')">
-                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
-                  <span>Add to Cart</span>
+                <button type="button" class="btn-add-cart-primary" disabled style="background:#94a3b8; border-color:#94a3b8; cursor:not-allowed; opacity:0.8;">
+                  <span>Out of Stock</span>
                 </button>
               </div>
             </div>
@@ -2167,6 +2167,7 @@
             <div class="price-row">
               <span class="current-price">₹50</span>
               <span class="taxes-note">100ml</span>
+              <span style="margin-left:auto; font-size:11.5px; font-weight:700; color:#dc2626; background:#fee2e2; padding:2px 9px; border-radius:999px;">Out of Stock</span>
             </div>
             <div class="card-actions-hub">
               <div class="card-action-buttons">
@@ -2174,9 +2175,8 @@
                   <span>View Product</span>
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
                 </a>
-                <button type="button" class="btn-add-cart-primary" onclick="addToCart(1107, 'U Clean – Herbal Sanitizer', 50, 'https://healinghastha.com/wp-content/uploads/2021/04/WhatsApp-Image-2025-06-06-at-17.17.23_171c8683-1024x1024.jpg')">
-                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
-                  <span>Add to Cart</span>
+                <button type="button" class="btn-add-cart-primary" disabled style="background:#94a3b8; border-color:#94a3b8; cursor:not-allowed; opacity:0.8;">
+                  <span>Out of Stock</span>
                 </button>
               </div>
             </div>

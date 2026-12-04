@@ -401,8 +401,8 @@
       margin-left: auto;
       font-size: 12px;
       font-weight: 700;
-      color: #10b981;
-      background: #d1fae5;
+      color: #dc2626;
+      background: #fee2e2;
       padding: 3px 10px;
       border-radius: var(--radius-full);
     }
@@ -3921,7 +3921,7 @@
             <div class="pdp-rating-stars" style="color: #e27d60; font-size: 16px;">★★★★★</div>
             <span class="pdp-rating-val" style="margin-left: 6px; font-weight: 700;">4.9</span>
             <a href="#pdp-reviews-section" style="margin-left: 8px; font-size: 13px; color: #1b4d3e; text-decoration: underline; font-weight: 600;">(82+ verified customer reviews)</a>
-            <span class="pdp-stock-status" style="margin-left: auto;">In Stock</span>
+            <span class="pdp-stock-status" style="margin-left: auto;">Out of Stock</span>
           </div>
 
           <div class="pdp-price-box">
@@ -3970,20 +3970,19 @@
 
           <!-- Direct Add to Cart Action -->
           <div class="pdp-direct-actions">
-            <div class="qty-picker">
-              <button type="button" class="qty-btn" onclick="adjustQty(-1)">&minus;</button>
+            <div class="qty-picker" style="opacity:0.5; pointer-events:none;">
+              <button type="button" class="qty-btn" disabled>&minus;</button>
               <input type="text" class="qty-input" id="pdpQtyInput" value="1" readonly>
-              <button type="button" class="qty-btn" onclick="adjustQty(1)">&plus;</button>
+              <button type="button" class="qty-btn" disabled>&plus;</button>
             </div>
-            <button type="button" class="btn-add-pdp-cart" onclick="addPdpToCart()">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
-              Add to Basket (Direct ₹<span id="btnPriceDisplay">499</span>)
+            <button type="button" class="btn-add-pdp-cart" disabled style="background:#94a3b8; border-color:#94a3b8; cursor:not-allowed; opacity:0.8; transform:none; box-shadow:none;">
+              Out of Stock (₹<span id="btnPriceDisplay">499</span>)
             </button>
           </div>
 
-          <a href="checkout.php" class="btn-pdp-buynow">
-            ⚡ Buy Now — Cash on Delivery / UPI Available
-          </a>
+          <div class="btn-pdp-buynow" style="color:#dc2626; cursor:default; text-decoration:none; pointer-events:none;">
+            Currently Out of Stock — Restocking Soon
+          </div>
 
           <!-- Doctor / Founder Clinical Authority Card -->
           <div class="pdp-founder-mini-badge" style="background:#ffffff; border:1px solid #e2e8f0; border-radius:12px; padding:14px 18px; margin:18px 0; box-shadow:0 3px 12px rgba(27,77,62,0.05); text-align:left;">
@@ -4368,8 +4367,8 @@
       <span class="sticky-price">₹499</span>
     </div>
     <div class="sticky-actions-row">
-      <button type="button" class="btn-sticky-cart" onclick="addPdpToCart()" style="flex:1;">
-        Add to Basket
+      <button type="button" class="btn-sticky-cart" disabled style="flex:1; background:#94a3b8; cursor:not-allowed; opacity:0.85;">
+        Out of Stock
       </button>
     </div>
   </div>
