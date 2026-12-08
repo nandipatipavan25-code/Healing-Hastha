@@ -3834,8 +3834,6 @@ h1, h2, h3, .font-serif, .pdp-product-title, .pdp-faq-header h2, .pdp-cta-banner
         <span>All Products</span>
       </a>
       <div style="display:flex; align-items:center; gap:6px;">
-        <a href="index.php">Home</a> &rsaquo;
-        <a href="our-products.php">Herbal Products</a> &rsaquo;
         <span class="curr">Relx Oil</span>
       </div>
     </div>
