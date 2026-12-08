@@ -14,14 +14,14 @@
   <meta name="description" content="Exclusive chemical-free Ayurvedic serum-based facial oil infused with 24-carat pure gold flakes, almond milk, coconut milk & wheat germ oil for skin luminance, anti-tanning & youthful radiance.">
   <link rel="canonical" href="https://healinghastha.com/product/ekhamukhi-oil/">
 
-  <!-- Fonts: Montserrat (modern UI) & Playfair Display (classical Ayurvedic heritage) -->
+  <!-- Fonts: Montserrat (modern UI) & DM Serif Text (classical Ayurvedic heritage) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,400;1,600;1,700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=DM+Serif+Text:ital@0;1&display=swap" rel="stylesheet">
 
   <style>
     :root {
@@ -56,9 +56,9 @@
       --shadow-md: 0 8px 24px rgba(35, 32, 29, 0.08);
       --shadow-lg: 0 16px 36px rgba(35, 32, 29, 0.12);
       
-      --font-display: 'Playfair Display', Georgia, serif;
-      --font-serif: 'Playfair Display', Georgia, serif;
-      --font-heading: 'Playfair Display', Georgia, serif;
+      --font-display: 'DM Serif Text', Georgia, serif;
+      --font-serif: 'DM Serif Text', Georgia, serif;
+      --font-heading: 'DM Serif Text', Georgia, serif;
       --font-body: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
       --font-sans: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
     }
@@ -3119,7 +3119,7 @@
       margin-bottom: 10px;
     }
     .pdp-faq-header h2 {
-      font-family: var(--font-heading, 'Playfair Display', Georgia, serif);
+      font-family: var(--font-heading, 'DM Serif Text', Georgia, serif);
       font-size: clamp(24px, 3vw, 32px);
       color: var(--brand-forest, #1b4d3e);
       margin: 0 0 10px 0;
@@ -3230,7 +3230,7 @@
       margin-bottom: 14px;
     }
     .pdp-cta-banner h2 {
-      font-family: var(--font-heading, 'Playfair Display', Georgia, serif);
+      font-family: var(--font-heading, 'DM Serif Text', Georgia, serif);
       font-size: clamp(26px, 3.4vw, 36px);
       font-weight: 700;
       color: #ffffff !important;
@@ -3950,7 +3950,7 @@
 
       <!-- Tab: Uses -->
       <div class="tab-content-panel" id="tab-uses">
-        <h3 style="font-family: var(--font-heading, 'Playfair Display', serif); font-size: 24px; color: var(--brand-forest, #1b4d3e); margin-bottom: 8px;">Recommended Uses &amp; Daily Applications</h3>
+        <h3 style="font-family: var(--font-heading, 'DM Serif Text', serif); font-size: 24px; color: var(--brand-forest, #1b4d3e); margin-bottom: 8px;">Recommended Uses &amp; Daily Applications</h3>
         <p style="font-size: 15px; color: var(--text-body, #334155); margin-bottom: 22px; line-height: 1.6;">
           Authentic Ayurvedic uses and everyday self-care applications formulated under the clinical guidance of Dr. B. Masthan Yadav (30+ years clinical experience):
         </p>

@@ -60,7 +60,7 @@
     transform: translateY(-2px) !important;
   }
   .site-footer__heading {
-    font-family: 'Playfair Display', serif !important;
+    font-family: 'DM Serif Text', serif !important;
     font-size: 17px !important;
     font-weight: 700 !important;
     color: #ffffff !important;
