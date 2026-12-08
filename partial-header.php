@@ -251,6 +251,19 @@ $active_nav = $active_nav ?? '';
     color: #ffffff !important;
   }
 
+  .mobile-nav-icon {
+    width: 20px !important;
+    height: 20px !important;
+    flex-shrink: 0 !important;
+    color: #1b4d3e !important;
+    stroke: currentColor !important;
+    transition: color 0.2s ease !important;
+  }
+
+  .mobile-nav-item.active .mobile-nav-icon {
+    color: #ffffff !important;
+  }
+
   @media (max-width: 1024px) {
     .header__nav-desktop {
       display: none !important;
@@ -346,14 +359,38 @@ $active_nav = $active_nav ?? '';
     <button type="button" class="mobile-nav-close" onclick="closeMobileNav()" aria-label="Close Navigation" style="background:none; border:none; font-size:28px; cursor:pointer;">&times;</button>
   </div>
   <nav class="mobile-nav-links">
-    <a href="index.php" class="mobile-nav-item<?php echo $active_nav === 'home' ? ' active' : ''; ?>">🏠 Home</a>
-    <a href="our-products.php" class="mobile-nav-item<?php echo $active_nav === 'products' ? ' active' : ''; ?>">🌿 Our Herbal Products</a>
-    <a href="our-story.php" class="mobile-nav-item<?php echo $active_nav === 'story' ? ' active' : ''; ?>">🩺 Our Story (Dr. Masthan)</a>
-    <a href="knowledge-hub.php" class="mobile-nav-item<?php echo $active_nav === 'knowledge' ? ' active' : ''; ?>">📖 Knowledge Hub</a>
-    <a href="orders.php" class="mobile-nav-item<?php echo $active_nav === 'orders' ? ' active' : ''; ?>">📦 My Orders</a>
-    <a href="contact-us.php" class="mobile-nav-item<?php echo $active_nav === 'contact' ? ' active' : ''; ?>">📞 Contact Us</a>
-    <a href="signup.php" class="mobile-nav-item<?php echo $active_nav === 'signup' ? ' active' : ''; ?>">✨ Sign Up</a>
-    <a href="login.php" class="mobile-nav-item" id="mobileAccountLink">👤 Sign In / Register</a>
+    <a href="index.php" class="mobile-nav-item<?php echo $active_nav === 'home' ? ' active' : ''; ?>">
+      <svg class="mobile-nav-icon" viewBox="0 0 24 24" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h4v-6h4v6h4a1 1 0 0 0 1-1V9.5"/></svg>
+      <span>Home</span>
+    </a>
+    <a href="our-products.php" class="mobile-nav-item<?php echo $active_nav === 'products' ? ' active' : ''; ?>">
+      <svg class="mobile-nav-icon" viewBox="0 0 24 24" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
+      <span>Our Herbal Products</span>
+    </a>
+    <a href="our-story.php" class="mobile-nav-item<?php echo $active_nav === 'story' ? ' active' : ''; ?>">
+      <svg class="mobile-nav-icon" viewBox="0 0 24 24" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6V4a2 2 0 0 0-2-2h-1a.2.2 0 1 0 .3.3"/><path d="M8 15v1a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6v-4"/><circle cx="20" cy="10" r="2"/></svg>
+      <span>Our Story (Dr. Masthan)</span>
+    </a>
+    <a href="knowledge-hub.php" class="mobile-nav-item<?php echo $active_nav === 'knowledge' ? ' active' : ''; ?>">
+      <svg class="mobile-nav-icon" viewBox="0 0 24 24" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+      <span>Knowledge Hub</span>
+    </a>
+    <a href="orders.php" class="mobile-nav-item<?php echo $active_nav === 'orders' ? ' active' : ''; ?>">
+      <svg class="mobile-nav-icon" viewBox="0 0 24 24" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg>
+      <span>My Orders</span>
+    </a>
+    <a href="contact-us.php" class="mobile-nav-item<?php echo $active_nav === 'contact' ? ' active' : ''; ?>">
+      <svg class="mobile-nav-icon" viewBox="0 0 24 24" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      <span>Contact Us</span>
+    </a>
+    <a href="signup.php" class="mobile-nav-item<?php echo $active_nav === 'signup' ? ' active' : ''; ?>">
+      <svg class="mobile-nav-icon" viewBox="0 0 24 24" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><line x1="19" y1="8" x2="19" y2="14"/><line x1="22" y1="11" x2="16" y2="11"/></svg>
+      <span>Sign Up</span>
+    </a>
+    <a href="login.php" class="mobile-nav-item" id="mobileAccountLink">
+      <svg class="mobile-nav-icon" viewBox="0 0 24 24" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+      <span>Sign In / Register</span>
+    </a>
   </nav>
 </aside>
 
