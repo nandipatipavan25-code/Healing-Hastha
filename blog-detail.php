@@ -48,7 +48,7 @@ $base_href = str_starts_with($req_uri_path, '/healing-hastha/') ? '/healing-hast
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=DM+Serif+Text:ital@0;1&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
   <script src="https://unpkg.com/lucide@latest"></script>
   <link rel="stylesheet" href="live-style.css">
@@ -63,7 +63,7 @@ $base_href = str_starts_with($req_uri_path, '/healing-hastha/') ? '/healing-hast
       --text-main: #1f2937;
       --text-muted: #64748b;
       --border-subtle: #e2e8f0;
-      --font-heading: 'DM Serif Text', serif;
+      --font-heading: 'Times New Roman', serif;
       --font-body: 'Montserrat', sans-serif;
     }
 
@@ -559,7 +559,7 @@ $base_href = str_starts_with($req_uri_path, '/healing-hastha/') ? '/healing-hast
 <style id="dm-serif-spacing-fix">
 h1, h2, h3, .font-serif, .pdp-product-title, .pdp-faq-header h2, .pdp-cta-banner h2, .tab-content-panel h3, .related-section-header h2, .pdp-reviews-header h2, .founder__title, .home-knowledge__title, .home-testimonials__title {
   font-weight: 400 !important;
-  letter-spacing: 0.03em !important;
+  letter-spacing: 0.01em !important;
 }
 </style>
 </head>

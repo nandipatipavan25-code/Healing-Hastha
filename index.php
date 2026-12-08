@@ -19,7 +19,7 @@
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=DM+Serif+Text:ital@0;1&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
   <!-- Bootstrap 5 Grid Utilities & Live Theme CSS -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
@@ -195,7 +195,7 @@
       font-weight: 400 !important;
       font-size: clamp(24px, 3.2vw, 36px) !important;
       line-height: 1.25 !important;
-      font-family: var(--font-display, 'DM Serif Text', serif) !important;
+      font-family: var(--font-display, 'Times New Roman', serif) !important;
     }
     .founder__bio-lead {
       font-size: 17.5px !important;
@@ -791,7 +791,7 @@
     }
     .cart-drawer-header h3 {
       color: #ffffff !important;
-      font-family: var(--font-display, 'DM Serif Text', serif) !important;
+      font-family: var(--font-display, 'Times New Roman', serif) !important;
       font-size: 20px !important;
       font-weight: 600 !important;
       margin: 0 !important;
@@ -1125,7 +1125,7 @@
     }
 
     .founder-content-wrap h3 {
-      font-family: var(--font-heading, 'DM Serif Text', serif);
+      font-family: var(--font-heading, 'Times New Roman', serif);
       letter-spacing: -0.01em;
       font-size: 24px;
       font-weight: 600;
@@ -1278,7 +1278,7 @@
       margin: 0 auto 36px auto;
     }
     .faq-header h2 {
-      font-family: var(--font-heading, 'DM Serif Text', serif);
+      font-family: var(--font-heading, 'Times New Roman', serif);
       font-size: clamp(26px, 3.2vw, 36px);
       color: var(--brand-forest, #1b4d3e);
       margin-bottom: 10px;
@@ -1318,7 +1318,7 @@
       transform: none;
     }
     .faq-card h4 {
-      font-family: var(--font-heading, 'DM Serif Text', serif);
+      font-family: var(--font-heading, 'Times New Roman', serif);
       font-size: 18px !important;
       font-weight: 600;
       color: var(--brand-forest, #1b4d3e);
@@ -1969,7 +1969,7 @@
 <style id="dm-serif-spacing-fix">
 h1, h2, h3, .font-serif, .pdp-product-title, .pdp-faq-header h2, .pdp-cta-banner h2, .tab-content-panel h3, .related-section-header h2, .pdp-reviews-header h2, .founder__title, .home-knowledge__title, .home-testimonials__title {
   font-weight: 400 !important;
-  letter-spacing: 0.03em !important;
+  letter-spacing: 0.01em !important;
 }
 </style>
 </head>
@@ -2536,7 +2536,7 @@ h1, h2, h3, .font-serif, .pdp-product-title, .pdp-faq-header h2, .pdp-cta-banner
       <div class="omnichannel-trust-ribbon">
         <div class="trust-ribbon-text">
           <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin-bottom:8px;">
-            <h3 style="margin:0; font-family:var(--font-display, 'DM Serif Text', serif); font-size:18px; font-weight: 600; color:var(--brand-forest, #1b4d3e); display:flex; align-items:center; gap:8px;">
+            <h3 style="margin:0; font-family:var(--font-display, 'Times New Roman', serif); font-size:18px; font-weight: 600; color:var(--brand-forest, #1b4d3e); display:flex; align-items:center; gap:8px;">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--brand-terracotta, #E27D60)" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
               Available at Leading Pharmacy &amp; Online Platforms
             </h3>
@@ -4061,7 +4061,7 @@ h1, h2, h3, .font-serif, .pdp-product-title, .pdp-faq-header h2, .pdp-cta-banner
   <div class="cart-drawer-overlay" id="cartDrawerOverlay" onclick="closeCart()"></div>
   <aside class="cart-drawer" id="cartDrawer" aria-label="Remedies Shopping Basket">
     <div class="cart-drawer-header">
-      <h3 style="margin:0; font-family:var(--font-display, 'DM Serif Text', serif); font-size:20px; font-weight: 600;">Your Remedies Basket</h3>
+      <h3 style="margin:0; font-family:var(--font-display, 'Times New Roman', serif); font-size:20px; font-weight: 600;">Your Remedies Basket</h3>
       <button type="button" class="cart-drawer-close" onclick="closeCart()" aria-label="Close basket">&times;</button>
     </div>
     <div class="cart-free-shipping-bar" id="cartFreeShippingBar">

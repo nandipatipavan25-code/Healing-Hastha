@@ -14,14 +14,14 @@
   <meta name="description" content="Fast-penetrating Ayurvedic oil for chronic arthritis knee aches, joint stiffness, backache, neck rigidity & athletic muscle soreness. Order direct online or purchase via authorized pharmacy partners.">
   <link rel="canonical" href="https://healinghastha.com/product/dr-maya-pain-relief-oil/">
 
-  <!-- Fonts: Montserrat (modern UI) & DM Serif Text (classical Ayurvedic heritage) -->
+  <!-- Fonts: Montserrat (modern UI) & Times New Roman (classical Ayurvedic heritage) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=DM+Serif+Text:ital@0;1&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
   <style>
     :root {
@@ -56,9 +56,9 @@
       --shadow-md: 0 8px 24px rgba(35, 32, 29, 0.08);
       --shadow-lg: 0 16px 36px rgba(35, 32, 29, 0.12);
       
-      --font-display: 'DM Serif Text', Georgia, serif;
-      --font-serif: 'DM Serif Text', Georgia, serif;
-      --font-heading: 'DM Serif Text', Georgia, serif;
+      --font-display: 'Times New Roman', Georgia, serif;
+      --font-serif: 'Times New Roman', Georgia, serif;
+      --font-heading: 'Times New Roman', Georgia, serif;
       --font-body: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
       --font-sans: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
     }
@@ -3198,7 +3198,7 @@
       margin-bottom: 10px;
     }
     .pdp-faq-header h2 {
-      font-family: var(--font-heading, 'DM Serif Text', Georgia, serif);
+      font-family: var(--font-heading, 'Times New Roman', Georgia, serif);
       font-size: clamp(24px, 3vw, 32px);
       color: var(--brand-forest, #1b4d3e);
       margin: 0 0 10px 0;
@@ -3309,7 +3309,7 @@
       margin-bottom: 14px;
     }
     .pdp-cta-banner h2 {
-      font-family: var(--font-heading, 'DM Serif Text', Georgia, serif);
+      font-family: var(--font-heading, 'Times New Roman', Georgia, serif);
       font-size: clamp(26px, 3.4vw, 36px);
       font-weight: 600;
       color: #ffffff !important;
@@ -3805,7 +3805,7 @@
 <style id="dm-serif-spacing-fix">
 h1, h2, h3, .font-serif, .pdp-product-title, .pdp-faq-header h2, .pdp-cta-banner h2, .tab-content-panel h3, .related-section-header h2, .pdp-reviews-header h2, .founder__title, .home-knowledge__title, .home-testimonials__title {
   font-weight: 400 !important;
-  letter-spacing: 0.03em !important;
+  letter-spacing: 0.01em !important;
 }
 </style>
 </head>
@@ -4061,7 +4061,7 @@ h1, h2, h3, .font-serif, .pdp-product-title, .pdp-faq-header h2, .pdp-cta-banner
 
       <!-- Tab: Uses -->
       <div class="tab-content-panel" id="tab-uses">
-        <h3 style="font-family: var(--font-heading, 'DM Serif Text', serif); font-size: 24px; color: var(--brand-forest, #1b4d3e); margin-bottom: 8px;">Recommended Uses &amp; Daily Applications</h3>
+        <h3 style="font-family: var(--font-heading, 'Times New Roman', serif); font-size: 24px; color: var(--brand-forest, #1b4d3e); margin-bottom: 8px;">Recommended Uses &amp; Daily Applications</h3>
         <p style="font-size: 15px; color: var(--text-body, #334155); margin-bottom: 22px; line-height: 1.6;">
           Authentic Ayurvedic uses and everyday self-care applications formulated under the clinical guidance of Dr. B. Masthan Yadav (30+ years clinical experience):
         </p>

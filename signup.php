@@ -14,10 +14,10 @@
   <meta name="description" content="Create your Healing Hastha account to track shipments, manage orders, and access authentic Ayurvedic consultations.">
   <link rel="icon" href="https://healinghastha.com/wp-content/uploads/2025/06/Healing-Hastha-logo.png" type="image/png">
 
-  <!-- Google Fonts: Montserrat (Body) & DM Serif Text (Headings) -->
+  <!-- Google Fonts: Montserrat (Body) & Times New Roman (Headings) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=DM+Serif+Text:ital@0;1&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
   <style>
     :root {
@@ -29,7 +29,7 @@
       --text-main: #1f2937;
       --text-muted: #64748b;
       --border-color: #e5e7eb;
-      --font-heading: 'DM Serif Text', Georgia, serif;
+      --font-heading: 'Times New Roman', Georgia, serif;
       --font-body: 'Montserrat', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
     }
 
@@ -346,7 +346,7 @@
 <style id="dm-serif-spacing-fix">
 h1, h2, h3, .font-serif, .pdp-product-title, .pdp-faq-header h2, .pdp-cta-banner h2, .tab-content-panel h3, .related-section-header h2, .pdp-reviews-header h2, .founder__title, .home-knowledge__title, .home-testimonials__title {
   font-weight: 400 !important;
-  letter-spacing: 0.03em !important;
+  letter-spacing: 0.01em !important;
 }
 </style>
 </head>

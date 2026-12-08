@@ -14,10 +14,10 @@
   <meta name="description" content="Explore Ayurvedic clinical wisdom, herbal formulation science, dosha balance, and natural healing routines curated by Dr. B. Masthan Yadav with 30+ years of clinical expertise.">
   <link rel="icon" href="https://healinghastha.com/wp-content/uploads/2025/06/Healing-Hastha-logo.png" type="image/png">
 
-  <!-- Google Fonts: Montserrat (Body) & DM Serif Text (Headings) -->
+  <!-- Google Fonts: Montserrat (Body) & Times New Roman (Headings) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=DM+Serif+Text:ital@0;1&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
   <!-- Lucide Icons -->
   <script src="https://unpkg.com/lucide@latest"></script>
@@ -44,7 +44,7 @@
       --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.06);
       --shadow-lg: 0 16px 36px rgba(0, 0, 0, 0.1);
       --font-body: 'Montserrat', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      --font-heading: 'DM Serif Text', Georgia, serif;
+      --font-heading: 'Times New Roman', Georgia, serif;
     }
 
     body {
@@ -350,7 +350,7 @@
     /* Page Title Fine-Tuning */
     .knowledge-hub-page__title {
       position: relative;
-      font-family: var(--font-heading, 'DM Serif Text', serif) !important;
+      font-family: var(--font-heading, 'Times New Roman', serif) !important;
       font-size: 32px !important;
       font-weight: 600 !important;
       line-height: 1.25 !important;
@@ -438,7 +438,7 @@
 
     /* Section Titles: 32px */
     .knowledge-hub-page__section-title {
-      font-family: var(--font-heading, 'DM Serif Text', serif) !important;
+      font-family: var(--font-heading, 'Times New Roman', serif) !important;
       font-size: 32px !important;
       font-weight: 600 !important;
       line-height: 1.25 !important;
@@ -455,7 +455,7 @@
 
     /* Featured Article Typography */
     .knowledge-hub-page__featured-title {
-      font-family: var(--font-heading, 'DM Serif Text', serif) !important;
+      font-family: var(--font-heading, 'Times New Roman', serif) !important;
       font-size: 28px !important;
       font-weight: 600 !important;
       line-height: 1.3 !important;
@@ -478,7 +478,7 @@
 
     /* Article Card Typography: 19px title, 13.5px body, 12px meta */
     .knowledge-hub-page__article-title {
-      font-family: var(--font-heading, 'DM Serif Text', serif) !important;
+      font-family: var(--font-heading, 'Times New Roman', serif) !important;
       font-size: 19px !important;
       font-weight: 600 !important;
       line-height: 1.4 !important;
@@ -525,7 +525,7 @@
 
     /* Newsletter Typography */
     .knowledge-hub-page__newsletter-title {
-      font-family: var(--font-heading, 'DM Serif Text', serif) !important;
+      font-family: var(--font-heading, 'Times New Roman', serif) !important;
       font-size: 32px !important;
       font-weight: 600 !important;
       color: #ffffff !important;
@@ -1456,7 +1456,7 @@
 <style id="dm-serif-spacing-fix">
 h1, h2, h3, .font-serif, .pdp-product-title, .pdp-faq-header h2, .pdp-cta-banner h2, .tab-content-panel h3, .related-section-header h2, .pdp-reviews-header h2, .founder__title, .home-knowledge__title, .home-testimonials__title {
   font-weight: 400 !important;
-  letter-spacing: 0.03em !important;
+  letter-spacing: 0.01em !important;
 }
 </style>
 </head>

@@ -60,7 +60,7 @@
     transform: translateY(-2px) !important;
   }
   .site-footer__heading {
-    font-family: 'DM Serif Text', serif !important;
+    font-family: 'Times New Roman', serif !important;
     font-size: 17px !important;
     font-weight: 600 !important;
     color: #ffffff !important;
