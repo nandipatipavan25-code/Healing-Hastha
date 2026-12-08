@@ -1797,7 +1797,6 @@
                 <option value="sixe">Six-E Vitality Capsules</option>
                 <option value="tytus">Tytus Slim Powder</option>
                 <option value="ekhamukhi">Ekhamukhi Oil</option>
-                <option value="uclean">U-Clean Hand Sanitizer</option>
               </select>
             </div>
 

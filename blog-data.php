@@ -251,7 +251,7 @@ HTML
     'img_listing' => 'https://healinghastha.com/wp-content/uploads/2022/05/Benefits-of-Aloe-Vera-for-Hair.jpg',
     'img_full' => 'https://healinghastha.com/wp-content/uploads/2022/05/Benefits-of-Aloe-Vera-for-Hair.jpg',
     'excerpt' => 'Aloe vera is a well-known super-hydrator that you’ve probably used for sunburns or dry skin. But did you know this miracle plant works wonders on hair too?',
-    'remedy_name' => 'Kaidarya Herbal Hair Oil (100ml)',
+    'remedy_name' => 'Kaidarya Herbal Hair Oil (120ml)',
     'remedy_desc' => 'Classical infusion of Kumari (Aloe Vera), Bhringraj & Curry leaves in pure cold-pressed sesame oil.',
     'remedy_link' => 'product-kaidarya-hair-oil.php',
     'content_html' => <<<'HTML'
@@ -292,7 +292,7 @@ HTML
     'img_listing' => 'https://healinghastha.com/wp-content/uploads/2022/04/Curry-leaves.jpg',
     'img_full' => 'https://healinghastha.com/wp-content/uploads/2022/04/Curry-leaves.jpg',
     'excerpt' => 'Healthy and voluminous hair are a dream come true for everyone. Learn the 6 proven clinical benefits of curry leaves rich in beta-carotene and amino acids.',
-    'remedy_name' => 'Kaidarya Herbal Hair Oil (100ml)',
+    'remedy_name' => 'Kaidarya Herbal Hair Oil (120ml)',
     'remedy_desc' => 'Kaidarya (Murraya koenigii / Curry Leaf) herbal oil boiled according to classical Taila Paka Vidhi.',
     'remedy_link' => 'product-kaidarya-hair-oil.php',
     'content_html' => <<<'HTML'
@@ -337,7 +337,7 @@ HTML
     'img_listing' => 'https://healinghastha.com/wp-content/uploads/2022/04/Bhringraj-Blog-4.jpg',
     'img_full' => 'https://healinghastha.com/wp-content/uploads/2022/04/Bhringraj-Blog-4.jpg',
     'excerpt' => 'Hair has always been the crowning glory of a woman’s beauty. Discover why Bhringraj (Keshraj) is hailed as the supreme king of herbs for halting premature greying and hair loss.',
-    'remedy_name' => 'Kaidarya Herbal Hair Oil (100ml)',
+    'remedy_name' => 'Kaidarya Herbal Hair Oil (120ml)',
     'remedy_desc' => 'Synergistic Bhringraj, Amla & Brahmi extract for dense, healthy follicular regeneration.',
     'remedy_link' => 'product-kaidarya-hair-oil.php',
     'content_html' => <<<'HTML'

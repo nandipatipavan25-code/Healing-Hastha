@@ -259,12 +259,6 @@
             </a>
           </li>
           <li class="footer-product-item">
-            <a href="product-u-clean.php" class="footer-product-link">
-              <span class="footer-product-name">U Clean &#8211; Herbal Hand Sanitizer</span>
-              <span class="footer-product-category">(Herbal Products)</span>
-            </a>
-          </li>
-          <li class="footer-product-item">
             <a href="product-six-e.php" class="footer-product-link">
               <span class="footer-product-name">SIX E</span>
               <span class="footer-product-category">(Herbal Products)</span>

@@ -1817,7 +1817,7 @@
         "date": "May 5, 2022",
         "img": "https://healinghastha.com/wp-content/uploads/2022/05/Benefits-of-Aloe-Vera-for-Hair.jpg",
         "excerpt": "Aloe vera is a well-known super-hydrator that you’ve probably used for sunburns or dry skin. But did you know this miracle plant works wonders on hair too?",
-        "remedyName": "Kaidarya Herbal Hair Oil (100ml)",
+        "remedyName": "Kaidarya Herbal Hair Oil (120ml)",
         "remedyDesc": "Classical infusion of Kumari (Aloe Vera), Bhringraj & Curry leaves in pure cold-pressed sesame oil.",
         "remedyLink": "product-kaidarya-hair-oil.php",
         "bodyHtml": `
@@ -1836,7 +1836,7 @@
         "date": "April 5, 2022",
         "img": "https://healinghastha.com/wp-content/uploads/2022/04/Curry-leaves.jpg",
         "excerpt": "Healthy and voluminous hair are a dream come true for everyone. Learn the 6 proven clinical benefits of curry leaves rich in beta-carotene and amino acids.",
-        "remedyName": "Kaidarya Herbal Hair Oil (100ml)",
+        "remedyName": "Kaidarya Herbal Hair Oil (120ml)",
         "remedyDesc": "Kaidarya (Murraya koenigii / Curry Leaf) herbal oil boiled according to classical Taila Paka Vidhi.",
         "remedyLink": "product-kaidarya-hair-oil.php",
         "bodyHtml": `
@@ -1855,7 +1855,7 @@
         "date": "April 5, 2022",
         "img": "https://healinghastha.com/wp-content/uploads/2022/04/Bhringraj-Blog-4.jpg",
         "excerpt": "Hair has always been the crowning glory of a woman’s beauty. Discover why Bhringraj (Keshraj) is hailed as the supreme king of herbs for halting premature greying and hair loss.",
-        "remedyName": "Kaidarya Herbal Hair Oil (100ml)",
+        "remedyName": "Kaidarya Herbal Hair Oil (120ml)",
         "remedyDesc": "Synergistic Bhringraj, Amla & Brahmi extract for dense, healthy follicular regeneration.",
         "remedyLink": "product-kaidarya-hair-oil.php",
         "bodyHtml": `

@@ -3935,8 +3935,8 @@
           </div>
 
           <div class="pdp-price-box">
-            <span class="pdp-sale-price">₹199</span>
-            <span class="pdp-tax-note"><strong>100ml</strong></span>
+            <span class="pdp-sale-price">₹699</span>
+            <span class="pdp-tax-note"><strong>120ml</strong></span>
           </div>
 
           <p class="pdp-short-desc">
@@ -3960,19 +3960,19 @@
           <div class="bundle-select-box">
             <div class="bundle-title">SELECT SIZE &amp; QUANTITY (SAVE MORE):</div>
             <div class="bundle-options-grid">
-              <div class="bundle-option active" onclick="selectBundle(1, 199, this)">
-                <div class="bundle-qty">1 Bottle (100ml)</div>
-                <div class="bundle-price">₹199</div>
+              <div class="bundle-option active" onclick="selectBundle(1, 699, this)">
+                <div class="bundle-qty">1 Bottle (120ml)</div>
+                <div class="bundle-price">₹699</div>
                 <div class="bundle-save">Standard Pack</div>
               </div>
-              <div class="bundle-option" onclick="selectBundle(2, 338, this)">
+              <div class="bundle-option" onclick="selectBundle(2, 1188, this)">
                 <div class="bundle-qty">Pack of 2</div>
-                <div class="bundle-price">₹338</div>
+                <div class="bundle-price">₹1188</div>
                 <div class="bundle-save">Save Extra 15%</div>
               </div>
-              <div class="bundle-option" onclick="selectBundle(3, 478, this)">
+              <div class="bundle-option" onclick="selectBundle(3, 1678, this)">
                 <div class="bundle-qty">Pack of 3</div>
-                <div class="bundle-price">₹478</div>
+                <div class="bundle-price">₹1678</div>
                 <div class="bundle-save">Save Extra 20%</div>
               </div>
             </div>
@@ -3987,7 +3987,7 @@
             </div>
             <button type="button" class="btn-add-pdp-cart" onclick="addPdpToCart()">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
-              Add to Basket (Direct ₹<span id="btnPriceDisplay">199</span>)
+              Add to Basket (Direct ₹<span id="btnPriceDisplay">699</span>)
             </button>
           </div>
 
@@ -4383,7 +4383,7 @@
 
   <div class="mobile-sticky-buy-bar">
     <div class="sticky-price-group">
-      <span class="sticky-price">₹199</span>
+      <span class="sticky-price">₹699</span>
     </div>
     <div class="sticky-actions-row">
       <button type="button" class="btn-sticky-cart" onclick="addPdpToCart()" style="flex:1;">
@@ -4613,7 +4613,7 @@
 
   <script>
     let currentQty = 1;
-    const unitPrice = 199;
+    const unitPrice = 699;
 
     function switchPdpImage(src, btn) {
       const mainImg = document.getElementById('mainPdpImage');

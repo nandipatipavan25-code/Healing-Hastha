@@ -4462,8 +4462,8 @@
             <h3 class="related-card-title"><a href="product-kaidarya-hair-oil.php">Kaidarya Herbal Hair Oil</a></h3>
             <p class="related-card-tagline">Authentic curry leaf & cold-pressed sesame decoction to arrest hair fall and premature greying.</p>
             <div class="related-card-price-row">
-              <span class="related-card-price">₹199</span>
-              <span class="related-card-size">100ml Bottle</span>
+              <span class="related-card-price">₹699</span>
+              <span class="related-card-size">120ml Bottle</span>
             </div>
             <div class="related-card-actions">
               <a href="product-kaidarya-hair-oil.php" class="btn-related-view">

@@ -1469,7 +1469,7 @@
       { id: 2305, name: "Dr. MAYA Pain Relief Oil", price: 599, img: "https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-1.webp", size: "100ml Bottle" },
       { id: 736, name: "Relx Oil Roll-On", price: 99, img: "https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-12.webp", size: "10ml Roll-On" },
       { id: 2267, name: "Sleep 8 Pain Relief Balm", price: 199, img: "https://healinghastha.com/wp-content/uploads/2026/09/Sleep-8-2.webp", size: "50g Jar" },
-      { id: 738, name: "Kaidarya Herbal Hair Oil", price: 399, img: "https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Kaidarya-Oil-1-3.webp", size: "200ml Bottle" }
+      { id: 738, name: "Kaidarya Herbal Hair Oil", price: 699, img: "https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Kaidarya-Oil-1-3.webp", size: "200ml Bottle" }
     ];
 
     let cart = [];

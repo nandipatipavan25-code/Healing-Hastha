@@ -2575,7 +2575,7 @@
       <div class="catalog-filter-bar">
         <div class="filter-pills-group" id="filterPills">
           <button type="button" class="filter-pill active" data-filter="all">
-            All Products <span class="pill-count">8</span>
+            All Products <span class="pill-count">7</span>
           </button>
           <button type="button" class="filter-pill apollo-filter" data-filter="apollo">
             <img src="apollo_pharmacy_logo.png" alt="Apollo" class="filter-pill-icon">
@@ -2622,7 +2622,6 @@
           <button type="button" class="condition-quick-pill" onclick="filterByCondition('1009', 'Fatigue & Low Stamina', this)" style="background:#eff6ff; color:#1e40af; border:1px solid #bfdbfe;">⚡ Fatigue &amp; Low Stamina</button>
           <button type="button" class="condition-quick-pill" onclick="filterByCondition('738', 'Metabolism & Bloating', this)" style="background:#fef3c7; color:#92400e; border:1px solid #fde68a;">🔥 Metabolism &amp; Bloating</button>
           <button type="button" class="condition-quick-pill" onclick="filterByCondition('737', 'Sun Tanning & Dullness', this)" style="background:#fdf2f8; color:#9d174d; border:1px solid #fbcfe8;">✨ Sun Tanning &amp; Facial Glow</button>
-          <button type="button" class="condition-quick-pill" onclick="filterByCondition('1107', 'Hand Sanitizing', this)" style="background:#f0fdf4; color:#1b4d3e; border:1px solid #bbf7d0;">🦠 99.9% Antiseptic Defense</button>
         </div>
       </div>
     </div>
@@ -2910,8 +2909,8 @@
               A traditional Ayurvedic herbal hair oil formulated to nourish the scalp and hair, support hair care and maintain healthy-looking, naturally shiny hair.
             </p>
             <div class="price-row">
-              <span class="current-price">₹199</span>
-              <span class="taxes-note">100ml</span>
+              <span class="current-price">₹699</span>
+              <span class="taxes-note">120ml</span>
             </div>
             <div class="card-actions-hub">
               <div class="card-action-buttons">
@@ -2919,7 +2918,7 @@
                   <span>View Product</span>
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
                 </a>
-                <button type="button" class="btn-add-cart-primary" onclick="addToCart(1144, 'Kaidarya Herbal Hair Oil', 199, 'https://healinghastha.com/wp-content/uploads/2021/03/Kaidarya-Hair-Oil-Cover-image-1024x1024.webp')">
+                <button type="button" class="btn-add-cart-primary" onclick="addToCart(1144, 'Kaidarya Herbal Hair Oil', 699, 'https://healinghastha.com/wp-content/uploads/2021/03/Kaidarya-Hair-Oil-Cover-image-1024x1024.webp')">
                   <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
                   <span>Add to Cart</span>
                 </button>
@@ -3021,50 +3020,6 @@
           </div>
         </div>
 
-        <!-- ================= PRODUCT 8: U Clean – Herbal Sanitizer ================= -->
-        <div class="product-card" data-id="1107" data-category="wellness" data-retailers="" data-name="u clean herbal hand sanitizer neem tulsi">
-          <div class="card-media-box">
-            <a href="product-u-clean.php" class="card-media-link" aria-label="View U Clean – Herbal Sanitizer">
-              <img id="card-img-1107" src="https://healinghastha.com/wp-content/uploads/2021/04/WhatsApp-Image-2025-06-06-at-17.17.23_171c8683-1024x1024.jpg" alt="U Clean – Herbal Sanitizer" loading="lazy">
-            </a>
-            <div class="card-mini-gallery-strip" style="display:flex; align-items:center; justify-content:space-between; padding:6px 10px 0 10px; margin-top:4px;">
-              <div style="display:flex; gap:6px;">
-                <button type="button" class="card-mini-thumb" onclick="switchCardImage(1107, 'https://healinghastha.com/wp-content/uploads/2021/04/WhatsApp-Image-2025-06-06-at-17.17.23_171c8683-1024x1024.jpg', this)" onmouseenter="switchCardImage(1107, 'https://healinghastha.com/wp-content/uploads/2021/04/WhatsApp-Image-2025-06-06-at-17.17.23_171c8683-1024x1024.jpg', this)" title="Neem & Tulsi" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid var(--brand-terracotta, #c86d51); background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2021/04/WhatsApp-Image-2025-06-06-at-17.17.23_171c8683-1024x1024.jpg" alt="Neem & Tulsi" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
-              </div>
-              <a href="product-u-clean.php#tab-gallery" style="font-size:11px; font-weight:800; color:var(--brand-forest); text-decoration:none; background:#f1f5f9; padding:2px 8px; border-radius:12px; white-space:nowrap;" title="View authentic photo">📷 1 Photo</a>
-            </div>
-          </div>
-          <div class="card-body">
-            <div class="rating-row"><div class="rating-stars" style="color: #e27d60; letter-spacing: 2px;">★★★★★</div></div>
-            <div style="display:flex; flex-wrap:wrap; gap:4px; margin: 4px 0 6px 0;">
-              <span style="font-size:10.5px; font-weight:700; color:#1b4d3e; background:#f0fdf4; border:1px solid #bbf7d0; padding:1px 6px; border-radius:4px;">99.9% Defense</span>
-              <span style="font-size:10.5px; font-weight:700; color:#1e40af; background:#eff6ff; border:1px solid #bfdbfe; padding:1px 6px; border-radius:4px;">Dryness &amp; Peeling</span>
-              <span style="font-size:10.5px; font-weight:700; color:#92400e; background:#fef3c7; border:1px solid #fde68a; padding:1px 6px; border-radius:4px;">Cracked Skin Barrier</span>
-            </div>
-            <h3 class="product-title">
-              <a href="product-u-clean.php">U Clean – Herbal Sanitizer</a>
-            </h3>
-            <p class="product-tagline">
-              A 70% isopropyl alcohol-based hand sanitizer enriched with Aloe Vera, Tulasi, Neem and Turmeric extracts, along with Glycerine and Vitamin E for everyday hand hygiene.
-            </p>
-            <div class="price-row">
-              <span class="current-price">₹50</span>
-              <span class="taxes-note">100ml</span>
-              <span style="margin-left:auto; font-size:11.5px; font-weight:700; color:#dc2626; background:#fee2e2; padding:2px 9px; border-radius:999px;">Out of Stock</span>
-            </div>
-            <div class="card-actions-hub">
-              <div class="card-action-buttons">
-                <a href="product-u-clean.php" class="btn-view-product">
-                  <span>View Product</span>
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-                </a>
-                <button type="button" class="btn-add-cart-primary" disabled style="background:#94a3b8; border-color:#94a3b8; cursor:not-allowed; opacity:0.8;">
-                  <span>Out of Stock</span>
-                </button>
-              </div>
-            </div>
-          </div>
-        </div>
       </div>
     </div>
   </section>
@@ -4191,21 +4146,6 @@
       reviewCount: 5
     },
     {
-      id: 1107,
-      slug: "u-clean-herbal-hand-sanitizer",
-      name: "U Clean - Herbal Hand Sanitizer",
-      category: "Herbal Products",
-      price: 50,
-      regularPrice: 80,
-      salePrice: 50,
-      onSale: true,
-      image: "https://healinghastha.com/wp-content/uploads/2021/04/WhatsApp-Image-2025-06-06-at-17.17.23_171c8683-1024x1024.jpg",
-      permalink: "product-u-clean.php",
-      shortDescription: "A 70% isopropyl alcohol-based hand sanitizer enriched with Aloe Vera, Tulasi, Neem and Turmeric extracts, along with Glycerine and Vitamin E for everyday hand hygiene.",
-      rating: 5,
-      reviewCount: 5
-    },
-    {
       id: 1009,
       slug: "six-e",
       name: "SIX E",
@@ -4225,8 +4165,8 @@
       slug: "kaidarya-herbal-hair-oil",
       name: "Kaidarya Herbal Hair Oil",
       category: "Herbal Products",
-      price: 199,
-      regularPrice: 199,
+      price: 699,
+      regularPrice: 699,
       salePrice: 0,
       onSale: false,
       image: "https://healinghastha.com/wp-content/uploads/2021/03/Kaidarya-Hair-Oil-Cover-image-1024x1024.webp",
