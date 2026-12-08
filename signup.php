@@ -343,6 +343,12 @@
       z-index: 1000 !important;
     }
   </style>
+<style id="dm-serif-spacing-fix">
+h1, h2, h3, .font-serif, .pdp-product-title, .pdp-faq-header h2, .pdp-cta-banner h2, .tab-content-panel h3, .related-section-header h2, .pdp-reviews-header h2, .founder__title, .home-knowledge__title, .home-testimonials__title {
+  font-weight: 400 !important;
+  letter-spacing: 0.03em !important;
+}
+</style>
 </head>
 <body>
 
