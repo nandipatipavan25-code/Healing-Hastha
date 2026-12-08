@@ -131,7 +131,7 @@ $base_href = str_starts_with($req_uri_path, '/healing-hastha/') ? '/healing-hast
       background: #E27D60 !important;
       color: #ffffff !important;
       font-size: 11px !important;
-      font-weight: 800 !important;
+      font-weight: 600 !important;
       height: 20px !important;
       min-width: 20px !important;
       border-radius: 10px !important;
@@ -253,7 +253,7 @@ $base_href = str_starts_with($req_uri_path, '/healing-hastha/') ? '/healing-hast
       background: rgba(27, 77, 62, 0.1);
       color: var(--brand-forest);
       font-size: 12px;
-      font-weight: 700;
+      font-weight: 600;
       letter-spacing: 0.5px;
       text-transform: uppercase;
       padding: 4px 12px;
@@ -263,7 +263,7 @@ $base_href = str_starts_with($req_uri_path, '/healing-hastha/') ? '/healing-hast
     .policy-hero__title {
       font-family: var(--font-heading) !important;
       font-size: clamp(26px, 3vw, 36px) !important;
-      font-weight: 700 !important;
+      font-weight: 600 !important;
       line-height: 1.25 !important;
       color: var(--brand-forest) !important;
       margin: 0 0 8px 0 !important;
@@ -295,7 +295,7 @@ $base_href = str_starts_with($req_uri_path, '/healing-hastha/') ? '/healing-hast
     .policy-card h2 {
       font-family: var(--font-heading) !important;
       font-size: clamp(20px, 2.2vw, 24px) !important;
-      font-weight: 700 !important;
+      font-weight: 600 !important;
       color: var(--brand-forest) !important;
       margin: 0 0 16px 0 !important;
       line-height: 1.3 !important;
@@ -304,7 +304,7 @@ $base_href = str_starts_with($req_uri_path, '/healing-hastha/') ? '/healing-hast
     .policy-card h3 {
       font-family: var(--font-heading) !important;
       font-size: 19px !important;
-      font-weight: 700 !important;
+      font-weight: 600 !important;
       color: var(--brand-forest) !important;
       margin: 26px 0 10px 0 !important;
       line-height: 1.35 !important;
@@ -371,7 +371,7 @@ $base_href = str_starts_with($req_uri_path, '/healing-hastha/') ? '/healing-hast
     }
     .policy-sidebar-eyebrow {
       font-size: 11.5px;
-      font-weight: 700;
+      font-weight: 600;
       text-transform: uppercase;
       letter-spacing: 0.6px;
       color: var(--brand-terracotta);

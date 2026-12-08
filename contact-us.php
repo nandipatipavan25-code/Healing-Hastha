@@ -68,6 +68,7 @@
 
     h1, h2, h3, h4, h5, h6 {
       font-family: var(--font-heading);
+      font-weight: 400;
     }
 
     .font-serif {
@@ -121,7 +122,7 @@
       background: #E27D60;
       color: #ffffff;
       font-size: 10px;
-      font-weight: 800;
+      font-weight: 600;
       text-transform: uppercase;
       padding: 2px 8px;
       border-radius: 4px;
@@ -183,7 +184,7 @@
       background: #25d366;
       color: #ffffff;
       font-size: 13px;
-      font-weight: 700;
+      font-weight: 600;
       padding: 8px 16px;
       border-radius: 30px;
       transition: transform 0.2s ease;
@@ -219,7 +220,7 @@
 
     .breadcrumb-nav span.curr {
       color: var(--brand-forest);
-      font-weight: 700;
+      font-weight: 600;
     }
 
     /* Hero Banner */
@@ -243,7 +244,7 @@
       background: rgba(27, 77, 62, 0.1);
       color: var(--brand-forest);
       font-size: 12px;
-      font-weight: 700;
+      font-weight: 600;
       text-transform: uppercase;
       letter-spacing: 0.5px;
       padding: 4px 12px;
@@ -255,7 +256,7 @@
       position: relative;
       font-family: var(--font-heading);
       font-size: 32px;
-      font-weight: 700;
+      font-weight: 600;
       color: var(--brand-forest);
       line-height: 1.25;
       margin-bottom: 8px;
@@ -289,7 +290,7 @@
       text-decoration: none;
       color: #1e293b;
       font-size: 13.5px;
-      font-weight: 700;
+      font-weight: 600;
       box-shadow: 0 2px 6px rgba(0, 0, 0, 0.02);
       transition: all 0.2s ease;
     }
@@ -379,14 +380,14 @@
     .channel-card h3 {
       font-family: var(--font-heading);
       font-size: 18px;
-      font-weight: 700;
+      font-weight: 600;
       color: var(--brand-forest);
       margin-bottom: 6px;
     }
 
     .channel-card-value {
       font-size: 15.5px;
-      font-weight: 700;
+      font-weight: 600;
       color: #111827;
       margin-bottom: 8px;
     }
@@ -404,7 +405,7 @@
       align-items: center;
       gap: 6px;
       font-size: 13.5px;
-      font-weight: 700;
+      font-weight: 600;
       color: var(--brand-terracotta);
     }
 
@@ -433,7 +434,7 @@
     .contact-form-card h2 {
       font-family: var(--font-heading);
       font-size: clamp(23px, 2.6vw, 27px);
-      font-weight: 700;
+      font-weight: 600;
       color: var(--brand-forest);
       margin-bottom: 8px;
       letter-spacing: -0.015em;
@@ -464,7 +465,7 @@
 
     .req-star {
       color: var(--brand-terracotta);
-      font-weight: 700;
+      font-weight: 600;
       margin-left: 3px;
     }
 
@@ -543,7 +544,7 @@
       border-radius: 50px;
       font-family: var(--font-sans);
       font-size: 15px;
-      font-weight: 700;
+      font-weight: 600;
       letter-spacing: 0.02em;
       cursor: pointer;
       display: flex;
@@ -578,7 +579,7 @@
     .clinic-badge {
       display: inline-block;
       font-size: 11px;
-      font-weight: 800;
+      font-weight: 600;
       text-transform: uppercase;
       letter-spacing: 0.5px;
       color: var(--brand-forest);
@@ -591,7 +592,7 @@
     .clinic-info-card h3 {
       font-family: var(--font-heading);
       font-size: 20px;
-      font-weight: 700;
+      font-weight: 600;
       color: var(--brand-forest);
       margin-bottom: 12px;
     }
@@ -628,7 +629,7 @@
       padding: 10px 18px;
       border-radius: var(--radius-md);
       font-size: 13.5px;
-      font-weight: 700;
+      font-weight: 600;
       transition: all 0.2s ease;
     }
 
@@ -649,7 +650,7 @@
     .hyd-stores-card h3 {
       font-family: var(--font-heading);
       font-size: 18px;
-      font-weight: 700;
+      font-weight: 600;
       color: var(--brand-forest);
       margin-bottom: 10px;
       display: flex;
@@ -677,7 +678,7 @@
       padding: 6px 14px;
       border-radius: 20px;
       font-size: 12.5px;
-      font-weight: 700;
+      font-weight: 600;
       color: #334155;
       display: inline-flex;
       align-items: center;
@@ -721,7 +722,7 @@
     .doctor-assurance-author {
       font-family: var(--font-heading);
       font-size: 14px;
-      font-weight: 700;
+      font-weight: 600;
       color: var(--brand-terracotta);
     }
 
@@ -735,7 +736,7 @@
       text-align: center;
       font-family: var(--font-heading);
       font-size: clamp(24px, 3.5vw, 30px);
-      font-weight: 700;
+      font-weight: 600;
       color: var(--brand-forest);
       margin-bottom: 10px;
     }
@@ -757,7 +758,7 @@
     .faq-item h4 {
       font-family: var(--font-heading);
       font-size: 16px;
-      font-weight: 700;
+      font-weight: 600;
       color: var(--brand-forest);
       margin-bottom: 8px;
     }
@@ -790,7 +791,7 @@
     .footer-col-exact h4 {
       font-family: var(--font-heading);
       font-size: 16px;
-      font-weight: 700;
+      font-weight: 600;
       color: #ffffff;
       margin-bottom: 18px;
       text-transform: uppercase;
@@ -971,7 +972,7 @@
     .header__nav-desktop .nav-link-custom.active {
       background: var(--brand-forest, #1B4D3E) !important;
       color: #ffffff !important;
-      font-weight: 700 !important;
+      font-weight: 600 !important;
       box-shadow: 0 2px 10px rgba(27, 77, 62, 0.28) !important;
     }
     .header__actions {
@@ -1006,7 +1007,7 @@
       background: var(--brand-terracotta, #e27d60) !important;
       color: #ffffff !important;
       font-size: 11px !important;
-      font-weight: 800 !important;
+      font-weight: 600 !important;
       height: 20px !important;
       min-width: 20px !important;
       border-radius: 10px !important;
@@ -1099,7 +1100,7 @@
     .mobile-nav-item.active {
       background: var(--brand-forest, #1b4d3e) !important;
       color: #ffffff !important;
-      font-weight: 700;
+      font-weight: 600;
     }
 
   /* Cart Drawer Modal */
@@ -1150,7 +1151,7 @@
       color: #ffffff !important;
       font-family: var(--font-heading) !important;
       font-size: 20px !important;
-      font-weight: 700 !important;
+      font-weight: 600 !important;
       margin: 0 !important;
     }
     .cart-drawer-close {
@@ -1208,7 +1209,7 @@
       background: var(--brand-forest) !important;
       color: #ffffff !important;
       text-align: center !important;
-      font-weight: 700 !important;
+      font-weight: 600 !important;
       border-radius: 8px !important;
       text-decoration: none !important;
       font-size: 15px !important;
@@ -1241,14 +1242,14 @@
     }
     .cart-item-title {
       font-size: 13.5px;
-      font-weight: 700;
+      font-weight: 600;
       color: var(--brand-forest);
       margin-bottom: 4px;
       line-height: 1.3;
     }
     .cart-item-price {
       font-size: 14px;
-      font-weight: 800;
+      font-weight: 600;
       color: var(--brand-terracotta);
     }
     .cart-item-remove {
@@ -1524,7 +1525,7 @@
     .header__nav-desktop .nav-link-custom.active {
       background: var(--brand-forest, #1B4D3E) !important;
       color: #ffffff !important;
-      font-weight: 700 !important;
+      font-weight: 600 !important;
       box-shadow: 0 2px 10px rgba(27, 77, 62, 0.28) !important;
       transform: none !important;
     }
@@ -1584,7 +1585,7 @@
       background: var(--brand-terracotta, #e27d60) !important;
       color: #ffffff !important;
       font-size: 11px !important;
-      font-weight: 800 !important;
+      font-weight: 600 !important;
       height: 20px !important;
       min-width: 20px !important;
       border-radius: 10px !important;
@@ -1818,7 +1819,7 @@
 
           <div id="formSuccessMessage" style="display:none; background:#ecfdf5; border:1.5px solid #a7f3d0; border-radius:12px; padding:20px; text-align:center; margin-top:20px;">
             <div style="font-size:24px; margin-bottom:6px;">🌿</div>
-            <h4 style="color:#065f46; font-size:17px; font-weight:800; margin-bottom:4px;">Message Received</h4>
+            <h4 style="color:#065f46; font-size:17px; font-weight: 600; margin-bottom:4px;">Message Received</h4>
             <p style="color:#047857; font-size:13.5px; margin:0;">Our clinical team will reach out via WhatsApp or phone shortly.</p>
           </div>
         </div>
@@ -1839,7 +1840,7 @@
               <strong>Clinic Hours</strong>
               <div>Mon – Sat: 9:30 AM – 7:30 PM</div>
               <div>Sun: 10:00 AM – 2:00 PM (By Appointment)</div>
-              <div style="margin-top:6px; color:#E27D60; font-weight:700;">Dr. B. Masthan Yadav • Senior Ayurvedic Physician</div>
+              <div style="margin-top:6px; color:#E27D60; font-weight: 600;">Dr. B. Masthan Yadav • Senior Ayurvedic Physician</div>
             </div>
 
             <a href="https://maps.google.com/?q=Healing+Hastha+Nizampet+Kukatpally+Hyderabad" target="_blank" rel="noopener" class="btn-directions">
@@ -1936,7 +1937,7 @@
     <div class="cart-drawer-footer">
       <div class="cart-total-row">
         <span>Subtotal</span>
-        <span id="cartSubtotal" style="font-weight: 800; color: var(--brand-forest); font-size: 20px;">₹0</span>
+        <span id="cartSubtotal" style="font-weight: 600; color: var(--brand-forest); font-size: 20px;">₹0</span>
       </div>
       <p style="font-size: 11.5px; color: #64748b; margin: 0;">Taxes and shipping calculated at checkout. Free shipping on orders ₹500+.</p>
       <a href="checkout.php" class="btn-checkout-direct">Proceed to Secure Checkout →</a>

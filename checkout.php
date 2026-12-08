@@ -138,7 +138,7 @@
     .header__nav-desktop .nav-link-custom.active {
       background: var(--brand-forest) !important;
       color: #ffffff !important;
-      font-weight: 700 !important;
+      font-weight: 600 !important;
       box-shadow: 0 2px 10px rgba(27, 77, 62, 0.28) !important;
     }
     .header__actions {
@@ -169,7 +169,7 @@
       background: var(--brand-terracotta);
       color: #fff;
       font-size: 11px;
-      font-weight: 800;
+      font-weight: 600;
       width: 19px;
       height: 19px;
       border-radius: 50%;
@@ -206,7 +206,7 @@
     }
     .progress-step.active {
       color: var(--brand-forest);
-      font-weight: 700;
+      font-weight: 600;
     }
     .progress-step-num {
       width: 24px;
@@ -218,7 +218,7 @@
       align-items: center;
       justify-content: center;
       font-size: 12px;
-      font-weight: 700;
+      font-weight: 600;
     }
     .progress-step.done .progress-step-num {
       background: #e6f4ea;
@@ -283,7 +283,7 @@
     .checkout-box-title {
       font-family: var(--font-heading);
       font-size: 20px;
-      font-weight: 700;
+      font-weight: 600;
       color: var(--brand-forest);
       display: flex;
       align-items: center;
@@ -300,7 +300,7 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      font-weight: 800;
+      font-weight: 600;
     }
 
     /* Form Fields */
@@ -378,7 +378,7 @@
       background: #15803d;
       color: #fff;
       font-size: 11px;
-      font-weight: 800;
+      font-weight: 600;
       text-transform: uppercase;
       padding: 2px 8px;
       border-radius: 12px;
@@ -395,7 +395,7 @@
       align-items: center;
       gap: 10px;
       font-size: 14px;
-      font-weight: 700;
+      font-weight: 600;
       color: #14532d;
       cursor: pointer;
       user-select: none;
@@ -445,12 +445,12 @@
       margin-bottom: 6px;
     }
     .delivery-title {
-      font-weight: 700;
+      font-weight: 600;
       font-size: 14.5px;
       color: #1e293b;
     }
     .delivery-price {
-      font-weight: 800;
+      font-weight: 600;
       color: var(--brand-forest);
       font-size: 14.5px;
     }
@@ -498,7 +498,7 @@
     }
     .payment-name {
       font-size: 14.5px;
-      font-weight: 700;
+      font-weight: 600;
       color: #1e293b;
     }
     .payment-sub {
@@ -530,7 +530,7 @@
     .summary-title {
       font-family: var(--font-heading);
       font-size: 21px;
-      font-weight: 700;
+      font-weight: 600;
       color: var(--brand-forest);
       margin-bottom: 18px;
       padding-bottom: 14px;
@@ -579,7 +579,7 @@
       flex: 1;
     }
     .checkout-item-title {
-      font-weight: 700;
+      font-weight: 600;
       font-size: 14px;
       color: #1e293b;
       margin-bottom: 3px;
@@ -603,7 +603,7 @@
       border-radius: 4px;
       cursor: pointer;
       font-size: 12px;
-      font-weight: 700;
+      font-weight: 600;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -615,12 +615,12 @@
     }
     .qty-number {
       font-size: 13px;
-      font-weight: 700;
+      font-weight: 600;
       width: 20px;
       text-align: center;
     }
     .checkout-item-price {
-      font-weight: 700;
+      font-weight: 600;
       font-size: 15px;
       color: var(--brand-forest);
       text-align: right;
@@ -694,7 +694,7 @@
       padding: 10px 18px;
       border-radius: 10px;
       font-size: 13.5px;
-      font-weight: 700;
+      font-weight: 600;
       cursor: pointer;
       transition: background 0.2s ease;
     }
@@ -741,7 +741,7 @@
     .cost-row.total-row {
       font-family: var(--font-heading);
       font-size: 20px;
-      font-weight: 700;
+      font-weight: 600;
       color: var(--brand-forest);
       padding-top: 12px;
       border-top: 1.5px solid #ede8e1;
@@ -758,7 +758,7 @@
       padding: 16px 20px;
       font-family: var(--font-body);
       font-size: 16px;
-      font-weight: 700;
+      font-weight: 600;
       cursor: pointer;
       display: flex;
       align-items: center;
@@ -892,7 +892,7 @@
       padding: 5px 10px;
       border-radius: 6px;
       font-size: 11.5px;
-      font-weight: 700;
+      font-weight: 600;
       cursor: pointer;
     }
   
@@ -1018,7 +1018,7 @@
     .header__nav-desktop .nav-link-custom.active {
       background: var(--brand-forest, #1B4D3E) !important;
       color: #ffffff !important;
-      font-weight: 700 !important;
+      font-weight: 600 !important;
       box-shadow: 0 2px 10px rgba(27, 77, 62, 0.28) !important;
       transform: none !important;
     }
@@ -1078,7 +1078,7 @@
       background: var(--brand-terracotta, #e27d60) !important;
       color: #ffffff !important;
       font-size: 11px !important;
-      font-weight: 800 !important;
+      font-weight: 600 !important;
       height: 20px !important;
       min-width: 20px !important;
       border-radius: 10px !important;
@@ -1261,7 +1261,7 @@
           <h2 class="checkout-box-title">
             <span class="badge-num">2</span> Shipping & Delivery Address
           </h2>
-          <span style="font-size: 12px; color: #166534; font-weight: 700; background: #dcfce7; padding: 3px 8px; border-radius: 6px;">Pan-India Delivery</span>
+          <span style="font-size: 12px; color: #166534; font-weight: 600; background: #dcfce7; padding: 3px 8px; border-radius: 6px;">Pan-India Delivery</span>
         </div>
 
         <div class="form-grid-2">
@@ -1365,7 +1365,7 @@
                 <div class="payment-sub">Pay in cash or UPI at the time of delivery</div>
               </div>
             </div>
-            <span style="font-size: 12px; color: #166534; font-weight: 700; background: #dcfce7; padding: 2px 8px; border-radius: 4px;">Verified</span>
+            <span style="font-size: 12px; color: #166534; font-weight: 600; background: #dcfce7; padding: 2px 8px; border-radius: 4px;">Verified</span>
           </div>
         </div>
       </div>
@@ -1552,7 +1552,7 @@
         container.innerHTML = `
           <div class="empty-checkout-state">
             <p>Your remedies basket is empty.</p>
-            <a href="our-products.php" style="display:inline-block; background:var(--brand-forest); color:#fff; padding:8px 16px; border-radius:8px; font-weight:700; font-size:13px;">Browse Products</a>
+            <a href="our-products.php" style="display:inline-block; background:var(--brand-forest); color:#fff; padding:8px 16px; border-radius:8px; font-weight: 600; font-size:13px;">Browse Products</a>
           </div>
         `;
         updateCosts(0);

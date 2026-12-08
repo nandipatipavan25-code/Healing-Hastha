@@ -62,7 +62,7 @@
   .site-footer__heading {
     font-family: 'DM Serif Text', serif !important;
     font-size: 17px !important;
-    font-weight: 700 !important;
+    font-weight: 600 !important;
     color: #ffffff !important;
     margin: 0 0 16px 0 !important;
   }

@@ -192,6 +192,7 @@
       font-size: 11.5px !important;
     }
     .founder__title, .home-knowledge__title, .home-testimonials__title {
+      font-weight: 400 !important;
       font-size: clamp(24px, 3.2vw, 36px) !important;
       line-height: 1.25 !important;
       font-family: var(--font-display, 'DM Serif Text', serif) !important;
@@ -200,7 +201,7 @@
       font-size: 17.5px !important;
       line-height: 1.6 !important;
       color: var(--brand-forest);
-      font-weight: 700;
+      font-weight: 600;
     }
     .index-about {
       font-size: 14.5px !important;
@@ -266,7 +267,7 @@
       .header__nav-desktop .nav-link-custom.active {
         background: var(--brand-forest, #1B4D3E) !important;
         color: #ffffff !important;
-        font-weight: 700 !important;
+        font-weight: 600 !important;
         box-shadow: 0 2px 10px rgba(27, 77, 62, 0.28) !important;
       }
     }
@@ -275,7 +276,7 @@
       background: var(--brand-forest, #1b4d3e) !important;
       color: #ffffff !important;
       border-radius: 9999px !important;
-      font-weight: 700 !important;
+      font-weight: 600 !important;
       padding: 10px 18px !important;
     }
 
@@ -327,7 +328,7 @@
     .filter-pill.active::before {
       content: "✓";
       font-size: 12px;
-      font-weight: 800;
+      font-weight: 600;
       color: #a7f3d0;
       margin-right: 1px;
     }
@@ -355,7 +356,7 @@
     .condition-quick-pill {
       cursor: pointer;
       font-size: 12px;
-      font-weight: 700;
+      font-weight: 600;
       padding: 5px 12px;
       border-radius: 20px;
       transition: all 0.2s ease;
@@ -498,7 +499,7 @@
     }
     .product-title {
       font-size: 21px !important;
-      font-weight: 700;
+      font-weight: 600;
       color: var(--brand-forest, #1b4d3e);
       margin: 6px 0 8px 0;
       line-height: 1.28;
@@ -531,7 +532,7 @@
     }
     .current-price {
       font-size: 22px !important;
-      font-weight: 800;
+      font-weight: 600;
       color: var(--brand-forest, #1b4d3e);
     }
     .taxes-note {
@@ -560,7 +561,7 @@
       border: 1.5px solid #cbd5e1;
       color: #334155;
       font-size: 13px !important;
-      font-weight: 700;
+      font-weight: 600;
       text-decoration: none;
       transition: all 0.2s ease;
       white-space: nowrap;
@@ -584,7 +585,7 @@
       border: none;
       color: #ffffff;
       font-size: 13px !important;
-      font-weight: 700;
+      font-weight: 600;
       cursor: pointer;
       transition: all 0.2s ease;
       box-shadow: 0 3px 10px rgba(192, 108, 82, 0.25);
@@ -625,7 +626,7 @@
     }
     .retail-channels-title {
       font-size: 10px;
-      font-weight: 700;
+      font-weight: 600;
       color: #57534e;
       text-transform: uppercase;
       letter-spacing: 0.04em;
@@ -634,7 +635,7 @@
     .btn-where-to-buy-link {
       font-size: 10px;
       color: var(--brand-terracotta, #E27D60);
-      font-weight: 700;
+      font-weight: 600;
       text-decoration: underline;
       background: none;
       border: none;
@@ -654,7 +655,7 @@
       padding: 3px 6px;
       border-radius: 6px;
       font-size: 10px;
-      font-weight: 700;
+      font-weight: 600;
       text-decoration: none;
       text-align: center;
       display: inline-flex;
@@ -792,7 +793,7 @@
       color: #ffffff !important;
       font-family: var(--font-display, 'DM Serif Text', serif) !important;
       font-size: 20px !important;
-      font-weight: 700 !important;
+      font-weight: 600 !important;
       margin: 0 !important;
     }
     .cart-drawer-close {
@@ -850,7 +851,7 @@
       background: var(--brand-forest, #1b4d3e) !important;
       color: #ffffff !important;
       text-align: center !important;
-      font-weight: 700 !important;
+      font-weight: 600 !important;
       border-radius: 8px !important;
       text-decoration: none !important;
       font-size: 15px !important;
@@ -1103,7 +1104,7 @@
       background: var(--brand-forest, #1b4d3e);
       color: #ffffff;
       font-size: 11px;
-      font-weight: 800;
+      font-weight: 600;
       padding: 5px 12px;
       border-radius: 9999px;
       border: 2px solid #ffffff;
@@ -1116,7 +1117,7 @@
       align-items: center;
       gap: 6px;
       font-size: 11.5px;
-      font-weight: 800;
+      font-weight: 600;
       text-transform: uppercase;
       letter-spacing: 1px;
       color: var(--brand-terracotta, #E27D60);
@@ -1127,7 +1128,7 @@
       font-family: var(--font-heading, 'DM Serif Text', serif);
       letter-spacing: -0.01em;
       font-size: 24px;
-      font-weight: 700;
+      font-weight: 600;
       color: var(--brand-forest, #1b4d3e);
       margin: 0 0 12px 0;
       line-height: 1.3;
@@ -1145,7 +1146,7 @@
       align-items: center;
       gap: 8px;
       font-size: 14.5px;
-      font-weight: 700;
+      font-weight: 600;
       color: var(--brand-terracotta, #E27D60);
       text-decoration: none;
       transition: all 0.2s ease;
@@ -1281,7 +1282,7 @@
       font-size: clamp(26px, 3.2vw, 36px);
       color: var(--brand-forest, #1b4d3e);
       margin-bottom: 10px;
-      font-weight: 700;
+      font-weight: 600;
     }
     .faq-header p {
       font-size: 15px;
@@ -1319,7 +1320,7 @@
     .faq-card h4 {
       font-family: var(--font-heading, 'DM Serif Text', serif);
       font-size: 18px !important;
-      font-weight: 700;
+      font-weight: 600;
       color: var(--brand-forest, #1b4d3e);
       margin-bottom: 10px;
       line-height: 1.4;
@@ -1397,7 +1398,7 @@
     .header__nav-desktop .nav-link-custom.active {
       background: var(--brand-forest, #1B4D3E) !important;
       color: #ffffff !important;
-      font-weight: 700 !important;
+      font-weight: 600 !important;
       box-shadow: 0 2px 10px rgba(27, 77, 62, 0.28) !important;
     }
     .header__actions {
@@ -1432,7 +1433,7 @@
       background: var(--brand-terracotta, #e27d60) !important;
       color: #ffffff !important;
       font-size: 11px !important;
-      font-weight: 800 !important;
+      font-weight: 600 !important;
       height: 20px !important;
       min-width: 20px !important;
       border-radius: 10px !important;
@@ -1525,7 +1526,7 @@
     .mobile-nav-item.active {
       background: var(--brand-forest, #1b4d3e) !important;
       color: #ffffff !important;
-      font-weight: 700;
+      font-weight: 600;
     }
 
   
@@ -1787,7 +1788,7 @@
     .header__nav-desktop .nav-link-custom.active {
       background: var(--brand-forest, #1B4D3E) !important;
       color: #ffffff !important;
-      font-weight: 700 !important;
+      font-weight: 600 !important;
       box-shadow: 0 2px 10px rgba(27, 77, 62, 0.28) !important;
       transform: none !important;
     }
@@ -1847,7 +1848,7 @@
       background: var(--brand-terracotta, #e27d60) !important;
       color: #ffffff !important;
       font-size: 11px !important;
-      font-weight: 800 !important;
+      font-weight: 600 !important;
       height: 20px !important;
       min-width: 20px !important;
       border-radius: 10px !important;
@@ -2529,11 +2530,11 @@
       <div class="omnichannel-trust-ribbon">
         <div class="trust-ribbon-text">
           <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin-bottom:8px;">
-            <h3 style="margin:0; font-family:var(--font-display, 'DM Serif Text', serif); font-size:18px; font-weight:700; color:var(--brand-forest, #1b4d3e); display:flex; align-items:center; gap:8px;">
+            <h3 style="margin:0; font-family:var(--font-display, 'DM Serif Text', serif); font-size:18px; font-weight: 600; color:var(--brand-forest, #1b4d3e); display:flex; align-items:center; gap:8px;">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--brand-terracotta, #E27D60)" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
               Available at Leading Pharmacy &amp; Online Platforms
             </h3>
-            <span style="background:#e8f5e9; color:#1b4d3e; border:1px solid #bbf7d0; font-size:11.5px; font-weight:700; padding:3px 10px; border-radius:12px; display:inline-flex; align-items:center; gap:4px;">📍 Currently available in Hyderabad</span>
+            <span style="background:#e8f5e9; color:#1b4d3e; border:1px solid #bbf7d0; font-size:11.5px; font-weight: 600; padding:3px 10px; border-radius:12px; display:inline-flex; align-items:center; gap:4px;">📍 Currently available in Hyderabad</span>
           </div>
           <p style="font-size:14px; color:#4a453e; margin:0; line-height:1.55;">Find authentic Healing Hastha products at Apollo Pharmacy and MedPlus outlets across Hyderabad. You can also shop our products on Amazon India, with nationwide availability.</p>
         </div>
@@ -2543,7 +2544,7 @@
           <a href="javascript:void(0)" class="partner-logo-pill apollo" onclick="setFilter('apollo')" title="Filter Apollo Pharmacy products">
             <div style="width:34px; height:30px; display:flex; align-items:center; justify-content:center; background:#fff; border-radius:6px; padding:2px; box-shadow:0 1px 2px rgba(0,0,0,0.05);"><img src="apollo_pharmacy_logo.png" alt="Apollo Pharmacy" style="max-height:100%; max-width:100%; object-fit:contain;"></div>
             <div class="partner-text-block">
-              <span class="partner-name" style="font-size:13.5px; font-weight:700; color:#0f3a30;">Apollo Pharmacy</span>
+              <span class="partner-name" style="font-size:13.5px; font-weight: 600; color:#0f3a30;">Apollo Pharmacy</span>
             </div>
           </a>
 
@@ -2551,7 +2552,7 @@
           <a href="javascript:void(0)" class="partner-logo-pill medplus" onclick="setFilter('medplus')" title="Filter MedPlus Mart products">
             <div style="width:34px; height:30px; display:flex; align-items:center; justify-content:center; background:#fff; border-radius:6px; padding:2px; box-shadow:0 1px 2px rgba(0,0,0,0.05);"><img src="medplus_logo.jpg" alt="MedPlus Mart" style="max-height:100%; max-width:100%; object-fit:contain; border-radius:3px;"></div>
             <div class="partner-text-block">
-              <span class="partner-name" style="font-size:13.5px; font-weight:700; color:#881337;">MedPlus Mart</span>
+              <span class="partner-name" style="font-size:13.5px; font-weight: 600; color:#881337;">MedPlus Mart</span>
             </div>
           </a>
 
@@ -2559,7 +2560,7 @@
           <a href="javascript:void(0)" class="partner-logo-pill amazon" onclick="setFilter('amazon')" title="Filter Amazon India products">
             <div style="width:34px; height:30px; display:flex; align-items:center; justify-content:center; background:#fff; border-radius:6px; padding:2px; box-shadow:0 1px 2px rgba(0,0,0,0.05);"><img src="Amazon_logo.svg" alt="Amazon India" style="max-height:100%; max-width:100%; object-fit:contain;"></div>
             <div class="partner-text-block">
-              <span class="partner-name" style="font-size:13.5px; font-weight:700; color:#78350f;">Amazon India</span>
+              <span class="partner-name" style="font-size:13.5px; font-weight: 600; color:#78350f;">Amazon India</span>
             </div>
           </a>
 
@@ -2567,7 +2568,7 @@
           <a href="javascript:void(0)" class="partner-logo-pill flipkart" onclick="setFilter('flipkart')" title="Filter Flipkart products">
             <div style="width:34px; height:30px; display:flex; align-items:center; justify-content:center; background:#fff; border-radius:6px; padding:2px; box-shadow:0 1px 2px rgba(0,0,0,0.05);"><img src="flipkart_logo.svg" alt="Flipkart" style="max-height:100%; max-width:100%; object-fit:contain;"></div>
             <div class="partner-text-block">
-              <span class="partner-name" style="font-size:13.5px; font-weight:700; color:#1e40af;">Flipkart</span>
+              <span class="partner-name" style="font-size:13.5px; font-weight: 600; color:#1e40af;">Flipkart</span>
             </div>
           </a>
         </div>
@@ -2614,7 +2615,7 @@
         </div>
         <!-- Quick Problem-Solving Condition Filter Strip -->
         <div class="symptom-quick-strip" style="display:flex; align-items:center; flex-wrap:wrap; gap:8px; margin-top:14px; padding-top:14px; border-top:1px dashed #e2e8f0;">
-          <span style="font-size:12px; font-weight:800; color:#1c1917; text-transform:uppercase; letter-spacing:0.04em;">What does your body need?</span>
+          <span style="font-size:12px; font-weight: 600; color:#1c1917; text-transform:uppercase; letter-spacing:0.04em;">What does your body need?</span>
           <button type="button" class="condition-quick-pill" onclick="filterByCondition('2305', 'Joint & Knee Pain', this)" style="background:#f0fdf4; color:#1b4d3e; border:1px solid #bbf7d0;">🦵 Joint &amp; Knee Pain</button>
           <button type="button" class="condition-quick-pill" onclick="filterByCondition('736', 'Headache & Snoring', this)" style="background:#eff6ff; color:#1e40af; border:1px solid #bfdbfe;">⚡ Headache &amp; Snoring</button>
           <button type="button" class="condition-quick-pill" onclick="filterByCondition('2267', 'Neck & Shoulder Discomfort', this)" style="background:#fef3c7; color:#92400e; border:1px solid #fde68a;">💆 Neck &amp; Shoulder Discomfort</button>
@@ -2645,15 +2646,15 @@
                 <button type="button" class="card-mini-thumb" onclick="switchCardImage(2305, 'https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-3.webp', this)" onmouseenter="switchCardImage(2305, 'https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-3.webp', this)" title="Deep Joint Action" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-3.webp" alt="Deep Joint Action" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
                 <button type="button" class="card-mini-thumb" onclick="switchCardImage(2305, 'https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-5.webp', this)" onmouseenter="switchCardImage(2305, 'https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-5.webp', this)" title="Massage Method" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-5.webp" alt="Massage Method" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
               </div>
-              <a href="product-dr-maya.php#tab-gallery" style="font-size:11px; font-weight:800; color:var(--brand-forest); text-decoration:none; background:#f1f5f9; padding:2px 8px; border-radius:12px; white-space:nowrap;" title="View all 14 authentic photos">📷 14 Photos</a>
+              <a href="product-dr-maya.php#tab-gallery" style="font-size:11px; font-weight: 600; color:var(--brand-forest); text-decoration:none; background:#f1f5f9; padding:2px 8px; border-radius:12px; white-space:nowrap;" title="View all 14 authentic photos">📷 14 Photos</a>
             </div>
           </div>
           <div class="card-body">
             <div class="rating-row"><div class="rating-stars" style="color: #e27d60; letter-spacing: 2px;">★★★★★</div></div>
             <div style="display:flex; flex-wrap:wrap; gap:4px; margin: 4px 0 6px 0;">
-              <span style="font-size:10.5px; font-weight:700; color:#1b4d3e; background:#f0fdf4; border:1px solid #bbf7d0; padding:1px 6px; border-radius:4px;">Joint &amp; Knee Pain</span>
-              <span style="font-size:10.5px; font-weight:700; color:#1e40af; background:#eff6ff; border:1px solid #bfdbfe; padding:1px 6px; border-radius:4px;">Arthritis Stiffness</span>
-              <span style="font-size:10.5px; font-weight:700; color:#92400e; background:#fef3c7; border:1px solid #fde68a; padding:1px 6px; border-radius:4px;">Backache &amp; Sciatica</span>
+              <span style="font-size:10.5px; font-weight: 600; color:#1b4d3e; background:#f0fdf4; border:1px solid #bbf7d0; padding:1px 6px; border-radius:4px;">Joint &amp; Knee Pain</span>
+              <span style="font-size:10.5px; font-weight: 600; color:#1e40af; background:#eff6ff; border:1px solid #bfdbfe; padding:1px 6px; border-radius:4px;">Arthritis Stiffness</span>
+              <span style="font-size:10.5px; font-weight: 600; color:#92400e; background:#fef3c7; border:1px solid #fde68a; padding:1px 6px; border-radius:4px;">Backache &amp; Sciatica</span>
             </div>
             <h3 class="product-title">
               <a href="product-dr-maya.php">Dr. MAYA Pain Relief Oil</a>
@@ -2705,15 +2706,15 @@
                 <button type="button" class="card-mini-thumb" onclick="switchCardImage(736, 'https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-3.webp', this)" onmouseenter="switchCardImage(736, 'https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-3.webp', this)" title="Nose Stiffness" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-3.webp" alt="Nose Stiffness" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
                 <button type="button" class="card-mini-thumb" onclick="switchCardImage(736, 'https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-5.webp', this)" onmouseenter="switchCardImage(736, 'https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-5.webp', this)" title="Snoring Relief" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/Healing-Hastha-Relx-Oil-5.webp" alt="Snoring Relief" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
               </div>
-              <a href="product-relx-oil.php#tab-gallery" style="font-size:11px; font-weight:800; color:var(--brand-forest); text-decoration:none; background:#f1f5f9; padding:2px 8px; border-radius:12px; white-space:nowrap;" title="View all 10 authentic photos">📷 10 Photos</a>
+              <a href="product-relx-oil.php#tab-gallery" style="font-size:11px; font-weight: 600; color:var(--brand-forest); text-decoration:none; background:#f1f5f9; padding:2px 8px; border-radius:12px; white-space:nowrap;" title="View all 10 authentic photos">📷 10 Photos</a>
             </div>
           </div>
           <div class="card-body">
             <div class="rating-row"><div class="rating-stars" style="color: #e27d60; letter-spacing: 2px;">★★★★★</div></div>
             <div style="display:flex; flex-wrap:wrap; gap:4px; margin: 4px 0 6px 0;">
-              <span style="font-size:10.5px; font-weight:700; color:#1b4d3e; background:#f0fdf4; border:1px solid #bbf7d0; padding:1px 6px; border-radius:4px;">Headache</span>
-              <span style="font-size:10.5px; font-weight:700; color:#1e40af; background:#eff6ff; border:1px solid #bfdbfe; padding:1px 6px; border-radius:4px;">Nose Stiffness</span>
-              <span style="font-size:10.5px; font-weight:700; color:#92400e; background:#fef3c7; border:1px solid #fde68a; padding:1px 6px; border-radius:4px;">Snoring</span>
+              <span style="font-size:10.5px; font-weight: 600; color:#1b4d3e; background:#f0fdf4; border:1px solid #bbf7d0; padding:1px 6px; border-radius:4px;">Headache</span>
+              <span style="font-size:10.5px; font-weight: 600; color:#1e40af; background:#eff6ff; border:1px solid #bfdbfe; padding:1px 6px; border-radius:4px;">Nose Stiffness</span>
+              <span style="font-size:10.5px; font-weight: 600; color:#92400e; background:#fef3c7; border:1px solid #fde68a; padding:1px 6px; border-radius:4px;">Snoring</span>
             </div>
             <h3 class="product-title">
               <a href="product-relx-oil.php">Relx Oil (Headache &amp; Snoring Relief)</a>
@@ -2777,15 +2778,15 @@
                 <button type="button" class="card-mini-thumb" onclick="switchCardImage(2267, 'https://healinghastha.com/wp-content/uploads/2026/09/Sleep-8-3.webp', this)" onmouseenter="switchCardImage(2267, 'https://healinghastha.com/wp-content/uploads/2026/09/Sleep-8-3.webp', this)" title="Neck & Shoulder" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2026/09/Sleep-8-3.webp" alt="Neck & Shoulder" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
                 <button type="button" class="card-mini-thumb" onclick="switchCardImage(2267, 'https://healinghastha.com/wp-content/uploads/2026/09/Sleep-8-4.webp', this)" onmouseenter="switchCardImage(2267, 'https://healinghastha.com/wp-content/uploads/2026/09/Sleep-8-4.webp', this)" title="Muscle Recovery" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2026/09/Sleep-8-4.webp" alt="Muscle Recovery" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
               </div>
-              <a href="product-sleep-8.php#tab-gallery" style="font-size:11px; font-weight:800; color:var(--brand-forest); text-decoration:none; background:#f1f5f9; padding:2px 8px; border-radius:12px; white-space:nowrap;" title="View all 11 authentic photos">📷 11 Photos</a>
+              <a href="product-sleep-8.php#tab-gallery" style="font-size:11px; font-weight: 600; color:var(--brand-forest); text-decoration:none; background:#f1f5f9; padding:2px 8px; border-radius:12px; white-space:nowrap;" title="View all 11 authentic photos">📷 11 Photos</a>
             </div>
           </div>
           <div class="card-body">
             <div class="rating-row"><div class="rating-stars" style="color: #e27d60; letter-spacing: 2px;">★★★★★</div></div>
             <div style="display:flex; flex-wrap:wrap; gap:4px; margin: 4px 0 6px 0;">
-              <span style="font-size:10.5px; font-weight:700; color:#1b4d3e; background:#f0fdf4; border:1px solid #bbf7d0; padding:1px 6px; border-radius:4px;">Neck &amp; Shoulder Discomfort</span>
-              <span style="font-size:10.5px; font-weight:700; color:#1e40af; background:#eff6ff; border:1px solid #bfdbfe; padding:1px 6px; border-radius:4px;">Post-Workout Muscle Discomfort</span>
-              <span style="font-size:10.5px; font-weight:700; color:#92400e; background:#fef3c7; border:1px solid #fde68a; padding:1px 6px; border-radius:4px;">Everyday Aches</span>
+              <span style="font-size:10.5px; font-weight: 600; color:#1b4d3e; background:#f0fdf4; border:1px solid #bbf7d0; padding:1px 6px; border-radius:4px;">Neck &amp; Shoulder Discomfort</span>
+              <span style="font-size:10.5px; font-weight: 600; color:#1e40af; background:#eff6ff; border:1px solid #bfdbfe; padding:1px 6px; border-radius:4px;">Post-Workout Muscle Discomfort</span>
+              <span style="font-size:10.5px; font-weight: 600; color:#92400e; background:#fef3c7; border:1px solid #fde68a; padding:1px 6px; border-radius:4px;">Everyday Aches</span>
             </div>
             <h3 class="product-title">
               <a href="product-sleep-8.php">Sleep 8</a>
@@ -2844,15 +2845,15 @@
                 <button type="button" class="card-mini-thumb" onclick="switchCardImage(738, 'https://healinghastha.com/wp-content/uploads/2021/03/Slim_Powder_Front_Img.jpg', this)" onmouseenter="switchCardImage(738, 'https://healinghastha.com/wp-content/uploads/2021/03/Slim_Powder_Front_Img.jpg', this)" title="Front View" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/Slim_Powder_Front_Img.jpg" alt="Front View" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
                 <button type="button" class="card-mini-thumb" onclick="switchCardImage(738, 'https://healinghastha.com/wp-content/uploads/2021/03/Slim_Powder_Back_Img.jpg', this)" onmouseenter="switchCardImage(738, 'https://healinghastha.com/wp-content/uploads/2021/03/Slim_Powder_Back_Img.jpg', this)" title="Back Facts" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/Slim_Powder_Back_Img.jpg" alt="Back Facts" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
               </div>
-              <a href="product-tytus-slim-powder.php#tab-gallery" style="font-size:11px; font-weight:800; color:var(--brand-forest); text-decoration:none; background:#f1f5f9; padding:2px 8px; border-radius:12px; white-space:nowrap;" title="View all 3 authentic photos">📷 3 Photos</a>
+              <a href="product-tytus-slim-powder.php#tab-gallery" style="font-size:11px; font-weight: 600; color:var(--brand-forest); text-decoration:none; background:#f1f5f9; padding:2px 8px; border-radius:12px; white-space:nowrap;" title="View all 3 authentic photos">📷 3 Photos</a>
             </div>
           </div>
           <div class="card-body">
             <div class="rating-row"><div class="rating-stars" style="color: #e27d60; letter-spacing: 2px;">★★★★★</div></div>
             <div style="display:flex; flex-wrap:wrap; gap:4px; margin: 4px 0 6px 0;">
-              <span style="font-size:10.5px; font-weight:700; color:#1b4d3e; background:#f0fdf4; border:1px solid #bbf7d0; padding:1px 6px; border-radius:4px;">Sluggish Metabolism</span>
-              <span style="font-size:10.5px; font-weight:700; color:#1e40af; background:#eff6ff; border:1px solid #bfdbfe; padding:1px 6px; border-radius:4px;">Digestive Bloating</span>
-              <span style="font-size:10.5px; font-weight:700; color:#92400e; background:#fef3c7; border:1px solid #fde68a; padding:1px 6px; border-radius:4px;">Sugar &amp; Snack Cravings</span>
+              <span style="font-size:10.5px; font-weight: 600; color:#1b4d3e; background:#f0fdf4; border:1px solid #bbf7d0; padding:1px 6px; border-radius:4px;">Sluggish Metabolism</span>
+              <span style="font-size:10.5px; font-weight: 600; color:#1e40af; background:#eff6ff; border:1px solid #bfdbfe; padding:1px 6px; border-radius:4px;">Digestive Bloating</span>
+              <span style="font-size:10.5px; font-weight: 600; color:#92400e; background:#fef3c7; border:1px solid #fde68a; padding:1px 6px; border-radius:4px;">Sugar &amp; Snack Cravings</span>
             </div>
             <h3 class="product-title">
               <a href="product-tytus-slim-powder.php">Tytus Slim Powder</a>
@@ -2892,15 +2893,15 @@
                 <button type="button" class="card-mini-thumb" onclick="switchCardImage(1144, 'https://healinghastha.com/wp-content/uploads/2021/03/Kaidarya-Hair-Oil-2.webp', this)" onmouseenter="switchCardImage(1144, 'https://healinghastha.com/wp-content/uploads/2021/03/Kaidarya-Hair-Oil-2.webp', this)" title="Hair Root Nourish" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/Kaidarya-Hair-Oil-2.webp" alt="Hair Root Nourish" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
                 <button type="button" class="card-mini-thumb" onclick="switchCardImage(1144, 'https://healinghastha.com/wp-content/uploads/2021/03/Kaidarya-Hair-Oil-3.webp', this)" onmouseenter="switchCardImage(1144, 'https://healinghastha.com/wp-content/uploads/2021/03/Kaidarya-Hair-Oil-3.webp', this)" title="Dandruff Defense" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/Kaidarya-Hair-Oil-3.webp" alt="Dandruff Defense" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
               </div>
-              <a href="product-kaidarya-hair-oil.php#tab-gallery" style="font-size:11px; font-weight:800; color:var(--brand-forest); text-decoration:none; background:#f1f5f9; padding:2px 8px; border-radius:12px; white-space:nowrap;" title="View all 13 authentic photos">📷 13 Photos</a>
+              <a href="product-kaidarya-hair-oil.php#tab-gallery" style="font-size:11px; font-weight: 600; color:var(--brand-forest); text-decoration:none; background:#f1f5f9; padding:2px 8px; border-radius:12px; white-space:nowrap;" title="View all 13 authentic photos">📷 13 Photos</a>
             </div>
           </div>
           <div class="card-body">
             <div class="rating-row"><div class="rating-stars" style="color: #e27d60; letter-spacing: 2px;">★★★★★</div></div>
             <div style="display:flex; flex-wrap:wrap; gap:4px; margin: 4px 0 6px 0;">
-              <span style="font-size:10.5px; font-weight:700; color:#1b4d3e; background:#f0fdf4; border:1px solid #bbf7d0; padding:1px 6px; border-radius:4px;">Severe Hair Fall</span>
-              <span style="font-size:10.5px; font-weight:700; color:#1e40af; background:#eff6ff; border:1px solid #bfdbfe; padding:1px 6px; border-radius:4px;">Dandruff &amp; Itch</span>
-              <span style="font-size:10.5px; font-weight:700; color:#92400e; background:#fef3c7; border:1px solid #fde68a; padding:1px 6px; border-radius:4px;">Premature Greying</span>
+              <span style="font-size:10.5px; font-weight: 600; color:#1b4d3e; background:#f0fdf4; border:1px solid #bbf7d0; padding:1px 6px; border-radius:4px;">Severe Hair Fall</span>
+              <span style="font-size:10.5px; font-weight: 600; color:#1e40af; background:#eff6ff; border:1px solid #bfdbfe; padding:1px 6px; border-radius:4px;">Dandruff &amp; Itch</span>
+              <span style="font-size:10.5px; font-weight: 600; color:#92400e; background:#fef3c7; border:1px solid #fde68a; padding:1px 6px; border-radius:4px;">Premature Greying</span>
             </div>
             <h3 class="product-title">
               <a href="product-kaidarya-hair-oil.php">Kaidarya Herbal Hair Oil</a>
@@ -2939,15 +2940,15 @@
                 <button type="button" class="card-mini-thumb" onclick="switchCardImage(1009, 'https://healinghastha.com/wp-content/uploads/2021/03/Six_E_Img-1.jpg', this)" onmouseenter="switchCardImage(1009, 'https://healinghastha.com/wp-content/uploads/2021/03/Six_E_Img-1.jpg', this)" title="Energy & Stamina" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/Six_E_Img-1.jpg" alt="Energy & Stamina" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
                 <button type="button" class="card-mini-thumb" onclick="switchCardImage(1009, 'https://healinghastha.com/wp-content/uploads/2021/03/Six_E_Img-3.jpg', this)" onmouseenter="switchCardImage(1009, 'https://healinghastha.com/wp-content/uploads/2021/03/Six_E_Img-3.jpg', this)" title="Herbal Facts" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/Six_E_Img-3.jpg" alt="Herbal Facts" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
               </div>
-              <a href="product-six-e.php#tab-gallery" style="font-size:11px; font-weight:800; color:var(--brand-forest); text-decoration:none; background:#f1f5f9; padding:2px 8px; border-radius:12px; white-space:nowrap;" title="View all 3 authentic photos">📷 3 Photos</a>
+              <a href="product-six-e.php#tab-gallery" style="font-size:11px; font-weight: 600; color:var(--brand-forest); text-decoration:none; background:#f1f5f9; padding:2px 8px; border-radius:12px; white-space:nowrap;" title="View all 3 authentic photos">📷 3 Photos</a>
             </div>
           </div>
           <div class="card-body">
             <div class="rating-row"><div class="rating-stars" style="color: #e27d60; letter-spacing: 2px;">★★★★★</div></div>
             <div style="display:flex; flex-wrap:wrap; gap:4px; margin: 4px 0 6px 0;">
-              <span style="font-size:10.5px; font-weight:700; color:#1b4d3e; background:#f0fdf4; border:1px solid #bbf7d0; padding:1px 6px; border-radius:4px;">Chronic Fatigue</span>
-              <span style="font-size:10.5px; font-weight:700; color:#1e40af; background:#eff6ff; border:1px solid #bfdbfe; padding:1px 6px; border-radius:4px;">Low Stamina</span>
-              <span style="font-size:10.5px; font-weight:700; color:#92400e; background:#fef3c7; border:1px solid #fde68a; padding:1px 6px; border-radius:4px;">Stress &amp; Burnout</span>
+              <span style="font-size:10.5px; font-weight: 600; color:#1b4d3e; background:#f0fdf4; border:1px solid #bbf7d0; padding:1px 6px; border-radius:4px;">Chronic Fatigue</span>
+              <span style="font-size:10.5px; font-weight: 600; color:#1e40af; background:#eff6ff; border:1px solid #bfdbfe; padding:1px 6px; border-radius:4px;">Low Stamina</span>
+              <span style="font-size:10.5px; font-weight: 600; color:#92400e; background:#fef3c7; border:1px solid #fde68a; padding:1px 6px; border-radius:4px;">Stress &amp; Burnout</span>
             </div>
             <h3 class="product-title">
               <a href="product-six-e.php">SIX E</a>
@@ -2958,7 +2959,7 @@
             <div class="price-row">
               <span class="current-price">₹499</span>
               <span class="taxes-note">60 Caps</span>
-              <span style="margin-left:auto; font-size:11.5px; font-weight:700; color:#dc2626; background:#fee2e2; padding:2px 9px; border-radius:999px;">Out of Stock</span>
+              <span style="margin-left:auto; font-size:11.5px; font-weight: 600; color:#dc2626; background:#fee2e2; padding:2px 9px; border-radius:999px;">Out of Stock</span>
             </div>
             <div class="card-actions-hub">
               <div class="card-action-buttons">
@@ -2985,15 +2986,15 @@
                 <button type="button" class="card-mini-thumb" onclick="switchCardImage(737, 'https://healinghastha.com/wp-content/uploads/2021/03/WhatsApp-Image-2025-06-06-at-17.06.56_4d0cbf66-1024x1024.jpg', this)" onmouseenter="switchCardImage(737, 'https://healinghastha.com/wp-content/uploads/2021/03/WhatsApp-Image-2025-06-06-at-17.06.56_4d0cbf66-1024x1024.jpg', this)" title="Gold Dropper" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid var(--brand-terracotta, #c86d51); background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/WhatsApp-Image-2025-06-06-at-17.06.56_4d0cbf66-1024x1024.jpg" alt="Gold Dropper" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
                 <button type="button" class="card-mini-thumb" onclick="switchCardImage(737, 'https://healinghastha.com/wp-content/uploads/2021/03/WhatsApp-Image-2025-06-06-at-17.06.56_2b195840.jpg', this)" onmouseenter="switchCardImage(737, 'https://healinghastha.com/wp-content/uploads/2021/03/WhatsApp-Image-2025-06-06-at-17.06.56_2b195840.jpg', this)" title="Packaging Box" style="width:34px; height:34px; padding:2px; border-radius:6px; border:1.5px solid #cbd5e1; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all 0.15s;"><img src="https://healinghastha.com/wp-content/uploads/2021/03/WhatsApp-Image-2025-06-06-at-17.06.56_2b195840.jpg" alt="Packaging Box" style="max-width:100%; max-height:100%; object-fit:contain;" loading="lazy"></button>
               </div>
-              <a href="product-ekhamukhi-oil.php#tab-gallery" style="font-size:11px; font-weight:800; color:var(--brand-forest); text-decoration:none; background:#f1f5f9; padding:2px 8px; border-radius:12px; white-space:nowrap;" title="View all 2 authentic photos">📷 2 Photos</a>
+              <a href="product-ekhamukhi-oil.php#tab-gallery" style="font-size:11px; font-weight: 600; color:var(--brand-forest); text-decoration:none; background:#f1f5f9; padding:2px 8px; border-radius:12px; white-space:nowrap;" title="View all 2 authentic photos">📷 2 Photos</a>
             </div>
           </div>
           <div class="card-body">
             <div class="rating-row"><div class="rating-stars" style="color: #e27d60; letter-spacing: 2px;">★★★★★</div></div>
             <div style="display:flex; flex-wrap:wrap; gap:4px; margin: 4px 0 6px 0;">
-              <span style="font-size:10.5px; font-weight:700; color:#1b4d3e; background:#f0fdf4; border:1px solid #bbf7d0; padding:1px 6px; border-radius:4px;">Sun Tanning &amp; Dullness</span>
-              <span style="font-size:10.5px; font-weight:700; color:#1e40af; background:#eff6ff; border:1px solid #bfdbfe; padding:1px 6px; border-radius:4px;">Dark Spots &amp; Blemishes</span>
-              <span style="font-size:10.5px; font-weight:700; color:#92400e; background:#fef3c7; border:1px solid #fde68a; padding:1px 6px; border-radius:4px;">Loss of Facial Glow</span>
+              <span style="font-size:10.5px; font-weight: 600; color:#1b4d3e; background:#f0fdf4; border:1px solid #bbf7d0; padding:1px 6px; border-radius:4px;">Sun Tanning &amp; Dullness</span>
+              <span style="font-size:10.5px; font-weight: 600; color:#1e40af; background:#eff6ff; border:1px solid #bfdbfe; padding:1px 6px; border-radius:4px;">Dark Spots &amp; Blemishes</span>
+              <span style="font-size:10.5px; font-weight: 600; color:#92400e; background:#fef3c7; border:1px solid #fde68a; padding:1px 6px; border-radius:4px;">Loss of Facial Glow</span>
             </div>
             <h3 class="product-title">
               <a href="product-ekhamukhi-oil.php">Ekhamukhi Oil</a>
@@ -3004,7 +3005,7 @@
             <div class="price-row">
               <span class="current-price">₹4999</span>
               <span class="taxes-note">30ml Dropper</span>
-              <span style="margin-left:auto; font-size:11.5px; font-weight:700; color:#dc2626; background:#fee2e2; padding:2px 9px; border-radius:999px;">Out of Stock</span>
+              <span style="margin-left:auto; font-size:11.5px; font-weight: 600; color:#dc2626; background:#fee2e2; padding:2px 9px; border-radius:999px;">Out of Stock</span>
             </div>
             <div class="card-actions-hub">
               <div class="card-action-buttons">
@@ -3996,7 +3997,7 @@
   <section class="catalog-faq-section" id="faqs">
     <div class="hh-container">
       <div class="faq-header">
-        <span style="font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: 1px; color: var(--brand-terracotta, #E27D60); background: #fdf2ee; padding: 4px 12px; border-radius: 20px; display: inline-block; margin-bottom: 10px;">Got Questions?</span>
+        <span style="font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; color: var(--brand-terracotta, #E27D60); background: #fdf2ee; padding: 4px 12px; border-radius: 20px; display: inline-block; margin-bottom: 10px;">Got Questions?</span>
         <h2>Frequently Asked Questions</h2>
         <p>Everything you need to know about Healing Hastha products, authenticity, authorized pharmacies, and Ayurvedic consultations.</p>
       </div>
@@ -4054,7 +4055,7 @@
   <div class="cart-drawer-overlay" id="cartDrawerOverlay" onclick="closeCart()"></div>
   <aside class="cart-drawer" id="cartDrawer" aria-label="Remedies Shopping Basket">
     <div class="cart-drawer-header">
-      <h3 style="margin:0; font-family:var(--font-display, 'DM Serif Text', serif); font-size:20px; font-weight:700;">Your Remedies Basket</h3>
+      <h3 style="margin:0; font-family:var(--font-display, 'DM Serif Text', serif); font-size:20px; font-weight: 600;">Your Remedies Basket</h3>
       <button type="button" class="cart-drawer-close" onclick="closeCart()" aria-label="Close basket">&times;</button>
     </div>
     <div class="cart-free-shipping-bar" id="cartFreeShippingBar">
@@ -4074,7 +4075,7 @@
     <div class="cart-drawer-footer">
       <div class="cart-total-row">
         <span>Subtotal:</span>
-        <span id="cartSubtotal" style="font-weight:700; color:var(--brand-forest);">₹0</span>
+        <span id="cartSubtotal" style="font-weight: 600; color:var(--brand-forest);">₹0</span>
       </div>
       <a href="checkout.php" class="btn-checkout-direct">Proceed to Secure Checkout →</a>
     </div>
@@ -4598,8 +4599,8 @@
           <div style="display:flex; align-items:center; gap:12px; padding-bottom:14px; border-bottom:1px solid #e2e8f0;">
             <img src="${item.img}" style="width:52px; height:52px; object-fit:contain; background:#ffffff; border:1px solid #e2e8f0; border-radius:8px; padding:4px;">
             <div style="flex-grow:1;">
-              <h5 style="font-size:14px; font-weight:700; color:var(--text-main); line-height:1.2;">${item.name}</h5>
-              <div style="font-size:13px; color:var(--brand-forest); font-weight:800; margin-top:2px;">₹${item.price} &times; ${item.qty || item.quantity || 1} = ₹${itemTotal}</div>
+              <h5 style="font-size:14px; font-weight: 600; color:var(--text-main); line-height:1.2;">${item.name}</h5>
+              <div style="font-size:13px; color:var(--brand-forest); font-weight: 600; margin-top:2px;">₹${item.price} &times; ${item.qty || item.quantity || 1} = ₹${itemTotal}</div>
             </div>
             <button onclick="removeFromCart(${item.id})" style="background:none; border:none; color:#ef4444; font-size:18px; cursor:pointer; padding:4px;">&times;</button>
           </div>

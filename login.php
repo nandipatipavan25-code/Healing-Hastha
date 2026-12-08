@@ -127,7 +127,7 @@
     .minimal-auth-card h1 {
       font-family: var(--font-heading);
       font-size: 26px;
-      font-weight: 700;
+      font-weight: 600;
       color: var(--brand-forest);
       margin-bottom: 6px;
       letter-spacing: -0.3px;
@@ -317,7 +317,7 @@
 
     .auth-footer a {
       color: var(--brand-forest);
-      font-weight: 700;
+      font-weight: 600;
       text-decoration: none;
       margin-left: 4px;
     }

@@ -155,7 +155,7 @@ $active_nav = $active_nav ?? '';
     background: #E27D60 !important;
     color: #ffffff !important;
     font-size: 11px !important;
-    font-weight: 800 !important;
+    font-weight: 600 !important;
     height: 20px !important;
     min-width: 20px !important;
     border-radius: 10px !important;

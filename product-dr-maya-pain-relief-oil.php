@@ -75,6 +75,7 @@
 
     h1, h2, h3, h4, h5, h6 {
       font-family: var(--font-heading);
+      font-weight: 400;
     }
 
     .font-serif {
@@ -157,7 +158,7 @@
       padding: 9px 18px;
       border-radius: var(--radius-full);
       font-size: 14px;
-      font-weight: 700;
+      font-weight: 600;
       cursor: pointer;
       display: flex;
       align-items: center;
@@ -168,7 +169,7 @@
       background: var(--brand-forest);
       color: #ffffff;
       font-size: 11px;
-      font-weight: 800;
+      font-weight: 600;
       width: 20px;
       height: 20px;
       border-radius: 50%;
@@ -355,7 +356,7 @@
     .pdp-eyebrow-tag {
       display: inline-block;
       font-size: 11px;
-      font-weight: 800;
+      font-weight: 600;
       text-transform: uppercase;
       letter-spacing: 0.1em;
       color: var(--brand-terracotta);
@@ -367,8 +368,9 @@
 
     .pdp-product-title {
       font-family: var(--font-heading);
+      font-weight: 400;
       font-size: 32px;
-      font-weight: 700;
+      font-weight: 600;
       color: var(--text-main);
       line-height: 1.25;
       margin-bottom: 10px;
@@ -388,7 +390,7 @@
 
     .pdp-rating-val {
       font-size: 13px;
-      font-weight: 700;
+      font-weight: 600;
       color: var(--text-main);
     }
 
@@ -400,7 +402,7 @@
     .pdp-stock-status {
       margin-left: auto;
       font-size: 12px;
-      font-weight: 700;
+      font-weight: 600;
       color: #10b981;
       background: #d1fae5;
       padding: 3px 10px;
@@ -419,7 +421,7 @@
 
     .pdp-sale-price {
       font-size: 32px;
-      font-weight: 800;
+      font-weight: 600;
       color: var(--brand-forest);
     }
 
@@ -451,7 +453,7 @@
 
     .bundle-title {
       font-size: 13px;
-      font-weight: 800;
+      font-weight: 600;
       text-transform: uppercase;
       letter-spacing: 0.05em;
       color: #23201d;
@@ -488,21 +490,21 @@
 
     .bundle-qty {
       font-size: 13.5px;
-      font-weight: 800;
+      font-weight: 600;
       color: #23201d;
       margin-bottom: 4px;
     }
 
     .bundle-price {
       font-size: 16px;
-      font-weight: 800;
+      font-weight: 600;
       color: #1b4d3e;
       margin-bottom: 4px;
     }
 
     .bundle-save {
       font-size: 11px;
-      font-weight: 700;
+      font-weight: 600;
       color: #15803d;
     }
 
@@ -527,7 +529,7 @@
       width: 38px;
       height: 48px;
       font-size: 18px;
-      font-weight: 700;
+      font-weight: 600;
       color: var(--text-main);
       cursor: pointer;
     }
@@ -538,7 +540,7 @@
       background: none;
       text-align: center;
       font-size: 15px;
-      font-weight: 700;
+      font-weight: 600;
       color: var(--text-main);
     }
 
@@ -562,7 +564,7 @@
       border: none;
       border-radius: var(--radius-md);
       font-size: 15px;
-      font-weight: 700;
+      font-weight: 600;
       cursor: pointer;
       display: flex;
       align-items: center;
@@ -599,7 +601,7 @@
 
     .partner-priority-title {
       font-size: 13px;
-      font-weight: 800;
+      font-weight: 600;
       text-transform: uppercase;
       letter-spacing: 0.05em;
       color: #1c1917;
@@ -613,7 +615,7 @@
       color: #1b4d3e;
       border: 1px solid #bbf7d0;
       font-size: 11px;
-      font-weight: 700;
+      font-weight: 600;
       padding: 3px 9px;
       border-radius: 9999px;
     }
@@ -658,7 +660,7 @@
 
     .buy-on-label {
       font-size: 13px;
-      font-weight: 800;
+      font-weight: 600;
       color: #1c1917;
       letter-spacing: 0.01em;
       white-space: nowrap;
@@ -690,7 +692,7 @@
 
     .apollo-name-tag {
       font-size: 13px;
-      font-weight: 800;
+      font-weight: 600;
       color: #027668;
       letter-spacing: -0.01em;
     }
@@ -743,7 +745,7 @@
 
     .direct-order-title {
       font-size: 11.5px;
-      font-weight: 800;
+      font-weight: 600;
       text-transform: uppercase;
       letter-spacing: 0.05em;
       color: #64748b;
@@ -763,7 +765,7 @@
       padding: 11px 16px;
       border-radius: 8px;
       font-size: 13.5px;
-      font-weight: 700;
+      font-weight: 600;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -803,7 +805,7 @@
 
     .partner-card-arrow {
       font-size: 12px;
-      font-weight: 800;
+      font-weight: 600;
       color: var(--brand-terracotta);
     }
 
@@ -1004,7 +1006,7 @@
     .pdp-trust-item span {
       display: block;
       font-size: 11px;
-      font-weight: 700;
+      font-weight: 600;
       color: var(--text-body, #4a453e);
       line-height: 1.25;
     }
@@ -1064,6 +1066,7 @@
 
     .tab-content-panel h3 {
       font-family: var(--font-heading);
+      font-weight: 400;
       font-size: 24px;
       color: var(--brand-forest);
       margin-bottom: 16px;
@@ -1108,7 +1111,7 @@
       text-align: left;
       font-family: var(--font-sans, 'Montserrat', sans-serif);
       font-size: 15.5px;
-      font-weight: 700;
+      font-weight: 600;
       line-height: 1.45;
       color: var(--brand-forest);
       display: flex;
@@ -1165,7 +1168,7 @@
 
     .sticky-price {
       font-size: 18px;
-      font-weight: 800;
+      font-weight: 600;
       color: var(--brand-forest);
       line-height: 1.1;
     }
@@ -1185,7 +1188,7 @@
       padding: 10px 18px;
       border-radius: var(--radius-md);
       font-size: 13.5px;
-      font-weight: 800;
+      font-weight: 600;
       cursor: pointer;
     }
 
@@ -1196,7 +1199,7 @@
       padding: 10px 14px;
       border-radius: var(--radius-md);
       font-size: 12px;
-      font-weight: 800;
+      font-weight: 600;
       text-decoration: none;
       display: inline-flex;
       align-items: center;
@@ -1275,7 +1278,7 @@
     }
     .nav-link-custom.active {
       color: #e27d60 !important;
-      font-weight: 700;
+      font-weight: 600;
     }
     .nav-link-custom::after,
     .nav-link-custom.active::after {
@@ -1314,7 +1317,7 @@
       background: #1b4d3e;
       color: #ffffff;
       font-size: 11px;
-      font-weight: 800;
+      font-weight: 600;
       width: 20px;
       height: 20px;
       border-radius: 50%;
@@ -1418,7 +1421,7 @@
       flex: 1;
     }
     .cart-item-title {
-      font-weight: 700;
+      font-weight: 600;
       font-size: 14px;
       color: var(--brand-forest);
       margin-bottom: 4px;
@@ -1465,7 +1468,7 @@
       display: flex;
       justify-content: space-between;
       font-size: 17px;
-      font-weight: 800;
+      font-weight: 600;
       margin-bottom: 16px;
       color: var(--brand-forest);
     }
@@ -1477,7 +1480,7 @@
       color: #ffffff;
       padding: 13px;
       border-radius: var(--radius-md);
-      font-weight: 700;
+      font-weight: 600;
       text-decoration: none;
       margin-bottom: 10px;
       transition: background 0.2s;
@@ -1513,7 +1516,7 @@
       border: 1.5px solid var(--brand-forest);
       border-radius: 20px;
       font-size: 12px;
-      font-weight: 700;
+      font-weight: 600;
       text-decoration: none;
       margin-right: 14px;
       transition: all 0.2s;
@@ -1625,7 +1628,7 @@
     }
     .rel-curr-price {
       font-size: 17px;
-      font-weight: 800;
+      font-weight: 600;
       color: var(--brand-forest);
     }
     .rel-mrp { display: none !important; }
@@ -1653,7 +1656,7 @@
       color: var(--brand-forest);
       border-radius: var(--radius-md);
       font-size: 12px;
-      font-weight: 700;
+      font-weight: 600;
       text-decoration: none;
       transition: all 0.2s;
     }
@@ -1701,7 +1704,7 @@
     .footer-col-exact h4 {
       font-family: var(--font-heading);
       font-size: 18px;
-      font-weight: 700;
+      font-weight: 600;
       color: #ffffff;
       margin: 0 0 18px 0;
       letter-spacing: 0.3px;
@@ -1954,7 +1957,7 @@
       align-items: center;
       gap: 6px;
       font-size: 11.5px;
-      font-weight: 800;
+      font-weight: 600;
       text-transform: uppercase;
       letter-spacing: 0.8px;
       color: #E27D60;
@@ -1967,7 +1970,7 @@
     .reviews-section-header h2 {
       font-family: var(--font-heading);
       font-size: 32px;
-      font-weight: 800;
+      font-weight: 600;
       color: var(--brand-forest, #1b4d3e);
       margin: 0 0 10px 0;
       line-height: 1.25;
@@ -2019,7 +2022,7 @@
 
     .score-large {
       font-size: 56px;
-      font-weight: 800;
+      font-weight: 600;
       line-height: 1;
       color: var(--brand-forest, #1b4d3e);
       font-family: var(--font-heading);
@@ -2045,7 +2048,7 @@
       align-items: center;
       gap: 6px;
       font-size: 12px;
-      font-weight: 700;
+      font-weight: 600;
       color: #1b4d3e;
       background: #e8f5e9;
       padding: 4px 10px;
@@ -2111,7 +2114,7 @@
 
     .rating-highlights-box h4 {
       font-size: 14px;
-      font-weight: 800;
+      font-weight: 600;
       text-transform: uppercase;
       letter-spacing: 0.6px;
       color: #1b4d3e;
@@ -2292,7 +2295,7 @@
 
     .pdp-review-condition-tag {
       font-size: 11px;
-      font-weight: 700;
+      font-weight: 600;
       background: #f1f5f9;
       color: #1b4d3e;
       padding: 3px 8px;
@@ -2302,7 +2305,7 @@
 
     .pdp-review-headline {
       font-size: 15px;
-      font-weight: 700;
+      font-weight: 600;
       color: #1b4d3e;
       margin: 0 0 10px 0;
       line-height: 1.35;
@@ -2335,7 +2338,7 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      font-weight: 700;
+      font-weight: 600;
       font-size: 13px;
       flex-shrink: 0;
     }
@@ -2347,7 +2350,7 @@
     }
 
     .pdp-review-author-name {
-      font-weight: 700;
+      font-weight: 600;
       color: #111827;
       margin: 0 0 2px 0;
       display: flex;
@@ -2357,7 +2360,7 @@
 
     .pdp-review-verified-badge {
       color: #16a34a;
-      font-weight: 700;
+      font-weight: 600;
       font-size: 11px;
       background: #f0fdf4;
       padding: 1px 5px;
@@ -2534,7 +2537,7 @@
 
       .sticky-price {
         font-size: 18px;
-        font-weight: 800;
+        font-weight: 600;
         color: var(--brand-forest, #1b4d3e);
         line-height: 1.1;
       }
@@ -2561,7 +2564,7 @@
         padding: 10px 14px;
         border-radius: 8px;
         font-size: 13px;
-        font-weight: 700;
+        font-weight: 600;
         cursor: pointer;
         white-space: nowrap;
         flex-shrink: 0;
@@ -2787,7 +2790,7 @@
       padding: 11px 16px;
       border-radius: 8px;
       font-size: 13.5px;
-      font-weight: 700;
+      font-weight: 600;
       text-decoration: none;
     }
 
@@ -2810,7 +2813,7 @@
       align-items: center;
       gap: 6px;
       font-size: 11.5px;
-      font-weight: 800;
+      font-weight: 600;
       text-transform: uppercase;
       letter-spacing: 0.8px;
       color: #E27D60;
@@ -2823,7 +2826,7 @@
     .related-section-header h2 {
       font-family: var(--font-heading);
       font-size: 30px;
-      font-weight: 800;
+      font-weight: 600;
       color: var(--brand-forest, #1b4d3e);
       margin: 0 0 10px 0;
       line-height: 1.25;
@@ -2919,7 +2922,7 @@
 
     .related-card-category {
       font-size: 11px;
-      font-weight: 700;
+      font-weight: 600;
       color: #E27D60;
       text-transform: uppercase;
       letter-spacing: 0.5px;
@@ -2929,7 +2932,7 @@
     .related-card-title {
       font-family: var(--font-heading);
       font-size: 16px;
-      font-weight: 800;
+      font-weight: 600;
       color: #1b4d3e;
       margin: 0 0 6px 0;
       line-height: 1.35;
@@ -2965,7 +2968,7 @@
 
     .related-card-price {
       font-size: 18px;
-      font-weight: 800;
+      font-weight: 600;
       color: #1b4d3e;
     }
 
@@ -2991,7 +2994,7 @@
       padding: 10px 14px;
       border-radius: 8px;
       font-size: 13.5px;
-      font-weight: 700;
+      font-weight: 600;
       text-decoration: none;
       transition: all 0.2s ease;
     }
@@ -3016,7 +3019,7 @@
       padding: 12px 24px;
       border-radius: 30px;
       font-size: 14px;
-      font-weight: 800;
+      font-weight: 600;
       text-decoration: none;
       transition: all 0.2s ease;
       box-shadow: 0 2px 8px rgba(0,0,0,0.04);
@@ -3060,7 +3063,7 @@
     .header__nav-desktop .nav-link-custom.active {
       background: var(--brand-forest, #1B4D3E) !important;
       color: #ffffff !important;
-      font-weight: 700 !important;
+      font-weight: 600 !important;
       box-shadow: 0 2px 10px rgba(27, 77, 62, 0.28) !important;
     }
     .header__mobile-toggle {
@@ -3147,7 +3150,7 @@
     .mobile-nav-item.active {
       background: var(--brand-forest, #1b4d3e) !important;
       color: #ffffff !important;
-      font-weight: 700;
+      font-weight: 600;
     }
 
   
@@ -3185,7 +3188,7 @@
     .pdp-faq-eyebrow {
       display: inline-block;
       font-size: 11.5px;
-      font-weight: 800;
+      font-weight: 600;
       text-transform: uppercase;
       letter-spacing: 1px;
       color: var(--brand-terracotta, #E27D60);
@@ -3199,7 +3202,7 @@
       font-size: clamp(24px, 3vw, 32px);
       color: var(--brand-forest, #1b4d3e);
       margin: 0 0 10px 0;
-      font-weight: 700;
+      font-weight: 600;
     }
     .pdp-faq-header p {
       font-size: 14.5px;
@@ -3238,7 +3241,7 @@
       cursor: pointer;
       font-family: var(--font-body, 'Montserrat', sans-serif);
       font-size: 15.5px;
-      font-weight: 700;
+      font-weight: 600;
       color: var(--brand-forest, #1b4d3e);
     }
     .pdp-faq-icon {
@@ -3252,7 +3255,7 @@
       align-items: center;
       justify-content: center;
       font-size: 16px;
-      font-weight: 700;
+      font-weight: 600;
       transition: transform 0.25s ease, background 0.25s ease, color 0.25s ease;
     }
     .pdp-faq-item.open .pdp-faq-icon {
@@ -3298,7 +3301,7 @@
       border: 1px solid rgba(255, 255, 255, 0.24);
       color: #fed7aa;
       font-size: 11.5px;
-      font-weight: 800;
+      font-weight: 600;
       letter-spacing: 0.08em;
       text-transform: uppercase;
       padding: 5px 14px;
@@ -3308,7 +3311,7 @@
     .pdp-cta-banner h2 {
       font-family: var(--font-heading, 'DM Serif Text', Georgia, serif);
       font-size: clamp(26px, 3.4vw, 36px);
-      font-weight: 700;
+      font-weight: 600;
       color: #ffffff !important;
       margin: 0 0 12px 0;
       line-height: 1.25;
@@ -3337,7 +3340,7 @@
       background: var(--brand-terracotta, #E27D60);
       color: #ffffff;
       font-size: 14.5px;
-      font-weight: 700;
+      font-weight: 600;
       text-decoration: none;
       border: none;
       cursor: pointer;
@@ -3359,7 +3362,7 @@
       border: 1.5px solid rgba(255, 255, 255, 0.4);
       color: #ffffff;
       font-size: 14.5px;
-      font-weight: 700;
+      font-weight: 600;
       text-decoration: none;
       transition: background 0.2s ease, transform 0.2s ease;
     }
@@ -3621,7 +3624,7 @@
     .header__nav-desktop .nav-link-custom.active {
       background: var(--brand-forest, #1B4D3E) !important;
       color: #ffffff !important;
-      font-weight: 700 !important;
+      font-weight: 600 !important;
       box-shadow: 0 2px 10px rgba(27, 77, 62, 0.28) !important;
       transform: none !important;
     }
@@ -3681,7 +3684,7 @@
       background: var(--brand-terracotta, #e27d60) !important;
       color: #ffffff !important;
       font-size: 11px !important;
-      font-weight: 800 !important;
+      font-weight: 600 !important;
       height: 20px !important;
       min-width: 20px !important;
       border-radius: 10px !important;
@@ -3855,7 +3858,7 @@
 
                     <div class="pdp-rating-strip">
             <div class="pdp-rating-stars" style="color: #e27d60; font-size: 16px;">★★★★★</div>
-            <span class="pdp-rating-val" style="margin-left: 6px; font-weight: 700;">4.9</span>
+            <span class="pdp-rating-val" style="margin-left: 6px; font-weight: 600;">4.9</span>
             <a href="#pdp-reviews-section" style="margin-left: 8px; font-size: 13px; color: #1b4d3e; text-decoration: underline; font-weight: 600;">(Verified Patient Reviews)</a>
             <span class="pdp-stock-status" style="margin-left: auto;">In Stock</span>
           </div>
@@ -3870,13 +3873,13 @@
 
           <!-- Key Indications Badges -->
           <div class="pdp-indication-highlights" style="display:flex; flex-wrap:wrap; gap:8px; margin: 12px 0 16px 0;">
-            <span style="display:inline-flex; align-items:center; gap:5px; background:#f0fdf4; color:#1b4d3e; border:1px solid #bbf7d0; padding:4px 10px; border-radius:20px; font-size:12px; font-weight:700;">
+            <span style="display:inline-flex; align-items:center; gap:5px; background:#f0fdf4; color:#1b4d3e; border:1px solid #bbf7d0; padding:4px 10px; border-radius:20px; font-size:12px; font-weight: 600;">
               🦵 Joint &amp; Knee Pain
             </span>
-            <span style="display:inline-flex; align-items:center; gap:5px; background:#eff6ff; color:#1e40af; border:1px solid #bfdbfe; padding:4px 10px; border-radius:20px; font-size:12px; font-weight:700;">
+            <span style="display:inline-flex; align-items:center; gap:5px; background:#eff6ff; color:#1e40af; border:1px solid #bfdbfe; padding:4px 10px; border-radius:20px; font-size:12px; font-weight: 600;">
               🦴 Arthritis &amp; Morning Stiffness
             </span>
-            <span style="display:inline-flex; align-items:center; gap:5px; background:#fef3c7; color:#92400e; border:1px solid #fde68a; padding:4px 10px; border-radius:20px; font-size:12px; font-weight:700;">
+            <span style="display:inline-flex; align-items:center; gap:5px; background:#fef3c7; color:#92400e; border:1px solid #fde68a; padding:4px 10px; border-radius:20px; font-size:12px; font-weight: 600;">
               ⚡ Backache &amp; Sciatica Cramps
             </span>
           </div>
@@ -3950,14 +3953,14 @@
             <div style="display:flex; align-items:center; gap:14px;">
               <div style="flex-shrink:0; text-align:center;">
                 <img src="doctor-headshot.png" alt="Dr. B. Masthan Yadav - Ayurvedic Physician &amp; Formulator" style="width:52px; height:52px; border-radius:50%; object-fit:cover; border:2px solid #1b4d3e; box-shadow:0 2px 8px rgba(0,0,0,0.1); display:block; margin:0 auto;">
-                <span style="display:inline-block; font-size:9.5px; font-weight:800; color:#1b4d3e; background:#e8f5e9; padding:1px 5px; border-radius:4px; margin-top:4px; text-transform:uppercase; letter-spacing:0.3px;">Verified</span>
+                <span style="display:inline-block; font-size:9.5px; font-weight: 600; color:#1b4d3e; background:#e8f5e9; padding:1px 5px; border-radius:4px; margin-top:4px; text-transform:uppercase; letter-spacing:0.3px;">Verified</span>
               </div>
               <div style="flex:1;">
                 <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:4px; margin-bottom:3px;">
-                  <span style="font-size:10.5px; font-weight:800; text-transform:uppercase; letter-spacing:0.7px; color:#E27D60;">The Clinical Mind Behind The Formula</span>
-                  <span style="font-size:11px; font-weight:700; color:#1b4d3e; background:#f0fdf4; padding:1px 7px; border-radius:10px; border:1px solid #bbf7d0;">23+ Yrs Practice</span>
+                  <span style="font-size:10.5px; font-weight: 600; text-transform:uppercase; letter-spacing:0.7px; color:#E27D60;">The Clinical Mind Behind The Formula</span>
+                  <span style="font-size:11px; font-weight: 600; color:#1b4d3e; background:#f0fdf4; padding:1px 7px; border-radius:10px; border:1px solid #bbf7d0;">23+ Yrs Practice</span>
                 </div>
-                <h4 style="font-size:14.5px; font-weight:700; color:#1b4d3e; margin:0 0 4px 0; font-family:var(--font-heading);">
+                <h4 style="font-size:14.5px; font-weight: 600; color:#1b4d3e; margin:0 0 4px 0; font-family:var(--font-heading);">
                   Dr. B. Masthan Yadav <span style="font-size:12px; font-weight:500; color:#6b7280;">(Senior Ayurvedic Physician)</span>
                 </h4>
                 <p style="margin:0 0 6px 0; font-size:12.5px; color:#4a453e; line-height:1.45;">
@@ -3965,7 +3968,7 @@
                 </p>
                 <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:6px; border-top:1px dashed #e2e8f0; padding-top:6px; margin-top:4px;">
                   <span style="font-size:11.5px; color:#1b4d3e; font-weight:600;">🌿 100% Active Botanicals • 0% Liquid Paraffin</span>
-                  <a href="our-story.php" target="_blank" rel="noopener" style="font-size:12px; color:#E27D60; font-weight:700; text-decoration:none; display:inline-flex; align-items:center; gap:3px;">
+                  <a href="our-story.php" target="_blank" rel="noopener" style="font-size:12px; color:#E27D60; font-weight: 600; text-decoration:none; display:inline-flex; align-items:center; gap:3px;">
                     <span>Read Our Story</span>
                     <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
                   </a>
@@ -4047,7 +4050,7 @@
         <h3>Clinical Indications &amp; Healing Action</h3>
         <p>Dr. MAYA Pain Relief Oil is a classical proprietary Ayurvedic medicine formulated to provide deep soothing penetrative warmth for chronic and acute musculoskeletal discomfort. Its non-greasy micro-emulsion absorbs within 60 seconds without staining clothing.</p>
         <div style="background: #f8fafc; border-left: 4px solid var(--brand-forest); padding: 18px 24px; border-radius: var(--radius-md); margin-top: 20px;">
-          <h4 style="font-size: 16px; font-weight: 800; color: var(--brand-forest); margin-bottom: 6px;">Key Therapeutic Indications:</h4>
+          <h4 style="font-size: 16px; font-weight: 600; color: var(--brand-forest); margin-bottom: 6px;">Key Therapeutic Indications:</h4>
           <p style="margin: 0; font-size: 14.5px;">Osteoarthritis joint stiffness, Cervical spondylosis neck strain, Lower back ache (Kati shoola), Frozen shoulder, Post-workout muscle fatigue.</p>
         </div>
       </div>
@@ -4059,32 +4062,32 @@
           Authentic Ayurvedic uses and everyday self-care applications formulated under the clinical guidance of Dr. B. Masthan Yadav (30+ years clinical experience):
         </p>
         <div style="background: #faf8f5; border: 1px solid #ede8e1; border-radius: 14px; padding: 22px 24px; margin-bottom: 20px;">
-          <h4 style="font-size: 15px; font-weight: 800; color: var(--brand-forest, #1b4d3e); text-transform: uppercase; letter-spacing: 0.05em; margin: 0 0 16px 0; display: flex; align-items: center; gap: 8px;">
+          <h4 style="font-size: 15px; font-weight: 600; color: var(--brand-forest, #1b4d3e); text-transform: uppercase; letter-spacing: 0.05em; margin: 0 0 16px 0; display: flex; align-items: center; gap: 8px;">
             <span>🌿</span> Uses:
           </h4>
           <ul style="list-style: none; padding: 0; margin: 0; display: grid; gap: 12px;">
             <li style="display: flex; align-items: flex-start; gap: 12px; font-size: 15px; line-height: 1.5; color: #1e293b;">
-              <span style="display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 50%; background: #e8f5e9; color: #2e7d32; font-weight: 800; font-size: 12px; flex-shrink: 0; margin-top: 1px;">✓</span>
+              <span style="display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 50%; background: #e8f5e9; color: #2e7d32; font-weight: 600; font-size: 12px; flex-shrink: 0; margin-top: 1px;">✓</span>
               <span>For everyday back aches and stiffness.</span>
             </li>
             <li style="display: flex; align-items: flex-start; gap: 12px; font-size: 15px; line-height: 1.5; color: #1e293b;">
-              <span style="display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 50%; background: #e8f5e9; color: #2e7d32; font-weight: 800; font-size: 12px; flex-shrink: 0; margin-top: 1px;">✓</span>
+              <span style="display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 50%; background: #e8f5e9; color: #2e7d32; font-weight: 600; font-size: 12px; flex-shrink: 0; margin-top: 1px;">✓</span>
               <span>For neck and shoulder aches.</span>
             </li>
             <li style="display: flex; align-items: flex-start; gap: 12px; font-size: 15px; line-height: 1.5; color: #1e293b;">
-              <span style="display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 50%; background: #e8f5e9; color: #2e7d32; font-weight: 800; font-size: 12px; flex-shrink: 0; margin-top: 1px;">✓</span>
+              <span style="display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 50%; background: #e8f5e9; color: #2e7d32; font-weight: 600; font-size: 12px; flex-shrink: 0; margin-top: 1px;">✓</span>
               <span>For knee and joint aches.</span>
             </li>
             <li style="display: flex; align-items: flex-start; gap: 12px; font-size: 15px; line-height: 1.5; color: #1e293b;">
-              <span style="display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 50%; background: #e8f5e9; color: #2e7d32; font-weight: 800; font-size: 12px; flex-shrink: 0; margin-top: 1px;">✓</span>
+              <span style="display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 50%; background: #e8f5e9; color: #2e7d32; font-weight: 600; font-size: 12px; flex-shrink: 0; margin-top: 1px;">✓</span>
               <span>For everyday muscle soreness.</span>
             </li>
             <li style="display: flex; align-items: flex-start; gap: 12px; font-size: 15px; line-height: 1.5; color: #1e293b;">
-              <span style="display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 50%; background: #e8f5e9; color: #2e7d32; font-weight: 800; font-size: 12px; flex-shrink: 0; margin-top: 1px;">✓</span>
+              <span style="display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 50%; background: #e8f5e9; color: #2e7d32; font-weight: 600; font-size: 12px; flex-shrink: 0; margin-top: 1px;">✓</span>
               <span>For massage after physically demanding activities.</span>
             </li>
             <li style="display: flex; align-items: flex-start; gap: 12px; font-size: 15px; line-height: 1.5; color: #1e293b;">
-              <span style="display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 50%; background: #e8f5e9; color: #2e7d32; font-weight: 800; font-size: 12px; flex-shrink: 0; margin-top: 1px;">✓</span>
+              <span style="display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 50%; background: #e8f5e9; color: #2e7d32; font-weight: 600; font-size: 12px; flex-shrink: 0; margin-top: 1px;">✓</span>
               <span>For targeted massage as part of a daily self-care routine.</span>
             </li>
           </ul>

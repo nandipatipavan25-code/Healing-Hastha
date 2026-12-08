@@ -184,7 +184,7 @@ $base_href = str_starts_with($req_uri_path, '/healing-hastha/') ? '/healing-hast
       background: rgba(27, 77, 62, 0.1);
       color: var(--brand-forest);
       font-size: 12px;
-      font-weight: 700;
+      font-weight: 600;
       letter-spacing: 0.5px;
       text-transform: uppercase;
       padding: 4px 12px;
@@ -195,7 +195,7 @@ $base_href = str_starts_with($req_uri_path, '/healing-hastha/') ? '/healing-hast
     .blog-hero-title {
       font-family: var(--font-heading) !important;
       font-size: clamp(28px, 3.2vw, 40px) !important;
-      font-weight: 700 !important;
+      font-weight: 600 !important;
       line-height: 1.25 !important;
       color: var(--brand-forest) !important;
       margin: 0 0 14px 0 !important;
@@ -275,8 +275,8 @@ $base_href = str_starts_with($req_uri_path, '/healing-hastha/') ? '/healing-hast
     .blog-article-body h2 { font-size: 25px !important; }
     .blog-article-body h3 { font-size: 21px !important; }
     .blog-article-body h4 { font-size: 20px !important; }
-    .blog-article-body h5 { font-size: 17px !important; font-family: var(--font-body) !important; font-weight: 700 !important; }
-    .blog-article-body h6 { font-size: 16px !important; font-family: var(--font-body) !important; font-weight: 700 !important; }
+    .blog-article-body h5 { font-size: 17px !important; font-family: var(--font-body) !important; font-weight: 600 !important; }
+    .blog-article-body h6 { font-size: 16px !important; font-family: var(--font-body) !important; font-weight: 600 !important; }
 
     .blog-article-body p {
       margin: 0 0 16px 0;
@@ -316,7 +316,7 @@ $base_href = str_starts_with($req_uri_path, '/healing-hastha/') ? '/healing-hast
       color: #ffffff;
       text-align: left;
       padding: 12px 16px;
-      font-weight: 700;
+      font-weight: 600;
     }
 
     .blog-table td {
@@ -376,7 +376,7 @@ $base_href = str_starts_with($req_uri_path, '/healing-hastha/') ? '/healing-hast
 
     .blog-sidebar-eyebrow {
       font-size: 11.5px;
-      font-weight: 700;
+      font-weight: 600;
       text-transform: uppercase;
       letter-spacing: 0.6px;
       color: var(--brand-terracotta);
@@ -387,7 +387,7 @@ $base_href = str_starts_with($req_uri_path, '/healing-hastha/') ? '/healing-hast
     .blog-sidebar-title {
       font-family: var(--font-heading);
       font-size: 20px;
-      font-weight: 700;
+      font-weight: 600;
       color: var(--brand-forest);
       margin: 0 0 10px 0;
     }
@@ -411,7 +411,7 @@ $base_href = str_starts_with($req_uri_path, '/healing-hastha/') ? '/healing-hast
       color: #ffffff;
       text-decoration: none;
       font-size: 14px;
-      font-weight: 700;
+      font-weight: 600;
       transition: background 0.2s ease, transform 0.2s ease;
       box-sizing: border-box;
     }
@@ -458,7 +458,7 @@ $base_href = str_starts_with($req_uri_path, '/healing-hastha/') ? '/healing-hast
       gap: 8px;
       margin-top: 28px;
       color: var(--brand-forest);
-      font-weight: 700;
+      font-weight: 600;
       font-size: 14.5px;
       text-decoration: none;
     }
@@ -474,7 +474,7 @@ $base_href = str_starts_with($req_uri_path, '/healing-hastha/') ? '/healing-hast
     .blog-related-heading {
       font-family: var(--font-heading);
       font-size: 28px;
-      font-weight: 700;
+      font-weight: 600;
       color: var(--brand-forest);
       margin: 0 0 24px 0;
     }
@@ -519,7 +519,7 @@ $base_href = str_starts_with($req_uri_path, '/healing-hastha/') ? '/healing-hast
     .blog-related-title {
       font-family: var(--font-heading);
       font-size: 18px;
-      font-weight: 700;
+      font-weight: 600;
       line-height: 1.4;
       color: var(--brand-forest-dark);
       margin: 0 0 8px 0;
@@ -617,7 +617,7 @@ $base_href = str_starts_with($req_uri_path, '/healing-hastha/') ? '/healing-hast
           <ul class="blog-quick-list">
             <?php foreach ($blog_articles as $nav_item): ?>
               <li>
-                <a href="<?php echo htmlspecialchars($nav_item['slug'], ENT_QUOTES, 'UTF-8'); ?>.php"<?php echo $nav_item['slug'] === $article['slug'] ? ' style="color: var(--brand-forest); font-weight: 800;"' : ''; ?>>
+                <a href="<?php echo htmlspecialchars($nav_item['slug'], ENT_QUOTES, 'UTF-8'); ?>.php"<?php echo $nav_item['slug'] === $article['slug'] ? ' style="color: var(--brand-forest); font-weight: 600;"' : ''; ?>>
                   <?php echo htmlspecialchars($nav_item['title'], ENT_QUOTES, 'UTF-8'); ?>
                 </a>
               </li>

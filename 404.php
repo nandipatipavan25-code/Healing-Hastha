@@ -142,7 +142,7 @@
       background: #fdf2ee;
       color: var(--brand-terracotta);
       font-size: 12.5px;
-      font-weight: 800;
+      font-weight: 600;
       text-transform: uppercase;
       letter-spacing: 1px;
       padding: 6px 16px;
@@ -152,7 +152,7 @@
     .error-number-graphic {
       font-family: var(--font-heading);
       font-size: clamp(100px, 16vw, 150px);
-      font-weight: 800;
+      font-weight: 600;
       line-height: 1;
       color: rgba(27, 77, 62, 0.12);
       letter-spacing: -4px;
@@ -217,7 +217,7 @@
       border: none;
       padding: 10px 22px;
       border-radius: 9999px;
-      font-weight: 700;
+      font-weight: 600;
       font-size: 13.5px;
       cursor: pointer;
       transition: background 0.2s ease;
@@ -250,7 +250,7 @@
       color: #ffffff;
       padding: 14px 28px;
       border-radius: 12px;
-      font-weight: 700;
+      font-weight: 600;
       font-size: 14.5px;
       transition: all 0.2s ease;
       display: inline-flex;
@@ -267,7 +267,7 @@
       border: 1.5px solid #cbd5e1;
       padding: 14px 24px;
       border-radius: 12px;
-      font-weight: 700;
+      font-weight: 600;
       font-size: 14.5px;
       transition: all 0.2s ease;
     }
@@ -354,7 +354,7 @@
     }
     .card-cat-badge {
       font-size: 11px;
-      font-weight: 800;
+      font-weight: 600;
       color: var(--brand-terracotta);
       text-transform: uppercase;
       letter-spacing: 0.5px;
@@ -363,7 +363,7 @@
     .card-title {
       font-family: var(--font-heading);
       font-size: 17px;
-      font-weight: 700;
+      font-weight: 600;
       color: var(--brand-forest);
       margin-bottom: 8px;
       line-height: 1.35;
@@ -384,14 +384,14 @@
     }
     .card-price {
       font-size: 18px;
-      font-weight: 800;
+      font-weight: 600;
       color: var(--brand-forest);
     }
     .card-btn {
       background: #f1ede7;
       color: var(--brand-forest);
       font-size: 13px;
-      font-weight: 700;
+      font-weight: 600;
       padding: 8px 14px;
       border-radius: 8px;
       transition: all 0.2s ease;
@@ -440,7 +440,7 @@
       color: #ffffff;
       padding: 14px 26px;
       border-radius: 12px;
-      font-weight: 700;
+      font-weight: 600;
       font-size: 14.5px;
       display: inline-flex;
       align-items: center;
@@ -625,7 +625,7 @@
     .header__nav-desktop .nav-link-custom.active {
       background: var(--brand-forest, #1B4D3E) !important;
       color: #ffffff !important;
-      font-weight: 700 !important;
+      font-weight: 600 !important;
       box-shadow: 0 2px 10px rgba(27, 77, 62, 0.28) !important;
       transform: none !important;
     }
@@ -685,7 +685,7 @@
       background: var(--brand-terracotta, #e27d60) !important;
       color: #ffffff !important;
       font-size: 11px !important;
-      font-weight: 800 !important;
+      font-weight: 600 !important;
       height: 20px !important;
       min-width: 20px !important;
       border-radius: 10px !important;

@@ -203,7 +203,7 @@
       background: var(--brand-terracotta);
       color: #ffffff;
       font-size: 11px;
-      font-weight: 700;
+      font-weight: 600;
       width: 18px;
       height: 18px;
       border-radius: 50%;
@@ -339,7 +339,7 @@
       background: rgba(27, 77, 62, 0.1);
       color: var(--brand-forest, #1b4d3e);
       font-size: 12px;
-      font-weight: 700;
+      font-weight: 600;
       letter-spacing: 0.5px;
       text-transform: uppercase;
       padding: 4px 12px;
@@ -352,7 +352,7 @@
       position: relative;
       font-family: var(--font-heading, 'DM Serif Text', serif) !important;
       font-size: 32px !important;
-      font-weight: 700 !important;
+      font-weight: 600 !important;
       line-height: 1.25 !important;
       letter-spacing: -0.5px !important;
       color: var(--brand-forest, #1b4d3e) !important;
@@ -409,7 +409,7 @@
     }
     .kh-stat-num {
       font-size: 24px;
-      font-weight: 800;
+      font-weight: 600;
       color: var(--brand-forest, #1b4d3e);
       line-height: 1.2;
     }
@@ -440,7 +440,7 @@
     .knowledge-hub-page__section-title {
       font-family: var(--font-heading, 'DM Serif Text', serif) !important;
       font-size: 32px !important;
-      font-weight: 700 !important;
+      font-weight: 600 !important;
       line-height: 1.25 !important;
       color: var(--brand-forest, #1b4d3e) !important;
       margin-bottom: 6px !important;
@@ -457,7 +457,7 @@
     .knowledge-hub-page__featured-title {
       font-family: var(--font-heading, 'DM Serif Text', serif) !important;
       font-size: 28px !important;
-      font-weight: 700 !important;
+      font-weight: 600 !important;
       line-height: 1.3 !important;
       color: var(--brand-forest, #1b4d3e) !important;
       margin: 12px 0 16px !important;
@@ -480,7 +480,7 @@
     .knowledge-hub-page__article-title {
       font-family: var(--font-heading, 'DM Serif Text', serif) !important;
       font-size: 19px !important;
-      font-weight: 700 !important;
+      font-weight: 600 !important;
       line-height: 1.4 !important;
       color: #0f3329 !important;
       margin-bottom: 10px !important;
@@ -527,7 +527,7 @@
     .knowledge-hub-page__newsletter-title {
       font-family: var(--font-heading, 'DM Serif Text', serif) !important;
       font-size: 32px !important;
-      font-weight: 700 !important;
+      font-weight: 600 !important;
       color: #ffffff !important;
       margin-bottom: 12px !important;
     }
@@ -651,7 +651,7 @@
       background: rgba(27, 77, 62, 0.92);
       color: #ffffff;
       font-size: 11px;
-      font-weight: 700;
+      font-weight: 600;
       letter-spacing: 0.5px;
       text-transform: uppercase;
       padding: 4px 10px;
@@ -671,7 +671,7 @@
       align-items: center;
       gap: 6px;
       font-size: 13.5px;
-      font-weight: 700;
+      font-weight: 600;
       color: var(--brand-forest);
       background: none;
       border: none;
@@ -867,7 +867,7 @@
     .article-modal-remedy h5 {
       margin: 0 0 6px;
       font-size: 15px;
-      font-weight: 700;
+      font-weight: 600;
       color: var(--brand-forest);
     }
 
@@ -933,7 +933,7 @@
 
     .footer-heading {
       font-size: 15px !important;
-      font-weight: 700 !important;
+      font-weight: 600 !important;
       color: #ffffff !important;
       margin-bottom: 18px !important;
       letter-spacing: 0.5px !important;
@@ -1275,7 +1275,7 @@
     .header__nav-desktop .nav-link-custom.active {
       background: var(--brand-forest, #1B4D3E) !important;
       color: #ffffff !important;
-      font-weight: 700 !important;
+      font-weight: 600 !important;
       box-shadow: 0 2px 10px rgba(27, 77, 62, 0.28) !important;
       transform: none !important;
     }
@@ -1335,7 +1335,7 @@
       background: var(--brand-terracotta, #e27d60) !important;
       color: #ffffff !important;
       font-size: 11px !important;
-      font-weight: 800 !important;
+      font-weight: 600 !important;
       height: 20px !important;
       min-width: 20px !important;
       border-radius: 10px !important;
@@ -1737,7 +1737,7 @@
   <div class="article-modal-backdrop" id="articleModal" onclick="if(event.target === this) closeArticleModal()">
     <div class="article-modal-drawer">
       <div class="article-modal-header">
-        <span id="modalCategory" style="font-size:12px; font-weight:700; color:var(--brand-forest); text-transform:uppercase; letter-spacing:0.5px;">Herbal Products</span>
+        <span id="modalCategory" style="font-size:12px; font-weight: 600; color:var(--brand-forest); text-transform:uppercase; letter-spacing:0.5px;">Herbal Products</span>
         <button type="button" class="article-modal-close" onclick="closeArticleModal()">&times;</button>
       </div>
       <div class="article-modal-content">
@@ -1751,7 +1751,7 @@
         </div>
         <div class="article-modal-remedy">
           <h5>🌿 Recommended Authentic Formulation:</h5>
-          <h6 id="modalRemedyName" style="font-size:14px; font-weight:700; margin:4px 0 6px; color:#1b4d3e;">Formulation Name</h6>
+          <h6 id="modalRemedyName" style="font-size:14px; font-weight: 600; margin:4px 0 6px; color:#1b4d3e;">Formulation Name</h6>
           <p id="modalRemedyDesc">Formulation description</p>
           <a href="#" id="modalRemedyLink" class="btn-view-remedy">
             View Formulation <i data-lucide="arrow-right" style="width:14px; height:14px;"></i>

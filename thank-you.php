@@ -189,7 +189,7 @@
     }
     .meta-item-label {
       font-size: 11.5px;
-      font-weight: 700;
+      font-weight: 600;
       text-transform: uppercase;
       letter-spacing: 0.5px;
       color: var(--text-muted);
@@ -197,7 +197,7 @@
     }
     .meta-item-value {
       font-size: 15px;
-      font-weight: 700;
+      font-weight: 600;
       color: var(--brand-forest);
     }
 
@@ -213,7 +213,7 @@
     .stepper-title {
       font-family: var(--font-heading);
       font-size: 18px;
-      font-weight: 700;
+      font-weight: 600;
       color: var(--brand-forest);
       margin-bottom: 24px;
       display: flex;
@@ -246,7 +246,7 @@
       align-items: center;
       justify-content: center;
       font-size: 15px;
-      font-weight: 700;
+      font-weight: 600;
       margin-bottom: 10px;
       position: relative;
       z-index: 2;
@@ -262,7 +262,7 @@
     }
     .step-node-title {
       font-size: 13.5px;
-      font-weight: 700;
+      font-weight: 600;
       color: #1e293b;
       margin-bottom: 3px;
     }
@@ -296,7 +296,7 @@
     .box-title {
       font-family: var(--font-heading);
       font-size: 19px;
-      font-weight: 700;
+      font-weight: 600;
       color: var(--brand-forest);
       margin-bottom: 18px;
       padding-bottom: 12px;
@@ -325,7 +325,7 @@
       flex: 1;
     }
     .ordered-item-name {
-      font-weight: 700;
+      font-weight: 600;
       font-size: 14.5px;
       color: #1e293b;
       margin-bottom: 2px;
@@ -335,7 +335,7 @@
       color: var(--text-muted);
     }
     .ordered-item-price {
-      font-weight: 700;
+      font-weight: 600;
       font-size: 15px;
       color: var(--brand-forest);
     }
@@ -355,7 +355,7 @@
     .total-line.grand {
       font-family: var(--font-heading);
       font-size: 18px;
-      font-weight: 700;
+      font-weight: 600;
       color: var(--brand-forest);
       margin-top: 10px;
       padding-top: 10px;
@@ -394,7 +394,7 @@
       color: #ffffff;
       padding: 14px 28px;
       border-radius: 12px;
-      font-weight: 700;
+      font-weight: 600;
       font-size: 15px;
       display: inline-flex;
       align-items: center;
@@ -410,7 +410,7 @@
       border: 1.5px solid var(--brand-forest);
       padding: 14px 24px;
       border-radius: 12px;
-      font-weight: 700;
+      font-weight: 600;
       font-size: 15px;
       display: inline-flex;
       align-items: center;
@@ -426,7 +426,7 @@
       color: #ffffff;
       padding: 14px 24px;
       border-radius: 12px;
-      font-weight: 700;
+      font-weight: 600;
       font-size: 15px;
       display: inline-flex;
       align-items: center;
@@ -611,7 +611,7 @@
     .header__nav-desktop .nav-link-custom.active {
       background: var(--brand-forest, #1B4D3E) !important;
       color: #ffffff !important;
-      font-weight: 700 !important;
+      font-weight: 600 !important;
       box-shadow: 0 2px 10px rgba(27, 77, 62, 0.28) !important;
       transform: none !important;
     }
@@ -671,7 +671,7 @@
       background: var(--brand-terracotta, #e27d60) !important;
       color: #ffffff !important;
       font-size: 11px !important;
-      font-weight: 800 !important;
+      font-weight: 600 !important;
       height: 20px !important;
       min-width: 20px !important;
       border-radius: 10px !important;
@@ -830,7 +830,7 @@
     <div class="order-stepper-box">
       <div class="stepper-title">
         <span>Shipment Preparation Progress</span>
-        <span style="font-size: 12px; color: #166534; font-weight: 700; background: #dcfce7; padding: 3px 10px; border-radius: 20px;">Direct From AYUSH Facility</span>
+        <span style="font-size: 12px; color: #166534; font-weight: 600; background: #dcfce7; padding: 3px 10px; border-radius: 20px;">Direct From AYUSH Facility</span>
       </div>
 
       <div class="stepper-track">
@@ -907,7 +907,7 @@
 
         <!-- Direct Facility Authenticity Guarantee -->
         <div style="background:#ffffff; border:1px solid var(--border-color); border-radius:16px; padding:20px; font-size:13px; color:var(--text-muted);">
-          <div style="display:flex; align-items:center; gap:8px; font-weight:700; color:var(--brand-forest); margin-bottom:6px;">
+          <div style="display:flex; align-items:center; gap:8px; font-weight: 600; color:var(--brand-forest); margin-bottom:6px;">
             <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
             <span>Authentic Batch Guarantee</span>
           </div>

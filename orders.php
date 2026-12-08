@@ -124,7 +124,7 @@
     .header__nav-desktop .nav-link-custom.active {
       background: var(--brand-forest) !important;
       color: #ffffff !important;
-      font-weight: 700 !important;
+      font-weight: 600 !important;
       box-shadow: 0 2px 10px rgba(27, 77, 62, 0.28) !important;
     }
 
@@ -151,7 +151,7 @@
       background: var(--brand-terracotta);
       color: #ffffff;
       font-size: 11px;
-      font-weight: 800;
+      font-weight: 600;
       width: 18px;
       height: 18px;
       border-radius: 50%;
@@ -281,7 +281,7 @@
       background: rgba(27, 77, 62, 0.1);
       color: var(--brand-forest);
       font-size: 12px;
-      font-weight: 700;
+      font-weight: 600;
       padding: 4px 12px;
       border-radius: 9999px;
       margin-bottom: 12px;
@@ -291,7 +291,7 @@
     .orders-hero h1 {
       font-family: var(--font-heading);
       font-size: 32px;
-      font-weight: 700;
+      font-weight: 600;
       color: var(--brand-forest);
       line-height: 1.25;
       margin-bottom: 8px;
@@ -317,7 +317,7 @@
     }
     .stat-pill-num {
       font-size: 24px;
-      font-weight: 800;
+      font-weight: 600;
       color: var(--brand-forest);
       line-height: 1;
       margin-bottom: 4px;
@@ -429,7 +429,7 @@
     }
     .order-id-badge {
       font-size: 16px;
-      font-weight: 800;
+      font-weight: 600;
       color: var(--brand-forest);
       font-family: var(--font-heading);
       letter-spacing: 0.5px;
@@ -442,7 +442,7 @@
       background: #e2e8f0;
       color: #334155;
       font-size: 11.5px;
-      font-weight: 700;
+      font-weight: 600;
       padding: 3px 10px;
       border-radius: 6px;
       text-transform: uppercase;
@@ -455,7 +455,7 @@
       padding: 6px 14px;
       border-radius: 9999px;
       font-size: 13px;
-      font-weight: 700;
+      font-weight: 600;
     }
     .status-delivered {
       background: #dcfce7;
@@ -515,7 +515,7 @@
       align-items: center;
       justify-content: center;
       font-size: 12px;
-      font-weight: 700;
+      font-weight: 600;
       color: #94a3b8;
     }
     .tracking-step.completed .tracking-dot {
@@ -537,7 +537,7 @@
     .tracking-step.completed .tracking-label,
     .tracking-step.current .tracking-label {
       color: var(--text-dark);
-      font-weight: 700;
+      font-weight: 600;
     }
 
     /* Order Items List */
@@ -574,7 +574,7 @@
       flex-shrink: 0;
     }
     .item-info-title {
-      font-weight: 700;
+      font-weight: 600;
       font-size: 14.5px;
       color: var(--text-dark);
       margin-bottom: 4px;
@@ -588,7 +588,7 @@
     }
     .item-total-price {
       font-size: 15.5px;
-      font-weight: 800;
+      font-weight: 600;
       color: var(--brand-forest);
     }
 
@@ -621,7 +621,7 @@
       padding: 9px 18px;
       border-radius: 10px;
       font-size: 13px;
-      font-weight: 700;
+      font-weight: 600;
       cursor: pointer;
       display: inline-flex;
       align-items: center;
@@ -686,7 +686,7 @@
       color: #ffffff;
       padding: 12px 28px;
       border-radius: 12px;
-      font-weight: 700;
+      font-weight: 600;
       font-size: 14px;
       display: inline-flex;
       align-items: center;
@@ -766,7 +766,7 @@
       padding: 10px 12px;
       background: #faf8f5;
       color: var(--brand-forest);
-      font-weight: 700;
+      font-weight: 600;
       border-bottom: 1.5px solid #ede8e1;
     }
     .invoice-table td {
@@ -785,7 +785,7 @@
       color: var(--text-body);
     }
     .invoice-summary-row.total {
-      font-weight: 800;
+      font-weight: 600;
       font-size: 16px;
       color: var(--brand-forest);
       border-top: 1.5px solid #ede8e1;
@@ -1129,7 +1129,7 @@
     .header__nav-desktop .nav-link-custom.active {
       background: var(--brand-forest, #1B4D3E) !important;
       color: #ffffff !important;
-      font-weight: 700 !important;
+      font-weight: 600 !important;
       box-shadow: 0 2px 10px rgba(27, 77, 62, 0.28) !important;
       transform: none !important;
     }
@@ -1189,7 +1189,7 @@
       background: var(--brand-terracotta, #e27d60) !important;
       color: #ffffff !important;
       font-size: 11px !important;
-      font-weight: 800 !important;
+      font-weight: 600 !important;
       height: 20px !important;
       min-width: 20px !important;
       border-radius: 10px !important;
@@ -1349,9 +1349,9 @@
       <!-- User Signed In Greeting / Account Card -->
       <div id="userGreetingCard" style="display:none; width: 100%; margin-top: 16px; padding: 14px 20px; background: #ffffff; border: 1px solid var(--border-color); border-radius: 14px; box-shadow: 0 2px 8px rgba(0,0,0,0.02); display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px;">
         <div style="display: flex; align-items: center; gap: 12px;">
-          <div style="width: 38px; height: 38px; border-radius: 50%; background: var(--brand-forest); color: #ffffff; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 15px;" id="userAvatarInitial">S</div>
+          <div style="width: 38px; height: 38px; border-radius: 50%; background: var(--brand-forest); color: #ffffff; display: flex; align-items: center; justify-content: center; font-weight: 600; font-size: 15px;" id="userAvatarInitial">S</div>
           <div>
-            <div style="font-size: 15px; font-weight: 700; color: var(--brand-forest);" id="userGreetingName">Namaste, Suresh Kumar</div>
+            <div style="font-size: 15px; font-weight: 600; color: var(--brand-forest);" id="userGreetingName">Namaste, Suresh Kumar</div>
             <div style="font-size: 12.5px; color: var(--text-muted);" id="userGreetingEmail">suresh.kumar@example.com • AYUSH Member</div>
           </div>
         </div>
@@ -1397,7 +1397,7 @@
         </div>
         <div style="text-align: right;">
           <h3 style="font-family: var(--font-heading); color: var(--brand-forest); font-size: 20px;">TAX INVOICE</h3>
-          <p style="font-size: 13px; font-weight: 700; color: var(--text-dark);" id="modalInvoiceId">#HH-849201</p>
+          <p style="font-size: 13px; font-weight: 600; color: var(--text-dark);" id="modalInvoiceId">#HH-849201</p>
           <p style="font-size: 12px; color: var(--text-muted);" id="modalInvoiceDate">30 Nov 2026</p>
         </div>
       </div>
@@ -1826,7 +1826,7 @@
                 ${shippingText}
               </div>
               <div class="order-footer-actions">
-                <span style="font-weight: 800; font-size: 16px; color: var(--brand-forest); margin-right: 8px;">
+                <span style="font-weight: 600; font-size: 16px; color: var(--brand-forest); margin-right: 8px;">
                   Total: ₹${totalAmount}
                 </span>
                 <button type="button" class="btn-order-action btn-action-view" onclick="viewInvoice('${orderId}')">
@@ -1879,7 +1879,7 @@
             <td><strong>${item.name}</strong></td>
             <td style="text-align:center;">${qty}</td>
             <td style="text-align:right;">₹${price}</td>
-            <td style="text-align:right; font-weight:700;">₹${price * qty}</td>
+            <td style="text-align:right; font-weight: 600;">₹${price * qty}</td>
           </tr>
         `;
       });

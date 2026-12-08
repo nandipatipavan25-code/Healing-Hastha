@@ -154,7 +154,7 @@
       color: #ffffff;
       text-decoration: none;
       font-size: 13.5px;
-      font-weight: 700;
+      font-weight: 600;
       padding: 9px 18px;
       border-radius: var(--radius-full);
       transition: var(--transition);
@@ -226,7 +226,7 @@
       background: rgba(27, 77, 62, 0.1);
       color: var(--brand-forest, #1b4d3e);
       font-size: 12px;
-      font-weight: 700;
+      font-weight: 600;
       letter-spacing: 0.5px;
       text-transform: uppercase;
       padding: 4px 12px;
@@ -238,7 +238,7 @@
       font-family: var(--font-heading);
       font-size: 32px !important;
       line-height: 1.25;
-      font-weight: 700;
+      font-weight: 600;
       color: var(--brand-forest, #1b4d3e);
       margin-bottom: 8px;
       letter-spacing: -0.02em;
@@ -274,7 +274,7 @@
     }
     .story-stat-num {
       font-size: 24px;
-      font-weight: 800;
+      font-weight: 600;
       color: var(--brand-forest, #1b4d3e);
       line-height: 1.2;
     }
@@ -333,7 +333,7 @@
       background: rgba(192, 108, 82, 0.1);
       color: var(--brand-terracotta);
       font-size: 11.5px;
-      font-weight: 700;
+      font-weight: 600;
       text-transform: uppercase;
       letter-spacing: 0.05em;
       padding: 6px 14px;
@@ -345,7 +345,7 @@
       font-family: var(--font-heading);
       font-size: clamp(23px, 3.2vw, 30px);
       line-height: 1.35;
-      font-weight: 700;
+      font-weight: 600;
       color: var(--brand-forest);
       margin-bottom: 16px;
       letter-spacing: -0.01em;
@@ -400,7 +400,7 @@
       font-family: var(--font-heading);
       font-size: clamp(26px, 3.5vw, 36px);
       line-height: 1.25;
-      font-weight: 700;
+      font-weight: 600;
       color: var(--brand-forest);
       margin-bottom: 8px;
       letter-spacing: -0.01em;
@@ -408,7 +408,7 @@
 
     .our-story-page__section-subtitle {
       font-size: 13px;
-      font-weight: 700;
+      font-weight: 600;
       letter-spacing: 0.08em;
       text-transform: uppercase;
       color: var(--brand-terracotta);
@@ -451,7 +451,7 @@
     .our-story-page__philosophy-name {
       font-family: var(--font-heading);
       font-size: 17px;
-      font-weight: 700;
+      font-weight: 600;
       color: var(--brand-forest);
       margin-bottom: 6px;
     }
@@ -480,7 +480,7 @@
     .our-story-page__details-title {
       font-family: var(--font-heading);
       font-size: 18px;
-      font-weight: 700;
+      font-weight: 600;
       color: var(--brand-forest);
       display: flex;
       align-items: center;
@@ -576,14 +576,14 @@
     .our-story-page__glance-name {
       font-family: var(--font-heading);
       font-size: 17px;
-      font-weight: 700;
+      font-weight: 600;
       color: var(--brand-forest);
       margin-bottom: 4px;
     }
 
     .our-story-page__glance-tag {
       font-size: 11px;
-      font-weight: 700;
+      font-weight: 600;
       text-transform: uppercase;
       letter-spacing: 0.05em;
       color: var(--brand-terracotta);
@@ -617,7 +617,7 @@
     .our-story-page__glance-stat span {
       display: block !important;
       font-size: 11px !important;
-      font-weight: 700 !important;
+      font-weight: 600 !important;
       text-transform: uppercase !important;
       letter-spacing: 0.06em !important;
       color: var(--text-muted, #718096) !important;
@@ -627,12 +627,12 @@
       display: block !important;
       color: var(--brand-forest, #1b4d3e) !important;
       font-size: 13.5px !important;
-      font-weight: 700 !important;
+      font-weight: 600 !important;
       line-height: 1.35 !important;
     }
     .our-story-page__glance-stat span {
       font-size: 11px;
-      font-weight: 700;
+      font-weight: 600;
       text-transform: uppercase;
       letter-spacing: 0.06em;
       color: var(--text-muted, #718096);
@@ -640,7 +640,7 @@
     .our-story-page__glance-stat strong {
       color: var(--brand-forest, #1b4d3e);
       font-size: 13.5px;
-      font-weight: 700;
+      font-weight: 600;
       line-height: 1.35;
       word-break: normal;
     }
@@ -659,7 +659,7 @@
       font-family: var(--font-heading);
       font-size: clamp(28px, 3.8vw, 36px);
       line-height: 1.25;
-      font-weight: 700;
+      font-weight: 600;
       color: var(--brand-forest);
       text-align: center;
       margin-bottom: 40px;
@@ -685,7 +685,7 @@
     .our-story-page__founder-name {
       font-family: var(--font-heading);
       font-size: clamp(22px, 3vw, 26px);
-      font-weight: 700;
+      font-weight: 600;
       color: var(--brand-forest);
       margin-bottom: 4px;
     }
@@ -723,7 +723,7 @@
       gap: 10px;
       color: var(--brand-forest);
       font-size: 15px;
-      font-weight: 700;
+      font-weight: 600;
       margin-bottom: 10px;
     }
 
@@ -749,7 +749,7 @@
     .our-story-page__timeline-heading {
       font-family: var(--font-heading);
       font-size: 20px;
-      font-weight: 700;
+      font-weight: 600;
       color: var(--brand-forest);
       text-align: center;
       margin-bottom: 28px;
@@ -818,7 +818,7 @@
       font-family: var(--font-heading);
       font-size: clamp(28px, 3.8vw, 36px);
       line-height: 1.25;
-      font-weight: 700;
+      font-weight: 600;
       color: var(--brand-forest);
       text-align: center;
       margin-bottom: 36px;
@@ -858,7 +858,7 @@
     .our-story-page__mission-title {
       font-family: var(--font-heading);
       font-size: 20px;
-      font-weight: 700;
+      font-weight: 600;
       color: var(--brand-forest);
       margin-bottom: 12px;
     }
@@ -922,7 +922,7 @@
     .our-story-page__promise-title {
       font-family: var(--font-heading);
       font-size: 16px;
-      font-weight: 700;
+      font-weight: 600;
       color: var(--brand-forest);
       margin-bottom: 6px;
     }
@@ -965,7 +965,7 @@
       color: #ffffff;
       text-decoration: none;
       font-size: 14.5px;
-      font-weight: 700;
+      font-weight: 600;
       padding: 13px 30px;
       border-radius: var(--radius-full);
       transition: var(--transition);
@@ -984,7 +984,7 @@
       border: 1.5px solid rgba(255,255,255,0.6);
       text-decoration: none;
       font-size: 14.5px;
-      font-weight: 700;
+      font-weight: 600;
       padding: 12px 28px;
       border-radius: var(--radius-full);
       transition: var(--transition);
@@ -1018,7 +1018,7 @@
       font-family: var(--font-heading);
       color: #ffffff;
       font-size: 18px;
-      font-weight: 700;
+      font-weight: 600;
       margin-bottom: 18px;
     }
 
@@ -1222,7 +1222,7 @@
     .header__nav-desktop .nav-link-custom.active {
       background: var(--brand-forest, #1B4D3E) !important;
       color: #ffffff !important;
-      font-weight: 700 !important;
+      font-weight: 600 !important;
       box-shadow: 0 2px 10px rgba(27, 77, 62, 0.28) !important;
     }
     .header__actions {
@@ -1257,7 +1257,7 @@
       background: var(--brand-terracotta, #e27d60) !important;
       color: #ffffff !important;
       font-size: 11px !important;
-      font-weight: 800 !important;
+      font-weight: 600 !important;
       height: 20px !important;
       min-width: 20px !important;
       border-radius: 10px !important;
@@ -1350,7 +1350,7 @@
     .mobile-nav-item.active {
       background: var(--brand-forest, #1b4d3e) !important;
       color: #ffffff !important;
-      font-weight: 700;
+      font-weight: 600;
     }
 
   /* Cart Drawer Modal */
@@ -1401,7 +1401,7 @@
       color: #ffffff !important;
       font-family: var(--font-heading) !important;
       font-size: 20px !important;
-      font-weight: 700 !important;
+      font-weight: 600 !important;
       margin: 0 !important;
     }
     .cart-drawer-close {
@@ -1459,7 +1459,7 @@
       background: var(--brand-forest) !important;
       color: #ffffff !important;
       text-align: center !important;
-      font-weight: 700 !important;
+      font-weight: 600 !important;
       border-radius: 8px !important;
       text-decoration: none !important;
       font-size: 15px !important;
@@ -1492,14 +1492,14 @@
     }
     .cart-item-title {
       font-size: 13.5px;
-      font-weight: 700;
+      font-weight: 600;
       color: var(--brand-forest);
       margin-bottom: 4px;
       line-height: 1.3;
     }
     .cart-item-price {
       font-size: 14px;
-      font-weight: 800;
+      font-weight: 600;
       color: var(--brand-terracotta);
     }
     .cart-item-remove {
@@ -1755,7 +1755,7 @@
     .header__nav-desktop .nav-link-custom.active {
       background: var(--brand-forest, #1B4D3E) !important;
       color: #ffffff !important;
-      font-weight: 700 !important;
+      font-weight: 600 !important;
       box-shadow: 0 2px 10px rgba(27, 77, 62, 0.28) !important;
       transform: none !important;
     }
@@ -1815,7 +1815,7 @@
       background: var(--brand-terracotta, #e27d60) !important;
       color: #ffffff !important;
       font-size: 11px !important;
-      font-weight: 800 !important;
+      font-weight: 600 !important;
       height: 20px !important;
       min-width: 20px !important;
       border-radius: 10px !important;
@@ -2370,7 +2370,7 @@
     <div class="cart-drawer-footer">
       <div class="cart-total-row">
         <span>Subtotal</span>
-        <span id="cartSubtotal" style="font-weight: 800; color: var(--brand-forest); font-size: 20px;">₹0</span>
+        <span id="cartSubtotal" style="font-weight: 600; color: var(--brand-forest); font-size: 20px;">₹0</span>
       </div>
       <p style="font-size: 11.5px; color: #64748b; margin: 0;">Taxes and shipping calculated at checkout. Free shipping on orders ₹500+.</p>
       <a href="checkout.php" class="btn-checkout-direct">Proceed to Secure Checkout →</a>
