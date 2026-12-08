@@ -2689,7 +2689,7 @@ h1, h2, h3, .font-serif, .pdp-product-title, .pdp-faq-header h2, .pdp-cta-banner
                   <button type="button" class="btn-where-to-buy-link" onclick="openWhereToBuy(2305)">Delivery ▾</button>
                 </div>
                 <div class="retail-buttons-group">
-                  <a href="https://www.amazon.in/dp/B0HMWXMLBF" target="_blank" rel="noopener noreferrer" class="btn-retailer-chip amazon" title="Buy on Amazon" aria-label="Buy on Amazon">
+                  <a href="https://www.amazon.in/MAYA-Relief-Ayurvedic-proprietary-relief/dp/B0HMWXMLBF" target="_blank" rel="noopener noreferrer" class="btn-retailer-chip amazon" title="Buy on Amazon" aria-label="Buy on Amazon">
                     <img src="Amazon_logo.svg" alt="Amazon" class="chip-logo amazon-chip-logo">
                     <span class="chip-brand-name">Amazon</span>
                   </a>
@@ -2761,7 +2761,7 @@ h1, h2, h3, .font-serif, .pdp-product-title, .pdp-faq-header h2, .pdp-cta-banner
                     <img src="apollo_pharmacy_logo.png" alt="Apollo Pharmacy" class="chip-logo apollo-chip-logo">
                     <span class="chip-brand-name">Apollo</span>
                   </a>
-                  <a href="https://www.amazon.in/dp/B0HL592Z79" target="_blank" rel="noopener noreferrer" class="btn-retailer-chip amazon" title="Buy on Amazon" aria-label="Buy on Amazon">
+                  <a href="https://www.amazon.in/RELX-OIL-Roll-Herbal-Roll/dp/B0HL592Z79" target="_blank" rel="noopener noreferrer" class="btn-retailer-chip amazon" title="Buy on Amazon" aria-label="Buy on Amazon">
                     <img src="Amazon_logo.svg" alt="Amazon" class="chip-logo amazon-chip-logo">
                     <span class="chip-brand-name">Amazon</span>
                   </a>
@@ -4416,7 +4416,7 @@ h1, h2, h3, .font-serif, .pdp-product-title, .pdp-faq-header h2, .pdp-cta-banner
             desc: "Official brand store & fast doorstep delivery",
             btnText: "Buy on Amazon →",
             btnClass: "partner",
-            url: "https://www.amazon.in/dp/B0HMWXMLBF"
+            url: "https://www.amazon.in/MAYA-Relief-Ayurvedic-proprietary-relief/dp/B0HMWXMLBF"
           },
           {
             name: "Flipkart", logo: "flipkart_logo.svg",
@@ -4468,7 +4468,7 @@ h1, h2, h3, .font-serif, .pdp-product-title, .pdp-faq-header h2, .pdp-cta-banner
             desc: "Official brand store & fast doorstep delivery",
             btnText: "Buy on Amazon →",
             btnClass: "partner",
-            url: "https://www.amazon.in/dp/B0HL592Z79"
+            url: "https://www.amazon.in/RELX-OIL-Roll-Herbal-Roll/dp/B0HL592Z79"
           },
           {
             name: "Flipkart", logo: "flipkart_logo.svg",
