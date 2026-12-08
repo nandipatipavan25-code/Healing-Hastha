@@ -1721,7 +1721,7 @@ h1, h2, h3, .font-serif, .pdp-product-title, .pdp-faq-header h2, .pdp-cta-banner
           <button type="button" class="filter-pill flipkart-filter" data-filter="flipkart">
             <img src="flipkart_logo.svg" alt="Flipkart" class="filter-pill-icon">
             <span>Flipkart</span>
-            <span class="pill-count">2</span>
+            <span class="pill-count">3</span>
           </button>
           <button type="button" class="filter-pill" data-filter="pain">
             Pain Care
@@ -1756,7 +1756,7 @@ h1, h2, h3, .font-serif, .pdp-product-title, .pdp-faq-header h2, .pdp-cta-banner
       <div class="products-grid" id="productsGrid">
 
         <!-- ================= PRODUCT 1: Dr. MAYA Pain Relief Oil ================= -->
-        <div class="product-card" data-id="2305" data-category="pain" data-retailers="amazon" data-name="dr maya pain relief oil">
+        <div class="product-card" data-id="2305" data-category="pain" data-retailers="amazon flipkart" data-name="dr maya pain relief oil">
           <div class="card-media-box">
             <a href="product-dr-maya.php" class="card-media-link" aria-label="View Dr. MAYA Pain Relief Oil">
               <img id="card-img-2305" src="https://healinghastha.com/wp-content/uploads/2026/09/Dr-maya-1-1024x1024.webp" alt="Dr. MAYA Pain Relief Oil" loading="lazy">
@@ -1808,6 +1808,10 @@ h1, h2, h3, .font-serif, .pdp-product-title, .pdp-faq-header h2, .pdp-cta-banner
                   <a href="https://www.amazon.in/dp/B0HMWXMLBF" target="_blank" rel="noopener noreferrer" class="btn-retailer-chip amazon" title="Buy on Amazon" aria-label="Buy on Amazon">
                     <img src="Amazon_logo.svg" alt="Amazon" class="chip-logo amazon-chip-logo">
                     <span class="chip-brand-name">Amazon</span>
+                  </a>
+                  <a href="https://www.flipkart.com/healing-hastha-health-pvt-ltd-dr-maya-pain-relief-oil/p/itmd6422450f7149?pid=AYDHTHQPAZCJ7XZX" target="_blank" rel="noopener noreferrer" class="btn-retailer-chip flipkart" title="Buy on Flipkart" aria-label="Buy on Flipkart">
+                    <img src="flipkart_logo.svg" alt="Flipkart" class="chip-logo flipkart-chip-logo">
+                    <span class="chip-brand-name">Flipkart</span>
                   </a>
                 </div>
               </div>
@@ -2458,6 +2462,15 @@ h1, h2, h3, .font-serif, .pdp-product-title, .pdp-faq-header h2, .pdp-cta-banner
             btnText: "Buy on Amazon →",
             btnClass: "partner",
             url: "https://www.amazon.in/dp/B0HMWXMLBF"
+          },
+          {
+            name: "Flipkart", logo: "flipkart_logo.svg",
+            badge: "Pan-India Delivery",
+            badgeClass: "prime",
+            desc: "Order online with pan-India doorstep delivery",
+            btnText: "Buy on Flipkart →",
+            btnClass: "partner",
+            url: "https://www.flipkart.com/healing-hastha-health-pvt-ltd-dr-maya-pain-relief-oil/p/itmd6422450f7149?pid=AYDHTHQPAZCJ7XZX"
           }
         ]
       },

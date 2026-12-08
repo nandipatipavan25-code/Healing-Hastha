@@ -690,6 +690,11 @@
       max-width: 42px;
     }
 
+    .partner-buy-logo.flipkart-logo {
+      height: 21px;
+      max-width: 84px;
+    }
+
     .apollo-name-tag {
       font-size: 13px;
       font-weight: 600;
@@ -727,6 +732,14 @@
     .btn-partner-buy.apollo:hover {
       border-color: #027668;
       box-shadow: 0 6px 16px rgba(2, 118, 104, 0.16);
+    }
+
+    .btn-partner-buy.flipkart {
+      border-color: #bfdbfe;
+    }
+    .btn-partner-buy.flipkart:hover {
+      border-color: #2874f0;
+      box-shadow: 0 6px 16px rgba(40, 116, 240, 0.16);
     }
 
     /* Secondary direct dispensary order wrap */
@@ -3921,6 +3934,15 @@ h1, h2, h3, .font-serif, .pdp-product-title, .pdp-faq-header h2, .pdp-cta-banner
                 <div class="partner-buy-top">
                   <span class="buy-on-label">Buy on</span>
                   <img src="Amazon_logo.svg" alt="Amazon India" class="partner-buy-logo amazon-logo">
+                </div>
+                <div class="partner-delivery-note">Pan-India Fast Delivery</div>
+              </a>
+
+              <!-- Buy on Flipkart -->
+              <a href="https://www.flipkart.com/healing-hastha-health-pvt-ltd-dr-maya-pain-relief-oil/p/itmd6422450f7149?pid=AYDHTHQPAZCJ7XZX" target="_blank" rel="noopener noreferrer" class="btn-partner-buy flipkart" title="Buy on Flipkart">
+                <div class="partner-buy-top">
+                  <span class="buy-on-label">Buy on</span>
+                  <img src="flipkart_logo.svg" alt="Flipkart" class="partner-buy-logo flipkart-logo">
                 </div>
                 <div class="partner-delivery-note">Pan-India Fast Delivery</div>
               </a>
