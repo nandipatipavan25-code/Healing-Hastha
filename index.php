@@ -990,7 +990,7 @@
     }
     .partner-logos-row {
       display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
+      grid-template-columns: repeat(4, minmax(0, 1fr));
       align-items: center;
       gap: 12px;
       flex: 0 0 auto;
@@ -1039,7 +1039,7 @@
       }
       .partner-logos-row {
         width: 100%;
-        grid-template-columns: repeat(3, 1fr);
+        grid-template-columns: repeat(4, 1fr);
       }
     }
     @media (max-width: 680px) {
@@ -2975,14 +2975,11 @@ h1, h2, h3, .font-serif, .pdp-faq-header h2, .pdp-cta-banner h2, .tab-content-pa
               <span style="margin-left:auto; font-size:11.5px; font-weight: 600; color:#dc2626; background:#fee2e2; padding:2px 9px; border-radius:999px;">Out of Stock</span>
             </div>
             <div class="card-actions-hub">
-              <div class="card-action-buttons">
+              <div class="card-action-buttons" style="grid-template-columns: 1fr;">
                 <a href="product-six-e.php" class="btn-view-product">
                   <span>View Product</span>
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
                 </a>
-                <button type="button" class="btn-add-cart-primary" disabled style="background:#94a3b8; border-color:#94a3b8; cursor:not-allowed; opacity:0.8;">
-                  <span>Out of Stock</span>
-                </button>
               </div>
             </div>
           </div>
@@ -3021,14 +3018,11 @@ h1, h2, h3, .font-serif, .pdp-faq-header h2, .pdp-cta-banner h2, .tab-content-pa
               <span style="margin-left:auto; font-size:11.5px; font-weight: 600; color:#dc2626; background:#fee2e2; padding:2px 9px; border-radius:999px;">Out of Stock</span>
             </div>
             <div class="card-actions-hub">
-              <div class="card-action-buttons">
+              <div class="card-action-buttons" style="grid-template-columns: 1fr;">
                 <a href="product-ekhamukhi-oil.php" class="btn-view-product">
                   <span>View Product</span>
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
                 </a>
-                <button type="button" class="btn-add-cart-primary" disabled style="background:#94a3b8; border-color:#94a3b8; cursor:not-allowed; opacity:0.8;">
-                  <span>Out of Stock</span>
-                </button>
               </div>
             </div>
           </div>
@@ -4569,7 +4563,7 @@ h1, h2, h3, .font-serif, .pdp-faq-header h2, .pdp-cta-banner h2, .tab-content-pa
         const cardId = parseInt(idAttr, 10);
         const cartItem = cart.find(item => item.id === cardId);
         const btn = card.querySelector('.btn-add-cart-primary');
-        if (!btn) return;
+        if (!btn || btn.disabled) return;
 
         if (cartItem && cartItem.qty > 0) {
           btn.classList.add('in-cart');

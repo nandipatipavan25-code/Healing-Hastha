@@ -935,7 +935,9 @@
 
     /* 8. Legacy & Closing CTA */
     .our-story-page__legacy {
-      background: linear-gradient(135deg, var(--brand-forest-dark) 0%, var(--brand-forest) 100%);
+      background:
+        linear-gradient(135deg, rgba(16, 48, 38, 0.72) 0%, rgba(27, 77, 62, 0.65) 100%),
+        url('our-legacy-ayurvedic-banner.jpg') center center / cover no-repeat;
       color: #ffffff;
       border-radius: var(--radius-lg);
       padding: 56px 40px;
